@@ -1,4 +1,4 @@
-# GratiFlow: A Scaffolding-Fading Multi-Agent LLM Framework\\for Positive Reframing Skill Internalization
+# GratiFlow: A Scaffolding-Fading Multi-Agent LLM Framework　for Positive Reframing Skill Internalization
 
 
 ## Overview
