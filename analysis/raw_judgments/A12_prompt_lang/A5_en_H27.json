@@ -1,0 +1,23 @@
+{
+ "id": "H27",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 4,
+  "pos_count": 1,
+  "neg_count": 1,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The text includes one positive self-observation about sticking to the diet and one negative emotional statement about being in the worst mood, but it does not reinterpret the negative situation in a growth-oriented way. There is no clear spontaneous reframe connecting the meal situation to a new positive meaning.",
+  "keywords": [
+   "驚き",
+   "達成感",
+   "落ち込み",
+   "不機嫌"
+  ],
+  "summary": "食事の場で食事制限を守れたことには驚きがある一方、全体としては強い不機嫌さを感じている。"
+ },
+ "error": null
+}

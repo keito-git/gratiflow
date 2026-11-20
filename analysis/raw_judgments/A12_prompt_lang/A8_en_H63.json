@@ -1,0 +1,12 @@
+{
+ "id": "H63",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 1,
+ "parsed": {
+  "srr": 1,
+  "reasoning": "R1: the context expresses post-holiday work exhaustion and stress; R2(d): the candidate directly reinterprets the same work situation with gratitude ('thankful for my job'), which softens the negative meaning; R3: it is a self-generated reframing, not an echoed instruction."
+ },
+ "error": null
+}

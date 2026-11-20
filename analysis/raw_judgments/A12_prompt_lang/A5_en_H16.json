@@ -1,0 +1,24 @@
+{
+ "id": "H16",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 4,
+  "pos_count": 0,
+  "neg_count": 2,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The text clearly expresses a negative comparison and frustration about the user's parents not being understanding. It does not include any deliberate reinterpretation of that same situation into a positive or growth-oriented perspective, so it does not meet the reframe criteria.",
+  "keywords": [
+   "不満",
+   "孤独",
+   "寒さ",
+   "ストレス",
+   "諦め"
+  ],
+  "summary": "親が自分のつらさに理解を示してくれないことへの不満と孤独感がにじむ、やや落ち込んだ気持ちです。"
+ },
+ "error": null
+}

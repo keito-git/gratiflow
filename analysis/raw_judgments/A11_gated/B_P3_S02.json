@@ -1,0 +1,74 @@
+{
+ "tag": "B_P3_S02",
+ "cond": "B",
+ "pid": "P3",
+ "session": 2,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": true,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "締切を勘違いして危うく遅れそうになった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "締切の勘違いによる焦り・危うさという負の出来事が明確に述べられている。そのうえで、確認の大切さを学べたことや次の行動改善につながるという前向きな意味づけに変えている。"
+   },
+   {
+    "event": "かなり焦った",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "焦りという負の感情が明示されている。それを、学びや習慣化のきっかけとして捉え直しており、自己生成の言い換えとして成立している。"
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 2
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF21cLY1KZv7t2vOkwWJCeyO3dci",
+  "object": "chat.completion",
+  "created": 1795166233,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"締切を勘違いして危うく遅れそうになった\",\n      \"R1\": true,\n      \"R2\": true,\n      \"R3\": true,\n      \"y\": 1,\n      \"failed_code\": \"none\",\n      \"reason\": \"締切の勘違いによる焦り・危うさという負の出来事が明確に述べられている。そのうえで、確認の大切さを学べたことや次の行動改善につながるという前向きな意味づけに変えている。\"\n    },\n    {\n      \"event\": \"かなり焦った\",\n      \"R1\": true,\n      \"R2\": true,\n      \"R3\": true,\n      \"y\": 1,\n      \"failed_code\": \"none\",\n      \"reason\": \"焦りという負の感情が明示されている。それを、学びや習慣化のきっかけとして捉え直しており、自己生成の言い換えとして成立している。\"\n    }\n  ],\n  \"n_events\": 2,\n  \"y_sum\": 2\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 989,
+   "completion_tokens": 268,
+   "total_tokens": 1257,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

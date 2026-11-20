@@ -1,0 +1,12 @@
+{
+ "id": "H22",
+ "prompt": "A8",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "F5/X3: candidate only restates a positive property of the bath ('とてもリラックスできる') and does not clearly reinterpret the negative aspect of the original hot, uncomfortable situation. No explicit event-linked cognitive reappraisal is evident, so R2 is not met."
+ },
+ "error": null
+}

@@ -1,0 +1,110 @@
+{
+ "tag": "A_P2_S14",
+ "cond": "A",
+ "pid": "P2",
+ "session": 14,
+ "stored": {
+  "neg_count_reframe": 5,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "mid"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "ゼミの課題が思ったより進まなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "課題が進まないという負の出来事は明確です。ただし、本文ではその出来事を前向きに捉え直す表現はなく、単に状況説明と焦りの述懐に留まっています。"
+   },
+   {
+    "event": "資料を読んでもあまり頭に入らなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "理解できずに焦ったというネガティブな状態が述べられていますが、それを成長や学びに変える再解釈はありません。前向きな意味づけではなく、困難の描写のみです。"
+   },
+   {
+    "event": "かなり焦った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "焦りという負の感情は明示されていますが、その感情を肯定的に言い換える再フレーミングは見当たりません。"
+   },
+   {
+    "event": "駅で電車が遅れていて帰るのに時間がかかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "電車遅延による不便さと疲労が述べられていますが、それに対するポジティブな意味づけはありません。"
+   },
+   {
+    "event": "疲れた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "疲労という負の状態はありますが、そこから何か良い面を見出す再解釈は示されていません。"
+   },
+   {
+    "event": "家に帰ってから眠くて勉強しようと思っていたことがほとんどできなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "やりたい勉強ができなかったという負の出来事が明確ですが、これを前向きに捉え直す言及はありません。"
+   }
+  ],
+  "n_events": 6,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF65p78FaCtCJDKNdP6siRh0Q9ti",
+  "object": "chat.completion",
+  "created": 1795166485,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"ゼミの課題が思ったより進まなかった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"課題が進まないという負の出来事は明確です。ただし、本文ではその出来事を前向きに捉え直す表現はなく、単に状況説明と焦りの述懐に留まっています。\"\n    },\n    {\n      \"event\": \"資料を読んでもあまり頭に入らなかった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"理解できずに焦ったというネガティブな状態が述べられていますが、それを成長や学びに変える再解釈はありません。前向きな意味づけではなく、困難の描写のみです。\"\n    },\n    {\n      \"event\": \"かなり焦った\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"焦りという負の感情は明示されていますが、その感情を肯定的に言い換える再フレーミングは見当たりません。\"\n    },\n    {\n      \"event\": \"駅で電車が遅れていて帰るのに時間がかかった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"電車遅延による不便さと疲労が述べられていますが、それに対するポジティブな意味づけはありません。\"\n    },\n    {\n      \"event\": \"疲れた\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"疲労という負の状態はありますが、そこから何か良い面を見出す再解釈は示されていません。\"\n    },\n    {\n      \"event\": \"家に帰ってから眠くて勉強しようと思っていたことがほとんどできなかった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"やりたい勉強ができなかったという負の出来事が明確ですが、これを前向きに捉え直す言及はありません。\"\n    }\n  ],\n  \"n_events\": 6,\n  \"y_sum\": 0\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 899,
+   "completion_tokens": 672,
+   "total_tokens": 1571,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

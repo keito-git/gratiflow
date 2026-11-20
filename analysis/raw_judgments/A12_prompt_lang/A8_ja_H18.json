@@ -1,0 +1,12 @@
+{
+ "id": "H18",
+ "prompt": "A8",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "F5: candidate mainly restates the same idea about taking things too seriously and caring too much, without a clear positive reinterpretation of the negative tendency. It does not clearly transform the meaning of the negative situation, so R2 is not met."
+ },
+ "error": null
+}

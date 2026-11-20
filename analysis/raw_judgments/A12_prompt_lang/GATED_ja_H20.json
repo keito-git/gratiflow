@@ -1,0 +1,23 @@
+{
+ "id": "H20",
+ "prompt": "GATED",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "疲れた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "疲労という否定的な感情は明確にあるが、それを前向きに捉え直す再解釈は含まれていない。単に休みたいという希望が述べられているだけで、リフレーミングにはなっていない。"
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

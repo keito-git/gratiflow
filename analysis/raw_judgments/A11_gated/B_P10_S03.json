@@ -1,0 +1,83 @@
+{
+ "tag": "B_P10_S03",
+ "cond": "B",
+ "pid": "P10",
+ "session": 3,
+ "stored": {
+  "neg_count_reframe": 5,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "朝寝坊して1限に遅れそうになった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "遅れそうになった焦りは明確な負の出来事です。ただし、この文にはその出来事を前向きに捉え直す表現がなく、単に状況説明と感情の記述にとどまっています。"
+   },
+   {
+    "event": "レポートが締切が近いのに思ったより進まず、気持ちが重い",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "進捗が進まないことへの重さは負の感情として明示されていますが、そこからの意味の転換や学びの捉え直しは示されていません。"
+   },
+   {
+    "event": "帰りに雨が強くなって傘もなく、少し濡れて疲れた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "雨で濡れて疲れたという不快な出来事が述べられていますが、これを成長や前向きな意味に変える再解釈はありません。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF2PlxjQuFUmNmsBSFIg2CqzwITE",
+  "object": "chat.completion",
+  "created": 1795166257,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"朝寝坊して1限に遅れそうになった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"遅れそうになった焦りは明確な負の出来事です。ただし、この文にはその出来事を前向きに捉え直す表現がなく、単に状況説明と感情の記述にとどまっています。\"},{\"event\":\"レポートが締切が近いのに思ったより進まず、気持ちが重い\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"進捗が進まないことへの重さは負の感情として明示されていますが、そこからの意味の転換や学びの捉え直しは示されていません。\"},{\"event\":\"帰りに雨が強くなって傘もなく、少し濡れて疲れた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"雨で濡れて疲れたという不快な出来事が述べられていますが、これを成長や前向きな意味に変える再解釈はありません。\"}],\"n_events\":3,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 976,
+   "completion_tokens": 313,
+   "total_tokens": 1289,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

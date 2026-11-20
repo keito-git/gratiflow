@@ -1,0 +1,83 @@
+{
+ "tag": "A_P1_S01",
+ "cond": "A",
+ "pid": "P1",
+ "session": 1,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "レポートが締め切りが近いのにあまり進められなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "締め切りが近いのに進まなかったという負の出来事は明確です。ただし、そこを前向きに捉え直す表現はなく、むしろ失敗状況の説明にとどまっています。"
+   },
+   {
+    "event": "夜にやろうと思っていたけれど途中で眠くなって集中できなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "眠気で集中できなかったという負の状態は述べられていますが、それを休息のサインや学びとして捉える再解釈がありません。単なる経過説明です。"
+   },
+   {
+    "event": "焦る気持ちがあった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "焦りという負の感情は明示されていますが、そこから肯定的な意味づけへの転換はありません。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF5xHpzYUCZqFYrUECqsm9lkl1sq",
+  "object": "chat.completion",
+  "created": 1795166477,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"レポートが締め切りが近いのにあまり進められなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"締め切りが近いのに進まなかったという負の出来事は明確です。ただし、そこを前向きに捉え直す表現はなく、むしろ失敗状況の説明にとどまっています。\"},{\"event\":\"夜にやろうと思っていたけれど途中で眠くなって集中できなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"眠気で集中できなかったという負の状態は述べられていますが、それを休息のサインや学びとして捉える再解釈がありません。単なる経過説明です。\"},{\"event\":\"焦る気持ちがあった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"焦りという負の感情は明示されていますが、そこから肯定的な意味づけへの転換はありません。\"}],\"n_events\":3,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1012,
+   "completion_tokens": 291,
+   "total_tokens": 1303,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "H50",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 4,
+  "pos_count": 0,
+  "neg_count": 1,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The text contains a negative feeling about something being forced on the user, but it does not include a clear deliberate reinterpretation of that same event into a growth-oriented or positive meaning. The phrase \"I don't need a vine now\" reads more like dismissal than a genuine reframe.",
+  "keywords": [
+   "うんざり",
+   "不快",
+   "反発",
+   "拒否"
+  ],
+  "summary": "押し付けられたように感じて不快だが、気持ちを前向きに言い換えるまでには至っていない。"
+ },
+ "error": null
+}

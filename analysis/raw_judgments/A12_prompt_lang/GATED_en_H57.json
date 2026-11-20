@@ -1,0 +1,23 @@
+{
+ "id": "H57",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 1,
+ "parsed": {
+  "events": [
+   {
+    "event": "the millions of packets, papers, and assignments teachers give during finals week",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "The user clearly expresses annoyance at the large number of school materials during finals week. They then reframe that same overload as being helpful for exam preparation, which is a deliberate positive reinterpretation."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 1
+ },
+ "error": null
+}

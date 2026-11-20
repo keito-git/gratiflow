@@ -1,0 +1,101 @@
+{
+ "tag": "A_P7_S11",
+ "cond": "A",
+ "pid": "P7",
+ "session": 11,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "発表で準備が足りなくて、途中で言葉に詰まった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "準備不足と発表中に言葉に詰まったという負の出来事は明確に述べられていますが、これを前向きに捉え直す表現はありません。"
+   },
+   {
+    "event": "先生にあまりうまく伝わらなかった気がした",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "伝わらなかったという負の評価はありますが、それを別の意味に転換する再解釈は示されていません。"
+   },
+   {
+    "event": "かなり落ち込んだ",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "落ち込みという負の感情は明示されていますが、そこからのポジティブな意味づけや学びはありません。"
+   },
+   {
+    "event": "家に帰ってからもずっと気にしていた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "引きずっている状態が述べられていますが、この負の状態を成長や良い面に結びつける再解釈はありません。"
+   },
+   {
+    "event": "気分があまりよくなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "不調な気分という負の感情は明確ですが、それを前向きに言い換える内容は含まれていません。"
+   }
+  ],
+  "n_events": 5,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1gMD2hq7e9iYNkJrSPX3pmhoIm",
+  "object": "chat.completion",
+  "created": 1795166212,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"発表で準備が足りなくて、途中で言葉に詰まった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"準備不足と発表中に言葉に詰まったという負の出来事は明確に述べられていますが、これを前向きに捉え直す表現はありません。\"\n    },\n    {\n      \"event\": \"先生にあまりうまく伝わらなかった気がした\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"伝わらなかったという負の評価はありますが、それを別の意味に転換する再解釈は示されていません。\"\n    },\n    {\n      \"event\": \"かなり落ち込んだ\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"落ち込みという負の感情は明示されていますが、そこからのポジティブな意味づけや学びはありません。\"\n    },\n    {\n      \"event\": \"家に帰ってからもずっと気にしていた\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"引きずっている状態が述べられていますが、この負の状態を成長や良い面に結びつける再解釈はありません。\"\n    },\n    {\n      \"event\": \"気分があまりよくなかった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"不調な気分という負の感情は明確ですが、それを前向きに言い換える内容は含まれていません。\"\n    }\n  ],\n  \"n_events\": 5,\n  \"y_sum\": 0\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 979,
+   "completion_tokens": 535,
+   "total_tokens": 1514,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

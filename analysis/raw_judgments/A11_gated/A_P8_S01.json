@@ -1,0 +1,92 @@
+{
+ "tag": "A_P8_S01",
+ "cond": "A",
+ "pid": "P8",
+ "session": 1,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "レポートの締切を勘違いしていた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "締切を勘違いしたという負の出来事は明確ですが、それを前向きに捉え直す表現はありません。単に状況を説明しているだけです。"
+   },
+   {
+    "event": "思っていたより時間が足りなくてかなり焦った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "焦りという負の感情は明確に述べられていますが、その焦りを別の意味に変える再解釈はありません。"
+   },
+   {
+    "event": "疲れていて全然集中できず、課題があまり進まなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "疲れと集中できなさ、進まなさは負の出来事として表現されていますが、そこにポジティブな見方への転換はありません。"
+   },
+   {
+    "event": "やることが残っている感じが強くて、少ししんどかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "しんどさという負の感情はありますが、同じ出来事を成長や気づきとして捉え直す内容は見当たりません。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1j6KCUum4TDmKRyGIIK7bFG7ND",
+  "object": "chat.completion",
+  "created": 1795166215,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"レポートの締切を勘違いしていた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"締切を勘違いしたという負の出来事は明確ですが、それを前向きに捉え直す表現はありません。単に状況を説明しているだけです。\"},{\"event\":\"思っていたより時間が足りなくてかなり焦った\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"焦りという負の感情は明確に述べられていますが、その焦りを別の意味に変える再解釈はありません。\"},{\"event\":\"疲れていて全然集中できず、課題があまり進まなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"疲れと集中できなさ、進まなさは負の出来事として表現されていますが、そこにポジティブな見方への転換はありません。\"},{\"event\":\"やることが残っている感じが強くて、少ししんどかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"しんどさという負の感情はありますが、同じ出来事を成長や気づきとして捉え直す内容は見当たりません。\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1007,
+   "completion_tokens": 359,
+   "total_tokens": 1366,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

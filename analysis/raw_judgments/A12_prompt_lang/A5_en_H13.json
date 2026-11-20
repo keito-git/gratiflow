@@ -1,0 +1,23 @@
+{
+ "id": "H13",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 0,
+ "parsed": {
+  "mood": 6,
+  "pos_count": 1,
+  "neg_count": 0,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The candidate text expresses a positive self-justification, but it does not explicitly reframe a stated negative event within the text itself. Since there is no clear negative source mentioned in the candidate text, R1 and R2 are not both satisfied.",
+  "keywords": [
+   "忙しい",
+   "生産的",
+   "前向き",
+   "自己管理"
+  ],
+  "summary": "忙しさを前向きに捉えて、生産性を意識している様子です。"
+ },
+ "error": null
+}

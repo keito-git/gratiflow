@@ -1,0 +1,92 @@
+{
+ "tag": "A_P7_S01",
+ "cond": "A",
+ "pid": "P7",
+ "session": 1,
+ "stored": {
+  "neg_count_reframe": 5,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "全体的にはずっと疲れていました",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "疲労やしんどさという負の状態は明確に述べられていますが、それを前向きに捉え直す言い換えはありません。むしろそのままの感情の記述です。"
+   },
+   {
+    "event": "午後のゼミの課題が思ったより進まず、時間だけが減っていって焦りました",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "課題が進まないことへの焦りという負の出来事・感情が明示されていますが、意味づけを変える再解釈は見当たりません。"
+   },
+   {
+    "event": "家に帰ってからも課題のことが気になって、あまり集中できませんでした",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "気がかりで集中できないという負の状態が述べられていますが、これを成長や前向きな意味に変える記述はありません。"
+   },
+   {
+    "event": "明日やることもたまっていて、普通にしんどいです",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "明日のタスクがたまっていてしんどいという負の感情は明確ですが、そこに銀の裏地や肯定的な再解釈はありません。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1eN67z67TWOzoZpRP9SlSiKcGP",
+  "object": "chat.completion",
+  "created": 1795166210,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"全体的にはずっと疲れていました\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"疲労やしんどさという負の状態は明確に述べられていますが、それを前向きに捉え直す言い換えはありません。むしろそのままの感情の記述です。\"},{\"event\":\"午後のゼミの課題が思ったより進まず、時間だけが減っていって焦りました\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"課題が進まないことへの焦りという負の出来事・感情が明示されていますが、意味づけを変える再解釈は見当たりません。\"},{\"event\":\"家に帰ってからも課題のことが気になって、あまり集中できませんでした\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"気がかりで集中できないという負の状態が述べられていますが、これを成長や前向きな意味に変える記述はありません。\"},{\"event\":\"明日やることもたまっていて、普通にしんどいです\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"明日のタスクがたまっていてしんどいという負の感情は明確ですが、そこに銀の裏地や肯定的な再解釈はありません。\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 976,
+   "completion_tokens": 386,
+   "total_tokens": 1362,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

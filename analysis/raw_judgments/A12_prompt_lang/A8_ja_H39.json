@@ -1,0 +1,12 @@
+{
+ "id": "H39",
+ "prompt": "A8",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "F5/X3: The candidate only restates that the ice tea was enjoyed and consumed, but it does not reframe the negative context (drinking nearly a whole gallon during the game) into a new meaning. No clear R2 reappraisal or acceptance of the same negative event is present, so R2 is not met."
+ },
+ "error": null
+}

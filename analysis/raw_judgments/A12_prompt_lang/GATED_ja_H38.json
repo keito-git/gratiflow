@@ -1,0 +1,23 @@
+{
+ "id": "H38",
+ "prompt": "GATED",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "運転中に少し背中が痛い",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "背中の痛みという否定的な状態は明確に述べられているが、それを別の意味に捉え直す再解釈はない。後半は医者への期待であり、痛み自体のリフレームではない。"
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

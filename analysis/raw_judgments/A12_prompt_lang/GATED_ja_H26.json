@@ -1,0 +1,23 @@
+{
+ "id": "H26",
+ "prompt": "GATED",
+ "lang": "ja",
+ "gold": 1,
+ "verdict": 1,
+ "parsed": {
+  "events": [
+   {
+    "event": "billsをほとんど払っていない",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "支払いが滞っているという否定的状況が明示されている。続けて、仕事があることへの感謝として意味を前向きに捉え直しており、ユーザー自身の発話として提示されている。"
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 1
+ },
+ "error": null
+}

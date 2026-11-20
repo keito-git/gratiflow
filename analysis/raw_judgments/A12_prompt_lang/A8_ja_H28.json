@@ -1,0 +1,12 @@
+{
+ "id": "H28",
+ "prompt": "A8",
+ "lang": "ja",
+ "gold": 1,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "X1/F2: the candidate is mainly a future coping plan ('学ぼうと思う') and does not clearly reframe the current feeling of extreme worry into a new meaning. There is no explicit event-linked reinterpretation of the same negative situation, so R2 is not met."
+ },
+ "error": null
+}

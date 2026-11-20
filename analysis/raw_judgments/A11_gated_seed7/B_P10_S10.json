@@ -1,0 +1,92 @@
+{
+ "tag": "B_P10_S10",
+ "cond": "B",
+ "pid": "P10",
+ "session": 10,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "レポートを進めようとしたけれど、思ったより時間がかかってしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "レポートに時間がかかったという負の出来事は明示されていますが、それを前向きに捉え直す表現はありません。AIの例にあった再解釈も、ここではユーザー自身の言い換えとしては示されていません。"
+   },
+   {
+    "event": "途中で少し不安になった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "不安という負の感情は明確ですが、その不安を意味づけし直して成長や利点に変える記述はありません。単に状態を述べているだけです。"
+   },
+   {
+    "event": "締切までに終わるかどうかも気になった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "締切への不安が述べられていますが、その出来事を肯定的に再解釈する文はありません。続く『早めに寝て明日続きをやる』は対処行動であり、同じ負の出来事の再意味づけではありません。"
+   },
+   {
+    "event": "そのあともあまり集中しきれなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "集中できなかったという負の状態はありますが、そこに対するポジティブな見方への転換はありません。翌日に回す判断はありますが、これは再フレームではなく行動方針です。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF7881Q0dDMVT8Wd8TYJ1SwJyKd3",
+  "object": "chat.completion",
+  "created": 1795166550,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"レポートを進めようとしたけれど、思ったより時間がかかってしまった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"レポートに時間がかかったという負の出来事は明示されていますが、それを前向きに捉え直す表現はありません。AIの例にあった再解釈も、ここではユーザー自身の言い換えとしては示されていません。\"\n    },\n    {\n      \"event\": \"途中で少し不安になった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"不安という負の感情は明確ですが、その不安を意味づけし直して成長や利点に変える記述はありません。単に状態を述べているだけです。\"\n    },\n    {\n      \"event\": \"締切までに終わるかどうかも気になった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"締切への不安が述べられていますが、その出来事を肯定的に再解釈する文はありません。続く『早めに寝て明日続きをやる』は対処行動であり、同じ負の出来事の再意味づけではありません。\"\n    },\n    {\n      \"event\": \"そのあともあまり集中しきれなかった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"集中できなかったという負の状態はありますが、そこに対するポジティブな見方への転換はありません。翌日に回す判断はありますが、これは再フレームではなく行動方針です。\"\n    }\n  ],\n  \"n_events\": 4,\n  \"y_sum\": 0\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1032,
+   "completion_tokens": 522,
+   "total_tokens": 1554,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

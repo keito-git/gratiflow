@@ -1,0 +1,23 @@
+{
+ "id": "H52",
+ "prompt": "A5",
+ "lang": "ja",
+ "gold": 1,
+ "verdict": 0,
+ "parsed": {
+  "mood": 6,
+  "pos_count": 1,
+  "neg_count": 0,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "判定対象の文には否定的な出来事や感情の明示がなく、単に前向きな捉え方が述べられています。文脈の否定的状況は含めず、対象テキスト単体では同一の否定事象を再解釈した形になっていないため、要件R1-R3を満たしません。",
+  "keywords": [
+   "前進",
+   "努力",
+   "安堵",
+   "前向き"
+  ],
+  "summary": "コースの課題に時間はかかっているが、着実に目標へ近づいているという前向きな気持ちがある。"
+ },
+ "error": null
+}

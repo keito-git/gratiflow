@@ -1,0 +1,23 @@
+{
+ "id": "H46",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "many pages to read / still have 15 pages to read",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "The user states a negative workload burden. However, the response only asserts a positive capability and determination to finish, without clearly reframing the burden itself into a new positive meaning."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

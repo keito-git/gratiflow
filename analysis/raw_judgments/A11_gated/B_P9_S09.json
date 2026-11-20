@@ -1,0 +1,74 @@
+{
+ "tag": "B_P9_S09",
+ "cond": "B",
+ "pid": "P9",
+ "session": 9,
+ "stored": {
+  "neg_count_reframe": 5,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "発表のときの緊張、手がこわばったこと、言い方を迷ったこと、終わったあとの疲れ",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "Negative emotions and difficulties are clearly described, but there is no deliberate positive reinterpretation of this same event. The text mainly reports what happened and how it felt."
+   },
+   {
+    "event": "夜に課題を始めるのが少し重かった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "This is an explicitly negative feeling about starting the task, but it is not reframed into a positive or growth-oriented meaning."
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF2QCASNqf6XRATpW3oh6BOJYoE1",
+  "object": "chat.completion",
+  "created": 1795166258,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"発表のときの緊張、手がこわばったこと、言い方を迷ったこと、終わったあとの疲れ\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"Negative emotions and difficulties are clearly described, but there is no deliberate positive reinterpretation of this same event. The text mainly reports what happened and how it felt.\"},{\"event\":\"夜に課題を始めるのが少し重かった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"This is an explicitly negative feeling about starting the task, but it is not reframed into a positive or growth-oriented meaning.\"}],\"n_events\":2,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 985,
+   "completion_tokens": 184,
+   "total_tokens": 1169,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

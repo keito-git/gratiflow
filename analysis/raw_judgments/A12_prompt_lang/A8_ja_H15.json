@@ -1,0 +1,12 @@
+{
+ "id": "H15",
+ "prompt": "A8",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "F5/X3: The candidate only restates the negative event (the E string broke at the desired time) without any reinterpretation or meaning shift, and it does not add a self-generated reframe. R2 is not met."
+ },
+ "error": null
+}

@@ -1,0 +1,23 @@
+{
+ "id": "H32",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 8,
+  "pos_count": 1,
+  "neg_count": 0,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The text expresses gratitude about an upcoming visit, but it does not mention a negative emotion or negative event being reinterpreted. Since there is no same-event transformation from negative to positive, it does not meet the criteria for a spontaneous reframe.",
+  "keywords": [
+   "感謝",
+   "安心",
+   "期待",
+   "前向き"
+  ],
+  "summary": "IAPTスタッフの来訪に強く感謝しており、安心感と期待がある前向きな状態です。"
+ },
+ "error": null
+}

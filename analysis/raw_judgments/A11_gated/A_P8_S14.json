@@ -1,0 +1,92 @@
+{
+ "tag": "A_P8_S14",
+ "cond": "A",
+ "pid": "P8",
+ "session": 14,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "課題をやろうとしたけれど、思ったより時間がかかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "時間がかかったという負担や遅れは述べられていますが、それを前向きに捉え直す明確な再解釈はありません。前向きな要素はあっても、同じ出来事へのリフレーミングにはなっていません。"
+   },
+   {
+    "event": "途中でかなり疲れた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "疲労という否定的感情・状態は明示されていますが、それを意味づけし直す表現はありません。単なる状態描写にとどまっています。"
+   },
+   {
+    "event": "予定していたところまで終わらなくて、少し焦った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "焦りと未達成という負の出来事はありますが、その出来事を成長や学びとして捉え直す記述はありません。"
+   },
+   {
+    "event": "全体としては思ったより遅れてしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "遅れたという否定的評価はありますが、そこからの肯定的な再解釈は示されていません。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1mqgHzIdPXFC1FDbhN5ZOUFgKY",
+  "object": "chat.completion",
+  "created": 1795166218,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"課題をやろうとしたけれど、思ったより時間がかかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"時間がかかったという負担や遅れは述べられていますが、それを前向きに捉え直す明確な再解釈はありません。前向きな要素はあっても、同じ出来事へのリフレーミングにはなっていません。\"},{\"event\":\"途中でかなり疲れた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"疲労という否定的感情・状態は明示されていますが、それを意味づけし直す表現はありません。単なる状態描写にとどまっています。\"},{\"event\":\"予定していたところまで終わらなくて、少し焦った\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"焦りと未達成という負の出来事はありますが、その出来事を成長や学びとして捉え直す記述はありません。\"},{\"event\":\"全体としては思ったより遅れてしまった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"遅れたという否定的評価はありますが、そこからの肯定的な再解釈は示されていません。\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1005,
+   "completion_tokens": 367,
+   "total_tokens": 1372,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

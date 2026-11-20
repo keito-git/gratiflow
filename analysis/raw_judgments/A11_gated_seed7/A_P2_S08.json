@@ -1,0 +1,74 @@
+{
+ "tag": "A_P2_S08",
+ "cond": "A",
+ "pid": "P2",
+ "session": 8,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": true,
+  "scaffold_level": "mid"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "レポートは全然進まなかった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "進まなかったという明確なネガティブ出来事がある。そこに対して、まったく手をつけられなかったわけではない、次につながるかもしれないと意味づけを変えており、ユーザー自身の再解釈と判断できる。"
+   },
+   {
+    "event": "やっぱり自分はだめだなと思ってしまいました",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "自己否定というネガティブ感情は明確だが、それを肯定的・成長志向に転換する再解釈は示されていない。後続の文はレポートの状況に対する見方であり、この自己否定そのものの再フレームではない。"
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 1
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF63DrIMzN14a3PWE5rD45bpvEoq",
+  "object": "chat.completion",
+  "created": 1795166483,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"レポートは全然進まなかった\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"進まなかったという明確なネガティブ出来事がある。そこに対して、まったく手をつけられなかったわけではない、次につながるかもしれないと意味づけを変えており、ユーザー自身の再解釈と判断できる。\"},{\"event\":\"やっぱり自分はだめだなと思ってしまいました\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"自己否定というネガティブ感情は明確だが、それを肯定的・成長志向に転換する再解釈は示されていない。後続の文はレポートの状況に対する見方であり、この自己否定そのものの再フレームではない。\"}],\"n_events\":2,\"y_sum\":1}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 905,
+   "completion_tokens": 244,
+   "total_tokens": 1149,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

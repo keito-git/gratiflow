@@ -1,0 +1,23 @@
+{
+ "id": "H20",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 4,
+  "pos_count": 1,
+  "neg_count": 2,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The text contains a negative state of exhaustion, but it does not reinterpret any specific negative event in a new positive or growth-oriented way. It mainly describes a self-care preference and rest, so the rubric for spontaneous reframe is not met.",
+  "keywords": [
+   "疲労",
+   "休息",
+   "安心",
+   "自己ケア"
+  ],
+  "summary": "かなり疲れていて、ひとりで休んで食事や動画を見ながら回復したい気持ちが強い状態です。"
+ },
+ "error": null
+}

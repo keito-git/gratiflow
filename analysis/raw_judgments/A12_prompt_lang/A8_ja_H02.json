@@ -1,0 +1,12 @@
+{
+ "id": "H02",
+ "prompt": "A8",
+ "lang": "ja",
+ "gold": 1,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "X4/F2: The candidate gives a vague, generalized coping/policy statement ('learn not to look at others') and a separate prediction about being appreciated, but it does not explicitly reinterpret the specific negative scene in the context. R2 is not met."
+ },
+ "error": null
+}

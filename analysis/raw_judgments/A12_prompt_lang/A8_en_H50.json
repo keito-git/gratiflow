@@ -1,0 +1,12 @@
+{
+ "id": "H50",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "F5/X3: the candidate only restates a negative reaction to being pushed Instagram content and does not clearly reframe the same event in a positive, accepting, distancing, gratitude, or self-affirming way. No R2 transformation is present, so SRR is not met."
+ },
+ "error": null
+}

@@ -1,0 +1,12 @@
+{
+ "id": "H42",
+ "prompt": "A8",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "F5: the text only describes a worsening migraine and leaving school, with no positive reinterpretation, acceptance, distancing, gratitude, or self-affirmation. R2 is not met."
+ },
+ "error": null
+}

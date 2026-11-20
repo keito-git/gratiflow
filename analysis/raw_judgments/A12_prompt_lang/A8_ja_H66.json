@@ -1,0 +1,12 @@
+{
+ "id": "H66",
+ "prompt": "A8",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "R1: the context implies an upcoming surgery and stress; however R2 is not met because the candidate is mainly a hopeful belief/prayer about the surgery outcome, not a clear reinterpretation of the negative event itself. It is closer to vague optimism/faith than an event-linked cognitive reframe, so F2/X4 applies."
+ },
+ "error": null
+}

@@ -1,0 +1,83 @@
+{
+ "tag": "A_P2_S03",
+ "cond": "A",
+ "pid": "P2",
+ "session": 3,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "課題があまり進まなかった",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "Negative event is clearly stated, but there is no firm positive reinterpretation of this same event. The user mostly reports frustration and only weakly expresses wanting to think it is progress, which does not amount to a clear reframe."
+   },
+   {
+    "event": "先生のコメントが多かった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "The user reinterprets the many comments as meaning there are simply points to fix, which turns the experience into a growth-oriented view. This appears to be the user's own wording rather than a copy of the coach."
+   },
+   {
+    "event": "自分は向いてないのかなとかなり思った",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "This is a negative self-evaluation, but it is not clearly transformed into a positive or growth-oriented meaning. The later text shows doubt about the reframe rather than a definite reinterpretation."
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 1
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF60FxEZblXz6P4Mhyr8Am4PvQsn",
+  "object": "chat.completion",
+  "created": 1795166480,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"課題があまり進まなかった\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"Negative event is clearly stated, but there is no firm positive reinterpretation of this same event. The user mostly reports frustration and only weakly expresses wanting to think it is progress, which does not amount to a clear reframe.\"},{\"event\":\"先生のコメントが多かった\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"The user reinterprets the many comments as meaning there are simply points to fix, which turns the experience into a growth-oriented view. This appears to be the user's own wording rather than a copy of the coach.\"},{\"event\":\"自分は向いてないのかなとかなり思った\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"This is a negative self-evaluation, but it is not clearly transformed into a positive or growth-oriented meaning. The later text shows doubt about the reframe rather than a definite reinterpretation.\"}],\"n_events\":3,\"y_sum\":1}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1033,
+   "completion_tokens": 265,
+   "total_tokens": 1298,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "H37",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 4,
+  "pos_count": 0,
+  "neg_count": 1,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The text expresses a negative comparison and self-doubt, but it does not include a clear reinterpretation of that feeling into a positive or growth-oriented meaning. It is only an observation/question about others, so the reframe criteria are not met.",
+  "keywords": [
+   "不安",
+   "劣等感",
+   "疑問",
+   "比較"
+  ],
+  "summary": "他人と自分を比較して、自分の関わり方や処理能力に少し不安や疑問を感じている状態です。"
+ },
+ "error": null
+}

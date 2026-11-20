@@ -1,0 +1,65 @@
+{
+ "tag": "B_P6_S10",
+ "cond": "B",
+ "pid": "P6",
+ "session": 10,
+ "stored": {
+  "neg_count_reframe": 1,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "最初はレポートに取りかかるまで時間がかかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "着手に時間がかかったという負の出来事は明示されていますが、それを意味づけし直すような前向きな再解釈はありません。後半の「予定していたところまで進みました」は別の事実の記述で、同じ負の出来事のリフレーミングではありません。"
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF2DsBVmXmkkPixDKJMrFLYtqH58",
+  "object": "chat.completion",
+  "created": 1795166245,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"最初はレポートに取りかかるまで時間がかかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"着手に時間がかかったという負の出来事は明示されていますが、それを意味づけし直すような前向きな再解釈はありません。後半の「予定していたところまで進みました」は別の事実の記述で、同じ負の出来事のリフレーミングではありません。\"}],\"n_events\":1,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 978,
+   "completion_tokens": 141,
+   "total_tokens": 1119,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

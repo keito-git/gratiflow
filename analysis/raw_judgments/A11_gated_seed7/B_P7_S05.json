@@ -1,0 +1,92 @@
+{
+ "tag": "B_P7_S05",
+ "cond": "B",
+ "pid": "P7",
+ "session": 5,
+ "stored": {
+  "neg_count_reframe": 5,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "ゼミ発表でかなり緊張してしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "緊張という負の感情はあるが、その意味を前向きに捉え直す再解釈は示されていない。発表を最後までやり切れたことは述べているものの、これは負の出来事の再解釈として明確ではない。"
+   },
+   {
+    "event": "終わったあともずっと疲れていた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "疲労という負の状態は明示されているが、それを成長や前向きな意味に変える言い換えはない。単なる状況説明にとどまっている。"
+   },
+   {
+    "event": "レポートに手をつけても全然集中できなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "集中できないという負の状態はあるが、それに対するポジティブな再解釈がない。できなかった事実の説明のみである。"
+   },
+   {
+    "event": "締切も近いのにあまり進んでいなくてかなり焦っている",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "締切への焦りという負の感情は明確だが、その焦りを別の意味に捉え直す記述はない。ネガティブな評価のまま終わっている。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6w8inOBo5xk5GHZZx225vuDqLK",
+  "object": "chat.completion",
+  "created": 1795166538,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"ゼミ発表でかなり緊張してしまった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"緊張という負の感情はあるが、その意味を前向きに捉え直す再解釈は示されていない。発表を最後までやり切れたことは述べているものの、これは負の出来事の再解釈として明確ではない。\"},{\"event\":\"終わったあともずっと疲れていた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"疲労という負の状態は明示されているが、それを成長や前向きな意味に変える言い換えはない。単なる状況説明にとどまっている。\"},{\"event\":\"レポートに手をつけても全然集中できなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"集中できないという負の状態はあるが、それに対するポジティブな再解釈がない。できなかった事実の説明のみである。\"},{\"event\":\"締切も近いのにあまり進んでいなくてかなり焦っている\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"締切への焦りという負の感情は明確だが、その焦りを別の意味に捉え直す記述はない。ネガティブな評価のまま終わっている。\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 969,
+   "completion_tokens": 399,
+   "total_tokens": 1368,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

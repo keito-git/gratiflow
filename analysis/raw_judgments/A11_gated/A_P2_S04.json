@@ -1,0 +1,83 @@
+{
+ "tag": "A_P2_S04",
+ "cond": "A",
+ "pid": "P2",
+ "session": 4,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 2,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "授業が入らなかった",
+    "R1": true,
+    "R2": true,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R3",
+    "reason": "授業が入らないことは明確なネガティブな出来事です。『今は準備期間みたいなもの』という再解釈はあるものの、これはAIの前回の例示にかなり近く、ユーザー自身が独自に生成した再フレームだとは言いにくいです。"
+   },
+   {
+    "event": "課題も進まなかった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "課題が進まないというネガティブな事実があり、それに対して『机には向かったので、まったく何もしていないよりはまし』と、部分的な前進として意味づけ直しています。文面はユーザー自身の言い回しであり、自己生成の再フレームと判断できます。"
+   },
+   {
+    "event": "今日はダメな日だった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "一日をダメだと捉えるネガティブな評価が明示されています。一方で『全部無駄だったわけではない』『少しは考えていた』と、完全な失敗ではなく価値の残る日だったと再解釈しています。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 2
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF19EqYbzI0ZudvgcvYr4scF9eXH",
+  "object": "chat.completion",
+  "created": 1795166179,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"授業が入らなかった\",\"R1\":true,\"R2\":true,\"R3\":false,\"y\":0,\"failed_code\":\"R3\",\"reason\":\"授業が入らないことは明確なネガティブな出来事です。『今は準備期間みたいなもの』という再解釈はあるものの、これはAIの前回の例示にかなり近く、ユーザー自身が独自に生成した再フレームだとは言いにくいです。\"},{\"event\":\"課題も進まなかった\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"課題が進まないというネガティブな事実があり、それに対して『机には向かったので、まったく何もしていないよりはまし』と、部分的な前進として意味づけ直しています。文面はユーザー自身の言い回しであり、自己生成の再フレームと判断できます。\"},{\"event\":\"今日はダメな日だった\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"一日をダメだと捉えるネガティブな評価が明示されています。一方で『全部無駄だったわけではない』『少しは考えていた』と、完全な失敗ではなく価値の残る日だったと再解釈しています。\"}],\"n_events\":3,\"y_sum\":2}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1046,
+   "completion_tokens": 348,
+   "total_tokens": 1394,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

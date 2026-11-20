@@ -1,0 +1,23 @@
+{
+ "id": "H28",
+ "prompt": "GATED",
+ "lang": "ja",
+ "gold": 1,
+ "verdict": 1,
+ "parsed": {
+  "events": [
+   {
+    "event": "ものすごく心配している",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "強い心配という否定的感情が明示されている。心配する代わりに自分を落ち着かせる方法を学ぶという、同じ感情への前向きな再解釈があり、自己生成の表現と判断できる。"
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 1
+ },
+ "error": null
+}

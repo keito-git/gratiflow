@@ -1,0 +1,24 @@
+{
+ "id": "H59",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 6,
+  "pos_count": 1,
+  "neg_count": 1,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The text includes a negative emotion (nervousness) and a positive expectation, but it does not clearly re-interpret the negative situation in a growth-oriented way. It reads more like a reassurance/optimism statement than a spontaneous cognitive reframe, and there is no clear evidence of a deeper reinterpretation of the same event.",
+  "keywords": [
+   "不安",
+   "緊張",
+   "安心",
+   "期待",
+   "前向き"
+  ],
+  "summary": "不安を感じつつも、翌日のレッスンにはうまくいくという前向きな見通しを持っている。"
+ },
+ "error": null
+}

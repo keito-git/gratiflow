@@ -1,0 +1,83 @@
+{
+ "tag": "A_P3_S06",
+ "cond": "A",
+ "pid": "P3",
+ "session": 6,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "発表の準備に思ったより時間がかかって少し疲れた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "疲れたという負の感情・負荷は明確です。ただし、この文ではその出来事を前向きに言い換える再解釈はしていません。"
+   },
+   {
+    "event": "夜に課題を全部終わらせることができず、まだやることが残っている",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "課題が終わっていないという負の出来事が述べられていますが、それ自体を成長や良い面へ転換する再解釈はありません。"
+   },
+   {
+    "event": "気持ちは少し落ち着いたり、少し焦ったりした",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "焦りという負の感情が含まれていますが、これは単なる感情の列挙であり、焦りの意味を前向きに捉え直す明確な再解釈ではありません。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1KwMmKcARkeOrHnE249C52qUvn",
+  "object": "chat.completion",
+  "created": 1795166190,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"発表の準備に思ったより時間がかかって少し疲れた\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"疲れたという負の感情・負荷は明確です。ただし、この文ではその出来事を前向きに言い換える再解釈はしていません。\"\n    },\n    {\n      \"event\": \"夜に課題を全部終わらせることができず、まだやることが残っている\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"課題が終わっていないという負の出来事が述べられていますが、それ自体を成長や良い面へ転換する再解釈はありません。\"\n    },\n    {\n      \"event\": \"気持ちは少し落ち着いたり、少し焦ったりした\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"焦りという負の感情が含まれていますが、これは単なる感情の列挙であり、焦りの意味を前向きに捉え直す明確な再解釈ではありません。\"\n    }\n  ],\n  \"n_events\": 3,\n  \"y_sum\": 0\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1009,
+   "completion_tokens": 379,
+   "total_tokens": 1388,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

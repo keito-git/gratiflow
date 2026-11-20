@@ -1,0 +1,74 @@
+{
+ "tag": "A_P6_S08",
+ "cond": "A",
+ "pid": "P6",
+ "session": 8,
+ "stored": {
+  "neg_count_reframe": 1,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": true,
+  "scaffold_level": "mid"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "課題の締め切りを勘違いして焦った",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "締め切りの勘違いと焦りという負の出来事が明確です。同じ失敗を減らせる学びや改善のきっかけになったと、自分自身で前向きに再解釈しています。"
+   },
+   {
+    "event": "自分のスケジュール管理の甘さを自覚した",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "自分の管理の甘さという否定的な自己認識が含まれています。それを、確認を後回しにしない習慣づけや早めに着手する意識につながる成長として捉え直しています。"
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 2
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6IwFmV3O2eAQU6oBGQ0vqNBlbm",
+  "object": "chat.completion",
+  "created": 1795166498,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"課題の締め切りを勘違いして焦った\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"締め切りの勘違いと焦りという負の出来事が明確です。同じ失敗を減らせる学びや改善のきっかけになったと、自分自身で前向きに再解釈しています。\"},{\"event\":\"自分のスケジュール管理の甘さを自覚した\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"自分の管理の甘さという否定的な自己認識が含まれています。それを、確認を後回しにしない習慣づけや早めに着手する意識につながる成長として捉え直しています。\"}],\"n_events\":2,\"y_sum\":2}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 947,
+   "completion_tokens": 221,
+   "total_tokens": 1168,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

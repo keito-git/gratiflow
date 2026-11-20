@@ -1,0 +1,24 @@
+{
+ "id": "H42",
+ "prompt": "A5",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 2,
+  "pos_count": 0,
+  "neg_count": 2,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "偏頭痛の悪化と学校を出るというつらい出来事はあるが、その出来事を意味づけし直す前向きな再解釈は含まれていません。したがって spontaneous_reframe は false です。",
+  "keywords": [
+   "偏頭痛",
+   "悪化",
+   "つらい",
+   "不調",
+   "疲労"
+  ],
+  "summary": "偏頭痛が悪化して学校を出るほど、強い不調とつらさが続いている状態です。"
+ },
+ "error": null
+}

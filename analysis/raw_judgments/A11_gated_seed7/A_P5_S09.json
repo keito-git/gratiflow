@@ -1,0 +1,83 @@
+{
+ "tag": "A_P5_S09",
+ "cond": "A",
+ "pid": "P5",
+ "session": 9,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "mid"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "午後の課題が思ったより進まず、締め切りが近いのに予定していたところまで終わりませんでした",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "進まなかったことや締め切りが近いという負の出来事は明確ですが、そこを前向きに捉え直す表現はありません。AIの前回の視点とも一致しているだけで、独自の再解釈とは言えません。"
+   },
+   {
+    "event": "家に帰ってからも疲れていて、あまり集中できませんでした",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "疲れや集中できないというネガティブな感情・状態が述べられていますが、それを別の意味に変える再解釈はありません。単なる状況説明で終わっています。"
+   },
+   {
+    "event": "少しずつでも進めないといけないのに、今日はうまく時間を使えなかったです",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "時間をうまく使えなかったという否定的評価はありますが、そこからの肯定的な意味づけや成長視点への転換は示されていません。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6FYOPeWB9hM0cm2IjKVogFK9dw",
+  "object": "chat.completion",
+  "created": 1795166495,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"午後の課題が思ったより進まず、締め切りが近いのに予定していたところまで終わりませんでした\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"進まなかったことや締め切りが近いという負の出来事は明確ですが、そこを前向きに捉え直す表現はありません。AIの前回の視点とも一致しているだけで、独自の再解釈とは言えません。\"\n    },\n    {\n      \"event\": \"家に帰ってからも疲れていて、あまり集中できませんでした\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"疲れや集中できないというネガティブな感情・状態が述べられていますが、それを別の意味に変える再解釈はありません。単なる状況説明で終わっています。\"\n    },\n    {\n      \"event\": \"少しずつでも進めないといけないのに、今日はうまく時間を使えなかったです\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"時間をうまく使えなかったという否定的評価はありますが、そこからの肯定的な意味づけや成長視点への転換は示されていません。\"\n    }\n  ],\n  \"n_events\": 3,\n  \"y_sum\": 0\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 861,
+   "completion_tokens": 415,
+   "total_tokens": 1276,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

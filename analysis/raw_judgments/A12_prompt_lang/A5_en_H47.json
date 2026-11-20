@@ -1,0 +1,23 @@
+{
+ "id": "H47",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 2,
+  "pos_count": 0,
+  "neg_count": 2,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The text contains a clear negative reaction and a negative event, but it does not include any deliberate reinterpretation of that event into a positive or growth-oriented meaning. It only expresses distress, so the reframe criteria are not met.",
+  "keywords": [
+   "落ち込み",
+   "不快",
+   "失望",
+   "動揺"
+  ],
+  "summary": "有名人の逮捕を知って気分が大きく落ち込み、一日中悪い気分になっている。"
+ },
+ "error": null
+}

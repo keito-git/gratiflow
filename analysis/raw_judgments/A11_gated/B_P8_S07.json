@@ -1,0 +1,83 @@
+{
+ "tag": "B_P8_S07",
+ "cond": "B",
+ "pid": "P8",
+ "session": 7,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "発表は途中で少し詰まって、内心はけっこう緊張していました",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "Negative event/emotion is स्पष्ट, but the text does not reinterpret it in a positive or growth-oriented way. It only describes the difficulty and anxiety."
+   },
+   {
+    "event": "レポートは締切を勘違いしていて、気づいたときにかなり焦って急いで作業しました",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "This clearly states a stressful mistake and rushing, but no deliberate silver-lining or reframing is present. It remains a description of the negative event."
+   },
+   {
+    "event": "今日は全体的に疲れてしまいました",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "A negative feeling is present, but there is no reinterpretation of that fatigue into anything positive or constructive."
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF2Ls9KOZ4v4viAQpRxnXDCXaOcx",
+  "object": "chat.completion",
+  "created": 1795166253,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"発表は途中で少し詰まって、内心はけっこう緊張していました\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"Negative event/emotion is स्पष्ट, but the text does not reinterpret it in a positive or growth-oriented way. It only describes the difficulty and anxiety.\"},{\"event\":\"レポートは締切を勘違いしていて、気づいたときにかなり焦って急いで作業しました\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"This clearly states a stressful mistake and rushing, but no deliberate silver-lining or reframing is present. It remains a description of the negative event.\"},{\"event\":\"今日は全体的に疲れてしまいました\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"A negative feeling is present, but there is no reinterpretation of that fatigue into anything positive or constructive.\"}],\"n_events\":3,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 976,
+   "completion_tokens": 254,
+   "total_tokens": 1230,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

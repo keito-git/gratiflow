@@ -1,0 +1,92 @@
+{
+ "tag": "A_P7_S11",
+ "cond": "A",
+ "pid": "P7",
+ "session": 11,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "発表では準備が足りなくて、途中で言葉に詰まった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "準備不足と発表中に詰まったことという明確なネガティブ出来事はあるが、それを前向きに言い換える再解釈は示されていない。AIの例の言い換えを反映したとは言えず、単なる出来事の説明にとどまっている。"
+   },
+   {
+    "event": "先生にもあまりうまく伝わらなかった気がして",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "伝わらなかったという否定的な評価はあるが、そこからの肯定的・成長的な意味づけはない。事実の述べ直しであり、再解釈になっていない。"
+   },
+   {
+    "event": "かなり落ち込みました",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "落ち込みという負の感情は明示されているが、それを別の見方に変える表現はない。感情の記述のみで、リフレーミングは含まれない。"
+   },
+   {
+    "event": "家に帰ってからもずっとそのことを気にしてしまって、気分があまりよくありませんでした",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "その出来事を引きずって気分が悪いという負の状態が述べられているが、ポジティブな意味づけへの転換はない。依然としてネガティブな反応の説明にとどまる。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6MP44cqAWtzlBoNuKFf8Z9hHHe",
+  "object": "chat.completion",
+  "created": 1795166502,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"発表では準備が足りなくて、途中で言葉に詰まった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"準備不足と発表中に詰まったことという明確なネガティブ出来事はあるが、それを前向きに言い換える再解釈は示されていない。AIの例の言い換えを反映したとは言えず、単なる出来事の説明にとどまっている。\"},{\"event\":\"先生にもあまりうまく伝わらなかった気がして\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"伝わらなかったという否定的な評価はあるが、そこからの肯定的・成長的な意味づけはない。事実の述べ直しであり、再解釈になっていない。\"},{\"event\":\"かなり落ち込みました\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"落ち込みという負の感情は明示されているが、それを別の見方に変える表現はない。感情の記述のみで、リフレーミングは含まれない。\"},{\"event\":\"家に帰ってからもずっとそのことを気にしてしまって、気分があまりよくありませんでした\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"その出来事を引きずって気分が悪いという負の状態が述べられているが、ポジティブな意味づけへの転換はない。依然としてネガティブな反応の説明にとどまる。\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 979,
+   "completion_tokens": 443,
+   "total_tokens": 1422,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

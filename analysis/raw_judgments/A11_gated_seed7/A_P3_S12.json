@@ -1,0 +1,74 @@
+{
+ "tag": "A_P3_S12",
+ "cond": "A",
+ "pid": "P3",
+ "session": 12,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 3,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "low"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "ゼミの準備がまだ全体としては遅い",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "準備が遅れているという否定的状況が明確に述べられている。そこを『少し進められたからやらないよりはよかった』『続けることが大事』と、前進や継続の価値へと捉え直している。"
+   },
+   {
+    "event": "もっと上手くやれたらよかった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "うまくできなかったことへの不満・後悔が示されている。これを『今は練習の途中』『ここで止まらずに続けることが大事』という成長途中の見方に変えている。"
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 2
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF69clQecPWHWjjWOsyPoThKyAIq",
+  "object": "chat.completion",
+  "created": 1795166489,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"ゼミの準備がまだ全体としては遅い\",\n      \"R1\": true,\n      \"R2\": true,\n      \"R3\": true,\n      \"y\": 1,\n      \"failed_code\": \"none\",\n      \"reason\": \"準備が遅れているという否定的状況が明確に述べられている。そこを『少し進められたからやらないよりはよかった』『続けることが大事』と、前進や継続の価値へと捉え直している。\"\n    },\n    {\n      \"event\": \"もっと上手くやれたらよかった\",\n      \"R1\": true,\n      \"R2\": true,\n      \"R3\": true,\n      \"y\": 1,\n      \"failed_code\": \"none\",\n      \"reason\": \"うまくできなかったことへの不満・後悔が示されている。これを『今は練習の途中』『ここで止まらずに続けることが大事』という成長途中の見方に変えている。\"\n    }\n  ],\n  \"n_events\": 2,\n  \"y_sum\": 2\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 856,
+   "completion_tokens": 290,
+   "total_tokens": 1146,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

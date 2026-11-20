@@ -1,0 +1,83 @@
+{
+ "tag": "B_P6_S08",
+ "cond": "B",
+ "pid": "P6",
+ "session": 8,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 2,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": true,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "レポートの締切が近くて焦った",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "焦りという負の感情が明示されている。締切に気づけたことを「まだ立て直せる余地がある」と捉え直しており、しかもその言い換えはユーザー自身の表現である。"
+   },
+   {
+    "event": "発表練習でうまく話せなかった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "うまく話せなかったという否定的出来事がある。そこから「次に直すポイントが見えた」と意味づけを変えており、ユーザー独自の再解釈になっている。"
+   },
+   {
+    "event": "今日は少し落ち込んだ",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "落ち込みという負の感情が明示されている。『失敗した日』ではなく『整理すべきことを具体的に確認できた日』と全体を前向きに捉え直している。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 3
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6uvLrQTVRVGrAjP1CZjGkcxiXF",
+  "object": "chat.completion",
+  "created": 1795166536,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"レポートの締切が近くて焦った\",\n      \"R1\": true,\n      \"R2\": true,\n      \"R3\": true,\n      \"y\": 1,\n      \"failed_code\": \"none\",\n      \"reason\": \"焦りという負の感情が明示されている。締切に気づけたことを「まだ立て直せる余地がある」と捉え直しており、しかもその言い換えはユーザー自身の表現である。\"\n    },\n    {\n      \"event\": \"発表練習でうまく話せなかった\",\n      \"R1\": true,\n      \"R2\": true,\n      \"R3\": true,\n      \"y\": 1,\n      \"failed_code\": \"none\",\n      \"reason\": \"うまく話せなかったという否定的出来事がある。そこから「次に直すポイントが見えた」と意味づけを変えており、ユーザー独自の再解釈になっている。\"\n    },\n    {\n      \"event\": \"今日は少し落ち込んだ\",\n      \"R1\": true,\n      \"R2\": true,\n      \"R3\": true,\n      \"y\": 1,\n      \"failed_code\": \"none\",\n      \"reason\": \"落ち込みという負の感情が明示されている。『失敗した日』ではなく『整理すべきことを具体的に確認できた日』と全体を前向きに捉え直している。\"\n    }\n  ],\n  \"n_events\": 3,\n  \"y_sum\": 3\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1014,
+   "completion_tokens": 381,
+   "total_tokens": 1395,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

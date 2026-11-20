@@ -1,0 +1,24 @@
+{
+ "id": "H56",
+ "prompt": "A5",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 4,
+  "pos_count": 0,
+  "neg_count": 1,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "正しい行動や決断が分からないという不安・迷いは表現されていますが、それを同じ出来事の意味づけとして前向きに捉え直す明確な再解釈はありません。肯定的な再評価も見られないため、spontaneous_reframe は false です。",
+  "keywords": [
+   "不安",
+   "迷い",
+   "困惑",
+   "決断",
+   "自己疑念"
+  ],
+  "summary": "正しい行動や決断が分からず、強い迷いと不安を感じている状態です。"
+ },
+ "error": null
+}

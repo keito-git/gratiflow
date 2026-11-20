@@ -1,0 +1,23 @@
+{
+ "id": "H43",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 0,
+ "parsed": {
+  "mood": 5,
+  "pos_count": 1,
+  "neg_count": 1,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The text mentions a negative event (the flood), but the response is a general refusal to be affected rather than a specific reinterpretation of that event. It does not clearly transform the meaning of the flood into a growth-oriented or silver-lining perspective, so the rubric for spontaneous reframe is not fully met.",
+  "keywords": [
+   "落胆",
+   "前向き",
+   "平静",
+   "不快"
+  ],
+  "summary": "上階の水漏れで不快さはあるが、気持ちを崩さず楽しい時間を保とうとしている。"
+ },
+ "error": null
+}

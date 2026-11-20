@@ -1,0 +1,83 @@
+{
+ "tag": "A_P10_S10",
+ "cond": "A",
+ "pid": "P10",
+ "session": 10,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "mid"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "ゼミの課題はあまり進まず、締め切りが近いことを考えると焦りました",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "課題が進まず締め切りが近いことへの焦りという負の出来事は明確にあるが、それを前向きに捉え直す表現はない。前回のAIの示唆にも沿う内容だが、ユーザー自身の再解釈は見られない。"
+   },
+   {
+    "event": "資料を読んでもあまり頭に入らず、途中で集中も切れてしまいました",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "理解が進まず集中が切れたという負の状態は述べられているが、そこから意味を変えるような再解釈はない。単なる状況説明で終わっている。"
+   },
+   {
+    "event": "帰りには雨が降っていたのに傘を持っていなくて、少し濡れました",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "雨に濡れたという不快な出来事は明示されているが、そこに対する肯定的・成長的な見方への転換はない。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1qbSrgpUgaXBItKej1QP64srhR",
+  "object": "chat.completion",
+  "created": 1795166222,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"ゼミの課題はあまり進まず、締め切りが近いことを考えると焦りました\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"課題が進まず締め切りが近いことへの焦りという負の出来事は明確にあるが、それを前向きに捉え直す表現はない。前回のAIの示唆にも沿う内容だが、ユーザー自身の再解釈は見られない。\"},{\"event\":\"資料を読んでもあまり頭に入らず、途中で集中も切れてしまいました\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"理解が進まず集中が切れたという負の状態は述べられているが、そこから意味を変えるような再解釈はない。単なる状況説明で終わっている。\"},{\"event\":\"帰りには雨が降っていたのに傘を持っていなくて、少し濡れました\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"雨に濡れたという不快な出来事は明示されているが、そこに対する肯定的・成長的な見方への転換はない。\"}],\"n_events\":3,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 961,
+   "completion_tokens": 341,
+   "total_tokens": 1302,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

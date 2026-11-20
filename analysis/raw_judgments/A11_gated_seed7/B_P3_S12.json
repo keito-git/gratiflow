@@ -1,0 +1,83 @@
+{
+ "tag": "B_P3_S12",
+ "cond": "B",
+ "pid": "P3",
+ "session": 12,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "夜に課題の資料の読み込みが思ったより進まず、焦った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "負の出来事と感情は明確ですが、それを前向きに捉え直す記述はありません。前半の文は失速した事実の説明にとどまっています。"
+   },
+   {
+    "event": "どこから手をつけるか少し迷い、そのまま時間だけが過ぎた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "迷いと時間が過ぎたという否定的な状況はありますが、意味づけを変える再解釈は示されていません。"
+   },
+   {
+    "event": "夜の課題はあまり進まなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "進捗が少なかったという否定的事実は述べられていますが、そこからのポジティブな再解釈はありません。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6kFbQ9xJRt50G5H3Akf4Off4iZ",
+  "object": "chat.completion",
+  "created": 1795166526,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"夜に課題の資料の読み込みが思ったより進まず、焦った\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"負の出来事と感情は明確ですが、それを前向きに捉え直す記述はありません。前半の文は失速した事実の説明にとどまっています。\"},{\"event\":\"どこから手をつけるか少し迷い、そのまま時間だけが過ぎた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"迷いと時間が過ぎたという否定的な状況はありますが、意味づけを変える再解釈は示されていません。\"},{\"event\":\"夜の課題はあまり進まなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"進捗が少なかったという否定的事実は述べられていますが、そこからのポジティブな再解釈はありません。\"}],\"n_events\":3,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 938,
+   "completion_tokens": 279,
+   "total_tokens": 1217,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

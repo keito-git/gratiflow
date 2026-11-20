@@ -1,0 +1,23 @@
+{
+ "id": "H69",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 1,
+ "parsed": {
+  "events": [
+   {
+    "event": "being tired of this place",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "The user explicitly states negative emotion toward the place. They then deliberately reframe it into a hopeful future change: \"I am going to live a new life.\" This appears to be the user's own wording rather than a modeled AI reply."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 1
+ },
+ "error": null
+}

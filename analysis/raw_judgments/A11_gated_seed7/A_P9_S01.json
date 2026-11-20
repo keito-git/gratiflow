@@ -1,0 +1,92 @@
+{
+ "tag": "A_P9_S01",
+ "cond": "A",
+ "pid": "P9",
+ "session": 1,
+ "stored": {
+  "neg_count_reframe": 5,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "ほとんど集中できなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "集中できなかったことやスマホを見てしまったこと、締め切りへの焦り、食欲のなさなどの負の状態は述べられていますが、それを前向きに捉え直す表現はありません。AIの例文を自分の言葉で再解釈した形でもありません。"
+   },
+   {
+    "event": "スマホを見て時間が経ってしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "時間を浪費してしまったという負の出来事はありますが、その出来事の意味を変えるような肯定的な再解釈は含まれていません。"
+   },
+   {
+    "event": "レポートの締め切りが近いことを思い出してかなり焦った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "締め切りに対する焦りという否定的感情が明示されていますが、これを成長や学びにつなげる再解釈はありません。"
+   },
+   {
+    "event": "夜もあまり食欲がなくて疲れたままだった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "食欲のなさや疲労という負の状態は述べられていますが、そこに対する前向きな意味づけや別の見方は示されていません。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6RaWWBU22YucoxGXo2IibKXRWM",
+  "object": "chat.completion",
+  "created": 1795166507,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"ほとんど集中できなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"集中できなかったことやスマホを見てしまったこと、締め切りへの焦り、食欲のなさなどの負の状態は述べられていますが、それを前向きに捉え直す表現はありません。AIの例文を自分の言葉で再解釈した形でもありません。\"},{\"event\":\"スマホを見て時間が経ってしまった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"時間を浪費してしまったという負の出来事はありますが、その出来事の意味を変えるような肯定的な再解釈は含まれていません。\"},{\"event\":\"レポートの締め切りが近いことを思い出してかなり焦った\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"締め切りに対する焦りという否定的感情が明示されていますが、これを成長や学びにつなげる再解釈はありません。\"},{\"event\":\"夜もあまり食欲がなくて疲れたままだった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"食欲のなさや疲労という負の状態は述べられていますが、そこに対する前向きな意味づけや別の見方は示されていません。\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1001,
+   "completion_tokens": 396,
+   "total_tokens": 1397,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

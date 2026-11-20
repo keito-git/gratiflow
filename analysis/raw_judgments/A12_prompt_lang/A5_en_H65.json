@@ -1,0 +1,24 @@
+{
+ "id": "H65",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 0,
+ "parsed": {
+  "mood": 5,
+  "pos_count": 1,
+  "neg_count": 1,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The text includes a negative situation (trouble sleeping before an exam) and a mild positive-sounding perspective, but it does not clearly transform that same event into a deeper growth-oriented reinterpretation. It is best read as reassurance/vague coping rather than a spontaneous cognitive reframe.",
+  "keywords": [
+   "不安",
+   "落ち着き",
+   "疲れ",
+   "安心",
+   "緊張"
+  ],
+  "summary": "試験前の寝不足への不安はあるが、気持ちを少し落ち着けようとしている状態です。"
+ },
+ "error": null
+}

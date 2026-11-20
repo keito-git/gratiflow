@@ -1,0 +1,92 @@
+{
+ "tag": "A_P7_S01",
+ "cond": "A",
+ "pid": "P7",
+ "session": 1,
+ "stored": {
+  "neg_count_reframe": 5,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "全体的にずっと疲れていた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "疲労やしんどさという負の感情は明確ですが、それを前向きに捉え直す表現はありません。単に状態を説明しているだけです。"
+   },
+   {
+    "event": "午後のゼミの課題が思ったより進まず、時間だけが減っていって焦った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "課題が進まないことへの焦りという負の出来事・感情はありますが、同じ出来事を肯定的に再解釈していません。"
+   },
+   {
+    "event": "家に帰ってからも課題のことが気になって、あまり集中できなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "気になって集中できないという否定的な状態が述べられていますが、そこからの意味づけの転換はありません。"
+   },
+   {
+    "event": "明日やることもたまっていて、普通にしんどい",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "明日のタスクがたまっていてしんどいという負の感情は明確ですが、これを成長や前向きな意味へ変える再解釈は示されていません。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6JHhSEUYZ9sCEDgYxhyGJmEZnp",
+  "object": "chat.completion",
+  "created": 1795166499,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"全体的にずっと疲れていた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"疲労やしんどさという負の感情は明確ですが、それを前向きに捉え直す表現はありません。単に状態を説明しているだけです。\"},{\"event\":\"午後のゼミの課題が思ったより進まず、時間だけが減っていって焦った\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"課題が進まないことへの焦りという負の出来事・感情はありますが、同じ出来事を肯定的に再解釈していません。\"},{\"event\":\"家に帰ってからも課題のことが気になって、あまり集中できなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"気になって集中できないという否定的な状態が述べられていますが、そこからの意味づけの転換はありません。\"},{\"event\":\"明日やることもたまっていて、普通にしんどい\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"明日のタスクがたまっていてしんどいという負の感情は明確ですが、これを成長や前向きな意味へ変える再解釈は示されていません。\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 976,
+   "completion_tokens": 373,
+   "total_tokens": 1349,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

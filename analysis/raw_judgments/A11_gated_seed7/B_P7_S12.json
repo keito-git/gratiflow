@@ -1,0 +1,83 @@
+{
+ "tag": "B_P7_S12",
+ "cond": "B",
+ "pid": "P7",
+ "session": 12,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": true,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "当てられたときに全然うまく答えられなかった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "The user explicitly describes a negative event: being unable to answer well when called on. They also reinterpret it as identifying where they are stuck and finding vague parts that were not wasted, which is a clear growth-oriented reframing authored by the user."
+   },
+   {
+    "event": "本当に恥ずかしかったし、かなり落ち込んだ",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "This clearly states negative emotions, but there is no separate positive or growth-oriented reinterpretation of those emotions in the same sentence."
+   },
+   {
+    "event": "まだ理解できていないところがあるのは情けない",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "The user identifies a negative self-evaluation and lack of understanding, but does not directly transform that meaning into a positive or silver-lining perspective."
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 1
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6yTQkf0TYxGClEaKWw2UE3iBFU",
+  "object": "chat.completion",
+  "created": 1795166540,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"当てられたときに全然うまく答えられなかった\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"The user explicitly describes a negative event: being unable to answer well when called on. They also reinterpret it as identifying where they are stuck and finding vague parts that were not wasted, which is a clear growth-oriented reframing authored by the user.\"},{\"event\":\"本当に恥ずかしかったし、かなり落ち込んだ\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"This clearly states negative emotions, but there is no separate positive or growth-oriented reinterpretation of those emotions in the same sentence.\"},{\"event\":\"まだ理解できていないところがあるのは情けない\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"The user identifies a negative self-evaluation and lack of understanding, but does not directly transform that meaning into a positive or silver-lining perspective.\"}],\"n_events\":3,\"y_sum\":1}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1031,
+   "completion_tokens": 263,
+   "total_tokens": 1294,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

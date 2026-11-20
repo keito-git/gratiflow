@@ -1,0 +1,24 @@
+{
+ "id": "H61",
+ "prompt": "A5",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 1,
+ "parsed": {
+  "mood": 6,
+  "pos_count": 2,
+  "neg_count": 1,
+  "reframe_count": 1,
+  "spontaneous_reframe": true,
+  "srr_reasoning": "うまくいかない週かもしれないという否定的状況を挙げたうえで、それを『頭をクリアにするチャンス』と捉え直し、戦略を考える意欲につなげているため、R1〜R3を満たします。前向きな再解釈が同じ不調の出来事に対して行われているので、spontaneous_reframeはtrueです。",
+  "keywords": [
+   "不安",
+   "前向き",
+   "冷静",
+   "計画",
+   "安心"
+  ],
+  "summary": "うまくいかない感覚はあるが、それを立て直しの機会として前向きに受け止め、冷静に戦略を立てようとしている状態です。"
+ },
+ "error": null
+}

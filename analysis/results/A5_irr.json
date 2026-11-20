@@ -1,0 +1,249 @@
+{
+  "n_items": 70,
+  "n_missing_from_annotator2": 0,
+  "human_human": {
+    "pair": "annotator 1 vs annotator 2",
+    "n": 70,
+    "kappa": 0.4224422442244225,
+    "kappa_ci95": [
+      0.21537229783827058,
+      0.6192468619246861
+    ],
+    "percent_agreement": 0.7142857142857143,
+    "gwet_ac1": 0.4505494505494506,
+    "pabak": 0.4285714285714286,
+    "positive_rate_1": 0.3142857142857143,
+    "positive_rate_2": 0.4857142857142857,
+    "discordant_0to1": 16,
+    "discordant_1to0": 4,
+    "bias_index": 0.17142857142857143,
+    "mcnemar_exact_p": 0.01181793212890625
+  },
+  "llm_vs_annotator1": {
+    "pair": "annotator 1 vs LLM",
+    "n": 70,
+    "kappa": 0.4295302013422818,
+    "kappa_ci95": [
+      0.18981481481481488,
+      0.6432628704979405
+    ],
+    "percent_agreement": 0.7571428571428571,
+    "gwet_ac1": 0.5771895540948658,
+    "pabak": 0.5142857142857142,
+    "positive_rate_1": 0.3142857142857143,
+    "positive_rate_2": 0.3,
+    "discordant_0to1": 8,
+    "discordant_1to0": 9,
+    "bias_index": 0.014285714285714285,
+    "mcnemar_exact_p": 1.0
+  },
+  "llm_vs_annotator2": {
+    "pair": "annotator 2 vs LLM",
+    "n": 70,
+    "kappa": 0.33526011560693636,
+    "kappa_ci95": [
+      0.12499999999999982,
+      0.537953795379538
+    ],
+    "percent_agreement": 0.6714285714285714,
+    "gwet_ac1": 0.3717073170731706,
+    "pabak": 0.34285714285714275,
+    "positive_rate_1": 0.4857142857142857,
+    "positive_rate_2": 0.3,
+    "discordant_0to1": 5,
+    "discordant_1to0": 18,
+    "bias_index": 0.18571428571428572,
+    "mcnemar_exact_p": 0.010622024536132812
+  },
+  "consensus": {
+    "n_agreed": 50,
+    "proportion_agreed": 0.7142857142857143,
+    "llm_accuracy_on_consensus_items": 0.8,
+    "llm_positive_rate_on_disputed_items": 0.25
+  },
+  "translation_reliance": {
+    "n_flagged": 0,
+    "proportion": 0.0,
+    "note": "Items on which annotator 2 reported relying on the Japanese reference translation. The English original was the object of judgment throughout; this flag exists so that sensitivity to that reliance can be checked.",
+    "human_human_excluding_flagged": {
+      "pair": "annotator 1 vs annotator 2, flagged items removed",
+      "n": 70,
+      "kappa": 0.4224422442244225,
+      "kappa_ci95": [
+        0.21537229783827058,
+        0.6192468619246861
+      ],
+      "percent_agreement": 0.7142857142857143,
+      "gwet_ac1": 0.4505494505494506,
+      "pabak": 0.4285714285714286,
+      "positive_rate_1": 0.3142857142857143,
+      "positive_rate_2": 0.4857142857142857,
+      "discordant_0to1": 16,
+      "discordant_1to0": 4,
+      "bias_index": 0.17142857142857143,
+      "mcnemar_exact_p": 0.01181793212890625
+    },
+    "agreement_on_flagged": null,
+    "agreement_on_unflagged": 0.7142857142857143
+  },
+  "disagreements": [
+    {
+      "id": "H01",
+      "annotator1": 0,
+      "annotator2": 1,
+      "llm": 0,
+      "used_translation": false
+    },
+    {
+      "id": "H02",
+      "annotator1": 1,
+      "annotator2": 0,
+      "llm": 0,
+      "used_translation": false
+    },
+    {
+      "id": "H09",
+      "annotator1": 1,
+      "annotator2": 0,
+      "llm": 0,
+      "used_translation": false
+    },
+    {
+      "id": "H18",
+      "annotator1": 0,
+      "annotator2": 1,
+      "llm": 1,
+      "used_translation": false
+    },
+    {
+      "id": "H19",
+      "annotator1": 0,
+      "annotator2": 1,
+      "llm": 0,
+      "used_translation": false
+    },
+    {
+      "id": "H29",
+      "annotator1": 0,
+      "annotator2": 1,
+      "llm": 0,
+      "used_translation": false
+    },
+    {
+      "id": "H31",
+      "annotator1": 0,
+      "annotator2": 1,
+      "llm": 0,
+      "used_translation": false
+    },
+    {
+      "id": "H34",
+      "annotator1": 0,
+      "annotator2": 1,
+      "llm": 1,
+      "used_translation": false
+    },
+    {
+      "id": "H35",
+      "annotator1": 0,
+      "annotator2": 1,
+      "llm": 1,
+      "used_translation": false
+    },
+    {
+      "id": "H36",
+      "annotator1": 1,
+      "annotator2": 0,
+      "llm": 1,
+      "used_translation": false
+    },
+    {
+      "id": "H38",
+      "annotator1": 0,
+      "annotator2": 1,
+      "llm": 0,
+      "used_translation": false
+    },
+    {
+      "id": "H41",
+      "annotator1": 0,
+      "annotator2": 1,
+      "llm": 1,
+      "used_translation": false
+    },
+    {
+      "id": "H49",
+      "annotator1": 0,
+      "annotator2": 1,
+      "llm": 0,
+      "used_translation": false
+    },
+    {
+      "id": "H55",
+      "annotator1": 0,
+      "annotator2": 1,
+      "llm": 0,
+      "used_translation": false
+    },
+    {
+      "id": "H59",
+      "annotator1": 0,
+      "annotator2": 1,
+      "llm": 0,
+      "used_translation": false
+    },
+    {
+      "id": "H61",
+      "annotator1": 0,
+      "annotator2": 1,
+      "llm": 0,
+      "used_translation": false
+    },
+    {
+      "id": "H66",
+      "annotator1": 0,
+      "annotator2": 1,
+      "llm": 0,
+      "used_translation": false
+    },
+    {
+      "id": "H67",
+      "annotator1": 1,
+      "annotator2": 0,
+      "llm": 0,
+      "used_translation": false
+    },
+    {
+      "id": "H68",
+      "annotator1": 0,
+      "annotator2": 1,
+      "llm": 0,
+      "used_translation": false
+    },
+    {
+      "id": "H70",
+      "annotator1": 0,
+      "annotator2": 1,
+      "llm": 0,
+      "used_translation": false
+    }
+  ],
+  "disagreement_locus": {
+    "n_disputed": 20,
+    "codes_cited": {
+      "X1": 8,
+      "X4": 7,
+      "F2": 6,
+      "F1": 2,
+      "X2": 2,
+      "X3": 1
+    }
+  },
+  "llm_side_taking": {
+    "note": "Where the two humans disagree, which of them the LLM judge sides with. Reported because it indicates whether the judge tracks one rater's threshold in particular.",
+    "n_disputed": 20,
+    "sides_with_annotator1": 0.65,
+    "sides_with_annotator2": 0.35,
+    "accuracy_where_humans_agree": 0.8
+  }
+}

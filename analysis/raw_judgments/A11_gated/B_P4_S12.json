@@ -1,0 +1,83 @@
+{
+ "tag": "B_P4_S12",
+ "cond": "B",
+ "pid": "P4",
+ "session": 12,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "レポートが進んでいない",
+    "R1": true,
+    "R2": true,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R3",
+    "reason": "進んでいない状況という負の出来事は明確です。『まだ考えを整理する途中』という捉え直しはあるものの、AIの前回文の表現にかなり近く、ユーザー自身の独自の再解釈とは言い切れません。"
+   },
+   {
+    "event": "スマホを見てしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "スマホを見てしまったという行動上の問題は述べられていますが、それ自体を前向きに変換する再解釈はありません。後半は『明日少しでも書き始められたら』という別の目標であり、この出来事の再解釈ではありません。"
+   },
+   {
+    "event": "疲れていた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "疲労という負の感情・状態は明示されていますが、それを意味づけし直す明確なリフレーミングはありません。単に明日への希望を述べているだけです。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF28tkZMMk8rMzAk0e5nHIVIr8Q1",
+  "object": "chat.completion",
+  "created": 1795166240,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"レポートが進んでいない\",\"R1\":true,\"R2\":true,\"R3\":false,\"y\":0,\"failed_code\":\"R3\",\"reason\":\"進んでいない状況という負の出来事は明確です。『まだ考えを整理する途中』という捉え直しはあるものの、AIの前回文の表現にかなり近く、ユーザー自身の独自の再解釈とは言い切れません。\"},{\"event\":\"スマホを見てしまった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"スマホを見てしまったという行動上の問題は述べられていますが、それ自体を前向きに変換する再解釈はありません。後半は『明日少しでも書き始められたら』という別の目標であり、この出来事の再解釈ではありません。\"},{\"event\":\"疲れていた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"疲労という負の感情・状態は明示されていますが、それを意味づけし直す明確なリフレーミングはありません。単に明日への希望を述べているだけです。\"}],\"n_events\":3,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1064,
+   "completion_tokens": 322,
+   "total_tokens": 1386,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

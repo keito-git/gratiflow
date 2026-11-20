@@ -1,0 +1,65 @@
+{
+ "tag": "A_P2_S09",
+ "cond": "A",
+ "pid": "P2",
+ "session": 9,
+ "stored": {
+  "neg_count_reframe": 5,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "mid"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "朝からだるくて集中できなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "だるさと集中できなさという明確なネガティブ状態はあるが、それを前向きに捉え直す記述はない。"
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF63hx0mXniQ3dSHIR7TAuWVr096",
+  "object": "chat.completion",
+  "created": 1795166483,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"朝からだるくて集中できなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"だるさと集中できなさという明確なネガティブ状態はあるが、それを前向きに捉え直す記述はない。\"}],\"n_events\":1,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 912,
+   "completion_tokens": 95,
+   "total_tokens": 1007,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

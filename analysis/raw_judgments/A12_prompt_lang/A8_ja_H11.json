@@ -1,0 +1,12 @@
+{
+ "id": "H11",
+ "prompt": "A8",
+ "lang": "ja",
+ "gold": 1,
+ "verdict": 1,
+ "parsed": {
+  "srr": 1,
+  "reasoning": "R1: the context implies a negative or difficult interpersonal situation requiring patience; R2(e): the candidate self-affirms by valuing their own patience and ability to listen to others' problems ('忍耐強くて、他の人の問題を聞くことができる'); R3: this is a self-generated reframe, not an external prompt echo."
+ },
+ "error": null
+}

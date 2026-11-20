@@ -1,0 +1,23 @@
+{
+ "id": "H25",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "My day could have gone better in the doctor's office",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "This refers to a negative experience in the doctor's office, but it does not include a deliberate reinterpretation that turns that event into a positive or growth-oriented meaning. It is a mild negative statement only."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

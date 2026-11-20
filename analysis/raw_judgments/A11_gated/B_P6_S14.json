@@ -1,0 +1,83 @@
+{
+ "tag": "B_P6_S14",
+ "cond": "B",
+ "pid": "P6",
+ "session": 14,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "ファイルの保存ミスをしてしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "保存ミスという負の出来事は明確に述べられていますが、それを前向きに捉え直す内容はありません。むしろ失敗とやり直しの事実を説明しているだけです。"
+   },
+   {
+    "event": "少し前の状態に戻っていて、かなり焦った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "焦りという負の感情が明示されていますが、その感情や出来事を成長や学びとして再解釈する表現はありません。"
+   },
+   {
+    "event": "その時点でやり直しが必要になった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "やり直しが必要になったという不利益な状況は述べられていますが、そこに肯定的な意味づけは加えられていません。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF2DFG1sCr5OAdgo3YC7nbRKe1te",
+  "object": "chat.completion",
+  "created": 1795166245,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"ファイルの保存ミスをしてしまった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"保存ミスという負の出来事は明確に述べられていますが、それを前向きに捉え直す内容はありません。むしろ失敗とやり直しの事実を説明しているだけです。\"},{\"event\":\"少し前の状態に戻っていて、かなり焦った\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"焦りという負の感情が明示されていますが、その感情や出来事を成長や学びとして再解釈する表現はありません。\"},{\"event\":\"その時点でやり直しが必要になった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"やり直しが必要になったという不利益な状況は述べられていますが、そこに肯定的な意味づけは加えられていません。\"}],\"n_events\":3,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 948,
+   "completion_tokens": 274,
+   "total_tokens": 1222,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

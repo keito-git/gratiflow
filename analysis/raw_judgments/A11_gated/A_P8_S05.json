@@ -1,0 +1,83 @@
+{
+ "tag": "A_P8_S05",
+ "cond": "A",
+ "pid": "P8",
+ "session": 5,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "mid"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "寝坊した",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "寝坊という負の出来事が明示されており、『体が疲れていたから』『全部だめだったわけじゃない』と意味づけを少し和らげています。AIの文言をそのまま繰り返すというより、自分の言葉で理由づけしています。"
+   },
+   {
+    "event": "自分の準備不足だった感じがする",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "準備不足という否定的な自己評価はあるものの、それを前向きに捉え直す再解釈まではありません。むしろしっくりきないという否定的な感情の表明に留まっています。"
+   },
+   {
+    "event": "発表で褒めてもらえたので、今日は完全に失敗の日ではない",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "失敗の日かもしれないという否定的な見方に対して、発表で褒められたことを根拠に『完全に失敗の日ではない』と捉え直しています。これはユーザー自身の再解釈です。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 2
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1jW5yAvQQZPXPw6jFvDcU8k3R2",
+  "object": "chat.completion",
+  "created": 1795166215,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"寝坊した\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"寝坊という負の出来事が明示されており、『体が疲れていたから』『全部だめだったわけじゃない』と意味づけを少し和らげています。AIの文言をそのまま繰り返すというより、自分の言葉で理由づけしています。\"},{\"event\":\"自分の準備不足だった感じがする\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"準備不足という否定的な自己評価はあるものの、それを前向きに捉え直す再解釈まではありません。むしろしっくりきないという否定的な感情の表明に留まっています。\"},{\"event\":\"発表で褒めてもらえたので、今日は完全に失敗の日ではない\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"失敗の日かもしれないという否定的な見方に対して、発表で褒められたことを根拠に『完全に失敗の日ではない』と捉え直しています。これはユーザー自身の再解釈です。\"}],\"n_events\":3,\"y_sum\":2}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 970,
+   "completion_tokens": 328,
+   "total_tokens": 1298,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

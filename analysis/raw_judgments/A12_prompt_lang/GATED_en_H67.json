@@ -1,0 +1,23 @@
+{
+ "id": "H67",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "having to decide what to do for my 2k tweet / it is a hard decision",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "The text in the candidate does not reinterpret the difficult decision itself; it only states excitement about the tweet. There is no clear positive reframing of the negative situation, and it is not clearly generated as a reframe of the original problem."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

@@ -1,0 +1,92 @@
+{
+ "tag": "A_P7_S13",
+ "cond": "A",
+ "pid": "P7",
+ "session": 13,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "英語の課題が全然終わらなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "課題が終わらなかったという負の出来事は明確です。ただし、これを別の意味に捉え直す前向きな再解釈は示されていません。"
+   },
+   {
+    "event": "かなり焦ってしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "焦りという負の感情が明示されていますが、その感情を成長や学びとして捉え直す記述はありません。"
+   },
+   {
+    "event": "文法がぐちゃぐちゃで、何回もやり直すことになった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "文法の混乱と何度もやり直したことは負の出来事として明確です。しかし、そこからの肯定的な意味づけや銀の裏地は述べられていません。"
+   },
+   {
+    "event": "今日はあまり進められなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "進捗が少なかったという負の結果はありますが、それを前向きに再解釈する表現はありません。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1gS1YCEhjcY8UqPfXKLU1q77QJ",
+  "object": "chat.completion",
+  "created": 1795166212,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"英語の課題が全然終わらなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"課題が終わらなかったという負の出来事は明確です。ただし、これを別の意味に捉え直す前向きな再解釈は示されていません。\"},{\"event\":\"かなり焦ってしまった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"焦りという負の感情が明示されていますが、その感情を成長や学びとして捉え直す記述はありません。\"},{\"event\":\"文法がぐちゃぐちゃで、何回もやり直すことになった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"文法の混乱と何度もやり直したことは負の出来事として明確です。しかし、そこからの肯定的な意味づけや銀の裏地は述べられていません。\"},{\"event\":\"今日はあまり進められなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"進捗が少なかったという負の結果はありますが、それを前向きに再解釈する表現はありません。\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 970,
+   "completion_tokens": 345,
+   "total_tokens": 1315,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

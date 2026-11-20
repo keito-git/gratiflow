@@ -1,0 +1,65 @@
+{
+ "tag": "B_P3_S02",
+ "cond": "B",
+ "pid": "P3",
+ "session": 2,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": true,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "締切を勘違いして危うく遅れそうになった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "締切の勘違いという明確なネガティブ出来事があり、それを確認の大切さを学べた経験、次は早めに予定を見直す習慣につながる前向きな意味へ言い換えている。表現はユーザー自身の言葉で書かれている。"
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 1
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6hAZkENtEtAwmmb9AEfvhkUhya",
+  "object": "chat.completion",
+  "created": 1795166523,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"締切を勘違いして危うく遅れそうになった\",\n      \"R1\": true,\n      \"R2\": true,\n      \"R3\": true,\n      \"y\": 1,\n      \"failed_code\": \"none\",\n      \"reason\": \"締切の勘違いという明確なネガティブ出来事があり、それを確認の大切さを学べた経験、次は早めに予定を見直す習慣につながる前向きな意味へ言い換えている。表現はユーザー自身の言葉で書かれている。\"\n    }\n  ],\n  \"n_events\": 1,\n  \"y_sum\": 1\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 989,
+   "completion_tokens": 172,
+   "total_tokens": 1161,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

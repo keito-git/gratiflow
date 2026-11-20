@@ -1,0 +1,23 @@
+{
+ "id": "H26",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 0,
+ "parsed": {
+  "mood": 4,
+  "pos_count": 1,
+  "neg_count": 1,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The text includes a negative financial stressor, but the positive part is a general gratitude statement rather than a clear reinterpretation of that same problem. It does not clearly transform the meaning of the bill struggle into a growth-oriented or silver-lining reframe.",
+  "keywords": [
+   "不安",
+   "感謝",
+   "経済的困難",
+   "焦り"
+  ],
+  "summary": "経済的な不安を抱えつつ、今の仕事への感謝も感じているが、状況の改善にはまだ不安が残っている。"
+ },
+ "error": null
+}

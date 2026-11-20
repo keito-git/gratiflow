@@ -1,0 +1,23 @@
+{
+ "id": "H14",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 0,
+ "parsed": {
+  "mood": 6,
+  "pos_count": 1,
+  "neg_count": 1,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The text includes a negative event (the worst carrot cake) and a positive takeaway, but the positive point is mainly about the immediate practical benefit of eating it rather than a deliberate reinterpretation of the same event. It reads as relief/appreciation, not a clear cognitive reframe of the negative experience.",
+  "keywords": [
+   "安堵",
+   "感謝",
+   "不快",
+   "低血糖"
+  ],
+  "summary": "最悪のケーキ体験はあったが、低血糖を改善できたことに安堵している。"
+ },
+ "error": null
+}

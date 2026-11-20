@@ -1,0 +1,12 @@
+{
+ "id": "H21",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 1,
+ "parsed": {
+  "srr": 1,
+  "reasoning": "R1: the negative situation is the dull, difficult 2,750-word HRM essay; R2(a) and R2(e): the candidate reframes it as a challenge that may help the speaker grow and says they are up to it, which is a positive/self-affirming reinterpretation of the same event; R3: the reframe is self-generated, not an external prompt echo."
+ },
+ "error": null
+}

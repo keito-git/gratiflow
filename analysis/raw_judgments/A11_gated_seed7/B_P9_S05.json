@@ -1,0 +1,83 @@
+{
+ "tag": "B_P9_S05",
+ "cond": "B",
+ "pid": "P9",
+ "session": 5,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": true,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "レポートが思ったより進まなくて、かなり落ち込んだ",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "Negative emotion and the stalled progress are explicit. The user reinterprets it as still having prepared for the next step and having been a day of forward movement, which is a clear self-generated reframing."
+   },
+   {
+    "event": "レポートは完成しなかった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "The unfinished report is a clear negative event. The user reframes it as not being a day of doing nothing, but as preparation that can lead to the next step, and this is stated in the user's own words."
+   },
+   {
+    "event": "自分では遅いと感じた",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "Feeling slow is a negative self-evaluation. The user counters it by saying they were at least trying to move forward, which transforms the meaning of the same experience into a growth-oriented view."
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 3
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF74lw36Oq2EHSGTrP6J3f3n9NQm",
+  "object": "chat.completion",
+  "created": 1795166546,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"レポートが思ったより進まなくて、かなり落ち込んだ\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"Negative emotion and the stalled progress are explicit. The user reinterprets it as still having prepared for the next step and having been a day of forward movement, which is a clear self-generated reframing.\"},{\"event\":\"レポートは完成しなかった\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"The unfinished report is a clear negative event. The user reframes it as not being a day of doing nothing, but as preparation that can lead to the next step, and this is stated in the user's own words.\"},{\"event\":\"自分では遅いと感じた\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"Feeling slow is a negative self-evaluation. The user counters it by saying they were at least trying to move forward, which transforms the meaning of the same experience into a growth-oriented view.\"}],\"n_events\":3,\"y_sum\":3}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1000,
+   "completion_tokens": 267,
+   "total_tokens": 1267,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

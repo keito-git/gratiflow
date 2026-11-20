@@ -1,0 +1,92 @@
+{
+ "tag": "B_P7_S01",
+ "cond": "B",
+ "pid": "P7",
+ "session": 1,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "あまり気分が上がらなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "気分の落ち込みという否定的な感情は述べられていますが、それを前向きに捉え直す明確な再解釈はありません。"
+   },
+   {
+    "event": "授業も課題も思ったよりうまくいかなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "授業や課題がうまくいかなかったという否定的出来事が述べられていますが、その出来事自体の意味を変える再解釈は示されていません。"
+   },
+   {
+    "event": "電車が遅れて待つ時間が長くてしんどかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "電車遅延と長い待ち時間によるしんどさが明示されていますが、それに対する前向きな意味づけはありません。"
+   },
+   {
+    "event": "全体としては疲れた一日だった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "一日の疲労感という否定的な評価はありますが、同じ対象をポジティブに転換する再解釈は見当たりません。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6uykuQsFeplzkzHnfiKH6TfVvb",
+  "object": "chat.completion",
+  "created": 1795166536,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"あまり気分が上がらなかった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"気分の落ち込みという否定的な感情は述べられていますが、それを前向きに捉え直す明確な再解釈はありません。\"\n    },\n    {\n      \"event\": \"授業も課題も思ったよりうまくいかなかった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"授業や課題がうまくいかなかったという否定的出来事が述べられていますが、その出来事自体の意味を変える再解釈は示されていません。\"\n    },\n    {\n      \"event\": \"電車が遅れて待つ時間が長くてしんどかった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"電車遅延と長い待ち時間によるしんどさが明示されていますが、それに対する前向きな意味づけはありません。\"\n    },\n    {\n      \"event\": \"全体としては疲れた一日だった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"一日の疲労感という否定的な評価はありますが、同じ対象をポジティブに転換する再解釈は見当たりません。\"\n    }\n  ],\n  \"n_events\": 4,\n  \"y_sum\": 0\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 975,
+   "completion_tokens": 459,
+   "total_tokens": 1434,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

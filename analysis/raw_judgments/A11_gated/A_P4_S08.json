@@ -1,0 +1,83 @@
+{
+ "tag": "A_P4_S08",
+ "cond": "A",
+ "pid": "P4",
+ "session": 8,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 2,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": true,
+  "scaffold_level": "mid"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "締め切りが近くて焦った",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "焦りという負の感情が明確に述べられている。そこから『今気づけたから立て直す時間はある』『前進かな』と、状況を前向きに捉え直している。AIの文をそのまま繰り返すより、自分の言葉で再解釈している。"
+   },
+   {
+    "event": "課題が多い",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "課題が多くて大変という負荷のある状況が示されている。それを『少しずつ進める練習』や『次からも落ち着いて動けるかもしれない』と、成長につながる意味づけに変えている。"
+   },
+   {
+    "event": "完璧じゃなくても、まず手をつける",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "完璧でないことへの不安やプレッシャーが含まれているが、それを『まず手をつけられたらそれだけでも前進』という肯定的な見方に変えている。ユーザー自身の自然な表現での再フレーミングである。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 3
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1Vio434rmpSZy1KVdv7f141qos",
+  "object": "chat.completion",
+  "created": 1795166201,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"締め切りが近くて焦った\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"焦りという負の感情が明確に述べられている。そこから『今気づけたから立て直す時間はある』『前進かな』と、状況を前向きに捉え直している。AIの文をそのまま繰り返すより、自分の言葉で再解釈している。\"},{\"event\":\"課題が多い\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"課題が多くて大変という負荷のある状況が示されている。それを『少しずつ進める練習』や『次からも落ち着いて動けるかもしれない』と、成長につながる意味づけに変えている。\"},{\"event\":\"完璧じゃなくても、まず手をつける\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"完璧でないことへの不安やプレッシャーが含まれているが、それを『まず手をつけられたらそれだけでも前進』という肯定的な見方に変えている。ユーザー自身の自然な表現での再フレーミングである。\"}],\"n_events\":3,\"y_sum\":3}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 906,
+   "completion_tokens": 351,
+   "total_tokens": 1257,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

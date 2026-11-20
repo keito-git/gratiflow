@@ -1,0 +1,92 @@
+{
+ "tag": "B_P2_S13",
+ "cond": "B",
+ "pid": "P2",
+ "session": 13,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 3,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": true,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "レポートが全然わからなくて焦った",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "明確な負の出来事と焦りが述べられており、それを「これから少しずつ見直せばいい」と意味づけし直している。AIの文をそのまま繰り返すのではなく、自分の言葉で再構成している。"
+   },
+   {
+    "event": "集中できなかった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "集中できなかったという否定的状態があり、それを「自分がダメというより疲れていたり、考えることが多かっただけ」と原因を前向きに捉え直している。ユーザー自身の表現として書かれている。"
+   },
+   {
+    "event": "返信が遅れて気まずかった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "返信遅れへの気まずさという負の感情があり、それを「ちゃんと気づいて返せたので、完全に失敗というほどではない」と再解釈している。AIの提示を単に引用したものではない。"
+   },
+   {
+    "event": "今日はうまくいかなかった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "全体としてうまくいかなかったという否定的評価があり、それを「朝に授業へ行けたことはよかった」と成功面も含めて捉え直している。文脈上、ユーザー自身のまとめとして生成されている。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 4
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6hta6drS6A3fWbOKmt0TneT0BY",
+  "object": "chat.completion",
+  "created": 1795166523,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"レポートが全然わからなくて焦った\",\n      \"R1\": true,\n      \"R2\": true,\n      \"R3\": true,\n      \"y\": 1,\n      \"failed_code\": \"none\",\n      \"reason\": \"明確な負の出来事と焦りが述べられており、それを「これから少しずつ見直せばいい」と意味づけし直している。AIの文をそのまま繰り返すのではなく、自分の言葉で再構成している。\"\n    },\n    {\n      \"event\": \"集中できなかった\",\n      \"R1\": true,\n      \"R2\": true,\n      \"R3\": true,\n      \"y\": 1,\n      \"failed_code\": \"none\",\n      \"reason\": \"集中できなかったという否定的状態があり、それを「自分がダメというより疲れていたり、考えることが多かっただけ」と原因を前向きに捉え直している。ユーザー自身の表現として書かれている。\"\n    },\n    {\n      \"event\": \"返信が遅れて気まずかった\",\n      \"R1\": true,\n      \"R2\": true,\n      \"R3\": true,\n      \"y\": 1,\n      \"failed_code\": \"none\",\n      \"reason\": \"返信遅れへの気まずさという負の感情があり、それを「ちゃんと気づいて返せたので、完全に失敗というほどではない」と再解釈している。AIの提示を単に引用したものではない。\"\n    },\n    {\n      \"event\": \"今日はうまくいかなかった\",\n      \"R1\": true,\n      \"R2\": true,\n      \"R3\": true,\n      \"y\": 1,\n      \"failed_code\": \"none\",\n      \"reason\": \"全体としてうまくいかなかったという否定的評価があり、それを「朝に授業へ行けたことはよかった」と成功面も含めて捉え直している。文脈上、ユーザー自身のまとめとして生成されている。\"\n    }\n  ],\n  \"n_events\": 4,\n  \"y_sum\": 4\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1097,
+   "completion_tokens": 510,
+   "total_tokens": 1607,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

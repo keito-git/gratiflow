@@ -1,0 +1,23 @@
+{
+ "id": "H04",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 2,
+  "pos_count": 0,
+  "neg_count": 3,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The text only describes painful regret, guilt, and emotional distress about missing time with his son. There is no clear positive reinterpretation of that same situation, so it does not meet the reframe criteria.",
+  "keywords": [
+   "後悔",
+   "罪悪感",
+   "喪失感",
+   "苦しみ"
+  ],
+  "summary": "仕事のために息子との時間を失っていることへの強い後悔と罪悪感に押しつぶされている状態。"
+ },
+ "error": null
+}

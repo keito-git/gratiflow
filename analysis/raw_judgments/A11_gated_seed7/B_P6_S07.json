@@ -1,0 +1,83 @@
+{
+ "tag": "B_P6_S07",
+ "cond": "B",
+ "pid": "P6",
+ "session": 7,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "先生に出す前にゼミの資料のミスに気づいて、かなり焦りました",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "ミスに気づいたことによる焦りという負の出来事は明確です。しかし、これは出来事の説明にとどまり、そのミスを前向きに捉え直す明確な再解釈はありません。"
+   },
+   {
+    "event": "直すのにも思ったより時間がかかって、終わったあとは少し疲れました",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "修正に時間がかかったことと疲れは明確な負の体験です。ただし、その体験を成長や価値に結びつける再解釈は示されていません。"
+   },
+   {
+    "event": "気づけたのはよかったですが、そのときはとにかく修正で手いっぱいでした",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "「気づけたのはよかった」は部分的に前向きですが、ミスという負の出来事を積極的に別の意味へ転換する再解釈にはなっていません。後半は当時の大変さの説明で終わっています。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6tF5SwUfGThkUFvN0VNoULMqWx",
+  "object": "chat.completion",
+  "created": 1795166535,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"先生に出す前にゼミの資料のミスに気づいて、かなり焦りました\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"ミスに気づいたことによる焦りという負の出来事は明確です。しかし、これは出来事の説明にとどまり、そのミスを前向きに捉え直す明確な再解釈はありません。\"},{\"event\":\"直すのにも思ったより時間がかかって、終わったあとは少し疲れました\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"修正に時間がかかったことと疲れは明確な負の体験です。ただし、その体験を成長や価値に結びつける再解釈は示されていません。\"},{\"event\":\"気づけたのはよかったですが、そのときはとにかく修正で手いっぱいでした\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"「気づけたのはよかった」は部分的に前向きですが、ミスという負の出来事を積極的に別の意味へ転換する再解釈にはなっていません。後半は当時の大変さの説明で終わっています。\"}],\"n_events\":3,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 937,
+   "completion_tokens": 344,
+   "total_tokens": 1281,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

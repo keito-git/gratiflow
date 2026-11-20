@@ -1,0 +1,83 @@
+{
+ "tag": "A_P7_S06",
+ "cond": "A",
+ "pid": "P7",
+ "session": 6,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "締め切りをまた勘違いしていて、提出が遅れそうになった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "締め切りの勘違いという否定的出来事と焦りは明示されていますが、それを前向きに捉え直す表現はありません。過去のAIの言い換えを繰り返しているわけでもなく、単なる負の出来事の記述です。"
+   },
+   {
+    "event": "自分でちゃんと確認できていなかったせいで、後から修正する時間も減ってしまって焦った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "確認不足によって修正時間が減り、焦ったという否定的な感情・出来事が含まれていますが、そこからの肯定的な再解釈はありません。"
+   },
+   {
+    "event": "夜になってもそのことがずっと気になって、気分が重かった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "気分が重いという否定的感情が明確に述べられていますが、意味づけの転換や学びの提示はありません。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6KriMhJq3wnrO353gP0ttpWzfC",
+  "object": "chat.completion",
+  "created": 1795166500,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"締め切りをまた勘違いしていて、提出が遅れそうになった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"締め切りの勘違いという否定的出来事と焦りは明示されていますが、それを前向きに捉え直す表現はありません。過去のAIの言い換えを繰り返しているわけでもなく、単なる負の出来事の記述です。\"},{\"event\":\"自分でちゃんと確認できていなかったせいで、後から修正する時間も減ってしまって焦った\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"確認不足によって修正時間が減り、焦ったという否定的な感情・出来事が含まれていますが、そこからの肯定的な再解釈はありません。\"},{\"event\":\"夜になってもそのことがずっと気になって、気分が重かった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"気分が重いという否定的感情が明確に述べられていますが、意味づけの転換や学びの提示はありません。\"}],\"n_events\":3,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 963,
+   "completion_tokens": 329,
+   "total_tokens": 1292,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

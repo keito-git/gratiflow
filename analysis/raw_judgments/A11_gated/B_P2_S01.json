@@ -1,0 +1,83 @@
+{
+ "tag": "B_P2_S01",
+ "cond": "B",
+ "pid": "P2",
+ "session": 1,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "レポートが全然進まず、かなり焦りました",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "Negative emotion and event are explicitly stated. However, the text does not reframe this situation positively; it only describes the frustration and焦り."
+   },
+   {
+    "event": "家に帰ってからも集中できなくて、時間だけが過ぎました",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "A negative experience is clearly described, but there is no deliberate reinterpretation into a positive or growth-oriented meaning."
+   },
+   {
+    "event": "今日はそのことがずっと気になっていました",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "This is an explicitly negative emotional state. The user does not transform it into a different, positive interpretation."
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1w2bRnfnKK195RgpOr8ocjUOZa",
+  "object": "chat.completion",
+  "created": 1795166228,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"レポートが全然進まず、かなり焦りました\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"Negative emotion and event are explicitly stated. However, the text does not reframe this situation positively; it only describes the frustration and焦り.\"},{\"event\":\"家に帰ってからも集中できなくて、時間だけが過ぎました\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"A negative experience is clearly described, but there is no deliberate reinterpretation into a positive or growth-oriented meaning.\"},{\"event\":\"今日はそのことがずっと気になっていました\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"This is an explicitly negative emotional state. The user does not transform it into a different, positive interpretation.\"}],\"n_events\":3,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 983,
+   "completion_tokens": 223,
+   "total_tokens": 1206,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

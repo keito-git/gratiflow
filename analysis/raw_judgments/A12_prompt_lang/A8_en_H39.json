@@ -1,0 +1,12 @@
+{
+ "id": "H39",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "X3/F5: the candidate only positively describes drinking iced tea and does not reinterpret the negative context of having virtually crushed an entire gallon during the game. There is no clear self-generated reappraisal of the same negative event (R2 not met)."
+ },
+ "error": null
+}

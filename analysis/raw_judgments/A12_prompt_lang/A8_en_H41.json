@@ -1,0 +1,12 @@
+{
+ "id": "H41",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 1,
+ "parsed": {
+  "srr": 1,
+  "reasoning": "R1: the same negative event is present (a $2000 CRA/GST bill after closing the business account). R2(b): 'I'm sure it's a mistake so I won't even stress it' is an event-linked acceptance/distancing reframe that reduces the bill's emotional impact; R3: it is self-generated and not an echoed prompt."
+ },
+ "error": null
+}

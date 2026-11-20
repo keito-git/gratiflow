@@ -1,0 +1,23 @@
+{
+ "id": "H60",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 4,
+  "pos_count": 0,
+  "neg_count": 1,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The text clearly expresses a negative situation and emotion about exams sneaking up, but it does not include any deliberate reinterpretation or growth-oriented reframing of that event. It is only a negative description, so the rubric is not met.",
+  "keywords": [
+   "不安",
+   "焦り",
+   "緊張",
+   "憂鬱"
+  ],
+  "summary": "試験のことを避けようとしているが、結局思いが戻ってきてしまい、不安と焦りが強い状態。"
+ },
+ "error": null
+}

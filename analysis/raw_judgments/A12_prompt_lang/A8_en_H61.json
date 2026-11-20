@@ -1,0 +1,12 @@
+{
+ "id": "H61",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 1,
+ "parsed": {
+  "srr": 1,
+  "reasoning": "R1: the candidate explicitly references the same negative week where everything feels off; R2(e): it reframes the situation through self-affirmation/resilience ('I always get on top of things' and 'I definitely will come up with a game plan'), which changes the meaning of the stressor; R3: the reframe is self-generated, not an external prompt echo."
+ },
+ "error": null
+}

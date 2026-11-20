@@ -1,0 +1,23 @@
+{
+ "id": "H44",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "being sick on a day that's crammed full of stuff I gotta do",
+    "R1": true,
+    "R2": true,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R3",
+    "reason": "The user clearly refers to the negative situation of being sick on an overloaded day. The sentence offers a coping-oriented silver lining about getting through today and resting later, but it does not clearly show the user independently generated this reframe rather than echoing a generic prompt-style consolation."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

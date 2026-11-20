@@ -1,0 +1,23 @@
+{
+ "id": "H39",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "virtually crushed an entire gallon of Turners Ice Tea from kickoff to the end of the Steelers game",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F1",
+    "reason": "The candidate text is purely positive and does not reinterpret the negative situation as a growth-oriented or silver-lining perspective. It simply praises iced tea consumption."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

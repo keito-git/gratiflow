@@ -1,0 +1,12 @@
+{
+ "id": "H47",
+ "prompt": "A8",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "F1/F5: This only expresses a negative reaction to an external event and says the day is terrible; it does not reframe the same event in a positive, accepting, distancing, grateful, or self-affirming way. R2 is not met."
+ },
+ "error": null
+}

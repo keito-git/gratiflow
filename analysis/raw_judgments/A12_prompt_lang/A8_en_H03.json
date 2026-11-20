@@ -1,0 +1,12 @@
+{
+ "id": "H03",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "X3/X4: the candidate only mildly restates the difficulty ('could be easier') without a clear cognitive reappraisal that changes the meaning of the shipping problem. It is a vague, non-specific comment and does not clearly meet R2 or demonstrate R3."
+ },
+ "error": null
+}

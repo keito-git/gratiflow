@@ -1,0 +1,23 @@
+{
+ "id": "H11",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "the way I am / I am patient / I listen to other people's problems",
+    "R1": false,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F1",
+    "reason": "The text expresses gratitude for a positive trait and helpful behavior, but it does not clearly refer to any negative event or negative emotion. There is no explicit problem being reframed."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

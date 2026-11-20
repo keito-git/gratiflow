@@ -1,0 +1,74 @@
+{
+ "tag": "A_P9_S02",
+ "cond": "A",
+ "pid": "P9",
+ "session": 2,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "締め切りを勘違いして今日やる予定だったところまで進められなかった",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "締め切りを勘違いしたことによる進捗不足と焦りは明確に述べられていますが、その出来事自体を前向きな意味に言い換える表現はありません。最後の「明日は早めに取りかかろう」は対策の意図であり、同じ出来事の再解釈ではありません。"
+   },
+   {
+    "event": "夜になってから気づいて少し焦った",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "焦りという否定的感情は明示されていますが、それを成長や良い側面に変える再解釈は含まれていません。気づきの早さを肯定しているわけでもなく、単に次の行動予定が述べられています。"
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6Sulf1br0LcMS4U4Y5kjvbgz6O",
+  "object": "chat.completion",
+  "created": 1795166508,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"締め切りを勘違いして今日やる予定だったところまで進められなかった\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"締め切りを勘違いしたことによる進捗不足と焦りは明確に述べられていますが、その出来事自体を前向きな意味に言い換える表現はありません。最後の「明日は早めに取りかかろう」は対策の意図であり、同じ出来事の再解釈ではありません。\"},{\"event\":\"夜になってから気づいて少し焦った\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"焦りという否定的感情は明示されていますが、それを成長や良い側面に変える再解釈は含まれていません。気づきの早さを肯定しているわけでもなく、単に次の行動予定が述べられています。\"}],\"n_events\":2,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 906,
+   "completion_tokens": 265,
+   "total_tokens": 1171,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

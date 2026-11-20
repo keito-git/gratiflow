@@ -1,0 +1,23 @@
+{
+ "id": "H12",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "not knowing what to ask the boss at work",
+    "R1": true,
+    "R2": true,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R3",
+    "reason": "The user clearly describes a stressful difficulty. The second clause suggests a possible constructive outcome, but it reads like a generic self-encouragement and appears to echo the prior coaching context rather than a clearly self-generated reframing."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

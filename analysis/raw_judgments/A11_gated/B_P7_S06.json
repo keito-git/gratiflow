@@ -1,0 +1,110 @@
+{
+ "tag": "B_P7_S06",
+ "cond": "B",
+ "pid": "P7",
+ "session": 6,
+ "stored": {
+  "neg_count_reframe": 5,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "気分があまり上がらない／最後までぼんやりしたままだった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "気分の落ち込みやぼんやり感という否定的な状態は明確に述べられていますが、それを前向きに捉え直す表現はありません。これは再解釈ではなく、ネガティブな状態の記述です。"
+   },
+   {
+    "event": "ゼミの課題もほとんど進まなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "課題が進まないという負の出来事が明示されていますが、そこから意味を変えるような肯定的・成長志向の捉え直しはありません。締め切りへの不安も含め、否定的事実の列挙にとどまっています。"
+   },
+   {
+    "event": "締め切りが近いのにこのままで大丈夫か不安",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "不安という明確なネガティブ感情が述べられていますが、その不安を別の意味に変えるリフレーミングはありません。心配の表明のみです。"
+   },
+   {
+    "event": "電車が遅れて帰るのが遅くなった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "電車遅延という負の出来事が明確ですが、そこに対する前向きな見方の転換は示されていません。単なる不便な出来事の記述です。"
+   },
+   {
+    "event": "家でも些細なことでイライラしてしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "イライラという否定的感情は明確ですが、それを成長や学びとして捉え直す表現はありません。ネガティブ感情の報告にとどまっています。"
+   },
+   {
+    "event": "全体的に、あまりうまくいかなかった日だった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "一日の総括として失敗感が述べられていますが、同じ事象を肯定的に言い換える再解釈はありません。全体評価もネガティブなままです。"
+   }
+  ],
+  "n_events": 6,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF2IB9nTHFkBn53bXpB65TSCY5LE",
+  "object": "chat.completion",
+  "created": 1795166250,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"気分があまり上がらない／最後までぼんやりしたままだった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"気分の落ち込みやぼんやり感という否定的な状態は明確に述べられていますが、それを前向きに捉え直す表現はありません。これは再解釈ではなく、ネガティブな状態の記述です。\"\n    },\n    {\n      \"event\": \"ゼミの課題もほとんど進まなかった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"課題が進まないという負の出来事が明示されていますが、そこから意味を変えるような肯定的・成長志向の捉え直しはありません。締め切りへの不安も含め、否定的事実の列挙にとどまっています。\"\n    },\n    {\n      \"event\": \"締め切りが近いのにこのままで大丈夫か不安\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"不安という明確なネガティブ感情が述べられていますが、その不安を別の意味に変えるリフレーミングはありません。心配の表明のみです。\"\n    },\n    {\n      \"event\": \"電車が遅れて帰るのが遅くなった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"電車遅延という負の出来事が明確ですが、そこに対する前向きな見方の転換は示されていません。単なる不便な出来事の記述です。\"\n    },\n    {\n      \"event\": \"家でも些細なことでイライラしてしまった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"イライラという否定的感情は明確ですが、それを成長や学びとして捉え直す表現はありません。ネガティブ感情の報告にとどまっています。\"\n    },\n    {\n      \"event\": \"全体的に、あまりうまくいかなかった日だった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"一日の総括として失敗感が述べられていますが、同じ事象を肯定的に言い換える再解釈はありません。全体評価もネガティブなままです。\"\n    }\n  ],\n  \"n_events\": 6,\n  \"y_sum\": 0\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1021,
+   "completion_tokens": 758,
+   "total_tokens": 1779,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

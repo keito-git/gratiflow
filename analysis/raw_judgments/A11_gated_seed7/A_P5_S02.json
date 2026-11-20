@@ -1,0 +1,74 @@
+{
+ "tag": "A_P5_S02",
+ "cond": "A",
+ "pid": "P5",
+ "session": 2,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 1,
+  "spontaneous_reframe": true,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "提出した文章がまだまとまっていない",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "文章がまとまっていないことへの気になる気持ちという負の出来事が明示されている。それを『早めに気づけた』『今の段階で直せる余地がある』という前向きな意味に言い換えているため、自己生成の再解釈と判断できる。"
+   },
+   {
+    "event": "遅れている感じが消えない",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "遅れているという否定的な感覚は述べられているが、それ自体を積極的に肯定的・成長志向に変える再解釈は示されていない。むしろ最後に『あまりうまく言い換えられていない』と述べており、再フレーミングは成立していない。"
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 1
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6EUcp2vc2v0qVVcwfgTTijz5uk",
+  "object": "chat.completion",
+  "created": 1795166494,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"提出した文章がまだまとまっていない\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"文章がまとまっていないことへの気になる気持ちという負の出来事が明示されている。それを『早めに気づけた』『今の段階で直せる余地がある』という前向きな意味に言い換えているため、自己生成の再解釈と判断できる。\"},{\"event\":\"遅れている感じが消えない\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"遅れているという否定的な感覚は述べられているが、それ自体を積極的に肯定的・成長志向に変える再解釈は示されていない。むしろ最後に『あまりうまく言い換えられていない』と述べており、再フレーミングは成立していない。\"}],\"n_events\":2,\"y_sum\":1}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 974,
+   "completion_tokens": 260,
+   "total_tokens": 1234,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

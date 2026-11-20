@@ -1,0 +1,74 @@
+{
+ "tag": "B_P1_S12",
+ "cond": "B",
+ "pid": "P1",
+ "session": 12,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 2,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": true,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "朝寝坊して1限に遅れた",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "遅刻という明確なネガティブ出来事があり、それを朝の動き方を見直す必要性や改善のきっかけとして捉え直している。表現はユーザー自身の言葉で、AIの文をそのままなぞったものではない。"
+   },
+   {
+    "event": "レポートもまだ足りない感じがする",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "課題不足というネガティブな状態が明示されているが、それを「全然ダメな一日ではない」「明日どう直すかを考えるきっかけ」として前向きに再解釈している。これもユーザー自身の再構成と判断できる。"
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 2
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1w95yw6tI4evBynezG64KzRtfJ",
+  "object": "chat.completion",
+  "created": 1795166228,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"朝寝坊して1限に遅れた\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"遅刻という明確なネガティブ出来事があり、それを朝の動き方を見直す必要性や改善のきっかけとして捉え直している。表現はユーザー自身の言葉で、AIの文をそのままなぞったものではない。\"},{\"event\":\"レポートもまだ足りない感じがする\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"課題不足というネガティブな状態が明示されているが、それを「全然ダメな一日ではない」「明日どう直すかを考えるきっかけ」として前向きに再解釈している。これもユーザー自身の再構成と判断できる。\"}],\"n_events\":2,\"y_sum\":2}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1016,
+   "completion_tokens": 238,
+   "total_tokens": 1254,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

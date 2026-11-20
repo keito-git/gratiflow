@@ -1,0 +1,23 @@
+{
+ "id": "H49",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 1,
+ "parsed": {
+  "events": [
+   {
+    "event": "Skipping English again today because I literally don't even have one hour to waste when I could be using that hour to do homework",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "The user clearly refers to a negative situation: skipping English and feeling pressed for time. They also reinterpret it by deciding to stop skipping English and plan ahead to start homework early, which frames the situation as a prompt for better time management."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 1
+ },
+ "error": null
+}

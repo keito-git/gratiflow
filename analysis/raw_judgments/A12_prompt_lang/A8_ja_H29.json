@@ -1,0 +1,12 @@
+{
+ "id": "H29",
+ "prompt": "A8",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "X1/X3: The candidate mainly states a future-oriented coping plan (“やめないと”) and restates the negative emotion (anger) without clearly reinterpreting the same situation’s meaning. It does not show a deliberate self-generated reframing under R2, so SRR is not met."
+ },
+ "error": null
+}

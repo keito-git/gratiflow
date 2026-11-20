@@ -1,0 +1,83 @@
+{
+ "tag": "A_P3_S05",
+ "cond": "A",
+ "pid": "P3",
+ "session": 5,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "雨に濡れてしまって、帰り道はかなり気分が下がりました",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "Negative event/emotion is clearly stated, but the user does not reinterpret it positively. They only describe the bad feeling."
+   },
+   {
+    "event": "傘を持っていなかったので、服も荷物もびしょびしょになってしまいました",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "This is a negative event, but there is no deliberate silver-lining or growth-oriented reframing attached to it."
+   },
+   {
+    "event": "最後に少し残念な気持ちで終わりました",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "The text identifies a negative ending mood, yet does not transform that situation into a positive or constructive meaning."
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF679xXHnxFUCbqSHzjbrNH7Pvf7",
+  "object": "chat.completion",
+  "created": 1795166487,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"雨に濡れてしまって、帰り道はかなり気分が下がりました\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"Negative event/emotion is clearly stated, but the user does not reinterpret it positively. They only describe the bad feeling.\"},{\"event\":\"傘を持っていなかったので、服も荷物もびしょびしょになってしまいました\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"This is a negative event, but there is no deliberate silver-lining or growth-oriented reframing attached to it.\"},{\"event\":\"最後に少し残念な気持ちで終わりました\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"The text identifies a negative ending mood, yet does not transform that situation into a positive or constructive meaning.\"}],\"n_events\":3,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 993,
+   "completion_tokens": 238,
+   "total_tokens": 1231,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

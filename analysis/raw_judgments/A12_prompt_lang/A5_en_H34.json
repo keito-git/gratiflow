@@ -1,0 +1,24 @@
+{
+ "id": "H34",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 4,
+  "pos_count": 1,
+  "neg_count": 2,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The text contains a negative emotion and situation (worrying, feeling sick, application uncertainty), but the positive element is only a coping decision rather than a specific reinterpretation of the same event. It does not clearly transform the meaning of the application silence into a growth-oriented or positive insight.",
+  "keywords": [
+   "不安",
+   "心配",
+   "落ち着き",
+   "ストレス",
+   "期待"
+  ],
+  "summary": "進展が見えない就活・出願状況に不安を感じつつ、これ以上ストレスを増やさないようにしようとしている状態です。"
+ },
+ "error": null
+}

@@ -1,0 +1,23 @@
+{
+ "id": "H65",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "couldn't sleep the night before an exam",
+    "R1": true,
+    "R2": true,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R3",
+    "reason": "The text clearly refers to the negative event of not being able to sleep before an exam, and it adds a mild reframing that it's only one night. However, this reframe is essentially a general coping perspective and appears to mirror the provided context rather than being an independently generated user reframe."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

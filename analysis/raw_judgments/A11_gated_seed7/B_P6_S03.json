@@ -1,0 +1,83 @@
+{
+ "tag": "B_P6_S03",
+ "cond": "B",
+ "pid": "P6",
+ "session": 3,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "課題が最後まで終わらなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "課題が予定通り進まなかったという否定的な出来事は明確に述べられていますが、そこを成長や前向きな意味に変える再解釈はありません。むしろ未完了の事実をそのまま述べています。"
+   },
+   {
+    "event": "思っていたより時間がかかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "想定より時間がかかったことは負担やうまくいかなさとして示されていますが、それを肯定的に捉え直す表現はありません。単なる状況説明にとどまっています。"
+   },
+   {
+    "event": "途中で少し疲れて、集中も切れた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "疲労や集中切れという否定的な状態は明示されていますが、それ自体へのポジティブな意味づけはありません。別の良い出来事を述べているだけで、この出来事の再解釈にはなっていません。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6sqqlIkpSbQEIUH02h5GhsEBLn",
+  "object": "chat.completion",
+  "created": 1795166534,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"課題が最後まで終わらなかった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"課題が予定通り進まなかったという否定的な出来事は明確に述べられていますが、そこを成長や前向きな意味に変える再解釈はありません。むしろ未完了の事実をそのまま述べています。\"\n    },\n    {\n      \"event\": \"思っていたより時間がかかった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"想定より時間がかかったことは負担やうまくいかなさとして示されていますが、それを肯定的に捉え直す表現はありません。単なる状況説明にとどまっています。\"\n    },\n    {\n      \"event\": \"途中で少し疲れて、集中も切れた\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"疲労や集中切れという否定的な状態は明示されていますが、それ自体へのポジティブな意味づけはありません。別の良い出来事を述べているだけで、この出来事の再解釈にはなっていません。\"\n    }\n  ],\n  \"n_events\": 3,\n  \"y_sum\": 0\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 975,
+   "completion_tokens": 391,
+   "total_tokens": 1366,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

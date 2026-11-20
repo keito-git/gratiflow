@@ -1,0 +1,92 @@
+{
+ "tag": "A_P1_S10",
+ "cond": "A",
+ "pid": "P1",
+ "session": 10,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 2,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": true,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "レポートがまだあまり進んでいなくて焦った",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "進捗が遅いことへの焦りという負の状態が明確にある。これを『少し前に進めた日』や『巻き返せるきっかけ』として捉え直しており、本人の言葉で書かれている。"
+   },
+   {
+    "event": "完全に止まっていたわけではない",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "止まっていたのではないという否定的な状況認識が含まれるが、それを『少しでも手をつけられた』という前向きな意味に変えている。自発的な言い換えである。"
+   },
+   {
+    "event": "まだ不安はある",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "不安という負の感情が明示されている。にもかかわらず、その不安を『少しでも手をつけられたなら巻き返せる』という成長志向の見方に結びつけている。"
+   },
+   {
+    "event": "「だめだった日」ではない",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "自己評価としての否定的なラベルがあり、それを『少し前に進めた日』へと明確に再解釈している。AIの文をそのまま繰り返すというより、自分の言葉でまとめ直している。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 4
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF13QXfW9si48gxhtoTQT7XzPDOH",
+  "object": "chat.completion",
+  "created": 1795166173,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"レポートがまだあまり進んでいなくて焦った\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"進捗が遅いことへの焦りという負の状態が明確にある。これを『少し前に進めた日』や『巻き返せるきっかけ』として捉え直しており、本人の言葉で書かれている。\"},{\"event\":\"完全に止まっていたわけではない\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"止まっていたのではないという否定的な状況認識が含まれるが、それを『少しでも手をつけられた』という前向きな意味に変えている。自発的な言い換えである。\"},{\"event\":\"まだ不安はある\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"不安という負の感情が明示されている。にもかかわらず、その不安を『少しでも手をつけられたなら巻き返せる』という成長志向の見方に結びつけている。\"},{\"event\":\"「だめだった日」ではない\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"自己評価としての否定的なラベルがあり、それを『少し前に進めた日』へと明確に再解釈している。AIの文をそのまま繰り返すというより、自分の言葉でまとめ直している。\"}],\"n_events\":4,\"y_sum\":4}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1054,
+   "completion_tokens": 415,
+   "total_tokens": 1469,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

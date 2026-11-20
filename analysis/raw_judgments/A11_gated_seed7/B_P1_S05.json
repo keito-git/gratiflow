@@ -1,0 +1,92 @@
+{
+ "tag": "B_P1_S05",
+ "cond": "B",
+ "pid": "P1",
+ "session": 5,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "ゼミの課題が思っていたより進まず、締め切りまでに終わるか不安になった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "負の出来事と不安は明確に述べられていますが、それを前向きに捉え直す表現はありません。むしろ状況説明にとどまっています。"
+   },
+   {
+    "event": "家に帰ってからもそのことが気になって、あまり集中できなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "気になって集中できないという負の状態は示されていますが、意味づけの転換や成長的な解釈はありません。"
+   },
+   {
+    "event": "授業は少し分かりやすかった",
+    "R1": false,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F1",
+    "reason": "これは肯定的な出来事の記述であり、負の出来事の再解釈ではありません。"
+   },
+   {
+    "event": "課題のことがずっと頭に残っていた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "課題への持続的な心配は明示されていますが、それを別の見方で前向きに捉える表現はありません。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6ZsZhsV3rret15z9xt21X7slKN",
+  "object": "chat.completion",
+  "created": 1795166515,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"ゼミの課題が思っていたより進まず、締め切りまでに終わるか不安になった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"負の出来事と不安は明確に述べられていますが、それを前向きに捉え直す表現はありません。むしろ状況説明にとどまっています。\"\n    },\n    {\n      \"event\": \"家に帰ってからもそのことが気になって、あまり集中できなかった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"気になって集中できないという負の状態は示されていますが、意味づけの転換や成長的な解釈はありません。\"\n    },\n    {\n      \"event\": \"授業は少し分かりやすかった\",\n      \"R1\": false,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F1\",\n      \"reason\": \"これは肯定的な出来事の記述であり、負の出来事の再解釈ではありません。\"\n    },\n    {\n      \"event\": \"課題のことがずっと頭に残っていた\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"課題への持続的な心配は明示されていますが、それを別の見方で前向きに捉える表現はありません。\"\n    }\n  ],\n  \"n_events\": 4,\n  \"y_sum\": 0\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 993,
+   "completion_tokens": 444,
+   "total_tokens": 1437,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

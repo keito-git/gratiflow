@@ -1,0 +1,92 @@
+{
+ "tag": "A_P10_S01",
+ "cond": "A",
+ "pid": "P10",
+ "session": 1,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "レポートの締め切りを勘違いしていて、夜になってから気づいた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "締め切りを勘違いして焦ったという否定的出来事は述べられていますが、それを前向きに捉え直す表現はありません。AIの例文にある内容をそのまま述べているだけで、自己生成のリフレームとも言えません。"
+   },
+   {
+    "event": "提出準備が全然終わっていなかったので、かなり焦った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "準備不足による焦りという否定的感情は明示されていますが、同じ出来事への肯定的な再解釈がありません。単なる事実と感情の記述です。"
+   },
+   {
+    "event": "今日中に終わらせるつもりだったことが一つ終わらなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "やりたかったことが終わらなかったという否定的な出来事はありますが、そこからの意味づけの転換は示されていません。"
+   },
+   {
+    "event": "少し嫌な気持ちになった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "嫌な気持ちという負の感情は明示されていますが、それを和らげるような再フレーミングは含まれていません。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6VIWGEkVqcBjaCVt5MppYvRSap",
+  "object": "chat.completion",
+  "created": 1795166511,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"レポートの締め切りを勘違いしていて、夜になってから気づいた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"締め切りを勘違いして焦ったという否定的出来事は述べられていますが、それを前向きに捉え直す表現はありません。AIの例文にある内容をそのまま述べているだけで、自己生成のリフレームとも言えません。\"},{\"event\":\"提出準備が全然終わっていなかったので、かなり焦った\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"準備不足による焦りという否定的感情は明示されていますが、同じ出来事への肯定的な再解釈がありません。単なる事実と感情の記述です。\"},{\"event\":\"今日中に終わらせるつもりだったことが一つ終わらなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"やりたかったことが終わらなかったという否定的な出来事はありますが、そこからの意味づけの転換は示されていません。\"},{\"event\":\"少し嫌な気持ちになった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"嫌な気持ちという負の感情は明示されていますが、それを和らげるような再フレーミングは含まれていません。\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 973,
+   "completion_tokens": 405,
+   "total_tokens": 1378,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

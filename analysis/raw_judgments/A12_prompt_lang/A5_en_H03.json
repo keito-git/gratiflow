@@ -1,0 +1,23 @@
+{
+ "id": "H03",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 4,
+  "pos_count": 0,
+  "neg_count": 1,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The text contains a negative situation about shipping belongings from the UK, but the candidate phrase is only a vague wish that it 'could be easier' and does not clearly reinterpret the same event into a positive or growth-oriented meaning. It also does not show a concrete self-generated reframe.",
+  "keywords": [
+   "いらだち",
+   "負担",
+   "困難",
+   "不満"
+  ],
+  "summary": "英国からの荷物の手配に強い不満と負担感があり、状況の難しさにいらだっている。"
+ },
+ "error": null
+}

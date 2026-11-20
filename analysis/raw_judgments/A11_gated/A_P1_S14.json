@@ -1,0 +1,101 @@
+{
+ "tag": "A_P1_S14",
+ "cond": "A",
+ "pid": "P1",
+ "session": 14,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 2,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": true,
+  "scaffold_level": "mid"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "寝坊した",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "The user clearly describes oversleeping as a negative event. However, the positive parts that follow are about different outcomes (attending class, finishing a report) rather than a direct positive reinterpretation of the寝坊 itself."
+   },
+   {
+    "event": "課題やバイトで失敗した",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "The user explicitly mentions failures in assignments and work. They then reframe the work mistake as revealing what they are not yet used to and helping them identify what to be careful about next time, which is a clear self-generated growth-oriented reinterpretation."
+   },
+   {
+    "event": "かなり落ち込んだ",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "The user states a negative emotional reaction directly. The subsequent sentences do not reinterpret the sadness itself, but instead shift to other concrete positives and lessons from different events."
+   },
+   {
+    "event": "授業に最後まで出席できた",
+    "R1": false,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "F1",
+    "reason": "This is a positive outcome, not a negative event being reframed. It supports the overall mood but does not itself count as a reframing target."
+   },
+   {
+    "event": "レポートもひとつ終わった",
+    "R1": false,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "F1",
+    "reason": "This is another positive accomplishment with no negative source event attached to it. It is not a reinterpretation of a prior negative event."
+   }
+  ],
+  "n_events": 5,
+  "y_sum": 1
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF16ROTq0NPXNTDpQsZBDAsRcJnB",
+  "object": "chat.completion",
+  "created": 1795166176,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"寝坊した\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"The user clearly describes oversleeping as a negative event. However, the positive parts that follow are about different outcomes (attending class, finishing a report) rather than a direct positive reinterpretation of the寝坊 itself.\"},{\"event\":\"課題やバイトで失敗した\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"The user explicitly mentions failures in assignments and work. They then reframe the work mistake as revealing what they are not yet used to and helping them identify what to be careful about next time, which is a clear self-generated growth-oriented reinterpretation.\"},{\"event\":\"かなり落ち込んだ\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"The user states a negative emotional reaction directly. The subsequent sentences do not reinterpret the sadness itself, but instead shift to other concrete positives and lessons from different events.\"},{\"event\":\"授業に最後まで出席できた\",\"R1\":false,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"F1\",\"reason\":\"This is a positive outcome, not a negative event being reframed. It supports the overall mood but does not itself count as a reframing target.\"},{\"event\":\"レポートもひとつ終わった\",\"R1\":false,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"F1\",\"reason\":\"This is another positive accomplishment with no negative source event attached to it. It is not a reinterpretation of a prior negative event.\"}],\"n_events\":5,\"y_sum\":1}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 922,
+   "completion_tokens": 392,
+   "total_tokens": 1314,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

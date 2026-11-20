@@ -1,0 +1,23 @@
+{
+ "id": "H03",
+ "prompt": "A5",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 4,
+  "pos_count": 0,
+  "neg_count": 1,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "荷物を送る手続きが難しいという不満は表現されていますが、同じ出来事を前向きに捉え直す明確な再解釈はありません。単なる願望表現であり、自発的なリフレーミングの条件を満たしません。",
+  "keywords": [
+   "不満",
+   "困惑",
+   "面倒",
+   "もどかしさ"
+  ],
+  "summary": "荷物の手続きの煩雑さに対して、不満ともどかしさを感じている状態です。"
+ },
+ "error": null
+}

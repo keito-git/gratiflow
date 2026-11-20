@@ -1,0 +1,83 @@
+{
+ "tag": "B_P8_S12",
+ "cond": "B",
+ "pid": "P8",
+ "session": 12,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 2,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "英語の課題が進まなかった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "課題が進まなかったという明確なネガティブ事象がある。これを『始めるまでに時間がかかる日』と捉え直し、次回に活かせる見方へ変えているため、再解釈が成立している。"
+   },
+   {
+    "event": "駅が混んでて疲れた",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "混雑で疲れたというネガティブ体験が明示されている。『移動の練習になった』という形で、つらさを成長や学びの文脈に捉え直しているため、再解釈が成立している。"
+   },
+   {
+    "event": "全部が無駄だったわけではない",
+    "R1": false,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F5",
+    "reason": "これは全体への肯定的なまとめであり、特定のネガティブ事象の意味を直接再解釈しているわけではない。前に挙げた課題未進行や駅の混雑とは別の一般的な評価に留まる。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 2
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF72PBiOffnlZL0VeLVbHvOhlLy1",
+  "object": "chat.completion",
+  "created": 1795166544,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"英語の課題が進まなかった\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"課題が進まなかったという明確なネガティブ事象がある。これを『始めるまでに時間がかかる日』と捉え直し、次回に活かせる見方へ変えているため、再解釈が成立している。\"},{\"event\":\"駅が混んでて疲れた\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"混雑で疲れたというネガティブ体験が明示されている。『移動の練習になった』という形で、つらさを成長や学びの文脈に捉え直しているため、再解釈が成立している。\"},{\"event\":\"全部が無駄だったわけではない\",\"R1\":false,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F5\",\"reason\":\"これは全体への肯定的なまとめであり、特定のネガティブ事象の意味を直接再解釈しているわけではない。前に挙げた課題未進行や駅の混雑とは別の一般的な評価に留まる。\"}],\"n_events\":3,\"y_sum\":2}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1054,
+   "completion_tokens": 333,
+   "total_tokens": 1387,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

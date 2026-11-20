@@ -1,0 +1,83 @@
+{
+ "tag": "A_P10_S04",
+ "cond": "A",
+ "pid": "P10",
+ "session": 4,
+ "stored": {
+  "neg_count_reframe": 5,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "午後のゼミの発表で準備が足りず、かなり詰まってしまい質問にもあまりうまく答えられなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "Negative experiences are clearly stated, but there is no reinterpretation that gives this event a positive or growth-oriented meaning. It is only a description of difficulty."
+   },
+   {
+    "event": "帰り道に雨が降ってきたのに傘を持っておらず、駅まで行くのも大変だった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "This is a clearly negative situation, but the text does not reframe it in any way. It remains a straightforward account of hardship."
+   },
+   {
+    "event": "家に帰ってから課題を進めようとしたが、集中できずほとんど進まなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "The user expresses a negative outcome, but offers no silver lining or reinterpretation of that outcome. No reframing is present."
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6Wezg0jaUxVC0OOislz2ka4AdR",
+  "object": "chat.completion",
+  "created": 1795166512,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"午後のゼミの発表で準備が足りず、かなり詰まってしまい質問にもあまりうまく答えられなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"Negative experiences are clearly stated, but there is no reinterpretation that gives this event a positive or growth-oriented meaning. It is only a description of difficulty.\"},{\"event\":\"帰り道に雨が降ってきたのに傘を持っておらず、駅まで行くのも大変だった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"This is a clearly negative situation, but the text does not reframe it in any way. It remains a straightforward account of hardship.\"},{\"event\":\"家に帰ってから課題を進めようとしたが、集中できずほとんど進まなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"The user expresses a negative outcome, but offers no silver lining or reinterpretation of that outcome. No reframing is present.\"}],\"n_events\":3,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 980,
+   "completion_tokens": 286,
+   "total_tokens": 1266,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

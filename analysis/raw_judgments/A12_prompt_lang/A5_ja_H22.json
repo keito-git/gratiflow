@@ -1,0 +1,22 @@
+{
+ "id": "H22",
+ "prompt": "A5",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 7,
+  "pos_count": 1,
+  "neg_count": 0,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "判定対象の文には明確な否定的出来事や否定的感情が含まれておらず、単にリラックスできるという肯定的な状態が述べられています。したがって、負の出来事を再解釈した自発的リフレーミングには当たりません。",
+  "keywords": [
+   "リラックス",
+   "安心",
+   "落ち着き"
+  ],
+  "summary": "お風呂でリラックスできていて、穏やかで安心した気分がうかがえる。"
+ },
+ "error": null
+}

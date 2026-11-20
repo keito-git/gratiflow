@@ -1,0 +1,92 @@
+{
+ "tag": "A_P2_S11",
+ "cond": "A",
+ "pid": "P2",
+ "session": 11,
+ "stored": {
+  "neg_count_reframe": 5,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "mid"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "授業もレポートも集中できなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "負の出来事と感情は明確ですが、それを前向きに捉え直す記述はありません。AIの前回提案をなぞった形でもなく、単なる失敗の描写にとどまっています。"
+   },
+   {
+    "event": "気づいたら時間だけ過ぎていた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "時間が無駄に過ぎたという否定的な状況はありますが、意味づけを変える再解釈は示されていません。"
+   },
+   {
+    "event": "図書館でも落ち着いて勉強できず、かなり焦った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "落ち着けず焦ったという負の感情は明確です。ただし、その出来事を成長や前向きな意味に転換する表現はありません。"
+   },
+   {
+    "event": "まだあまり整理できていない",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "気持ちが整理できていないという否定的状態は述べられていますが、そこからの肯定的な再解釈はありません。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1Fx6FzNkPJeNdPslSdR9kCIRZr",
+  "object": "chat.completion",
+  "created": 1795166185,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"授業もレポートも集中できなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"負の出来事と感情は明確ですが、それを前向きに捉え直す記述はありません。AIの前回提案をなぞった形でもなく、単なる失敗の描写にとどまっています。\"},{\"event\":\"気づいたら時間だけ過ぎていた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"時間が無駄に過ぎたという否定的な状況はありますが、意味づけを変える再解釈は示されていません。\"},{\"event\":\"図書館でも落ち着いて勉強できず、かなり焦った\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"落ち着けず焦ったという負の感情は明確です。ただし、その出来事を成長や前向きな意味に転換する表現はありません。\"},{\"event\":\"まだあまり整理できていない\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"気持ちが整理できていないという否定的状態は述べられていますが、そこからの肯定的な再解釈はありません。\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 937,
+   "completion_tokens": 355,
+   "total_tokens": 1292,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

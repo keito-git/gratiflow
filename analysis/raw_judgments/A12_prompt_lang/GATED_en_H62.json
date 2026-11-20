@@ -1,0 +1,23 @@
+{
+ "id": "H62",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "a mile long to-do list from both work and home",
+    "R1": true,
+    "R2": true,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R3",
+    "reason": "The text clearly identifies a negative stressor: an overwhelming to-do list. It also offers a mild reframing by contrasting the wait time with the workload, but this reads as a self-description of the situation rather than a clearly self-generated deliberate reappraisal of the negative event."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

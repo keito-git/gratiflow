@@ -1,0 +1,65 @@
+{
+ "tag": "B_P3_S04",
+ "cond": "B",
+ "pid": "P3",
+ "session": 4,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "授業が多くてしんどかった／疲れた",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "多くの授業でしんどく、疲れたという明確な負の体験が述べられている。一方で「忙しい日は充実している」「全部が大変だったわけではない」と、その負荷を前向きに捉え直している。"
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 1
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6i9toGJwNCLZiNTkogZv1aEFJU",
+  "object": "chat.completion",
+  "created": 1795166524,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"授業が多くてしんどかった／疲れた\",\n      \"R1\": true,\n      \"R2\": true,\n      \"R3\": true,\n      \"y\": 1,\n      \"failed_code\": \"none\",\n      \"reason\": \"多くの授業でしんどく、疲れたという明確な負の体験が述べられている。一方で「忙しい日は充実している」「全部が大変だったわけではない」と、その負荷を前向きに捉え直している。\"\n    }\n  ],\n  \"n_events\": 1,\n  \"y_sum\": 1\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1008,
+   "completion_tokens": 165,
+   "total_tokens": 1173,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

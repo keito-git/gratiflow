@@ -1,0 +1,12 @@
+{
+ "id": "H14",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 1,
+ "parsed": {
+  "srr": 1,
+  "reasoning": "R1: the bad carrot cake and low blood sugar are the negative event/context; R2(d): the candidate reframes the same situation with gratitude/positive value by being 'really glad' it helped raise blood sugar; R3: the reframe is self-generated and not an external prompt echo."
+ },
+ "error": null
+}

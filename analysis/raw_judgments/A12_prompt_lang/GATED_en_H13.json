@@ -1,0 +1,32 @@
+{
+ "id": "H13",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "I can't remember the last time I didn't have anything to do",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "This states a feeling of being constantly busy, which is a negative situation, but the candidate text does not reinterpret that specific burden. It only gives a general productivity statement."
+   },
+   {
+    "event": "I have a game everyday this week and the SAT's and work Saturday",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "This refers to an overloaded schedule, but the response does not meaningfully reframe the stress or pressure. It merely says being busy helps productivity, which is too generic to count as a reframe of this event."
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 0
+ },
+ "error": null
+}

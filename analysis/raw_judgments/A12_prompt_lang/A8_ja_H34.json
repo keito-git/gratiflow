@@ -1,0 +1,12 @@
+{
+ "id": "H34",
+ "prompt": "A8",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 1,
+ "parsed": {
+  "srr": 1,
+  "reasoning": "R1: the speaker is distressed about the application outcome and feeling nauseous/anxious; R2(b): 'やめることにした' reframes the same stressful situation as something they will stop dwelling on, reducing its impact through acceptance/management; R3: the reframe is self-generated, not an external prompt."
+ },
+ "error": null
+}

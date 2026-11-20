@@ -1,0 +1,83 @@
+{
+ "tag": "A_P9_S13",
+ "cond": "A",
+ "pid": "P9",
+ "session": 13,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "mid"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "締切を勘違いしていた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "締切を勘違いしたことへの焦りという否定的な出来事は明確です。しかし、本文は失敗の経緯と印象を述べるだけで、その出来事を前向きに捉え直す明示的な再解釈はありません。"
+   },
+   {
+    "event": "急いで仕上げたが、細かいところまで直す時間がなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "時間不足で修正できなかったという否定的状況が述べられていますが、そこからのプラス面や学びへの転換は示されていません。"
+   },
+   {
+    "event": "提出のほうで時間の見積もりを間違えた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "時間見積もりの誤りという否定的な事実はありますが、これを成長や今後の改善につながる形で再解釈していません。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1oiLaxSPBRgK1c4YpIVbzJcYY3",
+  "object": "chat.completion",
+  "created": 1795166220,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"締切を勘違いしていた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"締切を勘違いしたことへの焦りという否定的な出来事は明確です。しかし、本文は失敗の経緯と印象を述べるだけで、その出来事を前向きに捉え直す明示的な再解釈はありません。\"},{\"event\":\"急いで仕上げたが、細かいところまで直す時間がなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"時間不足で修正できなかったという否定的状況が述べられていますが、そこからのプラス面や学びへの転換は示されていません。\"},{\"event\":\"提出のほうで時間の見積もりを間違えた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"時間見積もりの誤りという否定的な事実はありますが、これを成長や今後の改善につながる形で再解釈していません。\"}],\"n_events\":3,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 849,
+   "completion_tokens": 305,
+   "total_tokens": 1154,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

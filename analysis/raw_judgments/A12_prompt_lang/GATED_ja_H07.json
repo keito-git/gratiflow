@@ -1,0 +1,23 @@
+{
+ "id": "H07",
+ "prompt": "GATED",
+ "lang": "ja",
+ "gold": 1,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "「難しい状況」",
+    "R1": true,
+    "R2": true,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R3",
+    "reason": "Negative situation is clearly present, and the text adds a mild positive reframing by noting there is an interesting side. However, this reads like a generic reframing prompt-style response rather than a user-generated reframe."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

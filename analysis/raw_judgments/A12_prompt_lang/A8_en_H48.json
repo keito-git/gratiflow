@@ -1,0 +1,12 @@
+{
+ "id": "H48",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 1,
+ "parsed": {
+  "srr": 1,
+  "reasoning": "R1: the context states divorce/separation after 12 years and 4 kids, with worry; R2(d) and R2(c): the candidate reframes the same situation with gratitude for the shared years and a distancing/positive reframe as a “new chapter” being “single and free”; R3: it is self-generated rather than echoing an external prompt."
+ },
+ "error": null
+}

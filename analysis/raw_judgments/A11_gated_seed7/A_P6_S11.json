@@ -1,0 +1,65 @@
+{
+ "tag": "A_P6_S11",
+ "cond": "A",
+ "pid": "P6",
+ "session": 11,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 2,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": true,
+  "scaffold_level": "low"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "ゼミの課題が思ったより進まなくて焦った",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "課題が進まず焦ったという負の出来事・感情が明確にある。その上で、立ち止まれたことで不足点を見つけられた、原因を早めに確認できた、遠回りが後の準備になったと、同じ出来事を成長や利点として捉え直している。これはユーザー自身の表現であり、AIの文面の繰り返しではない。"
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 1
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6Il9zltJZW3l6MtvoGo49pfROj",
+  "object": "chat.completion",
+  "created": 1795166498,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"ゼミの課題が思ったより進まなくて焦った\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"課題が進まず焦ったという負の出来事・感情が明確にある。その上で、立ち止まれたことで不足点を見つけられた、原因を早めに確認できた、遠回りが後の準備になったと、同じ出来事を成長や利点として捉え直している。これはユーザー自身の表現であり、AIの文面の繰り返しではない。\"}],\"n_events\":1,\"y_sum\":1}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 844,
+   "completion_tokens": 166,
+   "total_tokens": 1010,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

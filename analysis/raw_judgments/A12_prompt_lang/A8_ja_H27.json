@@ -1,0 +1,12 @@
+{
+ "id": "H27",
+ "prompt": "A8",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "F5: candidate includes a negative feeling ('最悪の気分だ') but no clear positive reinterpretation of the same event; 'diet succeeded during dinner' is merely a past fact and does not explicitly reframe the negative emotion. R2 is not clearly met."
+ },
+ "error": null
+}

@@ -1,0 +1,23 @@
+{
+ "id": "H41",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "received a $2000 bill from when I closed my business account",
+    "R1": true,
+    "R2": true,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R3",
+    "reason": "The text clearly states a negative event: an unexpected $2000 bill tied to closing the business account. The user also reframes it as a mistake and says they won't stress, but this appears to restate the likely error rather than a clearly original reframe generated independently from the AI context."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

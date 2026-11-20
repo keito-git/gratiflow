@@ -1,0 +1,83 @@
+{
+ "tag": "B_P3_S11",
+ "cond": "B",
+ "pid": "P3",
+ "session": 11,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 2,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": true,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "英語の小テストで思ったより取れなかった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "Negative outcome and regret are clearly stated. The user reframes it as identifying weak points and clarifying what to prioritize for review, which is a direct growth-oriented reinterpretation generated in their own words."
+   },
+   {
+    "event": "うまくいかないこともあった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "The user explicitly acknowledges things not going well. They reinterpret the whole day as not ending there and as containing useful insights that lead forward, which is a self-generated reframing."
+   },
+   {
+    "event": "バスを逃した",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "Missing the bus is a clearly negative event. The user turns it into a positive by noting the free time was used to review English vocabulary, which is a distinct silver lining they produced themselves."
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 3
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6jAJHhvG2VMvooN98cCGyIbaDm",
+  "object": "chat.completion",
+  "created": 1795166525,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"英語の小テストで思ったより取れなかった\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"Negative outcome and regret are clearly stated. The user reframes it as identifying weak points and clarifying what to prioritize for review, which is a direct growth-oriented reinterpretation generated in their own words.\"},{\"event\":\"うまくいかないこともあった\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"The user explicitly acknowledges things not going well. They reinterpret the whole day as not ending there and as containing useful insights that lead forward, which is a self-generated reframing.\"},{\"event\":\"バスを逃した\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"Missing the bus is a clearly negative event. The user turns it into a positive by noting the free time was used to review English vocabulary, which is a distinct silver lining they produced themselves.\"}],\"n_events\":3,\"y_sum\":3}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1041,
+   "completion_tokens": 250,
+   "total_tokens": 1291,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

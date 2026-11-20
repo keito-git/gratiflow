@@ -1,0 +1,23 @@
+{
+ "id": "H32",
+ "prompt": "A5",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 8,
+  "pos_count": 1,
+  "neg_count": 0,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "感謝の表現はありますが、明示的な否定的出来事や否定感情が示されていません。したがって、同じ出来事を再解釈するリフレーミングではなく、単独の肯定表現として扱います。",
+  "keywords": [
+   "感謝",
+   "安心",
+   "好意",
+   "落ち着き"
+  ],
+  "summary": "IAPTのスタッフが来ていることに感謝しており、安心感のある穏やかな気持ちがうかがえます。"
+ },
+ "error": null
+}

@@ -1,0 +1,92 @@
+{
+ "tag": "B_P7_S13",
+ "cond": "B",
+ "pid": "P7",
+ "session": 13,
+ "stored": {
+  "neg_count_reframe": 6,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "授業でつまずいた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "授業でうまくいかなかったという負の出来事は明確です。ただし、それを前向きな意味に捉え直す表現はなく、単に出来事を列挙しています。"
+   },
+   {
+    "event": "課題の締め切りを勘違いしてかなり焦った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "締め切りを勘違いして焦ったという否定的な感情・出来事が述べられていますが、そこからの再解釈は示されていません。"
+   },
+   {
+    "event": "夜にスマホを見てしまい、レポートがあまり進まなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "夜に作業が進まなかったというネガティブな出来事はありますが、その出来事を成長や学びとして捉え直す文はありません。"
+   },
+   {
+    "event": "うまくいかないことが重なって疲れた一日だった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "疲れたという否定的な状態は明示されていますが、意味の転換や前向きな再解釈は含まれていません。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6zkeq2SQXgKUtM1XoIjlcLivOJ",
+  "object": "chat.completion",
+  "created": 1795166541,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"授業でつまずいた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"授業でうまくいかなかったという負の出来事は明確です。ただし、それを前向きな意味に捉え直す表現はなく、単に出来事を列挙しています。\"},{\"event\":\"課題の締め切りを勘違いしてかなり焦った\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"締め切りを勘違いして焦ったという否定的な感情・出来事が述べられていますが、そこからの再解釈は示されていません。\"},{\"event\":\"夜にスマホを見てしまい、レポートがあまり進まなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"夜に作業が進まなかったというネガティブな出来事はありますが、その出来事を成長や学びとして捉え直す文はありません。\"},{\"event\":\"うまくいかないことが重なって疲れた一日だった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"疲れたという否定的な状態は明示されていますが、意味の転換や前向きな再解釈は含まれていません。\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1089,
+   "completion_tokens": 368,
+   "total_tokens": 1457,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "H69",
+ "prompt": "GATED",
+ "lang": "ja",
+ "gold": 1,
+ "verdict": 1,
+ "parsed": {
+  "events": [
+   {
+    "event": "この場所に疲れた",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "「疲れた」という明確な否定的感情があり、それを『これからはこんな風にはならない』『新しい人生を生きていく』と前向きに再解釈している。文脈ではなく判定対象のテキスト内でユーザー自身が述べている。"
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 1
+ },
+ "error": null
+}

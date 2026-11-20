@@ -1,0 +1,12 @@
+{
+ "id": "H60",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "F5/X3: the candidate only restates the negative exam anxiety and intrusion of thoughts, without any deliberate reinterpretation of the event. No R2(a-e) reappraisal is present, so SRR criteria are not met."
+ },
+ "error": null
+}

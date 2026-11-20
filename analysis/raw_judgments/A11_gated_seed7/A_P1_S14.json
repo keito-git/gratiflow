@@ -1,0 +1,101 @@
+{
+ "tag": "A_P1_S14",
+ "cond": "A",
+ "pid": "P1",
+ "session": 14,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 2,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": true,
+  "scaffold_level": "mid"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "寝坊した",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "寝坊という明確なネガティブ出来事があるが、それ自体を別の意味に変える再解釈はしていない。後半の前向きな点は別の成果の話で、寝坊の意味づけそのものではない。"
+   },
+   {
+    "event": "課題やバイトで失敗した",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "失敗というネガティブ出来事が明示されており、それを『全部がダメだったわけではない』『次に気をつける点が見えた』という成長的な見方に変えている。表現はユーザー自身の言葉で、AIの文言の単純反復ではない。"
+   },
+   {
+    "event": "授業に最後まで出席できた",
+    "R1": false,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "F1",
+    "reason": "これは肯定的な出来事であり、ネガティブな出来事の再解釈ではない。"
+   },
+   {
+    "event": "レポートもひとつ終わった",
+    "R1": false,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "F1",
+    "reason": "レポート完了という肯定的な結果で、負の出来事を言い換えたものではない。"
+   },
+   {
+    "event": "バイトのミス",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "ミスという負の出来事に対し、『まだ慣れていないことが分かったきっかけ』『次に気をつける点が見えた』と、学びにつながる再解釈をしている。ユーザー自身の自発的なリフレーミングと判断できる。"
+   }
+  ],
+  "n_events": 5,
+  "y_sum": 2
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF604xglw1wYFwmMXI9yFZq4h5Iu",
+  "object": "chat.completion",
+  "created": 1795166480,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"寝坊した\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"寝坊という明確なネガティブ出来事があるが、それ自体を別の意味に変える再解釈はしていない。後半の前向きな点は別の成果の話で、寝坊の意味づけそのものではない。\"},{\"event\":\"課題やバイトで失敗した\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"失敗というネガティブ出来事が明示されており、それを『全部がダメだったわけではない』『次に気をつける点が見えた』という成長的な見方に変えている。表現はユーザー自身の言葉で、AIの文言の単純反復ではない。\"},{\"event\":\"授業に最後まで出席できた\",\"R1\":false,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"F1\",\"reason\":\"これは肯定的な出来事であり、ネガティブな出来事の再解釈ではない。\"},{\"event\":\"レポートもひとつ終わった\",\"R1\":false,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"F1\",\"reason\":\"レポート完了という肯定的な結果で、負の出来事を言い換えたものではない。\"},{\"event\":\"バイトのミス\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"ミスという負の出来事に対し、『まだ慣れていないことが分かったきっかけ』『次に気をつける点が見えた』と、学びにつながる再解釈をしている。ユーザー自身の自発的なリフレーミングと判断できる。\"}],\"n_events\":5,\"y_sum\":2}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 922,
+   "completion_tokens": 470,
+   "total_tokens": 1392,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

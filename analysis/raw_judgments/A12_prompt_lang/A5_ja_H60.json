@@ -1,0 +1,24 @@
+{
+ "id": "H60",
+ "prompt": "A5",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 4,
+  "pos_count": 1,
+  "neg_count": 1,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "試験が近づいてきたという否定的な状況と、考えないように頑張っていたという負荷感はあるが、その出来事を前向きに捉え直す明確な再解釈はない。単なる状況描写であり、R2を満たしていないため false と判断した。",
+  "keywords": [
+   "不安",
+   "焦り",
+   "残念",
+   "努力",
+   "負担"
+  ],
+  "summary": "試験が近づいてきたことへの不安と焦りがありつつ、なんとか考えないように踏ん張っていた心境です。"
+ },
+ "error": null
+}

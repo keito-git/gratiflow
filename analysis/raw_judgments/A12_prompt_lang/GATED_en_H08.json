@@ -1,0 +1,23 @@
+{
+ "id": "H08",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "There is so much on right now (US Open finals, Patriots game, Red Sox/Yankees game)",
+    "R1": true,
+    "R2": true,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R3",
+    "reason": "The text clearly refers to feeling overwhelmed by having too much going on. It does shift toward a positive view of the situation, but the wording closely echoes the framing already present in the context rather than showing a clearly self-generated reframe."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

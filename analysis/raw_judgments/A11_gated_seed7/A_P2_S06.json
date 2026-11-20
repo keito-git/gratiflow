@@ -1,0 +1,83 @@
+{
+ "tag": "A_P2_S06",
+ "cond": "A",
+ "pid": "P2",
+ "session": 6,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "mid"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "時間があまりないって分かって、ちょっと焦りました",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "焦りという負の感情は明示されていますが、その出来事を前向きに捉え直す表現はありません。AIの言い換えを繰り返したというより、出来事の報告にとどまっています。"
+   },
+   {
+    "event": "夜に課題をやろうとしたけど、全然集中できなくてあまり進みませんでした",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "集中できない・進まないという負の出来事はありますが、そこからの意味づけの転換や学びの抽出はありません。単なる失敗の描写です。"
+   },
+   {
+    "event": "今日は思ったよりうまくいかないことが多かった",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "全体としてうまくいかなかったという否定的な評価はありますが、それを肯定的・成長志向に変える再解釈は見当たりません。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF63AH2j3HDmyIWX37SOlUEg94M5",
+  "object": "chat.completion",
+  "created": 1795166483,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"時間があまりないって分かって、ちょっと焦りました\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"焦りという負の感情は明示されていますが、その出来事を前向きに捉え直す表現はありません。AIの言い換えを繰り返したというより、出来事の報告にとどまっています。\"},{\"event\":\"夜に課題をやろうとしたけど、全然集中できなくてあまり進みませんでした\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"集中できない・進まないという負の出来事はありますが、そこからの意味づけの転換や学びの抽出はありません。単なる失敗の描写です。\"},{\"event\":\"今日は思ったよりうまくいかないことが多かった\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"全体としてうまくいかなかったという否定的な評価はありますが、それを肯定的・成長志向に変える再解釈は見当たりません。\"}],\"n_events\":3,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 857,
+   "completion_tokens": 305,
+   "total_tokens": 1162,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

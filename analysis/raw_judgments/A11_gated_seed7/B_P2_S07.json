@@ -1,0 +1,101 @@
+{
+ "tag": "B_P2_S07",
+ "cond": "B",
+ "pid": "P2",
+ "session": 7,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "レポートが進まなくて、やっぱりだめだった",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "レポートが進まないという否定的な出来事と、それに伴う自己否定が述べられています。ただし、後続の内容は納得できないままの試みであり、この同じ出来事を明確に前向きに再解釈しきれていません。"
+   },
+   {
+    "event": "止まったところがわかっただけでも次につながるのかも",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "レポートが進まなかったことを、止まった箇所の把握が次につながる材料だと捉え直しています。これはユーザー自身の表現であり、自己生成の再解釈として成立しています。"
+   },
+   {
+    "event": "「でも結局進んでないし」と感じてしまう",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "進んでいないことへの否定的感情は明確ですが、これは再解釈ではなく否定の維持です。前向きな意味づけへの変換が見られません。"
+   },
+   {
+    "event": "あまり納得はできていない",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "気持ちとしてはネガティブですが、出来事の意味を肯定的に変える再解釈ではありません。単に受け入れきれていない状態の説明です。"
+   },
+   {
+    "event": "何も考えないよりは少しはましだったのかな",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "レポートが進まなかった状況に対し、考えること自体には少し価値があったと捉え直しています。ユーザー自身の言葉であり、銀の裏地的な再解釈になっています。"
+   }
+  ],
+  "n_events": 5,
+  "y_sum": 2
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6fWUwCiXF6QaUtdJNN3hneowJN",
+  "object": "chat.completion",
+  "created": 1795166521,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"レポートが進まなくて、やっぱりだめだった\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"レポートが進まないという否定的な出来事と、それに伴う自己否定が述べられています。ただし、後続の内容は納得できないままの試みであり、この同じ出来事を明確に前向きに再解釈しきれていません。\"},{\"event\":\"止まったところがわかっただけでも次につながるのかも\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"レポートが進まなかったことを、止まった箇所の把握が次につながる材料だと捉え直しています。これはユーザー自身の表現であり、自己生成の再解釈として成立しています。\"},{\"event\":\"「でも結局進んでないし」と感じてしまう\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"進んでいないことへの否定的感情は明確ですが、これは再解釈ではなく否定の維持です。前向きな意味づけへの変換が見られません。\"},{\"event\":\"あまり納得はできていない\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"気持ちとしてはネガティブですが、出来事の意味を肯定的に変える再解釈ではありません。単に受け入れきれていない状態の説明です。\"},{\"event\":\"何も考えないよりは少しはましだったのかな\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"レポートが進まなかった状況に対し、考えること自体には少し価値があったと捉え直しています。ユーザー自身の言葉であり、銀の裏地的な再解釈になっています。\"}],\"n_events\":5,\"y_sum\":2}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 998,
+   "completion_tokens": 512,
+   "total_tokens": 1510,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

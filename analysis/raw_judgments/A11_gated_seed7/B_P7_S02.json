@@ -1,0 +1,101 @@
+{
+ "tag": "B_P7_S02",
+ "cond": "B",
+ "pid": "P7",
+ "session": 2,
+ "stored": {
+  "neg_count_reframe": 7,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "全体的に気分が重い",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "気分の重さという負の感情は明示されていますが、それを前向きに捉え直す再解釈はありません。単に状態の説明にとどまっています。"
+   },
+   {
+    "event": "朝から寝不足で授業にもあまり集中できない",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "寝不足と集中できないことという負の出来事・状態が述べられていますが、これを別の意味に変える再フレームはありません。"
+   },
+   {
+    "event": "課題がほとんど進まず、締め切りが近いのにつらい",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "課題が進まないことと締め切りへのつらさは明確なネガティブ要素ですが、そこからの肯定的な意味づけは見られません。"
+   },
+   {
+    "event": "疲れが抜けなくてだらだらしてしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "疲労とだらだらしてしまうことが負の状態として述べられていますが、ポジティブな再解釈はありません。"
+   },
+   {
+    "event": "今日もちゃんと動けなかった気がして自己嫌悪が残っている",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "自己嫌悪という負の感情は明確ですが、それを成長や意味のある経験として捉え直す表現はありません。"
+   }
+  ],
+  "n_events": 5,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6uH3AUtXnIoSCmQwnj17p7kgnb",
+  "object": "chat.completion",
+  "created": 1795166536,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"全体的に気分が重い\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"気分の重さという負の感情は明示されていますが、それを前向きに捉え直す再解釈はありません。単に状態の説明にとどまっています。\"},{\"event\":\"朝から寝不足で授業にもあまり集中できない\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"寝不足と集中できないことという負の出来事・状態が述べられていますが、これを別の意味に変える再フレームはありません。\"},{\"event\":\"課題がほとんど進まず、締め切りが近いのにつらい\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"課題が進まないことと締め切りへのつらさは明確なネガティブ要素ですが、そこからの肯定的な意味づけは見られません。\"},{\"event\":\"疲れが抜けなくてだらだらしてしまった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"疲労とだらだらしてしまうことが負の状態として述べられていますが、ポジティブな再解釈はありません。\"},{\"event\":\"今日もちゃんと動けなかった気がして自己嫌悪が残っている\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"自己嫌悪という負の感情は明確ですが、それを成長や意味のある経験として捉え直す表現はありません。\"}],\"n_events\":5,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1046,
+   "completion_tokens": 441,
+   "total_tokens": 1487,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "H15",
+ "prompt": "A5",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 3,
+  "pos_count": 0,
+  "neg_count": 1,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "切れたE弦という否定的な出来事は述べられていますが、それを別の意味に捉え直す前向きな再解釈はありません。単に状況を説明しているだけで、自己生成のリフレーミングには当たりません。",
+  "keywords": [
+   "困惑",
+   "不満",
+   "残念",
+   "苛立ち"
+  ],
+  "summary": "ギターのE弦が切れたことに対して、困惑と不満があるが、まだ気持ちの切り替えや再解釈は見られない。"
+ },
+ "error": null
+}

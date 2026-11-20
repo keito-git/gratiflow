@@ -1,0 +1,101 @@
+{
+ "tag": "B_P1_S03",
+ "cond": "B",
+ "pid": "P1",
+ "session": 3,
+ "stored": {
+  "neg_count_reframe": 5,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "レポートが全然進まなくてかなり落ち込んだ",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "レポートが進まないことと落ち込みは明確な負の出来事・感情です。ただし、この文では前向きな言い換えはなく、苦しさの描写にとどまっています。"
+   },
+   {
+    "event": "スマホを見てしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "スマホを見てしまったことは負の行動として述べられていますが、直後の「休憩が必要だった」は本人も否定気味で、十分な再解釈として確定できません。加えて、AIの例文を参照した言い回しに近いです。"
+   },
+   {
+    "event": "忘れ物もあった",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "忘れ物という負の出来事は明示されていますが、それ自体を意味づけし直す前向きな再解釈は示されていません。"
+   },
+   {
+    "event": "まだ失敗ばかりな気がする",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "失敗が続いているというネガティブな自己評価はありますが、これを成長や次の行動につながる見方へ変える明確な再解釈はありません。"
+   },
+   {
+    "event": "次は少しはマシにできると思いたい",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "失敗が続いたという負の文脈に対して、次回は改善できるかもしれないという前向きな見方へ言い換えています。AIの例文をそのまま繰り返したものではなく、自分の言葉での希望として述べています。"
+   }
+  ],
+  "n_events": 5,
+  "y_sum": 1
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1vTIlXnqt44OuE8BopXrzfiVyt",
+  "object": "chat.completion",
+  "created": 1795166227,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"レポートが全然進まなくてかなり落ち込んだ\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"レポートが進まないことと落ち込みは明確な負の出来事・感情です。ただし、この文では前向きな言い換えはなく、苦しさの描写にとどまっています。\"},{\"event\":\"スマホを見てしまった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"スマホを見てしまったことは負の行動として述べられていますが、直後の「休憩が必要だった」は本人も否定気味で、十分な再解釈として確定できません。加えて、AIの例文を参照した言い回しに近いです。\"},{\"event\":\"忘れ物もあった\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"忘れ物という負の出来事は明示されていますが、それ自体を意味づけし直す前向きな再解釈は示されていません。\"},{\"event\":\"まだ失敗ばかりな気がする\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"失敗が続いているというネガティブな自己評価はありますが、これを成長や次の行動につながる見方へ変える明確な再解釈はありません。\"},{\"event\":\"次は少しはマシにできると思いたい\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"失敗が続いたという負の文脈に対して、次回は改善できるかもしれないという前向きな見方へ言い換えています。AIの例文をそのまま繰り返したものではなく、自分の言葉での希望として述べています。\"}],\"n_events\":5,\"y_sum\":1}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1060,
+   "completion_tokens": 500,
+   "total_tokens": 1560,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "tag": "B_P4_S07",
+ "cond": "B",
+ "pid": "P4",
+ "session": 7,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "英語の小テストができなくてかなり落ち込んだ",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "小テストでうまくいかなかったという明確な否定的出来事がある。『次はもっとがんばるためのきっかけだった』と、その失敗を今後の成長につながる意味として捉え直しているため、再解釈も成立している。"
+   },
+   {
+    "event": "今はまだただ失敗しただけに感じてしまって、あまり前向きにはなれない",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "失敗したという否定的な感情・認識はあるが、それ自体を前向きに捉え直す再解釈は示されていない。むしろ、まだ前向きになれないという現状の気持ちを述べているだけである。"
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 1
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF246WqKXAmG33o8bYSkoQ0ZS27k",
+  "object": "chat.completion",
+  "created": 1795166236,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"英語の小テストができなくてかなり落ち込んだ\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"小テストでうまくいかなかったという明確な否定的出来事がある。『次はもっとがんばるためのきっかけだった』と、その失敗を今後の成長につながる意味として捉え直しているため、再解釈も成立している。\"},{\"event\":\"今はまだただ失敗しただけに感じてしまって、あまり前向きにはなれない\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"失敗したという否定的な感情・認識はあるが、それ自体を前向きに捉え直す再解釈は示されていない。むしろ、まだ前向きになれないという現状の気持ちを述べているだけである。\"}],\"n_events\":2,\"y_sum\":1}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1056,
+   "completion_tokens": 256,
+   "total_tokens": 1312,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

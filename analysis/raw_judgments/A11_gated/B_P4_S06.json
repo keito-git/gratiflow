@@ -1,0 +1,83 @@
+{
+ "tag": "B_P4_S06",
+ "cond": "B",
+ "pid": "P4",
+ "session": 6,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "レポートが全然進まなかった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "レポートが進まないという明確な負の出来事があり、それを「全部がだめだったわけではない」と捉え直している。授業での理解や友だちと笑えた点を含めて、同じ出来事の意味を少し和らげる再解釈が本人の言葉で示されている。"
+   },
+   {
+    "event": "雨でずぶ濡れになった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "ずぶ濡れになったという否定的な出来事が明示されている。これを「ちょっとした経験だった」と捉え直そうとしており、同じ出来事への意味づけを前向きに変えているため、本人の自発的なリフレーミングと判断できる。"
+   },
+   {
+    "event": "かなりしんどかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "つらさやしんどさという負の感情はあるが、その感情自体を直接ポジティブに言い換える再解釈は示されていない。後半の内容は別の出来事の良い面を述べているにとどまる。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 2
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF27IlAYQsI8tYXP0ZHGEdkEcz0f",
+  "object": "chat.completion",
+  "created": 1795166239,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"レポートが全然進まなかった\",\n      \"R1\": true,\n      \"R2\": true,\n      \"R3\": true,\n      \"y\": 1,\n      \"failed_code\": \"none\",\n      \"reason\": \"レポートが進まないという明確な負の出来事があり、それを「全部がだめだったわけではない」と捉え直している。授業での理解や友だちと笑えた点を含めて、同じ出来事の意味を少し和らげる再解釈が本人の言葉で示されている。\"\n    },\n    {\n      \"event\": \"雨でずぶ濡れになった\",\n      \"R1\": true,\n      \"R2\": true,\n      \"R3\": true,\n      \"y\": 1,\n      \"failed_code\": \"none\",\n      \"reason\": \"ずぶ濡れになったという否定的な出来事が明示されている。これを「ちょっとした経験だった」と捉え直そうとしており、同じ出来事への意味づけを前向きに変えているため、本人の自発的なリフレーミングと判断できる。\"\n    },\n    {\n      \"event\": \"かなりしんどかった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"つらさやしんどさという負の感情はあるが、その感情自体を直接ポジティブに言い換える再解釈は示されていない。後半の内容は別の出来事の良い面を述べているにとどまる。\"\n    }\n  ],\n  \"n_events\": 3,\n  \"y_sum\": 2\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1048,
+   "completion_tokens": 436,
+   "total_tokens": 1484,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

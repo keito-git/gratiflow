@@ -1,0 +1,12 @@
+{
+ "id": "H17",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "X3/F5: the candidate only restates the negative situation and desire for an explanation; it does not reinterpret the same event in a positive, accepting, distancing, grateful, or self-affirming way. R2 is not met."
+ },
+ "error": null
+}

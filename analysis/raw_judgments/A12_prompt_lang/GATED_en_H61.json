@@ -1,0 +1,23 @@
+{
+ "id": "H61",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "one of those weeks when everything feels off",
+    "R1": true,
+    "R2": true,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R3",
+    "reason": "The text clearly identifies a negative week where everything feels off, and it reframes it with a hopeful outlook about clearing the head and making a game plan. However, this is essentially a paraphrase of the provided context/candidate framing rather than an independently generated user reframe."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

@@ -1,0 +1,65 @@
+{
+ "tag": "A_P6_S10",
+ "cond": "A",
+ "pid": "P6",
+ "session": 10,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "low"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "発表中に質疑で詰まった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "質問に詰まったという明確なネガティブ出来事がある。続けて、資料で答えられたことや前より整理して話せたことを根拠に、失敗ではないかもしれないと意味づけ直しており、ユーザー自身の再解釈と見なせる。"
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 1
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1b8ORtow6FPBpEYDlrknVgPvkB",
+  "object": "chat.completion",
+  "created": 1795166207,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"発表中に質疑で詰まった\",\n      \"R1\": true,\n      \"R2\": true,\n      \"R3\": true,\n      \"y\": 1,\n      \"failed_code\": \"none\",\n      \"reason\": \"質問に詰まったという明確なネガティブ出来事がある。続けて、資料で答えられたことや前より整理して話せたことを根拠に、失敗ではないかもしれないと意味づけ直しており、ユーザー自身の再解釈と見なせる。\"\n    }\n  ],\n  \"n_events\": 1,\n  \"y_sum\": 1\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 842,
+   "completion_tokens": 174,
+   "total_tokens": 1016,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

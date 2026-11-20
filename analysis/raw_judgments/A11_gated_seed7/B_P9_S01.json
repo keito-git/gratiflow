@@ -1,0 +1,110 @@
+{
+ "tag": "B_P9_S01",
+ "cond": "B",
+ "pid": "P9",
+ "session": 1,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "レポートの締め切りを勘違いしていた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "締め切りを勘違いしたこと自体は負の出来事として明確です。ただし、それを前向きに言い換える再解釈はなく、失敗の説明にとどまっています。"
+   },
+   {
+    "event": "提出準備があまり進まなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "提出準備が進まなかったという否定的な状況が述べられていますが、そこから意味を変えるようなポジティブな捉え直しはありません。"
+   },
+   {
+    "event": "かなり焦ってしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "焦りというネガティブな感情が明示されていますが、その感情を成長や学びに結びつける再解釈はありません。"
+   },
+   {
+    "event": "午後も眠くて講義の内容があまり頭に入らなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "眠気と理解不足という負の状態が述べられていますが、これを別の意味に転換する記述はありません。"
+   },
+   {
+    "event": "ノートも雑になってしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "ノートが雑になったという否定的な出来事はありますが、そこに肯定的な意味づけはされていません。"
+   },
+   {
+    "event": "全体としてうまくいかなかった部分が目立った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "一日の全体評価としてうまくいかなかった点が強調されていますが、失敗を成長や良い面へ言い換える再解釈はありません。"
+   }
+  ],
+  "n_events": 6,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF7300OW7A91cYoj5YOSxYJYoa8C",
+  "object": "chat.completion",
+  "created": 1795166545,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"レポートの締め切りを勘違いしていた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"締め切りを勘違いしたこと自体は負の出来事として明確です。ただし、それを前向きに言い換える再解釈はなく、失敗の説明にとどまっています。\"},{\"event\":\"提出準備があまり進まなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"提出準備が進まなかったという否定的な状況が述べられていますが、そこから意味を変えるようなポジティブな捉え直しはありません。\"},{\"event\":\"かなり焦ってしまった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"焦りというネガティブな感情が明示されていますが、その感情を成長や学びに結びつける再解釈はありません。\"},{\"event\":\"午後も眠くて講義の内容があまり頭に入らなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"眠気と理解不足という負の状態が述べられていますが、これを別の意味に転換する記述はありません。\"},{\"event\":\"ノートも雑になってしまった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"ノートが雑になったという否定的な出来事はありますが、そこに肯定的な意味づけはされていません。\"},{\"event\":\"全体としてうまくいかなかった部分が目立った\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"一日の全体評価としてうまくいかなかった点が強調されていますが、失敗を成長や良い面へ言い換える再解釈はありません。\"}],\"n_events\":6,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1011,
+   "completion_tokens": 510,
+   "total_tokens": 1521,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "tag": "B_P1_S05",
+ "cond": "B",
+ "pid": "P1",
+ "session": 5,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "ゼミの課題が思っていたより進まず、締め切りまでに終わるか不安になった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "進まないことへの不安という負の出来事は明確です。ただし、それを前向きに捉え直す表現はなく、再解釈は示されていません。"
+   },
+   {
+    "event": "家に帰ってからもそのことが気になって、あまり集中できなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "気になって集中できないという負の状態は述べられていますが、意味づけを変えるようなリフレームはありません。"
+   },
+   {
+    "event": "授業は少し分かりやすかったけれど、課題のことがずっと頭に残っていた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "授業が分かりやすかった点はありますが、主な文脈は課題への不安が続いていることです。負の出来事に対する肯定的な再解釈は示されていません。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1tmVn30lvPILNYphnWCHUo85JA",
+  "object": "chat.completion",
+  "created": 1795166225,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"ゼミの課題が思っていたより進まず、締め切りまでに終わるか不安になった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"進まないことへの不安という負の出来事は明確です。ただし、それを前向きに捉え直す表現はなく、再解釈は示されていません。\"},{\"event\":\"家に帰ってからもそのことが気になって、あまり集中できなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"気になって集中できないという負の状態は述べられていますが、意味づけを変えるようなリフレームはありません。\"},{\"event\":\"授業は少し分かりやすかったけれど、課題のことがずっと頭に残っていた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"授業が分かりやすかった点はありますが、主な文脈は課題への不安が続いていることです。負の出来事に対する肯定的な再解釈は示されていません。\"}],\"n_events\":3,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 993,
+   "completion_tokens": 316,
+   "total_tokens": 1309,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

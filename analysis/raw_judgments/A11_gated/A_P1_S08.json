@@ -1,0 +1,83 @@
+{
+ "tag": "A_P1_S08",
+ "cond": "A",
+ "pid": "P1",
+ "session": 8,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "授業で当てられたときにうまく答えられなくて恥ずかしかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "失敗や恥ずかしさという負の出来事は明確に述べられているが、それを前向きに捉え直す内容はない。単に出来事の描写にとどまっている。"
+   },
+   {
+    "event": "夜は集中が続かず、スマホを見てしまって課題がほとんど進まなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "課題が進まなかったという負の状態はあるが、そこから成長や意味づけへの転換は見られない。ネガティブな事実の報告のみである。"
+   },
+   {
+    "event": "全体としてはうまくいかないことも多くて、少し落ち込んだ",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "落ち込みという感情は述べられているが、それを別の前向きな視点に変える再解釈がない。むしろ全体評価としての落ち込みを確認しているだけである。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF13rhYkbgYBwRsrPIssfMJTnqZG",
+  "object": "chat.completion",
+  "created": 1795166173,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"授業で当てられたときにうまく答えられなくて恥ずかしかった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"失敗や恥ずかしさという負の出来事は明確に述べられているが、それを前向きに捉え直す内容はない。単に出来事の描写にとどまっている。\"\n    },\n    {\n      \"event\": \"夜は集中が続かず、スマホを見てしまって課題がほとんど進まなかった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"課題が進まなかったという負の状態はあるが、そこから成長や意味づけへの転換は見られない。ネガティブな事実の報告のみである。\"\n    },\n    {\n      \"event\": \"全体としてはうまくいかないことも多くて、少し落ち込んだ\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"落ち込みという感情は述べられているが、それを別の前向きな視点に変える再解釈がない。むしろ全体評価としての落ち込みを確認しているだけである。\"\n    }\n  ],\n  \"n_events\": 3,\n  \"y_sum\": 0\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1034,
+   "completion_tokens": 413,
+   "total_tokens": 1447,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "tag": "B_P4_S08",
+ "cond": "B",
+ "pid": "P4",
+ "session": 8,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "課題の提出期限を勘違いしていて、あまり進められないまま夜になってしまいました",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "期限を勘違いしたことと進められなかったことという否定的な出来事は述べられていますが、それを前向きに捉え直す再解釈はありません。表現は出来事の説明と焦りの描写にとどまっています."
+   },
+   {
+    "event": "今は少し焦っています",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "焦りという否定的な感情は明確ですが、その感情を別の意味へ変える再解釈は示されていません。単なる感情の記述です."
+   },
+   {
+    "event": "最後に課題のことで気持ちが落ちてしまいました",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "気持ちが落ちたという否定的な感情・状態はありますが、それに対するポジティブな意味づけや学びへの転換はありません。前半が落ち着いていた点は別の出来事であり、この感情の再解釈ではありません."
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6mxo6MADxgyjDI4tUuF2uXGYyu",
+  "object": "chat.completion",
+  "created": 1795166528,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"課題の提出期限を勘違いしていて、あまり進められないまま夜になってしまいました\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"期限を勘違いしたことと進められなかったことという否定的な出来事は述べられていますが、それを前向きに捉え直す再解釈はありません。表現は出来事の説明と焦りの描写にとどまっています.\"},{\"event\":\"今は少し焦っています\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"焦りという否定的な感情は明確ですが、その感情を別の意味へ変える再解釈は示されていません。単なる感情の記述です.\"},{\"event\":\"最後に課題のことで気持ちが落ちてしまいました\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"気持ちが落ちたという否定的な感情・状態はありますが、それに対するポジティブな意味づけや学びへの転換はありません。前半が落ち着いていた点は別の出来事であり、この感情の再解釈ではありません.\"}],\"n_events\":3,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 973,
+   "completion_tokens": 336,
+   "total_tokens": 1309,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

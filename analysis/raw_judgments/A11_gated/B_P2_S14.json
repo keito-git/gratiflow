@@ -1,0 +1,92 @@
+{
+ "tag": "B_P2_S14",
+ "cond": "B",
+ "pid": "P2",
+ "session": 14,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "課題をほとんど進められなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "進まなかったという負の出来事は明確ですが、それを前向きに捉え直す記述がありません。内容は事実の列挙にとどまっています。"
+   },
+   {
+    "event": "やることが多いまま時間が過ぎた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "負担感や焦りにつながる状況は述べられていますが、意味づけの転換はありません。別の学びや利点への再解釈も見当たりません。"
+   },
+   {
+    "event": "夜にスマホを見すぎて寝るのが遅くなった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "スマホの見すぎと睡眠の遅れという負の出来事が示されていますが、そこからのポジティブな再解釈はありません。単なる報告です。"
+   },
+   {
+    "event": "授業中に少し眠くて集中できない時間があった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "眠気と集中できない状態は明確ですが、その出来事を成長や学びとして捉え直してはいません。前向きな意味づけが欠けています。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF238gP1fw2p56agsQG74Ie22tGl",
+  "object": "chat.completion",
+  "created": 1795166235,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"課題をほとんど進められなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"進まなかったという負の出来事は明確ですが、それを前向きに捉え直す記述がありません。内容は事実の列挙にとどまっています。\"},{\"event\":\"やることが多いまま時間が過ぎた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"負担感や焦りにつながる状況は述べられていますが、意味づけの転換はありません。別の学びや利点への再解釈も見当たりません。\"},{\"event\":\"夜にスマホを見すぎて寝るのが遅くなった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"スマホの見すぎと睡眠の遅れという負の出来事が示されていますが、そこからのポジティブな再解釈はありません。単なる報告です。\"},{\"event\":\"授業中に少し眠くて集中できない時間があった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"眠気と集中できない状態は明確ですが、その出来事を成長や学びとして捉え直してはいません。前向きな意味づけが欠けています。\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 987,
+   "completion_tokens": 376,
+   "total_tokens": 1363,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "tag": "B_P3_S03",
+ "cond": "B",
+ "pid": "P3",
+ "session": 3,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 2,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": true,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "うまくいかなかったところも少しあった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "失敗や不調があったという否定的事実が述べられており、それを「前に進めていた日」「練習の途中」と捉え直している。AIの表現をそのまま繰り返すのではなく、ユーザー自身の言葉で再解釈している。"
+   },
+   {
+    "event": "言葉に詰まってしまった場面",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "発話でつまずいたという否定的な出来事が明確にあるが、それを「失敗というより練習の途中だった」と意味づけし直している。これはユーザー自身の生成したリフレーミングと判断できる。"
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 2
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF20X4B9JFnVu9iWytrn04Y04cEx",
+  "object": "chat.completion",
+  "created": 1795166232,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"うまくいかなかったところも少しあった\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"失敗や不調があったという否定的事実が述べられており、それを「前に進めていた日」「練習の途中」と捉え直している。AIの表現をそのまま繰り返すのではなく、ユーザー自身の言葉で再解釈している。\"},{\"event\":\"言葉に詰まってしまった場面\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"発話でつまずいたという否定的な出来事が明確にあるが、それを「失敗というより練習の途中だった」と意味づけし直している。これはユーザー自身の生成したリフレーミングと判断できる。\"}],\"n_events\":2,\"y_sum\":2}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1052,
+   "completion_tokens": 236,
+   "total_tokens": 1288,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

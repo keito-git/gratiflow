@@ -1,0 +1,23 @@
+{
+ "id": "H51",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "being so tired that what I am saying and doing makes no sense",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "The user clearly expresses a negative state of exhaustion and confusion. However, there is no deliberate positive reinterpretation of that state; it is only described negatively."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

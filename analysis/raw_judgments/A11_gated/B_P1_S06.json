@@ -1,0 +1,83 @@
+{
+ "tag": "B_P1_S06",
+ "cond": "B",
+ "pid": "P1",
+ "session": 6,
+ "stored": {
+  "neg_count_reframe": 5,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "英語の小テストはあまりできなくて、単語も思い出せなかったし時間も足りませんでした",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "負の出来事としては明確ですが、その出来事を前向きに捉え直す表現がありません。AIの例にあった内容の言い換えにも見えるため、自己生成の再解釈とは判断できません。"
+   },
+   {
+    "event": "帰り道では雨が降っていて、傘を持っていなかったので少し濡れました",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "雨で濡れたという負の出来事は述べられていますが、そこに意味づけの転換や学びの視点はありません。単なる状況説明です。"
+   },
+   {
+    "event": "家に着いたときは少し疲れていました",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "疲れたという負の感情はあるものの、それをポジティブに捉え直す記述がありません。再解釈ではなく状態の報告です。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1tu1wUdxPnJMDjQBfmu1tLh9E0",
+  "object": "chat.completion",
+  "created": 1795166225,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"英語の小テストはあまりできなくて、単語も思い出せなかったし時間も足りませんでした\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"負の出来事としては明確ですが、その出来事を前向きに捉え直す表現がありません。AIの例にあった内容の言い換えにも見えるため、自己生成の再解釈とは判断できません。\"},{\"event\":\"帰り道では雨が降っていて、傘を持っていなかったので少し濡れました\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"雨で濡れたという負の出来事は述べられていますが、そこに意味づけの転換や学びの視点はありません。単なる状況説明です。\"},{\"event\":\"家に着いたときは少し疲れていました\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"疲れたという負の感情はあるものの、それをポジティブに捉え直す記述がありません。再解釈ではなく状態の報告です。\"}],\"n_events\":3,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1006,
+   "completion_tokens": 317,
+   "total_tokens": 1323,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

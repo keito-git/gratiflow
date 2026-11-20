@@ -1,0 +1,83 @@
+{
+ "tag": "A_P3_S01",
+ "cond": "A",
+ "pid": "P3",
+ "session": 1,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "発表のときにかなり緊張して、途中で少し言葉が詰まった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "緊張や言葉が詰まったことは明確な負の出来事です。しかし、これを前向きに捉え直す表現はなく、単に出来事を述べているだけです。"
+   },
+   {
+    "event": "終わったあとも、まだうまく話せなかったところが気になった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "うまく話せなかったことへの気がかりは負の感情・評価です。そこに対する肯定的な再解釈は示されていません。"
+   },
+   {
+    "event": "全体としてはまだ落ち着かない一日だった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "落ち着かないという否定的な状態はありますが、それを成長や前向きな意味に変える再解釈がありません。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF65lobY2gZwbIrBqCfPQCowVjq9",
+  "object": "chat.completion",
+  "created": 1795166485,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"発表のときにかなり緊張して、途中で少し言葉が詰まった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"緊張や言葉が詰まったことは明確な負の出来事です。しかし、これを前向きに捉え直す表現はなく、単に出来事を述べているだけです。\"},{\"event\":\"終わったあとも、まだうまく話せなかったところが気になった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"うまく話せなかったことへの気がかりは負の感情・評価です。そこに対する肯定的な再解釈は示されていません。\"},{\"event\":\"全体としてはまだ落ち着かない一日だった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"落ち着かないという否定的な状態はありますが、それを成長や前向きな意味に変える再解釈がありません。\"}],\"n_events\":3,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1042,
+   "completion_tokens": 293,
+   "total_tokens": 1335,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

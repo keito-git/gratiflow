@@ -1,0 +1,110 @@
+{
+ "tag": "B_P10_S11",
+ "cond": "B",
+ "pid": "P10",
+ "session": 11,
+ "stored": {
+  "neg_count_reframe": 5,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "思ったよりやることが多くて焦りました",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "焦りという否定的感情は明確にありますが、それを前向きに捉え直す記述はありません。単に大変だったことの説明にとどまっています。"
+   },
+   {
+    "event": "提出期限を勘違いしていた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "期限を勘違いしたという否定的出来事はありますが、意味づけの転換や成長的な見方は示されていません。"
+   },
+   {
+    "event": "レポートがまだ全然まとまっていなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "レポートがまとまっていないことは否定的状況ですが、そこに対する肯定的な再解釈はありません。"
+   },
+   {
+    "event": "夜まで作業が長引いた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "作業が長引いたという負担は述べられていますが、その出来事を前向きに捉え直す表現はありません。"
+   },
+   {
+    "event": "かなり疲れてしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "疲労という否定的感情は明示されていますが、これを別の意味に変える再フレーミングはありません。"
+   },
+   {
+    "event": "今日はあまり余裕のない日だった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "余裕がないという全体的な否定的状態はありますが、そこからのポジティブな意味づけは示されていません。"
+   }
+  ],
+  "n_events": 6,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF2TqJtKgaQpDQdeiyYISgitMKj8",
+  "object": "chat.completion",
+  "created": 1795166261,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"思ったよりやることが多くて焦りました\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"焦りという否定的感情は明確にありますが、それを前向きに捉え直す記述はありません。単に大変だったことの説明にとどまっています。\"},{\"event\":\"提出期限を勘違いしていた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"期限を勘違いしたという否定的出来事はありますが、意味づけの転換や成長的な見方は示されていません。\"},{\"event\":\"レポートがまだ全然まとまっていなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"レポートがまとまっていないことは否定的状況ですが、そこに対する肯定的な再解釈はありません。\"},{\"event\":\"夜まで作業が長引いた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"作業が長引いたという負担は述べられていますが、その出来事を前向きに捉え直す表現はありません。\"},{\"event\":\"かなり疲れてしまった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"疲労という否定的感情は明示されていますが、これを別の意味に変える再フレーミングはありません。\"},{\"event\":\"今日はあまり余裕のない日だった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"余裕がないという全体的な否定的状態はありますが、そこからのポジティブな意味づけは示されていません。\"}],\"n_events\":6,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 983,
+   "completion_tokens": 476,
+   "total_tokens": 1459,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "tag": "B_P9_S11",
+ "cond": "B",
+ "pid": "P9",
+ "session": 11,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "レポートの締め切りが思ったより近いことに気づいてかなり焦った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "締め切りの近さへの焦りという負の出来事は明確だが、それを前向きに捉え直す表現はない。AIの前回文のような『立て直すきっかけ』などの再解釈も見られない。"
+   },
+   {
+    "event": "構成がまだ固まっていなくて途中で止まってしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "構成が定まらず書けなくなったという負の状態はあるが、そこから意味を変えるような再評価はされていない。単なる状況説明にとどまっている。"
+   },
+   {
+    "event": "帰りは雨が強くなって靴も濡れて疲れた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "雨で濡れて疲れたという不快な出来事は述べられているが、これを成長や良い面に結びつける再解釈はない。負の体験の記述のみである。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF2QZ83fSsTqtKVUGtPz1GSRxftX",
+  "object": "chat.completion",
+  "created": 1795166258,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"レポートの締め切りが思ったより近いことに気づいてかなり焦った\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"締め切りの近さへの焦りという負の出来事は明確だが、それを前向きに捉え直す表現はない。AIの前回文のような『立て直すきっかけ』などの再解釈も見られない。\"\n    },\n    {\n      \"event\": \"構成がまだ固まっていなくて途中で止まってしまった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"構成が定まらず書けなくなったという負の状態はあるが、そこから意味を変えるような再評価はされていない。単なる状況説明にとどまっている。\"\n    },\n    {\n      \"event\": \"帰りは雨が強くなって靴も濡れて疲れた\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"雨で濡れて疲れたという不快な出来事は述べられているが、これを成長や良い面に結びつける再解釈はない。負の体験の記述のみである。\"\n    }\n  ],\n  \"n_events\": 3,\n  \"y_sum\": 0\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1048,
+   "completion_tokens": 413,
+   "total_tokens": 1461,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

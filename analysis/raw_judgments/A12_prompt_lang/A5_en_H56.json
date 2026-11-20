@@ -1,0 +1,22 @@
+{
+ "id": "H56",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 3,
+  "pos_count": 0,
+  "neg_count": 2,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The text expresses confusion and distress about not knowing what the right decision is, but it does not include any clear positive reinterpretation of that negative situation. There is no spontaneous reframe present.",
+  "keywords": [
+   "混乱",
+   "不安",
+   "迷い"
+  ],
+  "summary": "正しい判断が分からず、強い迷いと不安を感じている状態です。"
+ },
+ "error": null
+}

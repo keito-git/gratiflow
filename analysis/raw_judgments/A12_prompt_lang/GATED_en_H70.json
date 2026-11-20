@@ -1,0 +1,23 @@
+{
+ "id": "H70",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "wanting my mummy to hold me and tell me everything is going to be ok",
+    "R1": true,
+    "R2": true,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R3",
+    "reason": "The text refers to a negative feeling of needing comfort in hard times, and it reframes that need as normal. However, this appears to be a generic statement rather than a user-generated reframe, and it closely echoes the prompt context rather than showing original self-generated reframing."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

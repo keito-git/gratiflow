@@ -1,0 +1,74 @@
+{
+ "tag": "B_P1_S09",
+ "cond": "B",
+ "pid": "P1",
+ "session": 9,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": true,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "レポートがあまり進まなくて焦った",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "レポートが進まないことと焦りという負の出来事が明確に述べられている。それを、少しは資料を整理できたので無意味ではなかったと捉え直しており、本人の自発的な言い換えと判断できる。"
+   },
+   {
+    "event": "最初は『全然ダメだ』と思った",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "自己否定的な感情・評価が明示されている。その後、少しでも前に進めたなら今日は無意味ではなかったのかもしれないと意味づけを変えており、自分で生成した再解釈と見なせる。"
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 2
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6biVrYGwZfRGzcWChGPOf4SYNR",
+  "object": "chat.completion",
+  "created": 1795166517,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"レポートがあまり進まなくて焦った\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"レポートが進まないことと焦りという負の出来事が明確に述べられている。それを、少しは資料を整理できたので無意味ではなかったと捉え直しており、本人の自発的な言い換えと判断できる。\"},{\"event\":\"最初は『全然ダメだ』と思った\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"自己否定的な感情・評価が明示されている。その後、少しでも前に進めたなら今日は無意味ではなかったのかもしれないと意味づけを変えており、自分で生成した再解釈と見なせる。\"}],\"n_events\":2,\"y_sum\":2}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1026,
+   "completion_tokens": 230,
+   "total_tokens": 1256,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

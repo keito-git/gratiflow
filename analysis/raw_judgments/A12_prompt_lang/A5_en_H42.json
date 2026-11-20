@@ -1,0 +1,24 @@
+{
+ "id": "H42",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 2,
+  "pos_count": 0,
+  "neg_count": 1,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The text clearly states a negative physical condition and worsening headache, but it contains no reinterpretation or positive meaning-making. There is also no evidence of any self-generated reframe.",
+  "keywords": [
+   "頭痛",
+   "偏頭痛",
+   "つらい",
+   "悪化",
+   "疲労"
+  ],
+  "summary": "毎日学校のあとに偏頭痛が悪化してしまい、つらさと消耗感が強い状態です。"
+ },
+ "error": null
+}

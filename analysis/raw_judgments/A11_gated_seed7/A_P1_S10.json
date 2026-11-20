@@ -1,0 +1,101 @@
+{
+ "tag": "A_P1_S10",
+ "cond": "A",
+ "pid": "P1",
+ "session": 10,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 2,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": true,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "レポートがまだあまり進んでいなくて焦った",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "焦りという否定的感情が明確に述べられている。続けて、完全に止まっていたわけではないことや、少し前に進めた日だと捉え直しており、同じ出来事を前向きに再解釈している。"
+   },
+   {
+    "event": "不安はある",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "不安という否定的感情が明確にある。そこから、少し手をつけられたことを巻き返しのきっかけと見なし、前進の可能性へ結びつけている。"
+   },
+   {
+    "event": "今日は忙しい中でも資料を少し集められた",
+    "R1": false,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F1",
+    "reason": "これは肯定的な出来事の記述であり、否定的な出来事の再解釈ではない。"
+   },
+   {
+    "event": "完全に止まっていたわけではない",
+    "R1": false,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F1",
+    "reason": "否定的出来事そのものではなく、進捗がゼロではないという肯定的な見方の表現である。"
+   },
+   {
+    "event": "少しでも手をつけられたなら、これから巻き返せるきっかけにはなる",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "不安や遅れという否定的状況を前提に、それを今後の巻き返しのきっかけとする前向きな意味づけに変えている。ユーザー自身の表現であり、単なる模倣ではない。"
+   }
+  ],
+  "n_events": 5,
+  "y_sum": 3
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF60M75EeQLlLatqus8cSKYjoIGc",
+  "object": "chat.completion",
+  "created": 1795166480,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"レポートがまだあまり進んでいなくて焦った\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"焦りという否定的感情が明確に述べられている。続けて、完全に止まっていたわけではないことや、少し前に進めた日だと捉え直しており、同じ出来事を前向きに再解釈している。\"},{\"event\":\"不安はある\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"不安という否定的感情が明確にある。そこから、少し手をつけられたことを巻き返しのきっかけと見なし、前進の可能性へ結びつけている。\"},{\"event\":\"今日は忙しい中でも資料を少し集められた\",\"R1\":false,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F1\",\"reason\":\"これは肯定的な出来事の記述であり、否定的な出来事の再解釈ではない。\"},{\"event\":\"完全に止まっていたわけではない\",\"R1\":false,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F1\",\"reason\":\"否定的出来事そのものではなく、進捗がゼロではないという肯定的な見方の表現である。\"},{\"event\":\"少しでも手をつけられたなら、これから巻き返せるきっかけにはなる\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"不安や遅れという否定的状況を前提に、それを今後の巻き返しのきっかけとする前向きな意味づけに変えている。ユーザー自身の表現であり、単なる模倣ではない。\"}],\"n_events\":5,\"y_sum\":3}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1054,
+   "completion_tokens": 480,
+   "total_tokens": 1534,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

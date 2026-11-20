@@ -1,0 +1,65 @@
+{
+ "tag": "B_P9_S10",
+ "cond": "B",
+ "pid": "P9",
+ "session": 10,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": true,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "ゼミの発表準備がまだ十分に進んでいなくて焦る",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "発表準備が進んでいないことへの焦りという負の出来事・感情が明示されている。それを、レポートを進められたことや明日の整理ができたことで『完全に止まっているわけではない』『前に進めている』と捉え直しており、ユーザー自身の言い換えとして表現されている。"
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 1
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF2OzCkiyw6seWNM4dGve2eZpfXj",
+  "object": "chat.completion",
+  "created": 1795166256,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"ゼミの発表準備がまだ十分に進んでいなくて焦る\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"発表準備が進んでいないことへの焦りという負の出来事・感情が明示されている。それを、レポートを進められたことや明日の整理ができたことで『完全に止まっているわけではない』『前に進めている』と捉え直しており、ユーザー自身の言い換えとして表現されている。\"}],\"n_events\":1,\"y_sum\":1}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 984,
+   "completion_tokens": 159,
+   "total_tokens": 1143,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

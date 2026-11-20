@@ -1,0 +1,12 @@
+{
+ "id": "H56",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "F5: the candidate only expresses confusion and negative affect about making decisions, with no positive reinterpretation of a specific negative event. R2 is not met."
+ },
+ "error": null
+}

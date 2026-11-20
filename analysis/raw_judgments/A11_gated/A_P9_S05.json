@@ -1,0 +1,92 @@
+{
+ "tag": "A_P9_S05",
+ "cond": "A",
+ "pid": "P9",
+ "session": 5,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "雨に濡れて帰り道がかなり大変だった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "Negative experience is explicitly stated, but the text only describes the difficulty and fatigue; it does not reframe the event in a positive or growth-oriented way."
+   },
+   {
+    "event": "傘を持っていなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "This is a clear negative circumstance, but no reinterpretation is offered. It remains a plain report of the problem."
+   },
+   {
+    "event": "服も少し冷たくなってしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "The user notes an unpleasant physical consequence, but does not transform it into any silver-lining or positive meaning."
+   },
+   {
+    "event": "家に着いたときは少し疲れていた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "Fatigue is explicitly mentioned, but there is no reframing of that fatigue into something beneficial or meaningful."
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1mAiOuJjcFGzgaDWvsGboRH3rp",
+  "object": "chat.completion",
+  "created": 1795166218,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"雨に濡れて帰り道がかなり大変だった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"Negative experience is explicitly stated, but the text only describes the difficulty and fatigue; it does not reframe the event in a positive or growth-oriented way.\"},{\"event\":\"傘を持っていなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"This is a clear negative circumstance, but no reinterpretation is offered. It remains a plain report of the problem.\"},{\"event\":\"服も少し冷たくなってしまった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"The user notes an unpleasant physical consequence, but does not transform it into any silver-lining or positive meaning.\"},{\"event\":\"家に着いたときは少し疲れていた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"Fatigue is explicitly mentioned, but there is no reframing of that fatigue into something beneficial or meaningful.\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1011,
+   "completion_tokens": 284,
+   "total_tokens": 1295,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

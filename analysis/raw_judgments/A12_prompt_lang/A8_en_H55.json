@@ -1,0 +1,12 @@
+{
+ "id": "H55",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "X1/F2: this is only a future plan to watch Doctor Who tomorrow and a vague hope about being in a better frame of mind; it does not reinterpret the current negative state of exhaustion or the current inability to focus. R2 is not met."
+ },
+ "error": null
+}

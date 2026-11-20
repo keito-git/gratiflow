@@ -1,0 +1,74 @@
+{
+ "tag": "A_P8_S10",
+ "cond": "A",
+ "pid": "P8",
+ "session": 10,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "途中でかなり緊張していた",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "緊張というネガティブな感情は明確に述べられているが、それを前向きな意味に変える明確な再解釈はない。むしろ自信がついたか疑問だと述べている。"
+   },
+   {
+    "event": "あれで本当に自信がついたと言っていいのかはまだよくわからない",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "自信がついたかどうかへの不確かさはネガティブな評価や不安として読めるが、同じ出来事を成長や前向きさに変換する再解釈にはなっていない。"
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6RCPMRbDhLkc6Lslrz3IiRTUog",
+  "object": "chat.completion",
+  "created": 1795166507,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"途中でかなり緊張していた\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": true,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"緊張というネガティブな感情は明確に述べられているが、それを前向きな意味に変える明確な再解釈はない。むしろ自信がついたか疑問だと述べている。\"\n    },\n    {\n      \"event\": \"あれで本当に自信がついたと言っていいのかはまだよくわからない\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": true,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"自信がついたかどうかへの不確かさはネガティブな評価や不安として読めるが、同じ出来事を成長や前向きさに変換する再解釈にはなっていない。\"\n    }\n  ],\n  \"n_events\": 2,\n  \"y_sum\": 0\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1029,
+   "completion_tokens": 279,
+   "total_tokens": 1308,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

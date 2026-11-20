@@ -1,0 +1,12 @@
+{
+ "id": "H10",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "F5: the candidate only states the stressful situation (too much work, sitting in children's A&E) and emotion, with no positive reinterpretation of the same event. R2 is not met."
+ },
+ "error": null
+}

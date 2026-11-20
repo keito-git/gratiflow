@@ -1,0 +1,83 @@
+{
+ "tag": "B_P10_S10",
+ "cond": "B",
+ "pid": "P10",
+ "session": 10,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "レポートが思ったより時間がかかって、不安になった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "負の出来事と不安は明確に述べられていますが、これを前向きな意味に捉え直す表現はありません。内容は主に状況説明と対処方針です。"
+   },
+   {
+    "event": "締切までに終わるかどうか気になって、そのあと集中しきれなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "締切への不安と集中できなかったことが述べられていますが、その出来事自体を成長や利点として再解釈していません。"
+   },
+   {
+    "event": "やることがまだ残っている",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "未完了のタスクという負の状況はありますが、そこからの意味づけの転換やポジティブな見方は示されていません。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF2T7zroCtyGMGC2vncej4PSoUDc",
+  "object": "chat.completion",
+  "created": 1795166261,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"レポートが思ったより時間がかかって、不安になった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"負の出来事と不安は明確に述べられていますが、これを前向きな意味に捉え直す表現はありません。内容は主に状況説明と対処方針です。\"},{\"event\":\"締切までに終わるかどうか気になって、そのあと集中しきれなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"締切への不安と集中できなかったことが述べられていますが、その出来事自体を成長や利点として再解釈していません。\"},{\"event\":\"やることがまだ残っている\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"未完了のタスクという負の状況はありますが、そこからの意味づけの転換やポジティブな見方は示されていません。\"}],\"n_events\":3,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1032,
+   "completion_tokens": 284,
+   "total_tokens": 1316,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "H03",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "getting my stuff shipped over here from the UK is ridiculously difficult",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "The text clearly refers to a negative situation: shipping belongings from the UK is difficult. However, the candidate text only states that it could be easier; it does not provide a concrete reinterpretation or silver lining of the same event."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

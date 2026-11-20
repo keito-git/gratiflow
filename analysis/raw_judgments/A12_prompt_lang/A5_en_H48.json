@@ -1,0 +1,24 @@
+{
+ "id": "H48",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 1,
+ "parsed": {
+  "mood": 4,
+  "pos_count": 2,
+  "neg_count": 2,
+  "reframe_count": 1,
+  "spontaneous_reframe": true,
+  "srr_reasoning": "The text includes a clear negative event/emotion: the husband leaving after 12 years and 4 kids, with worry implied. It also contains a direct reinterpretation of that same event as \"a new chapter begins\" and \"single and free,\" which is a self-generated silver-lining reframe rather than a separate positive event.",
+  "keywords": [
+   "悲しみ",
+   "不安",
+   "感謝",
+   "解放感",
+   "喪失"
+  ],
+  "summary": "深い喪失感と不安がありつつも、これまでへの感謝を保ちながら新しい人生の始まりとして受け止めようとしている。"
+ },
+ "error": null
+}

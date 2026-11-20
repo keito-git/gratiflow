@@ -1,0 +1,74 @@
+{
+ "tag": "A_P8_S02",
+ "cond": "A",
+ "pid": "P8",
+ "session": 2,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "図書館で勉強したとき、思ったより集中できなくてちょっとへこんだ",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "集中できなかったことと落ち込んだことが明確なネガティブ事象として述べられている。続けて、それを「最近ちゃんと頑張ろうとしてるからこそ」と、努力の証拠として捉え直しているため、同じ出来事への再解釈がある。"
+   },
+   {
+    "event": "少しもやっとは残っている",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "もやっとした不快感は明確に述べられているが、それ自体を前向きに言い換える再解釈は示されていない。"
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 1
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1h0blSSQwTNVQj8742LC7vy0V1",
+  "object": "chat.completion",
+  "created": 1795166213,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"図書館で勉強したとき、思ったより集中できなくてちょっとへこんだ\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"集中できなかったことと落ち込んだことが明確なネガティブ事象として述べられている。続けて、それを「最近ちゃんと頑張ろうとしてるからこそ」と、努力の証拠として捉え直しているため、同じ出来事への再解釈がある。\"},{\"event\":\"少しもやっとは残っている\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"もやっとした不快感は明確に述べられているが、それ自体を前向きに言い換える再解釈は示されていない。\"}],\"n_events\":2,\"y_sum\":1}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1006,
+   "completion_tokens": 228,
+   "total_tokens": 1234,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

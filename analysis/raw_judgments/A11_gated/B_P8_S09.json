@@ -1,0 +1,83 @@
+{
+ "tag": "B_P8_S09",
+ "cond": "B",
+ "pid": "P8",
+ "session": 9,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "英語の課題はほとんど進まなかった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "課題が進まなかったという負の出来事が明確に述べられている。少しでも単語を見たなら「完全に何もしてないわけではない」と捉え直しており、本人の言葉としての再解釈になっている。"
+   },
+   {
+    "event": "雨で濡れた",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "雨で濡れたという不快な出来事が明示されている。早歩きしたぶん早く着けたと、同じ出来事を少し前向きに言い換えているため、再解釈が成立している。"
+   },
+   {
+    "event": "今日は全体としてはうまくいかなかった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "日全体がうまくいかなかったという否定的評価がある。一方で、ゼミ準備や友だちとのごはんをよかった点として挙げ、「ゼロの日ではない」と全体像をやわらげているので、自己生成の再フレームとみなせる。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 3
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF2NtFJMAVaaDn2Fr6g3mDtTyraZ",
+  "object": "chat.completion",
+  "created": 1795166255,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"英語の課題はほとんど進まなかった\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"課題が進まなかったという負の出来事が明確に述べられている。少しでも単語を見たなら「完全に何もしてないわけではない」と捉え直しており、本人の言葉としての再解釈になっている。\"},{\"event\":\"雨で濡れた\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"雨で濡れたという不快な出来事が明示されている。早歩きしたぶん早く着けたと、同じ出来事を少し前向きに言い換えているため、再解釈が成立している。\"},{\"event\":\"今日は全体としてはうまくいかなかった\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"日全体がうまくいかなかったという否定的評価がある。一方で、ゼミ準備や友だちとのごはんをよかった点として挙げ、「ゼロの日ではない」と全体像をやわらげているので、自己生成の再フレームとみなせる。\"}],\"n_events\":3,\"y_sum\":3}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1122,
+   "completion_tokens": 336,
+   "total_tokens": 1458,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

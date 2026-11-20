@@ -1,0 +1,22 @@
+{
+ "id": "H54",
+ "prompt": "A5",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 2,
+  "pos_count": 0,
+  "neg_count": 1,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "強い否定的感情と消耗感は明確に表現されていますが、同じ出来事に対する前向きな再解釈や成長的な意味づけはありません。したがって spontaneous_reframe は false です。",
+  "keywords": [
+   "メンタル崩壊",
+   "消耗",
+   "不安"
+  ],
+  "summary": "授業開始から短期間で強い精神的な疲弊を感じており、かなり追い詰められた状態です。"
+ },
+ "error": null
+}

@@ -1,0 +1,92 @@
+{
+ "tag": "A_P10_S05",
+ "cond": "A",
+ "pid": "P10",
+ "session": 5,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "英語の課題が思ったより時間がかかって、最後まで終わらなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "負の出来事は明確に述べられていますが、これは失敗や疲れの描写にとどまり、同じ出来事を前向きに捉え直す表現はありません。AIの前回文の内容とも近く、独自の再解釈とは判断できません。"
+   },
+   {
+    "event": "文法のところで何回も止まってしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "つまずきという否定的な出来事はありますが、それに対する意味づけの転換や成長的な見方は示されていません。単なる事実の報告です。"
+   },
+   {
+    "event": "だいぶ疲れた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "疲労という負の感情は明確ですが、そこからのポジティブな再解釈はありません。前向きな要素は別に述べられていますが、この疲れの意味を変えてはいません。"
+   },
+   {
+    "event": "集中はあまり続かなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "集中が続かなかったことは否定的に述べられていますが、その出来事を成長や学びに結びつける再解釈はありません。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1tmgYNNfBWg3qG1AJiGrqeV4X0",
+  "object": "chat.completion",
+  "created": 1795166225,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"英語の課題が思ったより時間がかかって、最後まで終わらなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"負の出来事は明確に述べられていますが、これは失敗や疲れの描写にとどまり、同じ出来事を前向きに捉え直す表現はありません。AIの前回文の内容とも近く、独自の再解釈とは判断できません。\"},{\"event\":\"文法のところで何回も止まってしまった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"つまずきという否定的な出来事はありますが、それに対する意味づけの転換や成長的な見方は示されていません。単なる事実の報告です。\"},{\"event\":\"だいぶ疲れた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"疲労という負の感情は明確ですが、そこからのポジティブな再解釈はありません。前向きな要素は別に述べられていますが、この疲れの意味を変えてはいません。\"},{\"event\":\"集中はあまり続かなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"集中が続かなかったことは否定的に述べられていますが、その出来事を成長や学びに結びつける再解釈はありません。\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 969,
+   "completion_tokens": 400,
+   "total_tokens": 1369,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

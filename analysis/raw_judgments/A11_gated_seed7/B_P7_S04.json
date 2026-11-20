@@ -1,0 +1,92 @@
+{
+ "tag": "B_P7_S04",
+ "cond": "B",
+ "pid": "P7",
+ "session": 4,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "朝からずっと眠くてあまり集中できなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "眠くて集中できないという負の状態は明確に述べられていますが、それを前向きに捉え直す表現はありません。単に不調の説明にとどまっています。"
+   },
+   {
+    "event": "レポートもほとんど手をつけられなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "レポートが進まなかったという負の出来事はありますが、そこからの意味づけの転換や成長的な解釈はありません。失敗の事実を述べているだけです。"
+   },
+   {
+    "event": "雨で少し濡れて気分が下がった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "雨で濡れて気分が落ちたことは明示されていますが、その出来事をポジティブに捉え直す表現はありません。"
+   },
+   {
+    "event": "全体的に、あまりうまくいかない一日だった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "一日の不調感という否定的な評価は示されていますが、同時にそれを別の意味に変える再解釈は見られません。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6wdIEzXIksUICsbJvtgCyb9U6x",
+  "object": "chat.completion",
+  "created": 1795166538,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"朝からずっと眠くてあまり集中できなかった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"眠くて集中できないという負の状態は明確に述べられていますが、それを前向きに捉え直す表現はありません。単に不調の説明にとどまっています。\"\n    },\n    {\n      \"event\": \"レポートもほとんど手をつけられなかった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"レポートが進まなかったという負の出来事はありますが、そこからの意味づけの転換や成長的な解釈はありません。失敗の事実を述べているだけです。\"\n    },\n    {\n      \"event\": \"雨で少し濡れて気分が下がった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"雨で濡れて気分が落ちたことは明示されていますが、その出来事をポジティブに捉え直す表現はありません。\"\n    },\n    {\n      \"event\": \"全体的に、あまりうまくいかない一日だった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"一日の不調感という否定的な評価は示されていますが、同時にそれを別の意味に変える再解釈は見られません。\"\n    }\n  ],\n  \"n_events\": 4,\n  \"y_sum\": 0\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 999,
+   "completion_tokens": 469,
+   "total_tokens": 1468,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "tag": "B_P8_S01",
+ "cond": "B",
+ "pid": "P8",
+ "session": 1,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "午後のゼミの予習があまり進まず、提出前にかなり焦りました",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "Negative event/emotion is clearly present: the prep not progressing and feeling anxious. However, there is no positive reinterpretation of that same event, only a report of the difficulty."
+   },
+   {
+    "event": "帰り道に雨が降っていたのに傘を持っていなくて、少し濡れてしまいました",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "A negative event is explicitly described: getting caught in the rain and getting wet. The text does not reframe this into any positive or growth-oriented meaning."
+   },
+   {
+    "event": "今日は全体的に少し疲れました",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "This states a negative emotional state, but it is not followed by a reinterpretation that changes its meaning. It remains a straightforward expression of fatigue."
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF2HXxM0V7PF3ko4urNV0nlSpaaL",
+  "object": "chat.completion",
+  "created": 1795166249,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"午後のゼミの予習があまり進まず、提出前にかなり焦りました\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"Negative event/emotion is clearly present: the prep not progressing and feeling anxious. However, there is no positive reinterpretation of that same event, only a report of the difficulty.\"},{\"event\":\"帰り道に雨が降っていたのに傘を持っていなくて、少し濡れてしまいました\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"A negative event is explicitly described: getting caught in the rain and getting wet. The text does not reframe this into any positive or growth-oriented meaning.\"},{\"event\":\"今日は全体的に少し疲れました\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"This states a negative emotional state, but it is not followed by a reinterpretation that changes its meaning. It remains a straightforward expression of fatigue.\"}],\"n_events\":3,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 982,
+   "completion_tokens": 264,
+   "total_tokens": 1246,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

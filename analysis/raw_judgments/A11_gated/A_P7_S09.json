@@ -1,0 +1,92 @@
+{
+ "tag": "A_P7_S09",
+ "cond": "A",
+ "pid": "P7",
+ "session": 9,
+ "stored": {
+  "neg_count_reframe": 5,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "眠くてかなりしんどかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "負担感という否定的な感情は明確です。ただし、それを前向きに捉え直す再解釈はなく、単に苦しかったことの描写にとどまっています。"
+   },
+   {
+    "event": "提出物はまた後回しにしてほとんど進まなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "提出物が進まず後回しになったという否定的な出来事が述べられています。しかし、その意味を成長や肯定的側面へ変える再解釈はありません。"
+   },
+   {
+    "event": "傘を忘れて雨で服も濡れて、気分がかなり落ちた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "傘を忘れて濡れたことと気分の落ち込みが明確に述べられていますが、ここにもポジティブな捉え直しはありません。"
+   },
+   {
+    "event": "全体として、今日はあまりよくできた感じがしない",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "1日の自己評価として否定的な感覚が表現されていますが、それを別の意味づけに変える再解釈は見られません。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1h7Tgc7DysvrxOHNknNcD2SbWG",
+  "object": "chat.completion",
+  "created": 1795166213,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"眠くてかなりしんどかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"負担感という否定的な感情は明確です。ただし、それを前向きに捉え直す再解釈はなく、単に苦しかったことの描写にとどまっています。\"},{\"event\":\"提出物はまた後回しにしてほとんど進まなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"提出物が進まず後回しになったという否定的な出来事が述べられています。しかし、その意味を成長や肯定的側面へ変える再解釈はありません。\"},{\"event\":\"傘を忘れて雨で服も濡れて、気分がかなり落ちた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"傘を忘れて濡れたことと気分の落ち込みが明確に述べられていますが、ここにもポジティブな捉え直しはありません。\"},{\"event\":\"全体として、今日はあまりよくできた感じがしない\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"1日の自己評価として否定的な感覚が表現されていますが、それを別の意味づけに変える再解釈は見られません。\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1007,
+   "completion_tokens": 377,
+   "total_tokens": 1384,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

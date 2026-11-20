@@ -1,0 +1,23 @@
+{
+ "id": "H53",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "brother is having a destination wedding next week",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F1",
+    "reason": "The candidate mentions a positive sentiment about the brother's wedding, but it does not reinterpret any negative event or emotion in a growth-oriented way. It is not a clear reframe of the exhaustion, stress, or expense from the context."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

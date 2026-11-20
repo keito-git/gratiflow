@@ -1,0 +1,23 @@
+{
+ "id": "H68",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 4,
+  "pos_count": 1,
+  "neg_count": 1,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The text expresses a mild positive coping statement, but it does not clearly reinterpret a specific negative event from the user’s situation. It also reads more like a general reassurance than a self-generated reframe tied to the same negative source.",
+  "keywords": [
+   "諦め",
+   "不満",
+   "安心",
+   "落胆"
+  ],
+  "summary": "相手との不公平さに対する不満や疲れがありつつ、気持ちを落ち着かせようとしている状態です。"
+ },
+ "error": null
+}

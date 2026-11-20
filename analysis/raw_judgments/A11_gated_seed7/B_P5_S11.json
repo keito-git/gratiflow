@@ -1,0 +1,101 @@
+{
+ "tag": "B_P5_S11",
+ "cond": "B",
+ "pid": "P5",
+ "session": 11,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "自分の理解が浅いと分かったこと",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "理解が浅いという負の出来事が明示されており、それを「早めに気づけた分だけまだマシ」と捉え直している。これはユーザー自身の言葉で述べられている。"
+   },
+   {
+    "event": "見直すたびに混乱すること",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "混乱という負の状態は述べられているが、それ自体への明確な肯定的再解釈はない。後半の「明日はもう少し準備を整えたい」は別の前向き行動であり、この混乱の意味づけの転換ではない。"
+   },
+   {
+    "event": "雨で濡れたこと",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "雨で濡れたという負の出来事は明示されているが、「まあ仕方ない」と受け流しているだけで、意味を積極的に変える再解釈まではしていない。"
+   },
+   {
+    "event": "気持ちが落ちたままだったこと",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "気分が下がったという負の感情はあるが、その感情自体をポジティブに捉え直す記述はない。"
+   },
+   {
+    "event": "全部だめだったわけではないこと",
+    "R1": false,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "F1",
+    "reason": "これは肯定的な見方の表明であり、特定の負の出来事の再解釈ではない。"
+   }
+  ],
+  "n_events": 5,
+  "y_sum": 1
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6rCb3XqgJJ1lotaBJyl75MU6ss",
+  "object": "chat.completion",
+  "created": 1795166533,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"自分の理解が浅いと分かったこと\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"理解が浅いという負の出来事が明示されており、それを「早めに気づけた分だけまだマシ」と捉え直している。これはユーザー自身の言葉で述べられている。\"},{\"event\":\"見直すたびに混乱すること\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"混乱という負の状態は述べられているが、それ自体への明確な肯定的再解釈はない。後半の「明日はもう少し準備を整えたい」は別の前向き行動であり、この混乱の意味づけの転換ではない。\"},{\"event\":\"雨で濡れたこと\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"雨で濡れたという負の出来事は明示されているが、「まあ仕方ない」と受け流しているだけで、意味を積極的に変える再解釈まではしていない。\"},{\"event\":\"気持ちが落ちたままだったこと\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"気分が下がったという負の感情はあるが、その感情自体をポジティブに捉え直す記述はない。\"},{\"event\":\"全部だめだったわけではないこと\",\"R1\":false,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"F1\",\"reason\":\"これは肯定的な見方の表明であり、特定の負の出来事の再解釈ではない。\"}],\"n_events\":5,\"y_sum\":1}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1074,
+   "completion_tokens": 454,
+   "total_tokens": 1528,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

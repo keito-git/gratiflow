@@ -1,0 +1,83 @@
+{
+ "tag": "A_P8_S07",
+ "cond": "A",
+ "pid": "P8",
+ "session": 7,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "課題をまたぎりぎりまで後回しにしてしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "Negative event is clearly stated, but the user only describes what happened and the intention to start earlier tomorrow. There is no reinterpretation of this same event into a positive or growth-oriented meaning."
+   },
+   {
+    "event": "夜になってから急いでやることになった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "This is a negative situation, but the response does not reframe it; it simply reports the rush and the timing. The final sentence is a future plan, not a reinterpretation of the event."
+   },
+   {
+    "event": "頭もあまり回らなくて、進みがかなり遅かった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "The user expresses a negative feeling and poor progress, but does not transform that into a constructive or silver-lining perspective. It remains a straightforward complaint."
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6P0SSVIe2lM6GIJaYQdPpnXKa5",
+  "object": "chat.completion",
+  "created": 1795166505,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"課題をまたぎりぎりまで後回しにしてしまった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"Negative event is clearly stated, but the user only describes what happened and the intention to start earlier tomorrow. There is no reinterpretation of this same event into a positive or growth-oriented meaning.\"},{\"event\":\"夜になってから急いでやることになった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"This is a negative situation, but the response does not reframe it; it simply reports the rush and the timing. The final sentence is a future plan, not a reinterpretation of the event.\"},{\"event\":\"頭もあまり回らなくて、進みがかなり遅かった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"The user expresses a negative feeling and poor progress, but does not transform that into a constructive or silver-lining perspective. It remains a straightforward complaint.\"}],\"n_events\":3,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 950,
+   "completion_tokens": 264,
+   "total_tokens": 1214,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

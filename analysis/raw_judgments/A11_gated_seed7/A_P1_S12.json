@@ -1,0 +1,83 @@
+{
+ "tag": "A_P1_S12",
+ "cond": "A",
+ "pid": "P1",
+ "session": 12,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "low"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "寝坊した",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "寝坊という明確なネガティブ出来事があり、それを『朝に少し余裕を持って動く練習になった』と意味づけし直しています。文脈上、これはユーザー自身の自発的な再解釈です。"
+   },
+   {
+    "event": "ゼミの資料に少し手をつけられた",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "前の寝坊や一日の不調というネガティブ文脈に対して、『全然ダメな一日だけではなかった』と肯定的に捉え直しています。AIの言い回しの単なる反復ではなく、ユーザー自身の整理です。"
+   },
+   {
+    "event": "スマホを見すぎた",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "スマホを見すぎたという問題行動が明示され、その一方で『今日は落ち着いていた時間もあった』とバランスを取りながら、次につなげる前向きな解釈をしています。これはユーザー自身の再フレームです。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 3
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF60hM61ePfjzFd8wROWwAccw6gb",
+  "object": "chat.completion",
+  "created": 1795166480,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"寝坊した\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"寝坊という明確なネガティブ出来事があり、それを『朝に少し余裕を持って動く練習になった』と意味づけし直しています。文脈上、これはユーザー自身の自発的な再解釈です。\"},{\"event\":\"ゼミの資料に少し手をつけられた\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"前の寝坊や一日の不調というネガティブ文脈に対して、『全然ダメな一日だけではなかった』と肯定的に捉え直しています。AIの言い回しの単なる反復ではなく、ユーザー自身の整理です。\"},{\"event\":\"スマホを見すぎた\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"スマホを見すぎたという問題行動が明示され、その一方で『今日は落ち着いていた時間もあった』とバランスを取りながら、次につなげる前向きな解釈をしています。これはユーザー自身の再フレームです。\"}],\"n_events\":3,\"y_sum\":3}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 857,
+   "completion_tokens": 325,
+   "total_tokens": 1182,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

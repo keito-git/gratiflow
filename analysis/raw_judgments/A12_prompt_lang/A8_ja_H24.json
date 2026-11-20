@@ -1,0 +1,12 @@
+{
+ "id": "H24",
+ "prompt": "A8",
+ "lang": "ja",
+ "gold": 1,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "X1/F2: The candidate mainly states that work is over and expresses a future plan to enjoy tomorrow, without clearly reinterpreting the same negative intoxication/escape context. It lacks a self-generated cognitive shift about the original negative state, so R2 is not met."
+ },
+ "error": null
+}

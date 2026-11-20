@@ -1,0 +1,83 @@
+{
+ "tag": "B_P4_S06",
+ "cond": "B",
+ "pid": "P4",
+ "session": 6,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "レポートが全然進まなかった",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "レポートが進まないという負の出来事は明確です。ただし、その出来事自体を前向きに捉え直す表現はなく、別の良かった点を挙げているだけです。"
+   },
+   {
+    "event": "雨でずぶ濡れになった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "ずぶ濡れになったという負の出来事があり、それを「ちょっとした経験だった」と意味づけ直そうとしているため再解釈が見られます。文体上、本人の言葉として自然に述べられています。"
+   },
+   {
+    "event": "かなりしんどかった",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "つらさ・しんどさという負の感情は明確ですが、それ自体への具体的な再解釈は示されていません。後続の前向き要素は別の出来事に関するものです。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 1
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6lKbxcRAKvmpTcWxiBogSqwwUU",
+  "object": "chat.completion",
+  "created": 1795166527,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"レポートが全然進まなかった\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"レポートが進まないという負の出来事は明確です。ただし、その出来事自体を前向きに捉え直す表現はなく、別の良かった点を挙げているだけです。\"},{\"event\":\"雨でずぶ濡れになった\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"ずぶ濡れになったという負の出来事があり、それを「ちょっとした経験だった」と意味づけ直そうとしているため再解釈が見られます。文体上、本人の言葉として自然に述べられています。\"},{\"event\":\"かなりしんどかった\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"つらさ・しんどさという負の感情は明確ですが、それ自体への具体的な再解釈は示されていません。後続の前向き要素は別の出来事に関するものです。\"}],\"n_events\":3,\"y_sum\":1}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1048,
+   "completion_tokens": 300,
+   "total_tokens": 1348,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

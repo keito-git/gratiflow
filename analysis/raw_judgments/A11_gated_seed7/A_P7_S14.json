@@ -1,0 +1,83 @@
+{
+ "tag": "A_P7_S14",
+ "cond": "A",
+ "pid": "P7",
+ "session": 14,
+ "stored": {
+  "neg_count_reframe": 5,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "発表で何度も言葉が詰まってしまって、かなり焦った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "負の出来事と感情は明確ですが、それを前向きに捉え直す表現はありません。AIの例にあった内容をそのまま述べているだけで、本人独自の再解釈も見られません。"
+   },
+   {
+    "event": "先生の質問にすぐ答えられなくて、かなり恥ずかしかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "恥ずかしさという負の感情は述べられていますが、その出来事の意味を肯定的に変える再解釈はありません。"
+   },
+   {
+    "event": "家に帰ってからも疲れが強くて、課題を少し進めるのがやっとだった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "疲れやしんどさは明確ですが、そこからのポジティブな見方や成長の捉え直しは示されていません。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6NHzAAVSjDLU4uGFmNPOM75d1Z",
+  "object": "chat.completion",
+  "created": 1795166503,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"発表で何度も言葉が詰まってしまって、かなり焦った\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"負の出来事と感情は明確ですが、それを前向きに捉え直す表現はありません。AIの例にあった内容をそのまま述べているだけで、本人独自の再解釈も見られません。\"},{\"event\":\"先生の質問にすぐ答えられなくて、かなり恥ずかしかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"恥ずかしさという負の感情は述べられていますが、その出来事の意味を肯定的に変える再解釈はありません。\"},{\"event\":\"家に帰ってからも疲れが強くて、課題を少し進めるのがやっとだった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"疲れやしんどさは明確ですが、そこからのポジティブな見方や成長の捉え直しは示されていません。\"}],\"n_events\":3,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1014,
+   "completion_tokens": 312,
+   "total_tokens": 1326,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

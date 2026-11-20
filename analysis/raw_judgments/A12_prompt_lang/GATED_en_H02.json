@@ -1,0 +1,23 @@
+{
+ "id": "H02",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "seeing a man standing just in his boxers shaking trying to hail down cabs",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "The text clearly refers to an awkward or uncomfortable scene, but the user does not reinterpret that specific event in a positive or growth-oriented way. Instead, it shifts to a general rule about minding other people's business, which is not a reframe of the event itself."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

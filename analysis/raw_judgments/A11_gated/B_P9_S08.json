@@ -1,0 +1,74 @@
+{
+ "tag": "B_P9_S08",
+ "cond": "B",
+ "pid": "P9",
+ "session": 8,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "午後はレポートを進めようと思ったが、あまり集中できず思ったより進まなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "Negative experience is clearly stated: the report did not go well and concentration was low. However, there is no deliberate positive reinterpretation of this same issue."
+   },
+   {
+    "event": "帰りの電車が少し遅れて、家に着くのが遅くなって疲れた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "A negative event and resulting fatigue are explicitly mentioned. The text does not reframe this delay in a positive or growth-oriented way."
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF2Nd8Ua77VcmeRxf2M8lQ82zjzs",
+  "object": "chat.completion",
+  "created": 1795166255,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"午後はレポートを進めようと思ったが、あまり集中できず思ったより進まなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"Negative experience is clearly stated: the report did not go well and concentration was low. However, there is no deliberate positive reinterpretation of this same issue.\"},{\"event\":\"帰りの電車が少し遅れて、家に着くのが遅くなって疲れた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"A negative event and resulting fatigue are explicitly mentioned. The text does not reframe this delay in a positive or growth-oriented way.\"}],\"n_events\":2,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1062,
+   "completion_tokens": 188,
+   "total_tokens": 1250,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

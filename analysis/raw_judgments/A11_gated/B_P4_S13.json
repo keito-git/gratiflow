@@ -1,0 +1,83 @@
+{
+ "tag": "B_P4_S13",
+ "cond": "B",
+ "pid": "P4",
+ "session": 13,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "課題を進めてみたものの、まだ全部は終わらず少し焦りました",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "課題が終わっていないことと焦りという否定的な出来事・感情は明確です。ただし、その出来事を前向きに捉え直す表現はありません。"
+   },
+   {
+    "event": "夜にやろうと思っていたことまで十分にできなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "予定していたことを十分にできなかったという否定的な状況が述べられていますが、意味を変える再解釈は見られません。"
+   },
+   {
+    "event": "明日も続きをやらないといけないので、少し気が重い",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "続きの課題をやらなければならないことへの気の重さは否定的な感情です。しかし、それを成長や前向きな意味に変える再フレームは含まれていません。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF256YziFeKlUSnlaKK2xmS9mRgW",
+  "object": "chat.completion",
+  "created": 1795166237,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"課題を進めてみたものの、まだ全部は終わらず少し焦りました\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"課題が終わっていないことと焦りという否定的な出来事・感情は明確です。ただし、その出来事を前向きに捉え直す表現はありません。\"\n    },\n    {\n      \"event\": \"夜にやろうと思っていたことまで十分にできなかった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"予定していたことを十分にできなかったという否定的な状況が述べられていますが、意味を変える再解釈は見られません。\"\n    },\n    {\n      \"event\": \"明日も続きをやらないといけないので、少し気が重い\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"続きの課題をやらなければならないことへの気の重さは否定的な感情です。しかし、それを成長や前向きな意味に変える再フレームは含まれていません。\"\n    }\n  ],\n  \"n_events\": 3,\n  \"y_sum\": 0\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 970,
+   "completion_tokens": 380,
+   "total_tokens": 1350,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "tag": "B_P8_S02",
+ "cond": "B",
+ "pid": "P8",
+ "session": 2,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "別のレポートがまだあまり進んでいないことに気づいて、焦った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "進んでいないことへの焦りという負の出来事は明確です。ただし、この文にはそれを前向きに捉え直す再解釈がなく、不安を述べているだけです。"
+   },
+   {
+    "event": "やることが残っているのを見たら、気持ちが少し重くなって、落ち着かない感じがあった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "残っている課題に対する重さや落ち着かなさが明示されていますが、意味づけの変換はありません。単にネガティブな感情の描写にとどまっています。"
+   },
+   {
+    "event": "最後にその不安が残ったままだった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "不安が残っているという負の感情はありますが、それを成長や前向きな意味に変える再フレームは示されていません。"
+   },
+   {
+    "event": "今日は全体としては悪くなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F5",
+    "reason": "一見すると肯定的ですが、これは別の出来事全体の評価であり、直前の不安や焦りを言い換えたものではありません。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6zVjrMcSUFrW6WiNBwbC3lNnE2",
+  "object": "chat.completion",
+  "created": 1795166541,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"別のレポートがまだあまり進んでいないことに気づいて、焦った\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"進んでいないことへの焦りという負の出来事は明確です。ただし、この文にはそれを前向きに捉え直す再解釈がなく、不安を述べているだけです。\"},{\"event\":\"やることが残っているのを見たら、気持ちが少し重くなって、落ち着かない感じがあった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"残っている課題に対する重さや落ち着かなさが明示されていますが、意味づけの変換はありません。単にネガティブな感情の描写にとどまっています。\"},{\"event\":\"最後にその不安が残ったままだった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"不安が残っているという負の感情はありますが、それを成長や前向きな意味に変える再フレームは示されていません。\"},{\"event\":\"今日は全体としては悪くなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F5\",\"reason\":\"一見すると肯定的ですが、これは別の出来事全体の評価であり、直前の不安や焦りを言い換えたものではありません。\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1045,
+   "completion_tokens": 392,
+   "total_tokens": 1437,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

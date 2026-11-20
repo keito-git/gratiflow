@@ -1,0 +1,83 @@
+{
+ "tag": "B_P9_S02",
+ "cond": "B",
+ "pid": "P9",
+ "session": 2,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "午後のレポートがほとんど書けなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "Negative experience is clearly stated, but there is no positive or growth-oriented reinterpretation of not being able to write the report. It is described only as a difficulty."
+   },
+   {
+    "event": "帰りの電車がかなり混んでいて、ずっと立っていた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "The user explicitly mentions fatigue from standing in a crowded train, but does not reframe this hardship into a positive meaning or silver lining."
+   },
+   {
+    "event": "最後は思ったよりしんどかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "This is a negative emotional state, but it is not reinterpreted in a positive or constructive way. The sentence simply reports feeling worse than expected."
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF73sSX0lBuGnXZ7PUcsPhBNUqxW",
+  "object": "chat.completion",
+  "created": 1795166545,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"午後のレポートがほとんど書けなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"Negative experience is clearly stated, but there is no positive or growth-oriented reinterpretation of not being able to write the report. It is described only as a difficulty.\"},{\"event\":\"帰りの電車がかなり混んでいて、ずっと立っていた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"The user explicitly mentions fatigue from standing in a crowded train, but does not reframe this hardship into a positive meaning or silver lining.\"},{\"event\":\"最後は思ったよりしんどかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"This is a negative emotional state, but it is not reinterpreted in a positive or constructive way. The sentence simply reports feeling worse than expected.\"}],\"n_events\":3,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1059,
+   "completion_tokens": 242,
+   "total_tokens": 1301,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

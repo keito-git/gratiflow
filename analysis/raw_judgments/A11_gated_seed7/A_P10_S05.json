@@ -1,0 +1,101 @@
+{
+ "tag": "A_P10_S05",
+ "cond": "A",
+ "pid": "P10",
+ "session": 5,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "英語の課題が思ったより時間がかかって、最後まで終わらなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "負担や未完了という否定的な出来事は述べられていますが、それを前向きに捉え直す明確な再解釈はありません。最後まで終わらなかった事実をそのまま述べているだけです。"
+   },
+   {
+    "event": "文法のところで何回も止まってしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "つまずきという否定的な出来事はありますが、これを成長や学びとして意味づける再解釈は示されていません。単なる困難の報告です。"
+   },
+   {
+    "event": "だいぶ疲れた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "疲労という否定的な感情は明示されていますが、それを別の意味に転換する表現はありません。"
+   },
+   {
+    "event": "集中はあまり続かなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "集中できなかったという否定的な状態は述べられていますが、そこからの肯定的な見方や学びへの変換はありません。"
+   },
+   {
+    "event": "今日は全体としては少し進められた",
+    "R1": false,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F1",
+    "reason": "これは肯定的な進捗の述懐であり、負の出来事の再解釈ではありません。"
+   }
+  ],
+  "n_events": 5,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6XHZgF21lCnxr2JQwoso7UBonL",
+  "object": "chat.completion",
+  "created": 1795166513,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"英語の課題が思ったより時間がかかって、最後まで終わらなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"負担や未完了という否定的な出来事は述べられていますが、それを前向きに捉え直す明確な再解釈はありません。最後まで終わらなかった事実をそのまま述べているだけです。\"},{\"event\":\"文法のところで何回も止まってしまった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"つまずきという否定的な出来事はありますが、これを成長や学びとして意味づける再解釈は示されていません。単なる困難の報告です。\"},{\"event\":\"だいぶ疲れた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"疲労という否定的な感情は明示されていますが、それを別の意味に転換する表現はありません。\"},{\"event\":\"集中はあまり続かなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"集中できなかったという否定的な状態は述べられていますが、そこからの肯定的な見方や学びへの変換はありません。\"},{\"event\":\"今日は全体としては少し進められた\",\"R1\":false,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F1\",\"reason\":\"これは肯定的な進捗の述懐であり、負の出来事の再解釈ではありません。\"}],\"n_events\":5,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 969,
+   "completion_tokens": 432,
+   "total_tokens": 1401,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

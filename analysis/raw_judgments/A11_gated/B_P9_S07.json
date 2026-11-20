@@ -1,0 +1,92 @@
+{
+ "tag": "B_P9_S07",
+ "cond": "B",
+ "pid": "P9",
+ "session": 7,
+ "stored": {
+  "neg_count_reframe": 5,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "1つ目の講義が難しくてノートが追いつかなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "難しさと追いつけなさという負の出来事は明確です。ただし、これを前向きに捉え直す表現はなく、単なる出来事の記述にとどまっています。"
+   },
+   {
+    "event": "午後に図書館でレポートを進めるつもりだったが、スマホを見てあまり進まなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "予定通り進められなかったという負の出来事が述べられています。しかし、その出来事を成長や学びに変える再解釈はありません。"
+   },
+   {
+    "event": "提出期限を勘違いしていた課題がまだ終わっていないことに気づいてかなり焦った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "期限の勘違いと焦りという負の感情・出来事が明示されていますが、そこからの前向きな意味づけは示されていません。"
+   },
+   {
+    "event": "帰り道に雨に降られて傘もなく少し濡れた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "雨に降られて濡れたという不快な出来事があります。ただし、それを別の意味に捉え直す記述はありません。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF2N1qyMYlpjGhSCrg4Lj7Olteoc",
+  "object": "chat.completion",
+  "created": 1795166255,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"1つ目の講義が難しくてノートが追いつかなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"難しさと追いつけなさという負の出来事は明確です。ただし、これを前向きに捉え直す表現はなく、単なる出来事の記述にとどまっています。\"},{\"event\":\"午後に図書館でレポートを進めるつもりだったが、スマホを見てあまり進まなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"予定通り進められなかったという負の出来事が述べられています。しかし、その出来事を成長や学びに変える再解釈はありません。\"},{\"event\":\"提出期限を勘違いしていた課題がまだ終わっていないことに気づいてかなり焦った\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"期限の勘違いと焦りという負の感情・出来事が明示されていますが、そこからの前向きな意味づけは示されていません。\"},{\"event\":\"帰り道に雨に降られて傘もなく少し濡れた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"雨に降られて濡れたという不快な出来事があります。ただし、それを別の意味に捉え直す記述はありません。\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1020,
+   "completion_tokens": 399,
+   "total_tokens": 1419,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

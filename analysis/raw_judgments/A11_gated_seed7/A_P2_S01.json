@@ -1,0 +1,92 @@
+{
+ "tag": "A_P2_S01",
+ "cond": "A",
+ "pid": "P2",
+ "session": 1,
+ "stored": {
+  "neg_count_reframe": 5,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "朝から眠かった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "眠さという負の状態は明確ですが、その意味を前向きに捉え直す表現はありません。授業に出席したことは別の出来事であり、この眠さの再解釈にはなっていません。"
+   },
+   {
+    "event": "レポートの締め切りを勘違いしていてかなり焦った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "締め切りの勘違いと焦りという負の出来事は述べられていますが、そこから肯定的・成長的な意味づけへの転換がありません。単に状況説明にとどまっています。"
+   },
+   {
+    "event": "課題の内容がまだよくわからなくて、調べても頭に入ってこない",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "理解できないという困難は示されていますが、これを学びや気づきなどの前向きな解釈に変えていません。ネガティブな体験の記述のみです。"
+   },
+   {
+    "event": "帰りは雨で傘もなくて、服が少し濡れて疲れた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "雨で濡れて疲れたという不快な出来事はありますが、その出来事を別の意味に捉え直す記述はありません。単なる出来事の列挙です。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF60QO7qUyZbYrEPMefrCSWRvC1Z",
+  "object": "chat.completion",
+  "created": 1795166480,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"朝から眠かった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"眠さという負の状態は明確ですが、その意味を前向きに捉え直す表現はありません。授業に出席したことは別の出来事であり、この眠さの再解釈にはなっていません。\"},{\"event\":\"レポートの締め切りを勘違いしていてかなり焦った\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"締め切りの勘違いと焦りという負の出来事は述べられていますが、そこから肯定的・成長的な意味づけへの転換がありません。単に状況説明にとどまっています。\"},{\"event\":\"課題の内容がまだよくわからなくて、調べても頭に入ってこない\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"理解できないという困難は示されていますが、これを学びや気づきなどの前向きな解釈に変えていません。ネガティブな体験の記述のみです。\"},{\"event\":\"帰りは雨で傘もなくて、服が少し濡れて疲れた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"雨で濡れて疲れたという不快な出来事はありますが、その出来事を別の意味に捉え直す記述はありません。単なる出来事の列挙です。\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1069,
+   "completion_tokens": 410,
+   "total_tokens": 1479,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

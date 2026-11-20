@@ -1,0 +1,23 @@
+{
+ "id": "H17",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "not releasing the December past paper for March students",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "The user clearly identifies a frustrating negative situation, but only repeats the complaint and wish for an explanation. There is no deliberate positive reinterpretation of that same event."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

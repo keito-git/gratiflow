@@ -1,0 +1,23 @@
+{
+ "id": "H55",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "exhausted / not having the focus for Doctor Who tonight",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "The user clearly states a negative state of exhaustion and low focus. However, the candidate text only expresses a hope to watch Doctor Who tomorrow and does not reinterpret the exhaustion or tonight's limitation in a positive or growth-oriented way."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

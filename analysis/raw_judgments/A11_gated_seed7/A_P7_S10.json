@@ -1,0 +1,101 @@
+{
+ "tag": "A_P7_S10",
+ "cond": "A",
+ "pid": "P7",
+ "session": 10,
+ "stored": {
+  "neg_count_reframe": 5,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "朝から寝坊して1限に遅れた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "遅刻したことや焦りは明確な負の出来事ですが、その出来事を前向きに捉え直す記述はありません。 AIの例をそのままではなく、ユーザー自身の再解釈も見られません。"
+   },
+   {
+    "event": "授業もあまり集中できなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "集中できなかったという否定的状態は述べられていますが、そこからの意味づけの転換はありません。単なる事実の列挙です。"
+   },
+   {
+    "event": "レポートも全然進まず、提出までに間に合うか不安",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "レポートが進まず不安という負の感情が明示されていますが、これを成長や良い面へ転じる再解釈はありません。"
+   },
+   {
+    "event": "駅も人が多くて疲れた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "人混みで疲れたという否定的体験はありますが、そこに対するポジティブな見方の転換は示されていません。"
+   },
+   {
+    "event": "帰ってきたときにはもう何もやる気が出なかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "やる気が出ないという負の感情は述べられていますが、別の意味に捉え直す表現はありません。"
+   }
+  ],
+  "n_events": 5,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6MdgNggw6kk8QdEFDVEnA0eOxX",
+  "object": "chat.completion",
+  "created": 1795166502,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"朝から寝坊して1限に遅れた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"遅刻したことや焦りは明確な負の出来事ですが、その出来事を前向きに捉え直す記述はありません。 AIの例をそのままではなく、ユーザー自身の再解釈も見られません。\"},{\"event\":\"授業もあまり集中できなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"集中できなかったという否定的状態は述べられていますが、そこからの意味づけの転換はありません。単なる事実の列挙です。\"},{\"event\":\"レポートも全然進まず、提出までに間に合うか不安\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"レポートが進まず不安という負の感情が明示されていますが、これを成長や良い面へ転じる再解釈はありません。\"},{\"event\":\"駅も人が多くて疲れた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"人混みで疲れたという否定的体験はありますが、そこに対するポジティブな見方の転換は示されていません。\"},{\"event\":\"帰ってきたときにはもう何もやる気が出なかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"やる気が出ないという負の感情は述べられていますが、別の意味に捉え直す表現はありません。\"}],\"n_events\":5,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1003,
+   "completion_tokens": 447,
+   "total_tokens": 1450,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

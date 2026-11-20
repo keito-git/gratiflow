@@ -1,0 +1,12 @@
+{
+ "id": "H16",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "F1/F5: the candidate is a stand-alone statement about other parents and the speaker’s own parents, but it does not clearly reframe a specific negative event from the context (which is empty here). It reads as simple comparison/complaint rather than a self-generated reinterpretation, so R1/R2/R3 are not satisfied."
+ },
+ "error": null
+}

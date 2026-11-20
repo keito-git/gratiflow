@@ -1,0 +1,83 @@
+{
+ "tag": "A_P7_S04",
+ "cond": "A",
+ "pid": "P7",
+ "session": 4,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "締め切りが近い課題が全然進んでいなくて、かなり焦った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "課題が進んでいないことへの焦りという否定的な出来事は明確にある。だが、その出来事を前向きに捉え直す再解釈はなく、状態の説明と休息の意向にとどまっている。"
+   },
+   {
+    "event": "やることが多くて頭が重くて、気持ちも落ち着かなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "負担が多くて気持ちが落ち着かないという否定的感情が述べられている。しかし、それを意味づけし直すような明確なリフレーミングは見られない。"
+   },
+   {
+    "event": "全体としては不安のほうが強かった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "不安が強いという否定的な感情は明示されているが、それに対するポジティブな再解釈はない。前向きな要素を認めてはいるものの、不安そのものの意味を変える形ではない。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6JW2NaA1xMNaCfJ6ldFvolUDtA",
+  "object": "chat.completion",
+  "created": 1795166499,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"締め切りが近い課題が全然進んでいなくて、かなり焦った\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"課題が進んでいないことへの焦りという否定的な出来事は明確にある。だが、その出来事を前向きに捉え直す再解釈はなく、状態の説明と休息の意向にとどまっている。\"},{\"event\":\"やることが多くて頭が重くて、気持ちも落ち着かなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"負担が多くて気持ちが落ち着かないという否定的感情が述べられている。しかし、それを意味づけし直すような明確なリフレーミングは見られない。\"},{\"event\":\"全体としては不安のほうが強かった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"不安が強いという否定的な感情は明示されているが、それに対するポジティブな再解釈はない。前向きな要素を認めてはいるものの、不安そのものの意味を変える形ではない。\"}],\"n_events\":3,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 977,
+   "completion_tokens": 346,
+   "total_tokens": 1323,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

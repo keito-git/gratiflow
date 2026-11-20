@@ -1,0 +1,12 @@
+{
+ "id": "H20",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "F5/X1: the candidate mainly describes a desired future self-care plan ('want a night to myself') and the current exhaustion, but does not reinterpret the negative situation itself. There is no clear R2 reappraisal of the same event, so SRR is not met."
+ },
+ "error": null
+}

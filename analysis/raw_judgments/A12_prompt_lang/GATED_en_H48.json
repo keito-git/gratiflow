@@ -1,0 +1,32 @@
+{
+ "id": "H48",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 1,
+ "parsed": {
+  "events": [
+   {
+    "event": "husband told me he was leaving me after 12 years and 4 kids",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "The text clearly refers to the painful breakup and reframes it as 'a new chapter begins' and 'single and free.' This appears to be the user's own reinterpretation rather than a direct echo of the prior prompt."
+   },
+   {
+    "event": "single and worried",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "The anxiety about being single is explicitly present, and the user reframes it with a positive, freedom-oriented perspective. The wording suggests an original self-generated reframing."
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 2
+ },
+ "error": null
+}

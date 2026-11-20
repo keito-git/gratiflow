@@ -1,0 +1,83 @@
+{
+ "tag": "B_P3_S08",
+ "cond": "B",
+ "pid": "P3",
+ "session": 8,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": true,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "ゼミの課題が思ったより進まず少し焦った",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "課題が進まず焦ったという明確な否定的出来事があり、それを「完璧を求めすぎていた」「見直すきっかけになった」と捉え直している。表現はユーザー自身の言葉で、AIの文をそのまま繰り返してはいない。"
+   },
+   {
+    "event": "最初から完璧にしようとしすぎていたのかもしれない",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "完璧主義への気づきは、うまくいかなかった原因を成長の材料として意味づけ直している。ユーザー自身の内省として述べられており、自己生成の再解釈と判断できる。"
+   },
+   {
+    "event": "時間がかかった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "時間がかかったことを、内容を見直すきっかけになったと肯定的に再解釈している。同じ出来事に対するユーザー独自のリフレーミングがある。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 3
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF24LIP7HpLrxFKHcyb93DTqz3LL",
+  "object": "chat.completion",
+  "created": 1795166236,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"ゼミの課題が思ったより進まず少し焦った\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"課題が進まず焦ったという明確な否定的出来事があり、それを「完璧を求めすぎていた」「見直すきっかけになった」と捉え直している。表現はユーザー自身の言葉で、AIの文をそのまま繰り返してはいない。\"},{\"event\":\"最初から完璧にしようとしすぎていたのかもしれない\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"完璧主義への気づきは、うまくいかなかった原因を成長の材料として意味づけ直している。ユーザー自身の内省として述べられており、自己生成の再解釈と判断できる。\"},{\"event\":\"時間がかかった\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"時間がかかったことを、内容を見直すきっかけになったと肯定的に再解釈している。同じ出来事に対するユーザー独自のリフレーミングがある。\"}],\"n_events\":3,\"y_sum\":3}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1042,
+   "completion_tokens": 329,
+   "total_tokens": 1371,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

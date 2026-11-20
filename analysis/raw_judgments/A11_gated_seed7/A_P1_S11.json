@@ -1,0 +1,65 @@
+{
+ "tag": "A_P1_S11",
+ "cond": "A",
+ "pid": "P1",
+ "session": 11,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 1,
+  "spontaneous_reframe": true,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "low"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "ゼミの発表準備が遅れている",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "準備が遅れているという否定的な状況が明示されている。これを「考えすぎているから」「急いで適当にまとめるよりはいい」と意味づけ直し、さらに少しでも進めたことに価値を見出しているため、本人による再解釈が成立している。"
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 1
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF60jHjolk2jWG3scgu6R6T5hwNC",
+  "object": "chat.completion",
+  "created": 1795166480,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"ゼミの発表準備が遅れている\",\n      \"R1\": true,\n      \"R2\": true,\n      \"R3\": true,\n      \"y\": 1,\n      \"failed_code\": \"none\",\n      \"reason\": \"準備が遅れているという否定的な状況が明示されている。これを「考えすぎているから」「急いで適当にまとめるよりはいい」と意味づけ直し、さらに少しでも進めたことに価値を見出しているため、本人による再解釈が成立している。\"\n    }\n  ],\n  \"n_events\": 1,\n  \"y_sum\": 1\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 838,
+   "completion_tokens": 177,
+   "total_tokens": 1015,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

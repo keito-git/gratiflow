@@ -1,0 +1,92 @@
+{
+ "tag": "A_P3_S03",
+ "cond": "A",
+ "pid": "P3",
+ "session": 3,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "発表のときにかなり緊張して、うまく話せたか自信がない",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "不安や緊張という否定的な状態は明確にあるが、それを前向きに捉え直す表現はない。AIの例にあるような肯定的な再解釈も示されていない。"
+   },
+   {
+    "event": "朝は起きるのが遅くて、勉強時間もほとんど取れなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "勉強時間が取れなかったという否定的な出来事はあるが、そこから意味を変える再解釈はない。単なる事実の説明にとどまっている。"
+   },
+   {
+    "event": "レポートを進めようとしたけれど、内容がまとまらず途中で止まってしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "作業が進まず止まったという否定的な出来事は明示されているが、ポジティブな見方への転換はない。"
+   },
+   {
+    "event": "やることが多くて疲れた一日だった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "疲れたという否定的な感情はあるが、それを成長や前向きな意味に捉え直す記述はない。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1I0RelAoWOf3l3AitLEShNAxwE",
+  "object": "chat.completion",
+  "created": 1795166188,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"発表のときにかなり緊張して、うまく話せたか自信がない\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"不安や緊張という否定的な状態は明確にあるが、それを前向きに捉え直す表現はない。AIの例にあるような肯定的な再解釈も示されていない。\"},{\"event\":\"朝は起きるのが遅くて、勉強時間もほとんど取れなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"勉強時間が取れなかったという否定的な出来事はあるが、そこから意味を変える再解釈はない。単なる事実の説明にとどまっている。\"},{\"event\":\"レポートを進めようとしたけれど、内容がまとまらず途中で止まってしまった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"作業が進まず止まったという否定的な出来事は明示されているが、ポジティブな見方への転換はない。\"},{\"event\":\"やることが多くて疲れた一日だった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"疲れたという否定的な感情はあるが、それを成長や前向きな意味に捉え直す記述はない。\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 991,
+   "completion_tokens": 402,
+   "total_tokens": 1393,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

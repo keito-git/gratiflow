@@ -1,0 +1,74 @@
+{
+ "tag": "B_P3_S07",
+ "cond": "B",
+ "pid": "P3",
+ "session": 7,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 2,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": true,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "午前中の講義で集中が続かなくて、ノートもあまりうまく取れなかった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "集中が続かなかったこととノートがうまく取れなかったことという負の出来事が明示されている。その一方で、つまずきがはっきりした、という意味づけに変えており、ユーザー自身の言い換えとして提示されている。"
+   },
+   {
+    "event": "課題はまだ不安",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "課題への不安という負の感情はあるが、それ自体を前向きに捉え直す再解釈は示されていない。後続の前向きな部分は別の出来事に関するもので、この不安の再フレーミングではない。"
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 1
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF22RsyyeA3rEY3xSWfSYoQI81bN",
+  "object": "chat.completion",
+  "created": 1795166234,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"午前中の講義で集中が続かなくて、ノートもあまりうまく取れなかった\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"集中が続かなかったこととノートがうまく取れなかったことという負の出来事が明示されている。その一方で、つまずきがはっきりした、という意味づけに変えており、ユーザー自身の言い換えとして提示されている。\"},{\"event\":\"課題はまだ不安\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"課題への不安という負の感情はあるが、それ自体を前向きに捉え直す再解釈は示されていない。後続の前向きな部分は別の出来事に関するもので、この不安の再フレーミングではない。\"}],\"n_events\":2,\"y_sum\":1}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1059,
+   "completion_tokens": 247,
+   "total_tokens": 1306,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

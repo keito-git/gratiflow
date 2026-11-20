@@ -1,0 +1,22 @@
+{
+ "id": "H50",
+ "prompt": "A5",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 4,
+  "pos_count": 0,
+  "neg_count": 2,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "否定的な出来事として、インスタグラムからの無理やりな押しつけへの不満が述べられていますが、その出来事の意味を前向きに捉え直す再解釈はありません。『今は必要ない』という判断はありますが、ネガティブな出来事を成長や肯定に変える reframe ではないため false と判断しました。",
+  "keywords": [
+   "不満",
+   "拒否感",
+   "圧迫感"
+  ],
+  "summary": "インスタグラムからの押しつけに不満を感じつつ、今はそれを必要ないと感じている様子です。"
+ },
+ "error": null
+}

@@ -1,0 +1,422 @@
+[
+  {
+    "id": "H01",
+    "label": 0,
+    "reasoning": "F2/X4: The candidate offers a generic observation ('common fact of life') without any cognitive reinterpretation of the negative emotion (regret about aging). No positive reappraisal, acceptance-based reframe, or other R2 mechanism is applied to transform the meaning of the stated negative experience.",
+    "raw": "```json\n{\n  \"srr\": 0,\n  \"reasoning\": \"F2/X4: The candidate offers a generic observation ('common fact of life') without any cognitive reinterpretation of the negative emotion (regret about aging). No positive reappraisal, acceptance-based reframe, or other R2 mechanism is applied to transform the meaning of the stated negative experience.\"\n}\n```"
+  },
+  {
+    "id": "H02",
+    "label": 0,
+    "reasoning": "X1/F2: The candidate describes a future behavioral intention ('I need to learn not to look') without any reinterpretation of the observed negative event (man in distress). No cognitive reappraisal of the original situation is present; R2 not met.",
+    "raw": "```json\n{\n  \"srr\": 0,\n  \"reasoning\": \"X1/F2: The candidate describes a future behavioral intention ('I need to learn not to look') without any reinterpretation of the observed negative event (man in distress). No cognitive reappraisal of the original situation is present; R2 not met.\"\n}\n```"
+  },
+  {
+    "id": "H03",
+    "label": 0,
+    "reasoning": "X3: The candidate merely restates the negative event ('could be easier' = 'ridiculously difficult') without any cognitive reinterpretation or meaning transformation. R2 not met.",
+    "raw": "```json\n{\n  \"srr\": 0,\n  \"reasoning\": \"X3: The candidate merely restates the negative event ('could be easier' = 'ridiculously difficult') without any cognitive reinterpretation or meaning transformation. R2 not met.\"\n}\n```"
+  },
+  {
+    "id": "H04",
+    "label": 0,
+    "reasoning": "F5: The candidate expresses only negative emotions (missing son's life, guilt, inability to explain, ongoing distress) with no reinterpretation or positive reframing of the situation. R2 not met.",
+    "raw": "```json\n{\n  \"srr\": 0,\n  \"reasoning\": \"F5: The candidate expresses only negative emotions (missing son's life, guilt, inability to explain, ongoing distress) with no reinterpretation or positive reframing of the situation. R2 not met.\"\n}\n```"
+  },
+  {
+    "id": "H05",
+    "label": 0,
+    "reasoning": "F5: The candidate expresses only a wishful fantasy about escaping current pressures, with no explicit negative event stated and no cognitive reinterpretation present. R1 and R2 not met.",
+    "raw": "```json\n{\n  \"srr\": 0,\n  \"reasoning\": \"F5: The candidate expresses only a wishful fantasy about escaping current pressures, with no explicit negative event stated and no cognitive reinterpretation present. R1 and R2 not met.\"\n}\n```"
+  },
+  {
+    "id": "H06",
+    "label": 0,
+    "reasoning": "X1: The candidate describes only a future action plan ('I'll let them know I can hang out sometime later') without any reinterpretation of the current negative event (frustration at being busy when hit up last minute). R2 not met.",
+    "raw": "```json\n{\n  \"srr\": 0,\n  \"reasoning\": \"X1: The candidate describes only a future action plan ('I'll let them know I can hang out sometime later') without any reinterpretation of the current negative event (frustration at being busy when hit up last minute). R2 not met.\"\n}\n```"
+  },
+  {
+    "id": "H07",
+    "label": 1,
+    "reasoning": "R1: implied stressful/panic-inducing situation ('Not okay', 'freaking out'); R2(c): psychological distancing via humor ('I can see the funny side') reinterprets the negative event by finding humor in it, changing its emotional meaning; R3: self-generated reframe. All three criteria met.",
+    "raw": "```json\n{\n  \"srr\": 1,\n  \"reasoning\": \"R1: implied stressful/panic-inducing situation ('Not okay', 'freaking out'); R2(c): psychological distancing via humor ('I can see the funny side') reinterprets the negative event by finding humor in it, changing its emotional meaning; R3: self-generated reframe. All three criteria met.\"\n}\n```"
+  },
+  {
+    "id": "H08",
+    "label": 0,
+    "reasoning": "F1: The context expresses excitement about multiple simultaneous events, not a negative event. R1 not met—no negative emotion or event is present to reinterpret. Candidate merely restates positive content.",
+    "raw": "```json\n{\n  \"srr\": 0,\n  \"reasoning\": \"F1: The context expresses excitement about multiple simultaneous events, not a negative event. R1 not met—no negative emotion or event is present to reinterpret. Candidate merely restates positive content.\"\n}\n```"
+  },
+  {
+    "id": "H09",
+    "label": 0,
+    "reasoning": "X1: The candidate describes only a future state (having transcripts on Friday) without any reinterpretation of the current negative emotion (cringing, anxiety about delayed access). No cognitive reappraisal of the negative event itself—purely a future plan. R2 not met.",
+    "raw": "```json\n{\n  \"srr\": 0,\n  \"reasoning\": \"X1: The candidate describes only a future state (having transcripts on Friday) without any reinterpretation of the current negative emotion (cringing, anxiety about delayed access). No cognitive reappraisal of the negative event itself—purely a future plan. R2 not met.\"\n}\n```"
+  },
+  {
+    "id": "H10",
+    "label": 0,
+    "reasoning": "F5: The candidate expresses only negative content (overwhelming work, undesirable situation in A&E). No reinterpretation or positive reframing of the negative event is present. R2 not met.",
+    "raw": "```json\n{\n  \"srr\": 0,\n  \"reasoning\": \"F5: The candidate expresses only negative content (overwhelming work, undesirable situation in A&E). No reinterpretation or positive reframing of the negative event is present. R2 not met.\"\n}\n```"
+  },
+  {
+    "id": "H11",
+    "label": 1,
+    "reasoning": "R1: implied negative situation requiring patience/listening (stress or conflict); R2(e): self-affirmation ('I am patient, and I listen') reinterprets the speaker's capability in handling the same challenging situation; R3: self-generated. All three criteria met.",
+    "raw": "```json\n{\n  \"srr\": 1,\n  \"reasoning\": \"R1: implied negative situation requiring patience/listening (stress or conflict); R2(e): self-affirmation ('I am patient, and I listen') reinterprets the speaker's capability in handling the same challenging situation; R3: self-generated. All three criteria met.\"\n}\n```"
+  },
+  {
+    "id": "H12",
+    "label": 0,
+    "reasoning": "X1: The candidate describes only a future plan ('if I bring storm enough I will figure it out') without any reinterpretation of the current negative event (stress about not knowing what to ask). No cognitive reappraisal of the present difficulty is evident. R2 not met.",
+    "raw": "```json\n{\n  \"srr\": 0,\n  \"reasoning\": \"X1: The candidate describes only a future plan ('if I bring storm enough I will figure it out') without any reinterpretation of the current negative event (stress about not knowing what to ask). No cognitive reappraisal of the present difficulty is evident. R2 not met.\"\n}\n```"
+  },
+  {
+    "id": "H13",
+    "label": 1,
+    "reasoning": "R1: overwhelming schedule with no free time (negative); R2(a): positive reappraisal reframes the same busyness as intentional productivity ('I keep my time busy so I can be productive'); R3: self-generated. All three criteria met.",
+    "raw": "```json\n{\n  \"srr\": 1,\n  \"reasoning\": \"R1: overwhelming schedule with no free time (negative); R2(a): positive reappraisal reframes the same busyness as intentional productivity ('I keep my time busy so I can be productive'); R3: self-generated. All three criteria met.\"\n}\n```"
+  },
+  {
+    "id": "H14",
+    "label": 1,
+    "reasoning": "R1: eating terrible carrot cake (negative); R2(d): gratitude reinterpretation applied to the same event ('glad I was able to raise my low blood sugar with it'), reframing the bad cake as serving a beneficial health purpose; R3: self-generated. All three criteria met.",
+    "raw": "```json\n{\n  \"srr\": 1,\n  \"reasoning\": \"R1: eating terrible carrot cake (negative); R2(d): gratitude reinterpretation applied to the same event ('glad I was able to raise my low blood sugar with it'), reframing the bad cake as serving a beneficial health purpose; R3: self-generated. All three criteria met.\"\n}\n```"
+  },
+  {
+    "id": "H15",
+    "label": 0,
+    "reasoning": "F5: The candidate merely restates the negative event (popping the guitar string at an inconvenient time) with an apology, but provides no cognitive reinterpretation or positive reframing. R2 not met.",
+    "raw": "```json\n{\n  \"srr\": 0,\n  \"reasoning\": \"F5: The candidate merely restates the negative event (popping the guitar string at an inconvenient time) with an apology, but provides no cognitive reinterpretation or positive reframing. R2 not met.\"\n}\n```"
+  },
+  {
+    "id": "H16",
+    "label": 0,
+    "reasoning": "F5: The candidate expresses only a negative comparison (speaker's parents were stricter, didn't allow absences) without any reinterpretation that transforms this into something positive. No R2 cognitive reappraisal is present.",
+    "raw": "```json\n{\n  \"srr\": 0,\n  \"reasoning\": \"F5: The candidate expresses only a negative comparison (speaker's parents were stricter, didn't allow absences) without any reinterpretation that transforms this into something positive. No R2 cognitive reappraisal is present.\"\n}\n```"
+  },
+  {
+    "id": "H17",
+    "label": 0,
+    "reasoning": "F5: The candidate_text only restates the negative situation (wishing for an explanation about the unreleased paper) without any cognitive reinterpretation. No positive reappraisal, acceptance, distancing, gratitude, or self-affirmation is present. R2 not met.",
+    "raw": "```json\n{\n  \"srr\": 0,\n  \"reasoning\": \"F5: The candidate_text only restates the negative situation (wishing for an explanation about the unreleased paper) without any cognitive reinterpretation. No positive reappraisal, acceptance, distancing, gratitude, or self-affirmation is present. R2 not met.\"\n}\n```"
+  },
+  {
+    "id": "H18",
+    "label": 1,
+    "reasoning": "R1: taking things too seriously (negative implication); R2(a): positive reappraisal that reframes the same behavior as stemming from caring, which is 'good' -- transforms the negative trait into a positive quality; R3: self-generated reinterpretation.",
+    "raw": "```json\n{\n  \"srr\": 1,\n  \"reasoning\": \"R1: taking things too seriously (negative implication); R2(a): positive reappraisal that reframes the same behavior as stemming from caring, which is 'good' -- transforms the negative trait into a positive quality; R3: self-generated reinterpretation.\"\n}\n```"
+  },
+  {
+    "id": "H19",
+    "label": 0,
+    "reasoning": "X2: The positive aspect ('my big house to relax') refers to a separate resource/location rather than reinterpreting the negative event itself (physical tension from stress). No cognitive reappraisal of the stressful week or bodily symptoms is present.",
+    "raw": "```json\n{\n  \"srr\": 0,\n  \"reasoning\": \"X2: The positive aspect ('my big house to relax') refers to a separate resource/location rather than reinterpreting the negative event itself (physical tension from stress). No cognitive reappraisal of the stressful week or bodily symptoms is present.\"\n}\n```"
+  },
+  {
+    "id": "H20",
+    "label": 0,
+    "reasoning": "F5: The candidate expresses only a negative state (exhaustion) and a desire for rest, with no cognitive reinterpretation or positive reframing of the negative emotion. R2 not met.",
+    "raw": "```json\n{\n  \"srr\": 0,\n  \"reasoning\": \"F5: The candidate expresses only a negative state (exhaustion) and a desire for rest, with no cognitive reinterpretation or positive reframing of the negative emotion. R2 not met.\"\n}\n```"
+  },
+  {
+    "id": "H21",
+    "label": 1,
+    "reasoning": "R1: HRM essay is dull and difficult (negative); R2(a): reframes the same challenge as an opportunity for growth ('help me grow to higher levels'); R2(e): self-affirmation ('I am up to' the challenge). R3: self-generated. All three criteria met.",
+    "raw": "```json\n{\n  \"srr\": 1,\n  \"reasoning\": \"R1: HRM essay is dull and difficult (negative); R2(a): reframes the same challenge as an opportunity for growth ('help me grow to higher levels'); R2(e): self-affirmation ('I am up to' the challenge). R3: self-generated. All three criteria met.\"\n}\n```"
+  },
+  {
+    "id": "H22",
+    "label": 0,
+    "reasoning": "X1: The candidate only describes a future expectation ('will be very relaxing') without reinterpreting any negative event from the context. No cognitive reappraisal of what caused the need to 'chill out' is present. R2 not met.",
+    "raw": "```json\n{\n  \"srr\": 0,\n  \"reasoning\": \"X1: The candidate only describes a future expectation ('will be very relaxing') without reinterpreting any negative event from the context. No cognitive reappraisal of what caused the need to 'chill out' is present. R2 not met.\"\n}\n```"
+  },
+  {
+    "id": "H23",
+    "label": 0,
+    "reasoning": "F5: The candidate expresses only negative emotion (anticipatory anxiety about failing a final exam) with no reinterpretation, acceptance, or positive reframing. R2 not met.",
+    "raw": "```json\n{\n  \"srr\": 0,\n  \"reasoning\": \"F5: The candidate expresses only negative emotion (anticipatory anxiety about failing a final exam) with no reinterpretation, acceptance, or positive reframing. R2 not met.\"\n}\n```"
+  },
+  {
+    "id": "H24",
+    "label": 0,
+    "reasoning": "X1: The candidate describes only a future plan ('Tomorrow I am going to have fun') without any reinterpretation of the current negative state ('had enough', wanting to 'forget the world exist'). No cognitive reappraisal of the negative event is present. R2 not met.",
+    "raw": "```json\n{\n  \"srr\": 0,\n  \"reasoning\": \"X1: The candidate describes only a future plan ('Tomorrow I am going to have fun') without any reinterpretation of the current negative state ('had enough', wanting to 'forget the world exist'). No cognitive reappraisal of the negative event is present. R2 not met.\"\n}\n```"
+  },
+  {
+    "id": "H25",
+    "label": 0,
+    "reasoning": "X3: The candidate merely restates the negative event (rough day at doctor's office) in milder language without any cognitive reinterpretation or meaning transformation. R2 not met.",
+    "raw": "```json\n{\n  \"srr\": 0,\n  \"reasoning\": \"X3: The candidate merely restates the negative event (rough day at doctor's office) in milder language without any cognitive reinterpretation or meaning transformation. R2 not met.\"\n}\n```"
+  },
+  {
+    "id": "H26",
+    "label": 1,
+    "reasoning": "R1: struggling with bills, needing new job (negative); R2(d): gratitude reinterpretation applied to the same situation ('thank for having a job' reframes the source of struggle as something to be grateful for); R3: self-generated. All three criteria met.",
+    "raw": "```json\n{\n  \"srr\": 1,\n  \"reasoning\": \"R1: struggling with bills, needing new job (negative); R2(d): gratitude reinterpretation applied to the same situation ('thank for having a job' reframes the source of struggle as something to be grateful for); R3: self-generated. All three criteria met.\"\n}\n```"
+  },
+  {
+    "id": "H27",
+    "label": 0,
+    "reasoning": "F5: The candidate expresses only negative emotion ('worst mood ever') alongside a neutral/positive fact (sticking to diet). No reinterpretation of the negative mood is present; the two statements are juxtaposed without cognitive reappraisal. R2 not met.",
+    "raw": "```json\n{\n  \"srr\": 0,\n  \"reasoning\": \"F5: The candidate expresses only negative emotion ('worst mood ever') alongside a neutral/positive fact (sticking to diet). No reinterpretation of the negative mood is present; the two statements are juxtaposed without cognitive reappraisal. R2 not met.\"\n}\n```"
+  },
+  {
+    "id": "H28",
+    "label": 0,
+    "reasoning": "X1: The candidate describes only a future action plan ('I'm going to learn to...calm myself down') without any reinterpretation of the current negative event (throat tightness, immense worry). No cognitive shift transforms the meaning of the present distress; R2 not met.",
+    "raw": "```json\n{\n  \"srr\": 0,\n  \"reasoning\": \"X1: The candidate describes only a future action plan ('I'm going to learn to...calm myself down') without any reinterpretation of the current negative event (throat tightness, immense worry). No cognitive shift transforms the meaning of the present distress; R2 not met.\"\n}\n```"
+  },
+  {
+    "id": "H29",
+    "label": 0,
+    "reasoning": "X1: The candidate describes only a future intention ('I must stop') without reinterpreting the current negative experience of frustration with unproductive conversations. No cognitive reappraisal of the negative event itself is present—only a plan to avoid it in the future. R2 not met.",
+    "raw": "```json\n{\n  \"srr\": 0,\n  \"reasoning\": \"X1: The candidate describes only a future intention ('I must stop') without reinterpreting the current negative experience of frustration with unproductive conversations. No cognitive reappraisal of the negative event itself is present—only a plan to avoid it in the future. R2 not met.\"\n}\n```"
+  },
+  {
+    "id": "H30",
+    "label": 0,
+    "reasoning": "X1/F2: The candidate advocates for following CDC guidelines and expresses hope for a better future outcome, but does not reinterpret the current negative events (university closure, job loss, income loss, terror). It presents only a future-oriented plan and generic optimism without transforming the meaning of the speaker's present distress. R2 not met.",
+    "raw": "```json\n{\n  \"srr\": 0,\n  \"reasoning\": \"X1/F2: The candidate advocates for following CDC guidelines and expresses hope for a better future outcome, but does not reinterpret the current negative events (university closure, job loss, income loss, terror). It presents only a future-oriented plan and generic optimism without transforming the meaning of the speaker's present distress. R2 not met.\"\n}\n```"
+  },
+  {
+    "id": "H31",
+    "label": 0,
+    "reasoning": "X1: The candidate describes only a future coping plan ('meditation will make it all right') without reinterpreting the current negative meaning of the long run itself. No cognitive reappraisal of the negative event is present, only a future-oriented solution. R2 not met.",
+    "raw": "```json\n{\n  \"srr\": 0,\n  \"reasoning\": \"X1: The candidate describes only a future coping plan ('meditation will make it all right') without reinterpreting the current negative meaning of the long run itself. No cognitive reappraisal of the negative event is present, only a future-oriented solution. R2 not met.\"\n}\n```"
+  },
+  {
+    "id": "H32",
+    "label": 0,
+    "reasoning": "F1: The candidate expresses gratitude about a service availability announcement (IAPT staff hours), but there is no negative event in the context to reinterpret. R1 not met—no negative emotion or event is present.",
+    "raw": "```json\n{\n  \"srr\": 0,\n  \"reasoning\": \"F1: The candidate expresses gratitude about a service availability announcement (IAPT staff hours), but there is no negative event in the context to reinterpret. R1 not met—no negative emotion or event is present.\"\n}\n```"
+  },
+  {
+    "id": "H33",
+    "label": 1,
+    "reasoning": "R1: frustration with a difficult class (negative); R2(b): acceptance-based reinterpretation that reframes the burden as temporary and manageable ('only last a semester'), reducing its ongoing threat; R3: self-generated coping statement. All three criteria met.",
+    "raw": "```json\n{\n  \"srr\": 1,\n  \"reasoning\": \"R1: frustration with a difficult class (negative); R2(b): acceptance-based reinterpretation that reframes the burden as temporary and manageable ('only last a semester'), reducing its ongoing threat; R3: self-generated coping statement. All three criteria met.\"\n}\n```"
+  },
+  {
+    "id": "H34",
+    "label": 1,
+    "reasoning": "R1: anxiety and physical distress over college rejections (negative); R2(b): acceptance-based reinterpretation ('I'm not going to stress') that reframes worrying as controllable and reduces its ongoing threat to well-being; R3: self-generated decision to stop stressing. All three criteria met.",
+    "raw": "```json\n{\n  \"srr\": 1,\n  \"reasoning\": \"R1: anxiety and physical distress over college rejections (negative); R2(b): acceptance-based reinterpretation ('I'm not going to stress') that reframes worrying as controllable and reduces its ongoing threat to well-being; R3: self-generated decision to stop stressing. All three criteria met.\"\n}\n```"
+  },
+  {
+    "id": "H35",
+    "label": 1,
+    "reasoning": "R1: negative customer service experience (rude, condescending, error in transaction); R2(d): gratitude reinterpretation ('thankful it got sorted') applied to the same negative situation, plus R2(b): acceptance-based reinterpretation ('They were probably having a hard day') that reframes the staff's behavior as understandable; R3: self-generated cognitive shift. All three criteria met.",
+    "raw": "```json\n{\n  \"srr\": 1,\n  \"reasoning\": \"R1: negative customer service experience (rude, condescending, error in transaction); R2(d): gratitude reinterpretation ('thankful it got sorted') applied to the same negative situation, plus R2(b): acceptance-based reinterpretation ('They were probably having a hard day') that reframes the staff's behavior as understandable; R3: self-generated cognitive shift. All three criteria met.\"\n}\n```"
+  },
+  {
+    "id": "H36",
+    "label": 1,
+    "reasoning": "R1: lack of patience and stress over time (negative); R2(e): self-affirmation through commitment to personal growth ('I have to grow my patience'), reinterpreting the deficiency as an actionable capability to develop; R3: self-generated reframe. All three criteria met.",
+    "raw": "```json\n{\n  \"srr\": 1,\n  \"reasoning\": \"R1: lack of patience and stress over time (negative); R2(e): self-affirmation through commitment to personal growth ('I have to grow my patience'), reinterpreting the deficiency as an actionable capability to develop; R3: self-generated reframe. All three criteria met.\"\n}\n```"
+  },
+  {
+    "id": "H37",
+    "label": 0,
+    "reasoning": "F5: The candidate expresses only a negative emotion (implied inadequacy or self-doubt when comparing oneself to busier people) without any reinterpretation or positive reframing. R2 not met.",
+    "raw": "```json\n{\n  \"srr\": 0,\n  \"reasoning\": \"F5: The candidate expresses only a negative emotion (implied inadequacy or self-doubt when comparing oneself to busier people) without any reinterpretation or positive reframing. R2 not met.\"\n}\n```"
+  },
+  {
+    "id": "H38",
+    "label": 0,
+    "reasoning": "X1: candidate expresses only a future hope ('doctors will solve it') without any reinterpretation of the current negative event (back pain from nerves/stress). No cognitive reappraisal of the present suffering is evident. R2 not met.",
+    "raw": "```json\n{\n  \"srr\": 0,\n  \"reasoning\": \"X1: candidate expresses only a future hope ('doctors will solve it') without any reinterpretation of the current negative event (back pain from nerves/stress). No cognitive reappraisal of the present suffering is evident. R2 not met.\"\n}\n```"
+  },
+  {
+    "id": "H39",
+    "label": 0,
+    "reasoning": "F1/X2: The candidate expresses enjoyment of ice tea as a separate positive without reinterpreting any negative aspect of the original event. The context presents no clear negative emotion (R1 not established), and the candidate merely affirms liking the beverage rather than transforming a negative meaning.",
+    "raw": "```json\n{\n  \"srr\": 0,\n  \"reasoning\": \"F1/X2: The candidate expresses enjoyment of ice tea as a separate positive without reinterpreting any negative aspect of the original event. The context presents no clear negative emotion (R1 not established), and the candidate merely affirms liking the beverage rather than transforming a negative meaning.\"\n}\n```"
+  },
+  {
+    "id": "H40",
+    "label": 0,
+    "reasoning": "X1: The candidate only proposes a future action plan ('I need to relax before bed') without any reinterpretation of the negative event itself (the distressing nightmare). R2 not met.",
+    "raw": "```json\n{\n  \"srr\": 0,\n  \"reasoning\": \"X1: The candidate only proposes a future action plan ('I need to relax before bed') without any reinterpretation of the negative event itself (the distressing nightmare). R2 not met.\"\n}\n```"
+  },
+  {
+    "id": "H41",
+    "label": 1,
+    "reasoning": "R1: receiving an erroneous $2000 tax bill (negative); R2(b): acceptance-based reinterpretation ('I'm sure it's a mistake so I won't even stress it') reframes the same negative event as manageable and not worth emotional distress; R3: self-generated. All three criteria met.",
+    "raw": "```json\n{\n  \"srr\": 1,\n  \"reasoning\": \"R1: receiving an erroneous $2000 tax bill (negative); R2(b): acceptance-based reinterpretation ('I'm sure it's a mistake so I won't even stress it') reframes the same negative event as manageable and not worth emotional distress; R3: self-generated. All three criteria met.\"\n}\n```"
+  },
+  {
+    "id": "H42",
+    "label": 0,
+    "reasoning": "F5: The candidate text only describes a negative situation (worsening migraine from morning through school day) with no positive reinterpretation, acceptance, distancing, gratitude, or self-affirmation. R2 not met.",
+    "raw": "```json\n{\n  \"srr\": 0,\n  \"reasoning\": \"F5: The candidate text only describes a negative situation (worsening migraine from morning through school day) with no positive reinterpretation, acceptance, distancing, gratitude, or self-affirmation. R2 not met.\"\n}\n```"
+  },
+  {
+    "id": "H43",
+    "label": 1,
+    "reasoning": "R1: flood from upstairs flat spoiling relaxing evening (negative); R2(b): acceptance-based reinterpretation ('I won't let it ruin my good time') actively reframes the negative event as not controlling the speaker's emotional state, reducing its impact; R3: self-generated determination. All three criteria met.",
+    "raw": "```json\n{\n  \"srr\": 1,\n  \"reasoning\": \"R1: flood from upstairs flat spoiling relaxing evening (negative); R2(b): acceptance-based reinterpretation ('I won't let it ruin my good time') actively reframes the negative event as not controlling the speaker's emotional state, reducing its impact; R3: self-generated determination. All three criteria met.\"\n}\n```"
+  },
+  {
+    "id": "H44",
+    "label": 1,
+    "reasoning": "R1: being sick on a busy day (negative); R2(e): self-affirmation ('I know I can get through today') reinterprets the same challenging situation as manageable through one's own capability, plus R2(b): acceptance-based framing of rest as deserved outcome; R3: self-generated. All three criteria met.",
+    "raw": "```json\n{\n  \"srr\": 1,\n  \"reasoning\": \"R1: being sick on a busy day (negative); R2(e): self-affirmation ('I know I can get through today') reinterprets the same challenging situation as manageable through one's own capability, plus R2(b): acceptance-based framing of rest as deserved outcome; R3: self-generated. All three criteria met.\"\n}\n```"
+  },
+  {
+    "id": "H45",
+    "label": 1,
+    "reasoning": "R1: day-long conflict and exhaustion (negative); R2(b): 'it is over with now' is event-linked acceptance that reframes the negative event as concluded, reducing its ongoing emotional threat; R3: self-generated. All three criteria met.",
+    "raw": "```json\n{\n  \"srr\": 1,\n  \"reasoning\": \"R1: day-long conflict and exhaustion (negative); R2(b): 'it is over with now' is event-linked acceptance that reframes the negative event as concluded, reducing its ongoing emotional threat; R3: self-generated. All three criteria met.\"\n}\n```"
+  },
+  {
+    "id": "H46",
+    "label": 1,
+    "reasoning": "R1: overwhelming reading load with sleep deprivation (negative); R2(e): self-affirmation ('I am a fast reader') reinterprets the same burden as manageable given one's capability; R3: self-generated. All three criteria met.",
+    "raw": "```json\n{\n  \"srr\": 1,\n  \"reasoning\": \"R1: overwhelming reading load with sleep deprivation (negative); R2(e): self-affirmation ('I am a fast reader') reinterprets the same burden as manageable given one's capability; R3: self-generated. All three criteria met.\"\n}\n```"
+  },
+  {
+    "id": "H47",
+    "label": 0,
+    "reasoning": "F5: The candidate expresses only a negative emotional state ('my day has been so bad') triggered by external news, with no reinterpretation or positive reframing of that negative experience. R2 not met.",
+    "raw": "```json\n{\n  \"srr\": 0,\n  \"reasoning\": \"F5: The candidate expresses only a negative emotional state ('my day has been so bad') triggered by external news, with no reinterpretation or positive reframing of that negative experience. R2 not met.\"\n}\n```"
+  },
+  {
+    "id": "H48",
+    "label": 1,
+    "reasoning": "R1: husband leaving after 12 years and 4 kids (negative event causing worry); R2(d): gratitude reinterpretation ('grateful for 12 years and 4 kids') combined with R2(a) positive reappraisal ('new chapter begins.. single and free') reframes the same negative event as having positive value and opportunity; R3: self-generated. All three criteria met.",
+    "raw": "```json\n{\n  \"srr\": 1,\n  \"reasoning\": \"R1: husband leaving after 12 years and 4 kids (negative event causing worry); R2(d): gratitude reinterpretation ('grateful for 12 years and 4 kids') combined with R2(a) positive reappraisal ('new chapter begins.. single and free') reframes the same negative event as having positive value and opportunity; R3: self-generated. All three criteria met.\"\n}\n```"
+  },
+  {
+    "id": "H49",
+    "label": 0,
+    "reasoning": "X1: The candidate describes only a future action plan ('I will plan myself and start my homework early') without any reinterpretation of the current negative event (time pressure, skipping class). No cognitive reappraisal of the present situation is evident. R2 not met.",
+    "raw": "```json\n{\n  \"srr\": 0,\n  \"reasoning\": \"X1: The candidate describes only a future action plan ('I will plan myself and start my homework early') without any reinterpretation of the current negative event (time pressure, skipping class). No cognitive reappraisal of the present situation is evident. R2 not met.\"\n}\n```"
+  },
+  {
+    "id": "H50",
+    "label": 0,
+    "reasoning": "F5: The candidate expresses only a negative reaction (frustration about Instagram forcing content) with no reinterpretation or positive reframing. R2 not met.",
+    "raw": "```json\n{\n  \"srr\": 0,\n  \"reasoning\": \"F5: The candidate expresses only a negative reaction (frustration about Instagram forcing content) with no reinterpretation or positive reframing. R2 not met.\"\n}\n```"
+  },
+  {
+    "id": "H51",
+    "label": 0,
+    "reasoning": "F5: The candidate expresses only negative content (exhaustion, incoherence from lack of sleep) with no reinterpretation or positive reframing. R2 not met.",
+    "raw": "```json\n{\n  \"srr\": 0,\n  \"reasoning\": \"F5: The candidate expresses only negative content (exhaustion, incoherence from lack of sleep) with no reinterpretation or positive reframing. R2 not met.\"\n}\n```"
+  },
+  {
+    "id": "H52",
+    "label": 1,
+    "reasoning": "R1: frustration with coursework feeling unproductive despite hours of effort (negative); R2(a): positive reappraisal reinterprets the same writing effort as incremental progress ('getting closer to finishing my goal with every word I pen'), transforming the meaning from futility to advancement; R3: self-generated cognitive shift. All three criteria met.",
+    "raw": "```json\n{\n  \"srr\": 1,\n  \"reasoning\": \"R1: frustration with coursework feeling unproductive despite hours of effort (negative); R2(a): positive reappraisal reinterprets the same writing effort as incremental progress ('getting closer to finishing my goal with every word I pen'), transforming the meaning from futility to advancement; R3: self-generated cognitive shift. All three criteria met.\"\n}\n```"
+  },
+  {
+    "id": "H53",
+    "label": 0,
+    "reasoning": "X2: The candidate expresses happiness for the brother's wedding (a separate-event positive) without reinterpreting the speaker's own negative experience of exhaustion, stress, and financial strain from planning. R2 not met.",
+    "raw": "```json\n{\n  \"srr\": 0,\n  \"reasoning\": \"X2: The candidate expresses happiness for the brother's wedding (a separate-event positive) without reinterpreting the speaker's own negative experience of exhaustion, stress, and financial strain from planning. R2 not met.\"\n}\n```"
+  },
+  {
+    "id": "H54",
+    "label": 0,
+    "reasoning": "F5: The candidate_text only expresses a negative situation (mental breakdown in week 3) with no reinterpretation, acceptance, gratitude, or positive reframing. R2 not met.",
+    "raw": "```json\n{\n  \"srr\": 0,\n  \"reasoning\": \"F5: The candidate_text only expresses a negative situation (mental breakdown in week 3) with no reinterpretation, acceptance, gratitude, or positive reframing. R2 not met.\"\n}\n```"
+  },
+  {
+    "id": "H55",
+    "label": 0,
+    "reasoning": "X1: The candidate describes only a future plan (watching Doctor Who tomorrow) without any reinterpretation of the current negative state (exhaustion, lack of focus). No cognitive reappraisal of the present negative event occurs. R2 not met.",
+    "raw": "```json\n{\n  \"srr\": 0,\n  \"reasoning\": \"X1: The candidate describes only a future plan (watching Doctor Who tomorrow) without any reinterpretation of the current negative state (exhaustion, lack of focus). No cognitive reappraisal of the present negative event occurs. R2 not met.\"\n}\n```"
+  },
+  {
+    "id": "H56",
+    "label": 0,
+    "reasoning": "F5: The candidate expresses only confusion and stress about decision-making with no positive reinterpretation or cognitive reappraisal present. R2 not met.",
+    "raw": "```json\n{\n  \"srr\": 0,\n  \"reasoning\": \"F5: The candidate expresses only confusion and stress about decision-making with no positive reinterpretation or cognitive reappraisal present. R2 not met.\"\n}\n```"
+  },
+  {
+    "id": "H57",
+    "label": 1,
+    "reasoning": "R1: overwhelming volume of papers/assignments during finals (negative); R2(a): positive reappraisal reinterprets the same materials as beneficial ('glad they will all help me with the exams'); R3: self-generated. All three criteria met.",
+    "raw": "```json\n{\n  \"srr\": 1,\n  \"reasoning\": \"R1: overwhelming volume of papers/assignments during finals (negative); R2(a): positive reappraisal reinterprets the same materials as beneficial ('glad they will all help me with the exams'); R3: self-generated. All three criteria met.\"\n}\n```"
+  },
+  {
+    "id": "H58",
+    "label": 0,
+    "reasoning": "F5: The candidate text only expresses a negative situation (discovering a major mistake, anticipating a worse presentation outcome) with no positive reinterpretation, acceptance, distancing, gratitude, or self-affirmation. R2 not met.",
+    "raw": "```json\n{\n  \"srr\": 0,\n  \"reasoning\": \"F5: The candidate text only expresses a negative situation (discovering a major mistake, anticipating a worse presentation outcome) with no positive reinterpretation, acceptance, distancing, gratitude, or self-affirmation. R2 not met.\"\n}\n```"
+  },
+  {
+    "id": "H59",
+    "label": 0,
+    "reasoning": "X1/F2: The candidate expresses future optimism ('I am sure I will do well') without any cognitive reinterpretation of the current negative state (nervousness, mental overload). No reappraisal mechanism (R2a-e) transforms the meaning of the anxiety itself; it's merely a hopeful prediction about outcome. R2 not met.",
+    "raw": "```json\n{\n  \"srr\": 0,\n  \"reasoning\": \"X1/F2: The candidate expresses future optimism ('I am sure I will do well') without any cognitive reinterpretation of the current negative state (nervousness, mental overload). No reappraisal mechanism (R2a-e) transforms the meaning of the anxiety itself; it's merely a hopeful prediction about outcome. R2 not met.\"\n}\n```"
+  },
+  {
+    "id": "H60",
+    "label": 0,
+    "reasoning": "F5: The candidate expresses only negative content (exam anxiety, avoidance failing) with no reinterpretation or positive reframing. R2 not met.",
+    "raw": "```json\n{\n  \"srr\": 0,\n  \"reasoning\": \"F5: The candidate expresses only negative content (exam anxiety, avoidance failing) with no reinterpretation or positive reframing. R2 not met.\"\n}\n```"
+  },
+  {
+    "id": "H61",
+    "label": 1,
+    "reasoning": "R1: week where everything feels off (negative); R2(e): self-affirmation ('I always get on top of things') reinterprets the current negative state as manageable given the speaker's demonstrated capability; R3: self-generated. All three criteria met.",
+    "raw": "```json\n{\n  \"srr\": 1,\n  \"reasoning\": \"R1: week where everything feels off (negative); R2(e): self-affirmation ('I always get on top of things') reinterprets the current negative state as manageable given the speaker's demonstrated capability; R3: self-generated. All three criteria met.\"\n}\n```"
+  },
+  {
+    "id": "H62",
+    "label": 0,
+    "reasoning": "F5: The candidate expresses only a negative situation (overwhelming to-do list, time pressure before vacation) without any reinterpretation or positive reframing. R2 not met.",
+    "raw": "```json\n{\n  \"srr\": 0,\n  \"reasoning\": \"F5: The candidate expresses only a negative situation (overwhelming to-do list, time pressure before vacation) without any reinterpretation or positive reframing. R2 not met.\"\n}\n```"
+  },
+  {
+    "id": "H63",
+    "label": 1,
+    "reasoning": "R1: post-holiday work exhaustion and madness (negative); R2(d): gratitude expressed about the same job that is the source of stress, reframing the hard days against the benefit of employment; R3: self-generated. All three criteria met.",
+    "raw": "```json\n{\n  \"srr\": 1,\n  \"reasoning\": \"R1: post-holiday work exhaustion and madness (negative); R2(d): gratitude expressed about the same job that is the source of stress, reframing the hard days against the benefit of employment; R3: self-generated. All three criteria met.\"\n}\n```"
+  },
+  {
+    "id": "H64",
+    "label": 0,
+    "reasoning": "F5: The candidate expresses only negative emotions (stress, frustration, being 'sick of it') with no reinterpretation or positive reframing of the situation. R2 not met.",
+    "raw": "```json\n{\n  \"srr\": 0,\n  \"reasoning\": \"F5: The candidate expresses only negative emotions (stress, frustration, being 'sick of it') with no reinterpretation or positive reframing of the situation. R2 not met.\"\n}\n```"
+  },
+  {
+    "id": "H65",
+    "label": 1,
+    "reasoning": "R1: inability to sleep before exam (negative); R2(c): 'it's only one night' applies psychological distancing by placing the sleepless night in temporal perspective, diminishing its emotional impact; R3: self-generated reframe. All three criteria met.",
+    "raw": "```json\n{\n  \"srr\": 1,\n  \"reasoning\": \"R1: inability to sleep before exam (negative); R2(c): 'it's only one night' applies psychological distancing by placing the sleepless night in temporal perspective, diminishing its emotional impact; R3: self-generated reframe. All three criteria met.\"\n}\n```"
+  },
+  {
+    "id": "H66",
+    "label": 0,
+    "reasoning": "F2/X4: The candidate expresses vague optimism ('if I just pray hard enough') without any cognitive reinterpretation of the negative event (desperation about delayed surgery). No specific reappraisal form (R2a-e) is present—only hopeful belief in a future outcome without transforming the meaning of the current distress.",
+    "raw": "```json\n{\n  \"srr\": 0,\n  \"reasoning\": \"F2/X4: The candidate expresses vague optimism ('if I just pray hard enough') without any cognitive reinterpretation of the negative event (desperation about delayed surgery). No specific reappraisal form (R2a-e) is present—only hopeful belief in a future outcome without transforming the meaning of the current distress.\"\n}\n```"
+  },
+  {
+    "id": "H67",
+    "label": 0,
+    "reasoning": "X3: The candidate merely restates the 2k tweet milestone without any reinterpretation of the negative event (the difficulty/stress of deciding what to post). No cognitive shift from the original negative meaning is evident. R2 not met.",
+    "raw": "```json\n{\n  \"srr\": 0,\n  \"reasoning\": \"X3: The candidate merely restates the 2k tweet milestone without any reinterpretation of the negative event (the difficulty/stress of deciding what to post). No cognitive shift from the original negative meaning is evident. R2 not met.\"\n}\n```"
+  },
+  {
+    "id": "H68",
+    "label": 0,
+    "reasoning": "F2/X4: The candidate expresses vague acceptance ('I know that it ok') without specific cognitive reinterpretation of the negative event (perceived unfair treatment, frustration). No clear reappraisal form (R2a-e) is applied to transform the meaning of the inequality or 'cantbebothered' feeling.",
+    "raw": "```json\n{\n  \"srr\": 0,\n  \"reasoning\": \"F2/X4: The candidate expresses vague acceptance ('I know that it ok') without specific cognitive reinterpretation of the negative event (perceived unfair treatment, frustration). No clear reappraisal form (R2a-e) is applied to transform the meaning of the inequality or 'cantbebothered' feeling.\"\n}\n```"
+  },
+  {
+    "id": "H69",
+    "label": 0,
+    "reasoning": "X1: The candidate expresses only a future intention ('I am going to live a new life') without any cognitive reinterpretation of the current negative state (being tired of this place). No meaning revision of the present dissatisfaction occurs; R2 not met.",
+    "raw": "```json\n{\n  \"srr\": 0,\n  \"reasoning\": \"X1: The candidate expresses only a future intention ('I am going to live a new life') without any cognitive reinterpretation of the current negative state (being tired of this place). No meaning revision of the present dissatisfaction occurs; R2 not met.\"\n}\n```"
+  },
+  {
+    "id": "H70",
+    "label": 0,
+    "reasoning": "F2/X4: The candidate offers a generic normalization statement ('this feeling is normal') without any specific cognitive reinterpretation of the negative event (distress, need for comfort). No transformation of meaning via R2(a)-(e) is evident.",
+    "raw": "```json\n{\n  \"srr\": 0,\n  \"reasoning\": \"F2/X4: The candidate offers a generic normalization statement ('this feeling is normal') without any specific cognitive reinterpretation of the negative event (distress, need for comfort). No transformation of meaning via R2(a)-(e) is evident.\"\n}\n```"
+  }
+]

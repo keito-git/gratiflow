@@ -1,0 +1,12 @@
+{
+ "id": "H31",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "X1/X4: the candidate only offers a vague coping statement about a future meditation making things 'all right,' without a clear, event-linked reinterpretation of the same negative situation. R2 is not clearly met, and there is no distinct positive reappraisal, acceptance, distancing, gratitude, or self-affirmation."
+ },
+ "error": null
+}

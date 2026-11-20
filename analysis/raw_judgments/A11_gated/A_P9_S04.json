@@ -1,0 +1,74 @@
+{
+ "tag": "A_P9_S04",
+ "cond": "A",
+ "pid": "P9",
+ "session": 4,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "午後の課題がまだあまり進んでいなくて焦った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "焦りという否定的感情は明確にありますが、出来事の意味を前向きに捉え直す表現はありません。後半は対処行動の予定であり、同じ出来事への再解釈ではありません。"
+   },
+   {
+    "event": "締め切りが近いので、早くやらないといけないと思った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "締め切りへの焦り・圧迫感という否定的状況は述べられていますが、これを成長や良い面に変える再解釈は示されていません。単なる必要性の認識にとどまっています。"
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1mfDgV29pM44P0mzUyWAcdQCza",
+  "object": "chat.completion",
+  "created": 1795166218,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"午後の課題がまだあまり進んでいなくて焦った\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"焦りという否定的感情は明確にありますが、出来事の意味を前向きに捉え直す表現はありません。後半は対処行動の予定であり、同じ出来事への再解釈ではありません。\"},{\"event\":\"締め切りが近いので、早くやらないといけないと思った\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"締め切りへの焦り・圧迫感という否定的状況は述べられていますが、これを成長や良い面に変える再解釈は示されていません。単なる必要性の認識にとどまっています。\"}],\"n_events\":2,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 943,
+   "completion_tokens": 235,
+   "total_tokens": 1178,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

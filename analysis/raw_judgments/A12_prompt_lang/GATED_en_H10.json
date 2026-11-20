@@ -1,0 +1,32 @@
+{
+ "id": "H10",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "I've got soooo much work to do",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "This states a negative situation, but there is no deliberate positive reinterpretation of the workload. It is simply a complaint about being overwhelmed."
+   },
+   {
+    "event": "I'm sat in children's a&e with my little brother",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "This refers to a stressful or unpleasant situation, but no silver-lining or growth-oriented reframe is offered. The text only describes the circumstance."
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 0
+ },
+ "error": null
+}

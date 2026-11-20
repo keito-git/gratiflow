@@ -1,0 +1,92 @@
+{
+ "tag": "B_P2_S13",
+ "cond": "B",
+ "pid": "P2",
+ "session": 13,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 3,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": true,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "レポートが全然わからなくて焦った",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "学業内容がわからず焦ったという明確な否定的感情がある。そこを『最初から全部できる必要はない』『少しずつ見直せばいい』と捉え直しており、本人の言葉で生成された再解釈になっている。"
+   },
+   {
+    "event": "集中できなかった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "集中できないという否定的な状態が述べられている。『自分がダメというより疲れていたり、考えることが多かっただけ』と意味づけを変えており、ユーザー自身のリフレーミングとして成立している。"
+   },
+   {
+    "event": "返信が遅れたのは気まずかった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "返信遅れによる気まずさという負の体験が明示されている。『ちゃんと気づいて返せたので、完全に失敗というほどではない』と、失敗の意味を弱めて前向きに再解釈している。"
+   },
+   {
+    "event": "今日はうまくいかなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "失敗感はあるが、これは全体的な感想であって、この文自体にはそれを具体的に転換する再解釈がない。後半の『朝に授業へ行けたことはよかった』は別の出来事の肯定であり、この否定表現のリフレームにはなっていない。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 3
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF20ziaFwaRpZbJosrhj1pk4OGGK",
+  "object": "chat.completion",
+  "created": 1795166232,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"レポートが全然わからなくて焦った\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"学業内容がわからず焦ったという明確な否定的感情がある。そこを『最初から全部できる必要はない』『少しずつ見直せばいい』と捉え直しており、本人の言葉で生成された再解釈になっている。\"},{\"event\":\"集中できなかった\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"集中できないという否定的な状態が述べられている。『自分がダメというより疲れていたり、考えることが多かっただけ』と意味づけを変えており、ユーザー自身のリフレーミングとして成立している。\"},{\"event\":\"返信が遅れたのは気まずかった\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"返信遅れによる気まずさという負の体験が明示されている。『ちゃんと気づいて返せたので、完全に失敗というほどではない』と、失敗の意味を弱めて前向きに再解釈している。\"},{\"event\":\"今日はうまくいかなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"失敗感はあるが、これは全体的な感想であって、この文自体にはそれを具体的に転換する再解釈がない。後半の『朝に授業へ行けたことはよかった』は別の出来事の肯定であり、この否定表現のリフレームにはなっていない。\"}],\"n_events\":4,\"y_sum\":3}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1097,
+   "completion_tokens": 445,
+   "total_tokens": 1542,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

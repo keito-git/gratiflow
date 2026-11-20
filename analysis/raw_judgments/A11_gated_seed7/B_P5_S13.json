@@ -1,0 +1,83 @@
+{
+ "tag": "B_P5_S13",
+ "cond": "B",
+ "pid": "P5",
+ "session": 13,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "レポートの締め切りを勘違いしていて、まだ半分くらいしか進んでいないことに気づいてかなり焦った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "締め切りを勘違いして焦ったという負の出来事は明確です。ただし、これを前向きに捉え直す再解釈は示されておらず、むしろ状況説明に留まっています。"
+   },
+   {
+    "event": "夜にやろうと思っていた課題も、眠くてあまり進められなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "眠くて課題が進まなかったという困難は述べられていますが、そこから意味を変えるような肯定的な再解釈はありません。"
+   },
+   {
+    "event": "今日は授業は受けられたけれど、課題のほうは思ったより進まなくてしんどかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "課題が進まずしんどかったという負の感情はありますが、授業に参加できたこと以外は別の出来事の肯定であり、この負の出来事自体のリフレーミングにはなっていません。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6r09BEbzvSRaIpkWWGr3CdZr22",
+  "object": "chat.completion",
+  "created": 1795166533,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"レポートの締め切りを勘違いしていて、まだ半分くらいしか進んでいないことに気づいてかなり焦った\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"締め切りを勘違いして焦ったという負の出来事は明確です。ただし、これを前向きに捉え直す再解釈は示されておらず、むしろ状況説明に留まっています。\"},{\"event\":\"夜にやろうと思っていた課題も、眠くてあまり進められなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"眠くて課題が進まなかったという困難は述べられていますが、そこから意味を変えるような肯定的な再解釈はありません。\"},{\"event\":\"今日は授業は受けられたけれど、課題のほうは思ったより進まなくてしんどかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"課題が進まずしんどかったという負の感情はありますが、授業に参加できたこと以外は別の出来事の肯定であり、この負の出来事自体のリフレーミングにはなっていません。\"}],\"n_events\":3,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1009,
+   "completion_tokens": 355,
+   "total_tokens": 1364,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

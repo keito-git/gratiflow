@@ -1,0 +1,23 @@
+{
+ "id": "H54",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "already are having a mental breakdown in week 3 of classes",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "The user clearly describes a negative emotional state. However, there is no reinterpretation or silver-lining perspective; it is only the negative event itself."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

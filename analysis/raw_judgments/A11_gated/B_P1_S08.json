@@ -1,0 +1,74 @@
+{
+ "tag": "B_P1_S08",
+ "cond": "B",
+ "pid": "P1",
+ "session": 8,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "ゼミの資料が思ったより進まなかった／かなり時間を使ってしまった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "資料が進まないという否定的な出来事が明示されている。後半で「練習している途中だから意味がある」「昨日より少しだけ触れたので、ゼロではなかった」と、その出来なさを成長途中・前進として捉え直している。"
+   },
+   {
+    "event": "自分は本当に苦手だと思った",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "自己評価としての否定的な感情が明示されている。これに対して、苦手さを『練習している途中』と捉え直し、まだ納得できなくても少し触れたことを前進として意味づけている。"
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 2
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1uYUcans7FoiqpQzVqEaExpnaI",
+  "object": "chat.completion",
+  "created": 1795166226,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"ゼミの資料が思ったより進まなかった／かなり時間を使ってしまった\",\n      \"R1\": true,\n      \"R2\": true,\n      \"R3\": true,\n      \"y\": 1,\n      \"failed_code\": \"none\",\n      \"reason\": \"資料が進まないという否定的な出来事が明示されている。後半で「練習している途中だから意味がある」「昨日より少しだけ触れたので、ゼロではなかった」と、その出来なさを成長途中・前進として捉え直している。\"\n    },\n    {\n      \"event\": \"自分は本当に苦手だと思った\",\n      \"R1\": true,\n      \"R2\": true,\n      \"R3\": true,\n      \"y\": 1,\n      \"failed_code\": \"none\",\n      \"reason\": \"自己評価としての否定的な感情が明示されている。これに対して、苦手さを『練習している途中』と捉え直し、まだ納得できなくても少し触れたことを前進として意味づけている。\"\n    }\n  ],\n  \"n_events\": 2,\n  \"y_sum\": 2\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 987,
+   "completion_tokens": 295,
+   "total_tokens": 1282,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

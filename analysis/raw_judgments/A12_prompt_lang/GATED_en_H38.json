@@ -1,0 +1,23 @@
+{
+ "id": "H38",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "back pain when driving",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "The user clearly mentions a negative symptom, but the sentence only expresses hope that doctors will solve it. It does not reinterpret the pain itself into a positive, growth-oriented meaning."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

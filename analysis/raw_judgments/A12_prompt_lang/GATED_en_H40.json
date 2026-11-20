@@ -1,0 +1,23 @@
+{
+ "id": "H40",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "worst-case scenario in last night's dream",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "The text clearly refers to a negative dream scenario. However, it only states that the user needs to relax before bed, which is a coping suggestion rather than a reinterpretation of the dream's meaning."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

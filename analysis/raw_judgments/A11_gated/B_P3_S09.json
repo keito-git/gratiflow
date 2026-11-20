@@ -1,0 +1,74 @@
+{
+ "tag": "B_P3_S09",
+ "cond": "B",
+ "pid": "P3",
+ "session": 9,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "帰ってからレポートを進めようとしたら思ったより時間がかかって、予定していたところまで終わらなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "レポートが予定通り進まなかったという明確な困りごとが述べられていますが、それを前向きに捉え直す表現はありません。発表や友だちとの会話の良さは別の出来事で、この負の出来事の再解釈にはなっていません。"
+   },
+   {
+    "event": "今日は全体的に少し疲れた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "疲れたという負の感情は明確ですが、それ自体を成長や意味づけに変える再解釈は見当たりません。単に状態の報告にとどまっています。"
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF22xtXahrKiqT84AlI9EPv8c1Pe",
+  "object": "chat.completion",
+  "created": 1795166234,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"帰ってからレポートを進めようとしたら思ったより時間がかかって、予定していたところまで終わらなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"レポートが予定通り進まなかったという明確な困りごとが述べられていますが、それを前向きに捉え直す表現はありません。発表や友だちとの会話の良さは別の出来事で、この負の出来事の再解釈にはなっていません。\"},{\"event\":\"今日は全体的に少し疲れた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"疲れたという負の感情は明確ですが、それ自体を成長や意味づけに変える再解釈は見当たりません。単に状態の報告にとどまっています。\"}],\"n_events\":2,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1025,
+   "completion_tokens": 245,
+   "total_tokens": 1270,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

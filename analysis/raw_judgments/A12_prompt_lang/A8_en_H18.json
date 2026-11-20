@@ -1,0 +1,12 @@
+{
+ "id": "H18",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 1,
+ "parsed": {
+  "srr": 1,
+  "reasoning": "R1: the context contains a negative self-judgment about taking things too seriously; R2(a): the candidate explicitly reinterprets that tendency as having positive value ('It's good to care about things'), while softening the negative meaning ('even if... sometimes'); R3: this appears self-generated rather than echoed from an external prompt."
+ },
+ "error": null
+}

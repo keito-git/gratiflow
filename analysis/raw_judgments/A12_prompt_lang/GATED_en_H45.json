@@ -1,0 +1,23 @@
+{
+ "id": "H45",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "dealing with difficult people all day / fighting with people",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "The text clearly describes a negative interpersonal situation. However, it only states that it is over now; it does not transform the meaning of the difficult day into a positive or growth-oriented reframe."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

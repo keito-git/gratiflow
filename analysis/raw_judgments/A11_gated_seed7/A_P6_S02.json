@@ -1,0 +1,92 @@
+{
+ "tag": "A_P6_S02",
+ "cond": "A",
+ "pid": "P6",
+ "session": 2,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "mid"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "レポートが全然終わってなくて、かなりまずい",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "未完了でまずいという明確なネガティブ状況はあるが、それ自体を意味づけし直す明確な再解釈はありません。後半の「ゼロではなかった」は別の側面への言及で、同じ負の事象の変換としては弱いです。"
+   },
+   {
+    "event": "焦っている",
+    "R1": true,
+    "R2": true,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F3",
+    "reason": "焦りを「ちゃんと向き合っているから」と捉え直しており再解釈はありますが、この表現はAIの前回発話とかなり近く、ユーザー独自の再フレームとは判断しにくいです。"
+   },
+   {
+    "event": "まだしんどい",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "つらさや苦しさというネガティブ感情は明示されていますが、それをポジティブ・成長的に変換する再解釈は含まれていません。"
+   },
+   {
+    "event": "今はあまりうまく切り替えられそうにない",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "切り替えられないという困難は示されていますが、これは否定的状態の描写にとどまり、同じ事象への前向きな意味づけはありません。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6GQWy5Rul3CWlnAihOfoLbTOlW",
+  "object": "chat.completion",
+  "created": 1795166496,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"レポートが全然終わってなくて、かなりまずい\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"未完了でまずいという明確なネガティブ状況はあるが、それ自体を意味づけし直す明確な再解釈はありません。後半の「ゼロではなかった」は別の側面への言及で、同じ負の事象の変換としては弱いです。\"},{\"event\":\"焦っている\",\"R1\":true,\"R2\":true,\"R3\":false,\"y\":0,\"failed_code\":\"F3\",\"reason\":\"焦りを「ちゃんと向き合っているから」と捉え直しており再解釈はありますが、この表現はAIの前回発話とかなり近く、ユーザー独自の再フレームとは判断しにくいです。\"},{\"event\":\"まだしんどい\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"つらさや苦しさというネガティブ感情は明示されていますが、それをポジティブ・成長的に変換する再解釈は含まれていません。\"},{\"event\":\"今はあまりうまく切り替えられそうにない\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"切り替えられないという困難は示されていますが、これは否定的状態の描写にとどまり、同じ事象への前向きな意味づけはありません。\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 956,
+   "completion_tokens": 402,
+   "total_tokens": 1358,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

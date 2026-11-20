@@ -1,0 +1,92 @@
+{
+ "tag": "A_P10_S11",
+ "cond": "A",
+ "pid": "P10",
+ "session": 11,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "mid"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "当てられたとき、一瞬すごく焦ってしまった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "焦りという明確な負の感情が述べられている。そこから「失敗したわけではなく練習の途中」「少しずつ慣れていけばいい」と、同じ出来事を成長過程として捉え直している。"
+   },
+   {
+    "event": "まだ自分はこういう場面が苦手だと思った",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "苦手意識という負の認識はあるが、それ自体を積極的に再解釈する表現はない。後続の前向きな見方は別の焦りの場面への再解釈であり、この文そのものの再フレームではない。"
+   },
+   {
+    "event": "完全にダメだったわけではないと思いたい",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "失敗感・自己否定の負の評価が明確にある。その評価を「完全にダメではなかった」「前よりは少しだけ止まらずに答えられた」と肯定的に捉え直している。"
+   },
+   {
+    "event": "まだ納得しきれていない",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "納得できていないという否定的な内心がある。そこから「少しずつ慣れていけばいいのかな」と、今後の成長可能性として受け止め直している。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 3
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6Y4PtNthdbU6x8gXxAZ3D3sMop",
+  "object": "chat.completion",
+  "created": 1795166514,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"当てられたとき、一瞬すごく焦ってしまった\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"焦りという明確な負の感情が述べられている。そこから「失敗したわけではなく練習の途中」「少しずつ慣れていけばいい」と、同じ出来事を成長過程として捉え直している。\"},{\"event\":\"まだ自分はこういう場面が苦手だと思った\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"苦手意識という負の認識はあるが、それ自体を積極的に再解釈する表現はない。後続の前向きな見方は別の焦りの場面への再解釈であり、この文そのものの再フレームではない。\"},{\"event\":\"完全にダメだったわけではないと思いたい\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"失敗感・自己否定の負の評価が明確にある。その評価を「完全にダメではなかった」「前よりは少しだけ止まらずに答えられた」と肯定的に捉え直している。\"},{\"event\":\"まだ納得しきれていない\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"納得できていないという否定的な内心がある。そこから「少しずつ慣れていけばいいのかな」と、今後の成長可能性として受け止め直している。\"}],\"n_events\":4,\"y_sum\":3}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 972,
+   "completion_tokens": 422,
+   "total_tokens": 1394,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

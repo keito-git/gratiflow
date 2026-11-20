@@ -1,0 +1,23 @@
+{
+ "id": "H20",
+ "prompt": "A5",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 4,
+  "pos_count": 1,
+  "neg_count": 1,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "「疲れた」という負の感情は明確ですが、それに対して同じ出来事の意味を変えるような再解釈は示されていません。自分の時間を持ってゆっくりしたいという希望はあるものの、これは前向きな再フレームではなく休息欲求の表明です。",
+  "keywords": [
+   "疲労",
+   "休息",
+   "静けさ",
+   "安堵"
+  ],
+  "summary": "疲れを感じており、ひとりで静かに食べたりNetflixを見たりして休みたい気持ちが強い状態です。"
+ },
+ "error": null
+}

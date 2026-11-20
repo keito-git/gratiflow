@@ -1,0 +1,32 @@
+{
+ "id": "H24",
+ "prompt": "GATED",
+ "lang": "ja",
+ "gold": 1,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "今日の仕事は終わり",
+    "R1": false,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F1",
+    "reason": "判定対象のテキスト自体には、否定的な出来事や感情は明示されていません。単に仕事が終わったことと、明日を楽しみにしていることが述べられています。"
+   },
+   {
+    "event": "明日は楽しもうと思ってる",
+    "R1": false,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F1",
+    "reason": "これは前向きな意図の表明であり、否定的な出来事の再解釈ではありません。したがってSRRの対象となる負のイベントは含まれません。"
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 0
+ },
+ "error": null
+}

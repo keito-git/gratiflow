@@ -1,0 +1,22 @@
+{
+ "id": "H51",
+ "prompt": "A5",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 2,
+  "pos_count": 0,
+  "neg_count": 3,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "疲労感、意味をなさない苛立ち、寝不足という否定的表現はあるが、それらを同じ出来事について前向きに捉え直す記述はありません。単なる不調の記述であり、再解釈は確認できないため false です。",
+  "keywords": [
+   "疲労",
+   "苛立ち",
+   "寝不足"
+  ],
+  "summary": "強い疲労と寝不足で気持ちに余裕がなく、全体的にかなり消耗している状態です。"
+ },
+ "error": null
+}

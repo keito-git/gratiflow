@@ -1,0 +1,12 @@
+{
+ "id": "H13",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "X1/X4: the candidate is a generic future-oriented self-description ('I keep my time busy so I can be productive!') without clearly reinterpreting the specific stress of having a game every day, SATs, and work. It does not directly transform the meaning of the same negative situation, so R2 is not met."
+ },
+ "error": null
+}

@@ -1,0 +1,12 @@
+{
+ "id": "H52",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 1,
+ "parsed": {
+  "srr": 1,
+  "reasoning": "R1: the context is coursework stress and feeling no further forward; R2(a): the candidate positively reappraises the same writing effort as progress toward finishing ('getting closer to finishing my goal with every word'); R3: this appears self-generated and not an external prompt echo."
+ },
+ "error": null
+}

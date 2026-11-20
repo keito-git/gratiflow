@@ -1,0 +1,23 @@
+{
+ "id": "H40",
+ "prompt": "A5",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 4,
+  "pos_count": 0,
+  "neg_count": 1,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "最悪のシナリオを見たという否定的な出来事はあるが、それを同じ出来事の意味を前向きに変える形で再解釈してはいない。『寝る前にリラックスする必要がある』は対処方針の述べ方であり、明確なリフレーミングではない。",
+  "keywords": [
+   "不安",
+   "悪夢",
+   "緊張",
+   "疲労"
+  ],
+  "summary": "悪夢の影響で不安と緊張が残っており、少し落ち着く必要を感じている。"
+ },
+ "error": null
+}

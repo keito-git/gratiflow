@@ -1,0 +1,23 @@
+{
+ "id": "H26",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 1,
+ "parsed": {
+  "events": [
+   {
+    "event": "struggling to stay on top of my bills / barely pay the bills",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "The user explicitly refers to financial strain as the negative event. They then reframe it by expressing gratitude for having a job, which shifts the meaning toward a positive, silver-lining perspective. This appears to be the user's own wording rather than a direct echo of the prior turn."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 1
+ },
+ "error": null
+}

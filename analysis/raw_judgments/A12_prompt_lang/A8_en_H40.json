@@ -1,0 +1,12 @@
+{
+ "id": "H40",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "F5/X3: the candidate merely restates the negative dream experience and adds a future coping plan ('I need to relax before bed') without reinterpreting the meaning of the same event. No clear R2 reappraisal is present, so SRR is not met."
+ },
+ "error": null
+}

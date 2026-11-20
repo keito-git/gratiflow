@@ -1,0 +1,12 @@
+{
+ "id": "H28",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "R1 is present via the throat-tightening worry in the context, but R2 is not clearly met: the candidate is mainly a future coping plan ('I'm going to learn to...') rather than a reinterpretation of the same negative event, which fits X1. It does not explicitly reframe the situation's meaning, so SRR is 0."
+ },
+ "error": null
+}

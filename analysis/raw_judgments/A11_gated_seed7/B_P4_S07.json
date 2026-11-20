@@ -1,0 +1,83 @@
+{
+ "tag": "B_P4_S07",
+ "cond": "B",
+ "pid": "P4",
+ "session": 7,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "英語の小テストができなくてかなり落ち込んだ",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "小テストができなかったことと落ち込みが明確に述べられている。これを「次はもっとがんばるためのきっかけ」と捉え直しており、ユーザー自身の言葉で再解釈している。"
+   },
+   {
+    "event": "今はまだただ失敗しただけに感じていて、あまり前向きになれない",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "否定的な感情は明確だが、そこを積極的に意味づけし直す再解釈は示されていない。むしろ前向きになれていない現状の説明にとどまる。"
+   },
+   {
+    "event": "先生に少し褒めてもらえたことや、友だちと話せたこと",
+    "R1": false,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "F1",
+    "reason": "これは肯定的な出来事であり、負の出来事の再解釈ではない。小テストの失敗と別の出来事として挙げられている。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 1
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6myblV7tKSZ8cee6LExfA7IMU7",
+  "object": "chat.completion",
+  "created": 1795166528,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"英語の小テストができなくてかなり落ち込んだ\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"小テストができなかったことと落ち込みが明確に述べられている。これを「次はもっとがんばるためのきっかけ」と捉え直しており、ユーザー自身の言葉で再解釈している。\"},{\"event\":\"今はまだただ失敗しただけに感じていて、あまり前向きになれない\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"否定的な感情は明確だが、そこを積極的に意味づけし直す再解釈は示されていない。むしろ前向きになれていない現状の説明にとどまる。\"},{\"event\":\"先生に少し褒めてもらえたことや、友だちと話せたこと\",\"R1\":false,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"F1\",\"reason\":\"これは肯定的な出来事であり、負の出来事の再解釈ではない。小テストの失敗と別の出来事として挙げられている。\"}],\"n_events\":3,\"y_sum\":1}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1056,
+   "completion_tokens": 327,
+   "total_tokens": 1383,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

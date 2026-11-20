@@ -1,0 +1,92 @@
+{
+ "tag": "B_P1_S07",
+ "cond": "B",
+ "pid": "P1",
+ "session": 7,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "レポートの締切が近いのに、あまり進められなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "締切が近い中で進捗がないという負の出来事は明確ですが、前向きな捉え直しは含まれていません。単に状況の説明と焦りの表明にとどまっています。"
+   },
+   {
+    "event": "少し焦った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "焦りという負の感情は明示されていますが、その感情を別の意味に変える再解釈はありません。感情の描写のみです。"
+   },
+   {
+    "event": "やることは分かっているのに、思ったより手が進まなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "やるべきことは理解しているのに進まない、という困難が述べられていますが、そこから前向きな意味づけはしていません。ネガティブな状態の説明にとどまります。"
+   },
+   {
+    "event": "少し落ち着かない気持ち",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "落ち着かなさという負の感情はありますが、それを成長や良い面につなげる再解釈は見当たりません。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1wJf0UtE8ac3yIDoPbMWC1e4Wa",
+  "object": "chat.completion",
+  "created": 1795166228,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"レポートの締切が近いのに、あまり進められなかった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"締切が近い中で進捗がないという負の出来事は明確ですが、前向きな捉え直しは含まれていません。単に状況の説明と焦りの表明にとどまっています。\"\n    },\n    {\n      \"event\": \"少し焦った\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"焦りという負の感情は明示されていますが、その感情を別の意味に変える再解釈はありません。感情の描写のみです。\"\n    },\n    {\n      \"event\": \"やることは分かっているのに、思ったより手が進まなかった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"やるべきことは理解しているのに進まない、という困難が述べられていますが、そこから前向きな意味づけはしていません。ネガティブな状態の説明にとどまります。\"\n    },\n    {\n      \"event\": \"少し落ち着かない気持ち\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"落ち着かなさという負の感情はありますが、それを成長や良い面につなげる再解釈は見当たりません。\"\n    }\n  ],\n  \"n_events\": 4,\n  \"y_sum\": 0\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1022,
+   "completion_tokens": 476,
+   "total_tokens": 1498,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

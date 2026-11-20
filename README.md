@@ -1,5 +1,6 @@
-# GratiFlow: A Scaffolding-Fading Multi-Agent LLM Framework　for Positive Reframing Skill Internalization
+# GratiFlow: An Affect-Aware Multi-Agent Cognitive Architecture for Scaffolding Fading toward Internalization of Positive Reframing Skills
 
+A scaffolding-fading multi-agent LLM framework for positive reframing skill internalization through gratitude journaling.
 
 ## Overview
 
@@ -27,14 +28,45 @@ gratiflow-release/
 │   ├── latent_skill_model.py                  # Latent skill model definition
 │   ├── personas_ext_study1.json               # Persona parameter definitions
 │   └── figures/                               # Figure generation scripts
+├── analysis/               # Revision analyses A1-A16 (see below)
+│   ├── A9_round2_verification.py              # Recomputes every reported number
+│   ├── A11_rescore_gated_srr.py               # Gated re-scoring of the 228 sessions
+│   ├── A12_prompt_language_validation.py      # Prompt x language agreement
+│   ├── A13_runtorun_replicate.py              # Same-seed replicate run
+│   ├── A14_session_table.py                   # Per-session table (280 rows)
+│   ├── A16_final_check.py                     # 65 mechanical checks
+│   ├── results/                               # JSON/Markdown outputs, A14_sessions.csv
+│   ├── raw_judgments/                         # Frozen judge outputs (see below)
+│   └── figures/                               # Figures as published
 ├── data/
-│   └── raw/                # Raw LLM responses and public datasets
-│       ├── synthetic_users_*_raw_responses.json  # Synthetic simulation outputs
-│       └── srr_realdata_ziems2022/               # Ziems et al. (2022) sample
+│   ├── raw/                # Raw LLM responses and public datasets
+│   │   ├── synthetic_users_*_raw_responses.json  # Synthetic simulation outputs
+│   │   └── srr_realdata_ziems2022/               # Ziems et al. (2022) sample
+│   ├── processed/srr_human_validation/           # First annotator's labels (N=70)
+│   └── annotator2_package/                       # Second annotator's package and labels
 ├── requirements.txt
 ├── LICENSE                 # MIT License
 └── .gitignore
 ```
+
+### Deposited judgments and annotations
+
+The frozen records behind the numbers reported in the article:
+
+| Path | Contents |
+|---|---|
+| `analysis/raw_judgments/b1_*.json`, `b2_*.json` | Judgments of the four judge families on the validation set and on the stored sessions |
+| `analysis/raw_judgments/A11_gated/` | Gated re-scoring, pass 1 (228 sessions) |
+| `analysis/raw_judgments/A11_gated_seed7/` | Gated re-scoring, pass 2 under a different judge seed (228 sessions) |
+| `analysis/raw_judgments/A12_prompt_lang/` | Prompt-by-language validation, 6 cells x 70 items (420 judgments) |
+| `analysis/raw_judgments/A13_replicate/` | Same-seed replicate of the adaptive-fading condition |
+| `analysis/results/A14_sessions.csv` | Scaffold level, negative-description count, attempt flag and session SRR for all 280 sessions |
+| `data/processed/srr_human_validation/` | First annotator's labels on the 70 validation items |
+| `data/annotator2_package/` | Second annotator's instructions, blank sheet, calibration items and returned labels |
+
+None of these files contains personal data. The scripts under `analysis/` expect
+`OPENAI_API_KEY` in the environment and resolve their data paths relative to the
+project root shown above.
 
 ## Setup
 
@@ -47,7 +79,7 @@ gratiflow-release/
 
 ```bash
 # Clone the repository
-git clone https://github.com/keito-inosita/gratiflow.git
+git clone https://github.com/keito-git/gratiflow.git
 cd gratiflow
 
 # Create .env file with your API key
@@ -84,11 +116,48 @@ python python/srr_human_validation_compare_r2_clarified.py
 
 ## Key Results
 
-- **Paired RNG Analysis (20 seeds):** Mean A-B = +0.081 (SD = 0.102), A > B in 80% of seeds
-- **Flat Regime:** A-B = 0.000 (mathematical necessity confirming assumption dependence)
-- **Reversed Regime:** A-B = -0.092 (sign inversion)
-- **SRR Instrument Validation:** Cohen's kappa = 0.430 (Moderate), N = 70
-- **Scaffold Transitions:** Confirmed in 9 of 10 personas
+These are the figures reported in the journal version of this work. They supersede
+the numbers shown in earlier revisions of this README, which are listed at the end
+of this section so that the change is auditable.
+
+Every reported difference belongs to one of three implementations, and the three
+measure different things:
+
+- **(i) Latent skill model, observed skill set equal to the latent state.**
+  Mean A-B = **+0.099** over 20 paired seeds (SD = 0.062, Monte Carlo 95% interval
+  [+0.070, +0.128], MCSE = 0.014), A > B in 18 of 20 seeds. The moving-average
+  window is inert by construction under this implementation.
+- **(ii) Latent skill model, controller-faithful estimator (the deployed controller).**
+  Mean A-B = **+0.074** at the deployed window W = 5 (SD = 0.072, Monte Carlo 95%
+  interval [+0.040, +0.108]), A > B in 18 of 20 seeds. This is the primary
+  mechanism estimate.
+- **(iii) Full LLM pipeline, single seed, ten personas.**
+  A-B = **+0.117** (direction in 7 of 10 personas) under the rubric-gated SRR that
+  the paper's Equation (1) defines; a second scoring pass gives +0.192 (6 of 10).
+  **This contrast is not evidence of a condition effect.** Re-running one condition
+  at the same seed moves per-persona values by 0.175 on average, and the scaffold
+  trajectory is reproduced for only 1 of 10 personas.
+
+Other results:
+
+- **Flat regime:** A-B = 0.000 exactly, in all 173 parameter cells (a mathematical
+  necessity that confirms assumption dependence).
+- **Reversed regime:** A-B = -0.140 (sign inversion).
+- **Scaffold transitions:** confirmed in 9 of 10 personas.
+- **SRR instrument validation (N = 70):** Cohen's kappa = 0.430 for the
+  *instrument-validation* prompt on English items. This does **not** characterise
+  the deployed judge, which reaches kappa = 0.063 (English) and 0.146 (Japanese) on
+  the same items. The rubric-gated judge used for result (iii) reaches 0.378 and
+  0.383, against 0.422 between two human annotators.
+
+### Superseded numbers
+
+Earlier revisions of this README reported "Paired RNG Analysis (20 seeds): Mean
+A-B = +0.081 (SD = 0.102), A > B in 80% of seeds" and a reversed regime of -0.092.
+Two corrections apply. That analysis drew separate random streams for the two
+conditions, so it was **not** paired despite the label; the corrected paired value
+is +0.099. The figure also belongs to an intermediate analysis stage, not to the
+conference short paper. Both corrections are disclosed in the journal version.
 
 ## External Data
 
@@ -104,9 +173,10 @@ If you use this code or data, please cite:
 
 ```bibtex
 @article{inoshita2026gratiflow,
-  title={GratiFlow: A Scaffolding-Fading Multi-Agent LLM Framework for Positive Reframing Skill Internalization},
+  title={GratiFlow: An Affect-Aware Multi-Agent Cognitive Architecture for Scaffolding Fading toward Internalization of Positive Reframing Skills},
   author={Inoshita, Keito},
-  journal={arXiv},
-  year={2026}
+  journal={Journal of Ambient Intelligence and Humanized Computing},
+  year={2026},
+  note={Under review}
 }
 ```

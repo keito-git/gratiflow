@@ -1,0 +1,23 @@
+{
+ "id": "H09",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 0,
+ "parsed": {
+  "mood": 4,
+  "pos_count": 1,
+  "neg_count": 0,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The candidate text is a forward-looking, practical statement about waiting for Friday and having transcripts available; it does not explicitly mention the negative event or negative emotion from the context, so R1 and R2 are not satisfied. It also reads as a separate neutral/positive situation rather than a self-generated reappraisal of the original distress.",
+  "keywords": [
+   "待機",
+   "安心",
+   "期待",
+   "落ち着き"
+  ],
+  "summary": "結果を待つ状況だが、資料が揃う見通しにより比較的落ち着いた気持ちがうかがえる。"
+ },
+ "error": null
+}

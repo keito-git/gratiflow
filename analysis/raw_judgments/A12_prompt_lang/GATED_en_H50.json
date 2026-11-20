@@ -1,0 +1,23 @@
+{
+ "id": "H50",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "Instagram just shoved it down my throat",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "The user expresses frustration about Instagram forcing the content on them, which is a negative event/emotion. However, there is no reinterpretation or silver-lining; it is only a complaint."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

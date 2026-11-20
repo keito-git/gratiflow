@@ -1,0 +1,92 @@
+{
+ "tag": "B_P10_S14",
+ "cond": "B",
+ "pid": "P10",
+ "session": 14,
+ "stored": {
+  "neg_count_reframe": 5,
+  "reframe_count": 2,
+  "spontaneous_reframe": true,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "レポートが進まなかった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "レポートが進まないという否定的出来事が明示されている。『全部だめだったわけじゃない』『何が苦手だったかは少し見えた日』と、意味づけを前向きに捉え直している。"
+   },
+   {
+    "event": "スマホを見てしまった時間",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "スマホを見てしまったという否定的な出来事はあるが、これ自体を積極的に肯定的・成長的に再解釈していない。むしろ『まだ言い切れない』と評価を保留している。"
+   },
+   {
+    "event": "洗濯物のことが小さいミスなのに引きずっている",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "洗濯物の件を『地味に引きずってしまう』という否定的感情として述べつつ、『ただの小さいミスだと切り替えたい』と、出来事の意味を軽く捉え直そうとしている。"
+   },
+   {
+    "event": "全体として反省が多かった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "反省が多いという否定的な自己評価がある一方で、『せめて何が苦手だったかは少し見えた日』と、学びのある日に言い換えている。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 3
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF2UQW2CbaOi3ZysMFYlskdI70vR",
+  "object": "chat.completion",
+  "created": 1795166262,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"レポートが進まなかった\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"レポートが進まないという否定的出来事が明示されている。『全部だめだったわけじゃない』『何が苦手だったかは少し見えた日』と、意味づけを前向きに捉え直している。\"},{\"event\":\"スマホを見てしまった時間\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"スマホを見てしまったという否定的な出来事はあるが、これ自体を積極的に肯定的・成長的に再解釈していない。むしろ『まだ言い切れない』と評価を保留している。\"},{\"event\":\"洗濯物のことが小さいミスなのに引きずっている\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"洗濯物の件を『地味に引きずってしまう』という否定的感情として述べつつ、『ただの小さいミスだと切り替えたい』と、出来事の意味を軽く捉え直そうとしている。\"},{\"event\":\"全体として反省が多かった\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"反省が多いという否定的な自己評価がある一方で、『せめて何が苦手だったかは少し見えた日』と、学びのある日に言い換えている。\"}],\"n_events\":4,\"y_sum\":3}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1078,
+   "completion_tokens": 412,
+   "total_tokens": 1490,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

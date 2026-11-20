@@ -1,0 +1,12 @@
+{
+ "id": "H04",
+ "prompt": "A8",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "F5: the text only expresses grief and guilt about losing time with the son; there is no positive reinterpretation or acceptance-based reframing of the same event. R2 is not met."
+ },
+ "error": null
+}

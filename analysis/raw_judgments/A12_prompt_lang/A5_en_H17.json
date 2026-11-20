@@ -1,0 +1,23 @@
+{
+ "id": "H17",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 4,
+  "pos_count": 0,
+  "neg_count": 1,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The text expresses frustration and a desire for explanation about a negative decision, but it does not include a reinterpretation that changes the meaning of that event. There is no spontaneous positive reframe, only the negative reaction itself.",
+  "keywords": [
+   "不満",
+   "混乱",
+   "もどかしさ",
+   "疑問"
+  ],
+  "summary": "受験資料が公開されない निर्णयに対して、説明がほしいという不満と戸惑いが強い状態です。"
+ },
+ "error": null
+}

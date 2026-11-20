@@ -1,0 +1,92 @@
+{
+ "tag": "B_P5_S04",
+ "cond": "B",
+ "pid": "P5",
+ "session": 4,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "レポートの締切を見落としそうになってかなり焦った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "締切を見落としそうになったことと焦りは明確なネガティブ事象です。しかし、ここではその出来事を前向きに捉え直す表現はなく、単に状況を述べているだけです。"
+   },
+   {
+    "event": "夜に急いでまとめることになり、ゆっくりする時間がほとんどなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "時間に追われて休めなかったことは負担やストレスとして明確です。ただし、それを何か良い意味に変える再解釈は含まれていません。"
+   },
+   {
+    "event": "帰りは雨が強くてかなり濡れた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "強い雨で濡れたことは否定的な出来事です。ですが、そこにポジティブな意味づけや学びへの変換は見られません。"
+   },
+   {
+    "event": "少し疲れた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "疲れたという感情はネガティブに当たります。しかし、疲れを成長や前向きさへ転換する再構成はされていません。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6o12fa7P1yLCIoZ7uMkY8QxOfe",
+  "object": "chat.completion",
+  "created": 1795166530,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"レポートの締切を見落としそうになってかなり焦った\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"締切を見落としそうになったことと焦りは明確なネガティブ事象です。しかし、ここではその出来事を前向きに捉え直す表現はなく、単に状況を述べているだけです。\"},{\"event\":\"夜に急いでまとめることになり、ゆっくりする時間がほとんどなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"時間に追われて休めなかったことは負担やストレスとして明確です。ただし、それを何か良い意味に変える再解釈は含まれていません。\"},{\"event\":\"帰りは雨が強くてかなり濡れた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"強い雨で濡れたことは否定的な出来事です。ですが、そこにポジティブな意味づけや学びへの変換は見られません。\"},{\"event\":\"少し疲れた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"疲れたという感情はネガティブに当たります。しかし、疲れを成長や前向きさへ転換する再構成はされていません。\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1014,
+   "completion_tokens": 387,
+   "total_tokens": 1401,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

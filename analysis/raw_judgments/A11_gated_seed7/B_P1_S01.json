@@ -1,0 +1,74 @@
+{
+ "tag": "B_P1_S01",
+ "cond": "B",
+ "pid": "P1",
+ "session": 1,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "授業の内容が少しわかりにくいところもあった",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "授業内容がわかりにくかったという負の出来事は明示されていますが、それを前向きに意味づける再解釈はありません。後半は対処や別の出来事の説明であり、この困難そのもののリフレームではありません。"
+   },
+   {
+    "event": "帰りに図書館で少し勉強したが、時間はあまり長くなかった",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "勉強時間が短かったという否定的状況はありますが、短時間でもよかったというような明確な再解釈は述べられていません。単なる事実の記述で、ポジティブな意味づけはありません。"
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6ZLq2v2AJx2eO4aTHni3jT4j4z",
+  "object": "chat.completion",
+  "created": 1795166515,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"授業の内容が少しわかりにくいところもあった\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"授業内容がわかりにくかったという負の出来事は明示されていますが、それを前向きに意味づける再解釈はありません。後半は対処や別の出来事の説明であり、この困難そのもののリフレームではありません。\"},{\"event\":\"帰りに図書館で少し勉強したが、時間はあまり長くなかった\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"勉強時間が短かったという否定的状況はありますが、短時間でもよかったというような明確な再解釈は述べられていません。単なる事実の記述で、ポジティブな意味づけはありません。\"}],\"n_events\":2,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 961,
+   "completion_tokens": 244,
+   "total_tokens": 1205,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

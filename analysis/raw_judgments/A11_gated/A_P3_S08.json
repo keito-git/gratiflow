@@ -1,0 +1,92 @@
+{
+ "tag": "A_P3_S08",
+ "cond": "A",
+ "pid": "P3",
+ "session": 8,
+ "stored": {
+  "neg_count_reframe": 5,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "発表のときに少し緊張して、うまく言えないところもあった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "緊張してうまく言えなかったという負の出来事はあるが、それを前向きに捉え直す表現はない。むしろ事実の説明にとどまっている。"
+   },
+   {
+    "event": "話している途中で言い回しに迷う場面もあった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "言い回しに迷ったという困りごとは述べられているが、そこから意味を変える再解釈は示されていない。"
+   },
+   {
+    "event": "友だちとは少し話せたが、ゆっくりした時間はあまり取れなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "時間が取れなかったという不足感は明確だが、それを成長や良い面として捉え直してはいない。"
+   },
+   {
+    "event": "夜の課題も少しだけ進めて、そのまま終わった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "課題が少ししか進まなかったという未達の内容はあるが、肯定的な意味づけへの転換はない。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1MDiHYiCqiPYhICvfLBEHeXSUQ",
+  "object": "chat.completion",
+  "created": 1795166192,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"発表のときに少し緊張して、うまく言えないところもあった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"緊張してうまく言えなかったという負の出来事はあるが、それを前向きに捉え直す表現はない。むしろ事実の説明にとどまっている。\"},{\"event\":\"話している途中で言い回しに迷う場面もあった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"言い回しに迷ったという困りごとは述べられているが、そこから意味を変える再解釈は示されていない。\"},{\"event\":\"友だちとは少し話せたが、ゆっくりした時間はあまり取れなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"時間が取れなかったという不足感は明確だが、それを成長や良い面として捉え直してはいない。\"},{\"event\":\"夜の課題も少しだけ進めて、そのまま終わった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"課題が少ししか進まなかったという未達の内容はあるが、肯定的な意味づけへの転換はない。\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1008,
+   "completion_tokens": 371,
+   "total_tokens": 1379,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

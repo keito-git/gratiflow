@@ -1,0 +1,92 @@
+{
+ "tag": "A_P8_S14",
+ "cond": "A",
+ "pid": "P8",
+ "session": 14,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "課題をやろうとしたけれど、思ったより時間がかかってしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "時間がかかって疲れたという負の出来事は明確ですが、そこを前向きに捉え直す表現はありません。むしろ遅れた事実の説明にとどまっています。"
+   },
+   {
+    "event": "途中でかなり疲れた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "疲労という否定的な感情・状態は述べられていますが、その意味を肯定的に変える再解釈はありません。"
+   },
+   {
+    "event": "予定していたところまで終わらなくて、少し焦った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "終わらなかったことと焦りは明確な負の出来事ですが、銀の裏面や成長的な見方への転換は見られません。"
+   },
+   {
+    "event": "全体としては思ったより遅れてしまった感じ",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "遅れたという否定的評価はありますが、それを別の意味に捉え直す再解釈は提示されていません。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6RPJ1wb8yy33YRxXElALy2Azrs",
+  "object": "chat.completion",
+  "created": 1795166507,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"課題をやろうとしたけれど、思ったより時間がかかってしまった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"時間がかかって疲れたという負の出来事は明確ですが、そこを前向きに捉え直す表現はありません。むしろ遅れた事実の説明にとどまっています。\"},{\"event\":\"途中でかなり疲れた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"疲労という否定的な感情・状態は述べられていますが、その意味を肯定的に変える再解釈はありません。\"},{\"event\":\"予定していたところまで終わらなくて、少し焦った\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"終わらなかったことと焦りは明確な負の出来事ですが、銀の裏面や成長的な見方への転換は見られません。\"},{\"event\":\"全体としては思ったより遅れてしまった感じ\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"遅れたという否定的評価はありますが、それを別の意味に捉え直す再解釈は提示されていません。\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1005,
+   "completion_tokens": 358,
+   "total_tokens": 1363,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

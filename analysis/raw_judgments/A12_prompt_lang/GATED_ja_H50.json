@@ -1,0 +1,23 @@
+{
+ "id": "H50",
+ "prompt": "GATED",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "Instagramが無理やり押しつけてきたこと",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "ネガティブな状況や不快感は示されていますが、その出来事を前向きに捉え直す再解釈はありません。『今はバインは必要ない』は結論であり、押しつけられたことの意味をポジティブに変換していません。"
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

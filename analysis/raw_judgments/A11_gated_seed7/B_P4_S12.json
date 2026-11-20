@@ -1,0 +1,92 @@
+{
+ "tag": "B_P4_S12",
+ "cond": "B",
+ "pid": "P4",
+ "session": 12,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "レポートが進んでいない",
+    "R1": true,
+    "R2": true,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R3",
+    "reason": "レポートが進んでいないという否定的状況は明示されています。『まだ考えを整理する途中』と捉え直していますが、これは前のAIの例にかなり沿った表現で、ユーザー自身の独自の再解釈とは言いにくいです。"
+   },
+   {
+    "event": "焦らなくていい気もする",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F2",
+    "reason": "焦りというネガティブ感情への言及はありますが、具体的な出来事の意味を変える再解釈というより、気持ちを落ち着かせる一般的な見通しです。明確なリフレームとしては弱いです。"
+   },
+   {
+    "event": "実際はやっぱりスマホを見てしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "スマホを見てしまったという望ましくない行動は述べられていますが、それに対する肯定的・成長的な捉え直しはありません。"
+   },
+   {
+    "event": "疲れていた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "疲労というネガティブな状態は明示されていますが、それを別の意味に変える再解釈は含まれていません。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6mG9ZShbE0XATsEE2DrqTdjsQa",
+  "object": "chat.completion",
+  "created": 1795166528,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"レポートが進んでいない\",\"R1\":true,\"R2\":true,\"R3\":false,\"y\":0,\"failed_code\":\"R3\",\"reason\":\"レポートが進んでいないという否定的状況は明示されています。『まだ考えを整理する途中』と捉え直していますが、これは前のAIの例にかなり沿った表現で、ユーザー自身の独自の再解釈とは言いにくいです。\"},{\"event\":\"焦らなくていい気もする\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F2\",\"reason\":\"焦りというネガティブ感情への言及はありますが、具体的な出来事の意味を変える再解釈というより、気持ちを落ち着かせる一般的な見通しです。明確なリフレームとしては弱いです。\"},{\"event\":\"実際はやっぱりスマホを見てしまった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"スマホを見てしまったという望ましくない行動は述べられていますが、それに対する肯定的・成長的な捉え直しはありません。\"},{\"event\":\"疲れていた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"疲労というネガティブな状態は明示されていますが、それを別の意味に変える再解釈は含まれていません。\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1064,
+   "completion_tokens": 385,
+   "total_tokens": 1449,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

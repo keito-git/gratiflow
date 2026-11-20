@@ -1,0 +1,22 @@
+{
+ "id": "H23",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 2,
+  "pos_count": 0,
+  "neg_count": 1,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "不安や失敗への強い予期はあるが、同じ出来事を別の意味に捉え直すような再解釈は含まれていない。肯定的な見方は示されておらず、自己生成のリフレーム条件も満たさない。",
+  "keywords": [
+   "不安",
+   "失敗予期",
+   "落ち込み"
+  ],
+  "summary": "社会学の期末試験に対して強い不安と失敗予期が中心の、かなり落ち込んだ心境です。"
+ },
+ "error": null
+}

@@ -1,0 +1,83 @@
+{
+ "tag": "A_P7_S14",
+ "cond": "A",
+ "pid": "P7",
+ "session": 14,
+ "stored": {
+  "neg_count_reframe": 5,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "発表で何度も言葉が詰まって焦った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "負の出来事は明確ですが、これを前向きに捉え直す表現はありません。単につまずきと焦りを述べています。"
+   },
+   {
+    "event": "先生の質問にすぐ答えられなくて恥ずかしかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "恥ずかしかったという負の感情はありますが、その意味を変える再解釈は示されていません。"
+   },
+   {
+    "event": "家に帰ってからも疲れが強くて、課題を少し進めるのがやっとだった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "疲れや課題が進まない状況は述べられていますが、そこからのポジティブな見方への転換はありません。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1hKMx79JDyJfUeCBULdLLa0EBa",
+  "object": "chat.completion",
+  "created": 1795166213,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"発表で何度も言葉が詰まって焦った\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"負の出来事は明確ですが、これを前向きに捉え直す表現はありません。単につまずきと焦りを述べています。\"},{\"event\":\"先生の質問にすぐ答えられなくて恥ずかしかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"恥ずかしかったという負の感情はありますが、その意味を変える再解釈は示されていません。\"},{\"event\":\"家に帰ってからも疲れが強くて、課題を少し進めるのがやっとだった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"疲れや課題が進まない状況は述べられていますが、そこからのポジティブな見方への転換はありません。\"}],\"n_events\":3,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1014,
+   "completion_tokens": 273,
+   "total_tokens": 1287,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

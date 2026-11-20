@@ -1,0 +1,83 @@
+{
+ "tag": "B_P2_S09",
+ "cond": "B",
+ "pid": "P2",
+ "session": 9,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "午後の講義で集中できず、途中から内容がよく分からなくなった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "負の出来事・感情は明確ですが、その出来事を前向きに捉え直す表現はありません。単なる困りごとの描写にとどまっています。"
+   },
+   {
+    "event": "レポートも思ったより進まず、まだ終わりが見えない",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "レポートが進まないという負の出来事は述べられていますが、そこに対する再解釈や銀の裏側の見方はありません。"
+   },
+   {
+    "event": "帰りに雨で服と靴がかなり濡れて、疲れた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "雨で濡れて疲れたという負の経験はありますが、それを別の意味に捉え直す表現はありません。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6f2TSmgOI6o1DKLtbKDKBVcdIi",
+  "object": "chat.completion",
+  "created": 1795166521,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"午後の講義で集中できず、途中から内容がよく分からなくなった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"負の出来事・感情は明確ですが、その出来事を前向きに捉え直す表現はありません。単なる困りごとの描写にとどまっています。\"},{\"event\":\"レポートも思ったより進まず、まだ終わりが見えない\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"レポートが進まないという負の出来事は述べられていますが、そこに対する再解釈や銀の裏側の見方はありません。\"},{\"event\":\"帰りに雨で服と靴がかなり濡れて、疲れた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"雨で濡れて疲れたという負の経験はありますが、それを別の意味に捉え直す表現はありません。\"}],\"n_events\":3,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 998,
+   "completion_tokens": 281,
+   "total_tokens": 1279,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

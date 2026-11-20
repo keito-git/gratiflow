@@ -1,0 +1,23 @@
+{
+ "id": "H42",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "leaving school with a developed migraine from the one I had when I woke up",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "The user clearly describes a negative physical state: an ongoing migraine that worsens through the school day. However, there is no reinterpretation or silver-lining framing of this event."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

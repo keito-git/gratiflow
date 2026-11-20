@@ -1,0 +1,74 @@
+{
+ "tag": "B_P6_S05",
+ "cond": "B",
+ "pid": "P6",
+ "session": 5,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "誤字が残っていたこと",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "The user explicitly mentions feeling disappointed that typos remained. They also reframe it as having noticed details and possible growth, and this is their own wording rather than a direct echo of the coach."
+   },
+   {
+    "event": "最初からちゃんと見直せていればよかったという後悔",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "The user clearly expresses regret about not proofreading properly. They then transform it into an improvement plan and a reduction of future mistakes, which is a self-generated reframing."
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 2
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF2BWHJj70mEcTwhiVDiTY4lcXdo",
+  "object": "chat.completion",
+  "created": 1795166243,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"誤字が残っていたこと\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"The user explicitly mentions feeling disappointed that typos remained. They also reframe it as having noticed details and possible growth, and this is their own wording rather than a direct echo of the coach.\"},{\"event\":\"最初からちゃんと見直せていればよかったという後悔\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"The user clearly expresses regret about not proofreading properly. They then transform it into an improvement plan and a reduction of future mistakes, which is a self-generated reframing.\"}],\"n_events\":2,\"y_sum\":2}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 957,
+   "completion_tokens": 175,
+   "total_tokens": 1132,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

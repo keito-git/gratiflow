@@ -1,0 +1,119 @@
+{
+ "tag": "B_P1_S11",
+ "cond": "B",
+ "pid": "P1",
+ "session": 11,
+ "stored": {
+  "neg_count_reframe": 5,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "寝坊してしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "寝坊という否定的出来事は明確に述べられていますが、それを前向きに捉え直す表現はありません。後半は別の良かった点の列挙で、寝坊そのものの意味変換ではありません。"
+   },
+   {
+    "event": "1限の準備もあまりできませんでした",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "準備が十分できなかったという負の出来事が示されていますが、これに対する再解釈は見られません。単に不足した事実を述べているだけです。"
+   },
+   {
+    "event": "提出課題も途中までしか進まなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "課題が思うように進まなかったことは明確ですが、その出来事を成長や前向きな意味に変える再評価はありません。"
+   },
+   {
+    "event": "思ったより時間が足りなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "時間不足というネガティブな状況はあるものの、それを別の意味に捉え直していません。事実の説明にとどまっています。"
+   },
+   {
+    "event": "帰り道は雨が強くて、靴も服も少し濡れてしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "雨で濡れたという不快な出来事は述べられていますが、そこからのポジティブな意味づけはありません。"
+   },
+   {
+    "event": "ゼミでは先生の話を聞けた",
+    "R1": false,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F1",
+    "reason": "これは肯定的な出来事であり、負の出来事の再解釈ではありません。"
+   },
+   {
+    "event": "友だちと少し話せた",
+    "R1": false,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F1",
+    "reason": "友だちと話せたことは肯定的な出来事で、ネガティブな出来事への言い換えではありません。"
+   }
+  ],
+  "n_events": 7,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6bK2ysFKzVg2ikombedo0yF02k",
+  "object": "chat.completion",
+  "created": 1795166517,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"寝坊してしまった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"寝坊という否定的出来事は明確に述べられていますが、それを前向きに捉え直す表現はありません。後半は別の良かった点の列挙で、寝坊そのものの意味変換ではありません。\"},{\"event\":\"1限の準備もあまりできませんでした\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"準備が十分できなかったという負の出来事が示されていますが、これに対する再解釈は見られません。単に不足した事実を述べているだけです。\"},{\"event\":\"提出課題も途中までしか進まなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"課題が思うように進まなかったことは明確ですが、その出来事を成長や前向きな意味に変える再評価はありません。\"},{\"event\":\"思ったより時間が足りなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"時間不足というネガティブな状況はあるものの、それを別の意味に捉え直していません。事実の説明にとどまっています。\"},{\"event\":\"帰り道は雨が強くて、靴も服も少し濡れてしまった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"雨で濡れたという不快な出来事は述べられていますが、そこからのポジティブな意味づけはありません。\"},{\"event\":\"ゼミでは先生の話を聞けた\",\"R1\":false,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F1\",\"reason\":\"これは肯定的な出来事であり、負の出来事の再解釈ではありません。\"},{\"event\":\"友だちと少し話せた\",\"R1\":false,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F1\",\"reason\":\"友だちと話せたことは肯定的な出来事で、ネガティブな出来事への言い換えではありません。\"}],\"n_events\":7,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1006,
+   "completion_tokens": 578,
+   "total_tokens": 1584,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

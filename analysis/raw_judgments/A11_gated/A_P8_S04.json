@@ -1,0 +1,74 @@
+{
+ "tag": "A_P8_S04",
+ "cond": "A",
+ "pid": "P8",
+ "session": 4,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "mid"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "今日は授業もゼミもあって、少し忙しかった",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "忙しさという負担は明確に述べられていますが、それを前向きに言い換える再解釈はありません。後半は課題に手をつけられたという別の良い点です。"
+   },
+   {
+    "event": "ゼミでは前よりは言えたけど、まだ少し緊張していた",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "緊張という否定的な感情は明示されていますが、その意味をポジティブに変える再解釈はされていません。比較的できたという事実はあるものの、これは緊張した出来事のリフレーミングではありません。"
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1kcp1Y1FmBp0r76xwWx5d1kRD6",
+  "object": "chat.completion",
+  "created": 1795166216,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"今日は授業もゼミもあって、少し忙しかった\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"忙しさという負担は明確に述べられていますが、それを前向きに言い換える再解釈はありません。後半は課題に手をつけられたという別の良い点です。\"},{\"event\":\"ゼミでは前よりは言えたけど、まだ少し緊張していた\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"緊張という否定的な感情は明示されていますが、その意味をポジティブに変える再解釈はされていません。比較的できたという事実はあるものの、これは緊張した出来事のリフレーミングではありません。\"}],\"n_events\":2,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 840,
+   "completion_tokens": 233,
+   "total_tokens": 1073,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

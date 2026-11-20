@@ -1,0 +1,92 @@
+{
+ "tag": "A_P2_S10",
+ "cond": "A",
+ "pid": "P2",
+ "session": 10,
+ "stored": {
+  "neg_count_reframe": 6,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "mid"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "授業でも集中が切れた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "集中が切れたことは明確なネガティブ体験ですが、そこから意味を変える再解釈は述べられていません。単に状況の悪さを列挙しているだけです。"
+   },
+   {
+    "event": "提出物の締切を勘違いして焦った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "締切を勘違いして焦ったという否定的出来事はありますが、前向きな捉え直しはありません。焦りの描写に留まっています。"
+   },
+   {
+    "event": "アルバイトの連絡を見落として落ち込んだ",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "連絡を見落として落ち込んだという負の感情・出来事は明確です。しかし、それを成長や学びとして捉え直す表現はありません。"
+   },
+   {
+    "event": "夜の課題があまり進まず、予定よりかなり遅くなった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "課題が進まず遅れたことはネガティブですが、そこに対する肯定的な意味づけは示されていません。単なる失敗の記述です。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF639jXrhUc9wA4Z0NnOFht3dyOd",
+  "object": "chat.completion",
+  "created": 1795166483,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"授業でも集中が切れた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"集中が切れたことは明確なネガティブ体験ですが、そこから意味を変える再解釈は述べられていません。単に状況の悪さを列挙しているだけです。\"},{\"event\":\"提出物の締切を勘違いして焦った\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"締切を勘違いして焦ったという否定的出来事はありますが、前向きな捉え直しはありません。焦りの描写に留まっています。\"},{\"event\":\"アルバイトの連絡を見落として落ち込んだ\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"連絡を見落として落ち込んだという負の感情・出来事は明確です。しかし、それを成長や学びとして捉え直す表現はありません。\"},{\"event\":\"夜の課題があまり進まず、予定よりかなり遅くなった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"課題が進まず遅れたことはネガティブですが、そこに対する肯定的な意味づけは示されていません。単なる失敗の記述です。\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 932,
+   "completion_tokens": 377,
+   "total_tokens": 1309,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

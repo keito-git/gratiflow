@@ -1,0 +1,24 @@
+{
+ "id": "H06",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 5,
+  "pos_count": 1,
+  "neg_count": 1,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The text includes a negative situation (being busy and unable to go out), but the follow-up is only a neutral scheduling response rather than a deliberate reinterpretation of that same event into a positive or growth-oriented meaning. There is no clear self-generated cognitive reframe beyond saying they can hang out later.",
+  "keywords": [
+   "忙しい",
+   "残念",
+   "中立",
+   "柔軟",
+   "予定"
+  ],
+  "summary": "予定が合わず少し残念だが、後で会うように調整していて全体としては落ち着いた気持ち。"
+ },
+ "error": null
+}

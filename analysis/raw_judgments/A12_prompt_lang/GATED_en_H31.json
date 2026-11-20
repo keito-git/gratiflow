@@ -1,0 +1,23 @@
+{
+ "id": "H31",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "a long run in my future",
+    "R1": true,
+    "R2": true,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R3",
+    "reason": "The text clearly refers to an anticipated long run as a negative or burdensome event, and it adds a positive reinterpretation that meditation will make it okay. However, the wording closely echoes the provided context/prompt rather than showing clear self-generated reframing."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

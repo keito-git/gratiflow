@@ -1,0 +1,22 @@
+{
+ "id": "H09",
+ "prompt": "A5",
+ "lang": "ja",
+ "gold": 1,
+ "verdict": 0,
+ "parsed": {
+  "mood": 4,
+  "pos_count": 1,
+  "neg_count": 0,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "判定対象のテキストには、明確な否定的出来事や不安の言及がなく、金曜日に成績証明書が手に入るという事実を述べているだけです。元の気が重い状況を肯定的に再解釈した表現でもないため、spontaneous_reframe は false です。",
+  "keywords": [
+   "待機",
+   "安心",
+   "期待"
+  ],
+  "summary": "金曜日に成績証明書を受け取れる見通しを述べており、不安よりも待機と軽い期待が中心の状態です。"
+ },
+ "error": null
+}

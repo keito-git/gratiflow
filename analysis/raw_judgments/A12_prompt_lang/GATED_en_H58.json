@@ -1,0 +1,32 @@
+{
+ "id": "H58",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "made a huge mistake in my case study paper",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "The user clearly states a negative event: making a huge mistake in the paper. However, there is no reinterpretation that turns this into a positive or growth-oriented meaning."
+   },
+   {
+    "event": "this presentation tomorrow will definitely be worse than I thought",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "The user expresses a negative expectation about the upcoming presentation. There is no deliberate reframing or silver-lining perspective in the text."
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 0
+ },
+ "error": null
+}

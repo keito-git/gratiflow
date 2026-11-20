@@ -1,0 +1,92 @@
+{
+ "tag": "A_P2_S01",
+ "cond": "A",
+ "pid": "P2",
+ "session": 1,
+ "stored": {
+  "neg_count_reframe": 5,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "眠かった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "眠さという負の状態はあるが、それを前向きに言い換える再解釈は示されていない。内容は出来事の列挙であり、AIの例に沿った要約に近い。"
+   },
+   {
+    "event": "レポートの締め切りを勘違いしてかなり焦った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "焦りという負の感情は明示されているが、その出来事を成長や肯定的意味に変える再解釈がない。単に事実として述べているだけである。"
+   },
+   {
+    "event": "課題の内容がまだよくわからない",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "理解しづらさという負の状態はあるが、それを別の意味づけに変える記述はない。問題の指摘にとどまっている。"
+   },
+   {
+    "event": "雨で傘もなく服が少し濡れて疲れた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "濡れて疲れたという負の出来事はあるが、そこからの肯定的な見方や学びへの転換は示されていない。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF16ZPqTf5hqBxORS7IsygHj4Zeh",
+  "object": "chat.completion",
+  "created": 1795166176,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"眠かった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"眠さという負の状態はあるが、それを前向きに言い換える再解釈は示されていない。内容は出来事の列挙であり、AIの例に沿った要約に近い。\"},{\"event\":\"レポートの締め切りを勘違いしてかなり焦った\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"焦りという負の感情は明示されているが、その出来事を成長や肯定的意味に変える再解釈がない。単に事実として述べているだけである。\"},{\"event\":\"課題の内容がまだよくわからない\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"理解しづらさという負の状態はあるが、それを別の意味づけに変える記述はない。問題の指摘にとどまっている。\"},{\"event\":\"雨で傘もなく服が少し濡れて疲れた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"濡れて疲れたという負の出来事はあるが、そこからの肯定的な見方や学びへの転換は示されていない。\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1069,
+   "completion_tokens": 365,
+   "total_tokens": 1434,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

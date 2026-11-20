@@ -1,0 +1,23 @@
+{
+ "id": "H31",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 1,
+ "parsed": {
+  "mood": 6,
+  "pos_count": 1,
+  "neg_count": 1,
+  "reframe_count": 1,
+  "spontaneous_reframe": true,
+  "srr_reasoning": "The text names a negative situation (a long run in the future) and then explicitly reframes it into a positive coping perspective by saying meditation will make it all right. Since the candidate text itself contains the reinterpretation and does not show signs of being echoed from prior AI wording, it meets the criteria for a spontaneous reframe.",
+  "keywords": [
+   "不安",
+   "安心",
+   "前向き",
+   "落ち着き"
+  ],
+  "summary": "先の長いランニングに不安はあるが、瞑想で乗り越えられるという前向きで落ち着いた気持ちが見られる。"
+ },
+ "error": null
+}

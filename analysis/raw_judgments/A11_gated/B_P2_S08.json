@@ -1,0 +1,83 @@
+{
+ "tag": "B_P2_S08",
+ "cond": "B",
+ "pid": "P2",
+ "session": 8,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "授業が2つあって、どちらも少し難しく感じた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "Negative experience is clearly stated, but there is no reinterpretation that changes its meaning into something positive or growth-oriented. It is just a description of difficulty."
+   },
+   {
+    "event": "説明を聞いても、まだよく分からないところが残っていた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "The user expresses lingering confusion, but does not reframe that confusion in a positive way. No deliberate silver-lining interpretation is present."
+   },
+   {
+    "event": "レポートのことは少し不安",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "A negative emotion is explicitly mentioned, but there is no positive reinterpretation of that concern. The text only reports the worry."
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1yaAyGldU1iY0rHxaeSXdCu8ej",
+  "object": "chat.completion",
+  "created": 1795166230,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"授業が2つあって、どちらも少し難しく感じた\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"Negative experience is clearly stated, but there is no reinterpretation that changes its meaning into something positive or growth-oriented. It is just a description of difficulty.\"\n    },\n    {\n      \"event\": \"説明を聞いても、まだよく分からないところが残っていた\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"The user expresses lingering confusion, but does not reframe that confusion in a positive way. No deliberate silver-lining interpretation is present.\"\n    },\n    {\n      \"event\": \"レポートのことは少し不安\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"A negative emotion is explicitly mentioned, but there is no positive reinterpretation of that concern. The text only reports the worry.\"\n    }\n  ],\n  \"n_events\": 3,\n  \"y_sum\": 0\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 995,
+   "completion_tokens": 311,
+   "total_tokens": 1306,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

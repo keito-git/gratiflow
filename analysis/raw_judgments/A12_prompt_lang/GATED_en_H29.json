@@ -1,0 +1,23 @@
+{
+ "id": "H29",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "having these conversations that go nowhere and solve nothing",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "The text clearly refers to a negative situation and anger. However, it does not reinterpret that situation into a positive or growth-oriented meaning; it only states a desire to stop the conversations. The wording also closely echoes the prior context rather than introducing a distinct user-generated reframe."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

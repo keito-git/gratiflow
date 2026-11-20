@@ -1,0 +1,83 @@
+{
+ "tag": "A_P9_S09",
+ "cond": "A",
+ "pid": "P9",
+ "session": 9,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "提出期限を勘違いしていて、出さないといけない課題がまだ終わっていなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "締切の勘違いと未完了の課題という負の出来事は明確に述べられていますが、そこから意味を前向きに捉え直す表現はありません。単なる状況説明にとどまっています。"
+   },
+   {
+    "event": "気づいたときにかなり焦って、そのあとも夜まで気持ちが落ち着かなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "焦りや不安定さという負の感情は明確ですが、それを成長や学びに変える再解釈は示されていません。感情の経過を述べているだけです。"
+   },
+   {
+    "event": "今日はそのことでずっと気になっていた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "一日中気にしていたという負の状態はありますが、そこに肯定的な意味づけは含まれていません。再フレーミングではなく、反すうの記述です。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1qdK4N9mSoM1ShHW04gXVt5XG1",
+  "object": "chat.completion",
+  "created": 1795166222,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"提出期限を勘違いしていて、出さないといけない課題がまだ終わっていなかった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"締切の勘違いと未完了の課題という負の出来事は明確に述べられていますが、そこから意味を前向きに捉え直す表現はありません。単なる状況説明にとどまっています。\"\n    },\n    {\n      \"event\": \"気づいたときにかなり焦って、そのあとも夜まで気持ちが落ち着かなかった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"焦りや不安定さという負の感情は明確ですが、それを成長や学びに変える再解釈は示されていません。感情の経過を述べているだけです。\"\n    },\n    {\n      \"event\": \"今日はそのことでずっと気になっていた\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"一日中気にしていたという負の状態はありますが、そこに肯定的な意味づけは含まれていません。再フレーミングではなく、反すうの記述です。\"\n    }\n  ],\n  \"n_events\": 3,\n  \"y_sum\": 0\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 952,
+   "completion_tokens": 404,
+   "total_tokens": 1356,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

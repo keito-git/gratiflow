@@ -1,0 +1,22 @@
+{
+ "id": "H08",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 7,
+  "pos_count": 1,
+  "neg_count": 0,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The text expresses a positive reaction to the current situation, but it does not include a clearly stated negative event or negative emotion that is being reinterpreted. It is simply a positive description rather than a spontaneous reframe of a negative experience.",
+  "keywords": [
+   "嬉しい",
+   "楽しみ",
+   "わくわく"
+  ],
+  "summary": "現在の出来事を前向きに楽しんでいて、全体的に明るく落ち着いた気分です。"
+ },
+ "error": null
+}

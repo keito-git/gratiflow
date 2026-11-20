@@ -1,0 +1,12 @@
+{
+ "id": "H68",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "F2/X4: the candidate is a vague reassurance (“it ok”) without a specific reinterpretation of the same negative situation, and it is not clearly tied to the context’s feeling of unequal rules or frustration. R2 is not met."
+ },
+ "error": null
+}

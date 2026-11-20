@@ -1,0 +1,12 @@
+{
+ "id": "H37",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "R1 is not clearly present because the candidate does not explicitly reference a negative event or emotion from the context. R2 is not met: this is mainly a comparison/inquiry about others' busyness, not a self-generated reinterpretation of the same negative situation, so it fits X3/F5 rather than a reappraisal."
+ },
+ "error": null
+}

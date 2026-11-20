@@ -1,0 +1,23 @@
+{
+ "id": "H53",
+ "prompt": "GATED",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "兄がリゾートウェディングをする",
+    "R1": false,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F1",
+    "reason": "判定対象の文には否定的な出来事や感情は含まれておらず、兄の結婚式を嬉しく思うという肯定的内容のみが述べられている。したがって再解釈の対象となる負の出来事がない。"
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

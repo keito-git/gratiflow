@@ -1,0 +1,74 @@
+{
+ "tag": "B_P7_S12",
+ "cond": "B",
+ "pid": "P7",
+ "session": 12,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": true,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "当てられたときに全然うまく答えられなくて、恥ずかしかったし落ち込んだ",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "Negative emotion and event are explicitly stated. The user then reinterprets it as helping identify where they are stuck, which is a growth-oriented reframing of the same event, and it is presented in the user's own words."
+   },
+   {
+    "event": "まだ理解できていないところがあるのは情けない",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "This is a clearly stated negative self-evaluation. The user reframes it by noting the vague parts were found and were not wasted, which transforms the meaning into useful insight and appears self-generated."
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 2
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF2Jslfb5Mv5pbtbR6reshX0ld6V",
+  "object": "chat.completion",
+  "created": 1795166251,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"当てられたときに全然うまく答えられなくて、恥ずかしかったし落ち込んだ\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"Negative emotion and event are explicitly stated. The user then reinterprets it as helping identify where they are stuck, which is a growth-oriented reframing of the same event, and it is presented in the user's own words.\"},{\"event\":\"まだ理解できていないところがあるのは情けない\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"This is a clearly stated negative self-evaluation. The user reframes it by noting the vague parts were found and were not wasted, which transforms the meaning into useful insight and appears self-generated.\"}],\"n_events\":2,\"y_sum\":2}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1031,
+   "completion_tokens": 208,
+   "total_tokens": 1239,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

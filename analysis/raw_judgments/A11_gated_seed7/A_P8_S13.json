@@ -1,0 +1,92 @@
+{
+ "tag": "A_P8_S13",
+ "cond": "A",
+ "pid": "P8",
+ "session": 13,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "ゼミの発表は一応できたが、準備がぎりぎりでかなり大変だった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "負担や大変さという否定的な出来事はあるが、それを前向きに捉え直す表現はない。発表できたことはあるものの、否定的出来事の再解釈にはなっていない。"
+   },
+   {
+    "event": "午後の講義で途中から集中が切れて、ノートもあまり取れなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "集中が切れたことやノートが取れなかったことは明確な否定的出来事だが、そこに肯定的な意味づけや学びへの転換は示されていない。"
+   },
+   {
+    "event": "課題がまだ進んでいない",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "課題が進んでいないという否定的状況は述べられているが、これを別の視点で前向きに捉え直していない。"
+   },
+   {
+    "event": "家に帰ってからも気持ちが落ち着かなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "落ち着かなさという否定的感情はあるが、それを意味づけし直す要素はない。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6R6lOEdp814h5QlsLyvYxNVDYV",
+  "object": "chat.completion",
+  "created": 1795166507,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"ゼミの発表は一応できたが、準備がぎりぎりでかなり大変だった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"負担や大変さという否定的な出来事はあるが、それを前向きに捉え直す表現はない。発表できたことはあるものの、否定的出来事の再解釈にはなっていない。\"},{\"event\":\"午後の講義で途中から集中が切れて、ノートもあまり取れなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"集中が切れたことやノートが取れなかったことは明確な否定的出来事だが、そこに肯定的な意味づけや学びへの転換は示されていない。\"},{\"event\":\"課題がまだ進んでいない\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"課題が進んでいないという否定的状況は述べられているが、これを別の視点で前向きに捉え直していない。\"},{\"event\":\"家に帰ってからも気持ちが落ち着かなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"落ち着かなさという否定的感情はあるが、それを意味づけし直す要素はない。\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 966,
+   "completion_tokens": 387,
+   "total_tokens": 1353,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

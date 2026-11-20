@@ -1,0 +1,23 @@
+{
+ "id": "H15",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 2,
+  "pos_count": 0,
+  "neg_count": 2,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The text only reports the negative event of popping the guitar string and the inconvenience of needing to change it. There is no deliberate positive reinterpretation of that same event, so it does not meet the criteria for a spontaneous reframe.",
+  "keywords": [
+   "怒り",
+   "苛立ち",
+   "失望",
+   "面倒"
+  ],
+  "summary": "ギターの高音E弦が切れてしまい、深夜に交換作業が必要になって強い苛立ちと失望がある状態です。"
+ },
+ "error": null
+}

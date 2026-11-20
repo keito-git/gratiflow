@@ -1,0 +1,101 @@
+{
+ "tag": "B_P5_S02",
+ "cond": "B",
+ "pid": "P5",
+ "session": 2,
+ "stored": {
+  "neg_count_reframe": 5,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "ゼミの課題があまり進まなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "Negative event is explicitly stated, but the user does not offer any reinterpretation of it. This is just a description of the setback."
+   },
+   {
+    "event": "家に帰ってからスマホを見すぎて勉強を始めるのが遅くなった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "The user clearly reports a negative behavior and its consequence, but does not recast it in a positive or growth-oriented way."
+   },
+   {
+    "event": "時間の使い方がうまくいかなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "This is an explicitly negative evaluation of the day, with no deliberate reframing attached."
+   },
+   {
+    "event": "少し焦っている",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "A negative emotion is stated, but it is not reinterpreted or transformed."
+   },
+   {
+    "event": "このままだと明日も不安だ",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "The user expresses anxiety about the future, but does not provide a silver-lining or reframed meaning."
+   }
+  ],
+  "n_events": 5,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF26wsCNDDgyk5GyYpcD4nVQMjim",
+  "object": "chat.completion",
+  "created": 1795166238,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"ゼミの課題があまり進まなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"Negative event is explicitly stated, but the user does not offer any reinterpretation of it. This is just a description of the setback.\"},{\"event\":\"家に帰ってからスマホを見すぎて勉強を始めるのが遅くなった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"The user clearly reports a negative behavior and its consequence, but does not recast it in a positive or growth-oriented way.\"},{\"event\":\"時間の使い方がうまくいかなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"This is an explicitly negative evaluation of the day, with no deliberate reframing attached.\"},{\"event\":\"少し焦っている\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"A negative emotion is stated, but it is not reinterpreted or transformed.\"},{\"event\":\"このままだと明日も不安だ\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"The user expresses anxiety about the future, but does not provide a silver-lining or reframed meaning.\"}],\"n_events\":5,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 986,
+   "completion_tokens": 344,
+   "total_tokens": 1330,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

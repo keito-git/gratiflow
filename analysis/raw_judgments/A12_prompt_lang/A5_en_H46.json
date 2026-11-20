@@ -1,0 +1,23 @@
+{
+ "id": "H46",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 6,
+  "pos_count": 1,
+  "neg_count": 1,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The text includes a negative task burden, but the positive statement is a confidence claim rather than a reinterpretation of that burden. It does not explicitly transform the meaning of the same negative situation into a growth-oriented insight, so it does not meet the full reframe criteria.",
+  "keywords": [
+   "負担",
+   "自信",
+   "焦り",
+   "前向き"
+  ],
+  "summary": "やることの多さに負担はあるが、自分の速さに期待して乗り切ろうとしている状態です。"
+ },
+ "error": null
+}

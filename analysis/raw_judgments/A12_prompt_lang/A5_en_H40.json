@@ -1,0 +1,23 @@
+{
+ "id": "H40",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 3,
+  "pos_count": 0,
+  "neg_count": 1,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The user mentions a negative dream experience, but the second sentence is only a coping intention and does not reinterpret the meaning of that same event in a growth-oriented way. There is no clear spontaneous cognitive reframe of the nightmare itself.",
+  "keywords": [
+   "不安",
+   "疲労",
+   "夢",
+   "緊張"
+  ],
+  "summary": "悪夢の影響で不安と疲労があり、就寝前に落ち着きたい気持ちがある。"
+ },
+ "error": null
+}

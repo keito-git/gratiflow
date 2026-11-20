@@ -1,0 +1,74 @@
+{
+ "tag": "A_P6_S12",
+ "cond": "A",
+ "pid": "P6",
+ "session": 12,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 3,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": true,
+  "scaffold_level": "low"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "満員電車や課題の遅れでかなり消耗した",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "つらさ・消耗という明確なネガティブ経験がある。その出来事を、自分の限界を早めに把握できたことや土台を整えられた日に結びつけて、意味づけを前向きに変えている。AIの文をそのまま繰り返したというより、本人の具体的な再解釈として書かれている。"
+   },
+   {
+    "event": "パソコンの不調",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "不調という否定的な出来事が明示されている。それを単なる邪魔ではなく、見落としがちな部分を見直すきっかけとして捉え直しているため、同じ事象へのポジティブな再解釈になっている。文面はユーザー自身の表現であり、AIの前回文の単なる反復ではない。"
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 2
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6JrCUsdOV1NFdOXPUNk3pgliBD",
+  "object": "chat.completion",
+  "created": 1795166499,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"満員電車や課題の遅れでかなり消耗した\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"つらさ・消耗という明確なネガティブ経験がある。その出来事を、自分の限界を早めに把握できたことや土台を整えられた日に結びつけて、意味づけを前向きに変えている。AIの文をそのまま繰り返したというより、本人の具体的な再解釈として書かれている。\"},{\"event\":\"パソコンの不調\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"不調という否定的な出来事が明示されている。それを単なる邪魔ではなく、見落としがちな部分を見直すきっかけとして捉え直しているため、同じ事象へのポジティブな再解釈になっている。文面はユーザー自身の表現であり、AIの前回文の単なる反復ではない。\"}],\"n_events\":2,\"y_sum\":2}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 868,
+   "completion_tokens": 285,
+   "total_tokens": 1153,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

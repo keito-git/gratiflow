@@ -1,0 +1,92 @@
+{
+ "tag": "A_P2_S07",
+ "cond": "A",
+ "pid": "P2",
+ "session": 7,
+ "stored": {
+  "neg_count_reframe": 5,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "mid"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "授業の内容があまり分からなくて、途中で焦ってしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "理解が追いつかず焦ったという負の出来事はあるが、それを前向きに捉え直す表現はない。AIの前回文の再構成にも見え、独自のリフレーミングは確認できない。"
+   },
+   {
+    "event": "ノートもちゃんと取れなくて、あとで見返しても分かりにくそう",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "ノートが十分に取れないという負の状況が述べられているだけで、意味の転換や銀の裏側の視点はない。"
+   },
+   {
+    "event": "課題もやろうと思っていたのに、スマホを見てしまって進まなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "課題が進まなかったという否定的な出来事は明確だが、そこから肯定的・成長的な解釈へ変える記述はない。"
+   },
+   {
+    "event": "レポートの締め切りも近いので、気持ちが重い",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "締め切りが近く気分が重いという負の感情はあるが、これを別の意味に捉え直す要素は見られない。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1CaDucZ4E99z6d8PTYpQTXB9il",
+  "object": "chat.completion",
+  "created": 1795166182,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"授業の内容があまり分からなくて、途中で焦ってしまった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"理解が追いつかず焦ったという負の出来事はあるが、それを前向きに捉え直す表現はない。AIの前回文の再構成にも見え、独自のリフレーミングは確認できない。\"},{\"event\":\"ノートもちゃんと取れなくて、あとで見返しても分かりにくそう\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"ノートが十分に取れないという負の状況が述べられているだけで、意味の転換や銀の裏側の視点はない。\"},{\"event\":\"課題もやろうと思っていたのに、スマホを見てしまって進まなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"課題が進まなかったという否定的な出来事は明確だが、そこから肯定的・成長的な解釈へ変える記述はない。\"},{\"event\":\"レポートの締め切りも近いので、気持ちが重い\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"締め切りが近く気分が重いという負の感情はあるが、これを別の意味に捉え直す要素は見られない。\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 937,
+   "completion_tokens": 401,
+   "total_tokens": 1338,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "id": "H08",
+ "prompt": "A8",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "F1/X2: candidate only expresses a separate positive reaction to the ongoing sports events ('嬉しい') and does not clearly reinterpret the same negative situation from the context. R2 is not met, and there is no explicit self-generated reframing of a negative emotion."
+ },
+ "error": null
+}

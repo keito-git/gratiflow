@@ -1,0 +1,23 @@
+{
+ "id": "H54",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 2,
+  "pos_count": 0,
+  "neg_count": 2,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The text clearly expresses a negative situation and emotional distress (“mental breakdown”), but it contains no deliberate reinterpretation or growth-oriented reframe. It is only a description of the negative state, so the rubric for spontaneous reframe is not met.",
+  "keywords": [
+   "精神的疲労",
+   "混乱",
+   "ストレス",
+   "不安"
+  ],
+  "summary": "授業開始から早い段階で強いストレスと精神的な限界感を抱えている状態です。"
+ },
+ "error": null
+}

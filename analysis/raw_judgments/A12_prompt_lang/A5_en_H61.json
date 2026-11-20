@@ -1,0 +1,24 @@
+{
+ "id": "H61",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 6,
+  "pos_count": 3,
+  "neg_count": 1,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The text includes a negative feeling that things are off, but the positive part is a general reassurance and plan rather than a specific reinterpretation of that same negative event. It does not clearly show a deliberate reappraisal of the situation itself, so this does not meet the full spontaneous reframe criteria.",
+  "keywords": [
+   "不安",
+   "落ち着き",
+   "前向き",
+   "安心",
+   "計画"
+  ],
+  "summary": "調子の悪さを感じつつも、気持ちを整えて対処できるという前向きさがある。"
+ },
+ "error": null
+}

@@ -1,0 +1,12 @@
+{
+ "id": "H01",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "F2/X4: the candidate is a generic platitude ('That is a common fact of life') and merely restates the wish to stay young without reinterpreting the negative situation in any meaningful way. R2 is not met, so this is not an SRR."
+ },
+ "error": null
+}

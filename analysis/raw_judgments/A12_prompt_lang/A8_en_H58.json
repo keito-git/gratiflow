@@ -1,0 +1,12 @@
+{
+ "id": "H58",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "F5/X3: the candidate only restates the negative situation (a mistake in the paper and anticipating a worse presentation) without any positive reinterpretation or meaning revision of the event. No R2 subtype is present, so SRR criteria are not met."
+ },
+ "error": null
+}

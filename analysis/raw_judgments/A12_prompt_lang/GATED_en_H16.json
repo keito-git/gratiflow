@@ -1,0 +1,23 @@
+{
+ "id": "H16",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "Parents allow their children to skip school because it is cold or they're stressed; my parents never got that memo",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "The text clearly refers to a negative situation: the speaker feels deprived of parental leniency or understanding. However, it does not reinterpret this situation in a positive or growth-oriented way; it only states the contrast and implied frustration."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

@@ -1,0 +1,22 @@
+{
+ "id": "H53",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 7,
+  "pos_count": 1,
+  "neg_count": 0,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The candidate text expresses a positive sentiment toward the brother's wedding, but it does not state any negative event or negative emotion, nor does it reframe a negative experience. It also appears to be separate from the provided negative context rather than a reinterpretation of it.",
+  "keywords": [
+   "嬉しい",
+   "祝福",
+   "前向き"
+  ],
+  "summary": "弟の結婚を喜んでいる前向きな気持ちが中心で、強いネガティブ感情は見られません。"
+ },
+ "error": null
+}

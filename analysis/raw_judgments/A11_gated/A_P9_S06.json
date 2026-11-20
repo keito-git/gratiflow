@@ -1,0 +1,83 @@
+{
+ "tag": "A_P9_S06",
+ "cond": "A",
+ "pid": "P9",
+ "session": 6,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "発表の練習をしたが、本番みたいにうまく話せなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "Negative experience is clearly stated, but there is no positive reinterpretation of that same event. It is only described as not going well."
+   },
+   {
+    "event": "途中で少し言葉に詰まって、思ったよりスムーズにはいかなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "This is a distinct negative difficulty, but the user does not reframe it in a positive or growth-oriented way."
+   },
+   {
+    "event": "課題を少し進めたが、まだ終わっていない",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "The unfinished task is a negative/insufficient outcome, but no silver-lining or reinterpretation is offered for it."
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1prxuEplQJl4eHdXLyWM8ZYHwR",
+  "object": "chat.completion",
+  "created": 1795166221,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"発表の練習をしたが、本番みたいにうまく話せなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"Negative experience is clearly stated, but there is no positive reinterpretation of that same event. It is only described as not going well.\"},{\"event\":\"途中で少し言葉に詰まって、思ったよりスムーズにはいかなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"This is a distinct negative difficulty, but the user does not reframe it in a positive or growth-oriented way.\"},{\"event\":\"課題を少し進めたが、まだ終わっていない\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"The unfinished task is a negative/insufficient outcome, but no silver-lining or reinterpretation is offered for it.\"}],\"n_events\":3,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1007,
+   "completion_tokens": 244,
+   "total_tokens": 1251,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

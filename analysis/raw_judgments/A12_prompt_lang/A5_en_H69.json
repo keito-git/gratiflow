@@ -1,0 +1,23 @@
+{
+ "id": "H69",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 0,
+ "parsed": {
+  "mood": 4,
+  "pos_count": 1,
+  "neg_count": 1,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The text includes a negative feeling about the current place and then a positive-sounding intention to change, but it does not clearly re-interpret the same negative situation in a specific, growth-oriented way. The second sentence reads more like a vague resolution than a full spontaneous cognitive reframe.",
+  "keywords": [
+   "疲労",
+   "不満",
+   "希望",
+   "決意"
+  ],
+  "summary": "現状への疲れや不満が強い一方で、新しい生活へ進みたいという前向きな意志も見られる。"
+ },
+ "error": null
+}

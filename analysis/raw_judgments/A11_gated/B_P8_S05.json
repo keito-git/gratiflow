@@ -1,0 +1,83 @@
+{
+ "tag": "B_P8_S05",
+ "cond": "B",
+ "pid": "P8",
+ "session": 5,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "遅刻したこと",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "遅刻という明確なネガティブ出来事はあるが、それを前向きに意味づける再解釈は成立していません。「少し寝られたから」と試みても、本人は結局よかったとは言い切れていないためです。"
+   },
+   {
+    "event": "バイトでミスして注意されたこと",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "ミスして注意されたというネガティブ出来事は明示されていますが、それ自体を成長や良い面に変える再解釈はありません。全体としてうまくいかなかったと述べているだけです。"
+   },
+   {
+    "event": "かなり落ち込みました",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "落ち込んだというネガティブ感情は明確ですが、その感情を別の意味に捉え直す表現はありません。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF2LYObtYY676NBSe8X6NiGcj3Bs",
+  "object": "chat.completion",
+  "created": 1795166253,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"遅刻したこと\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"遅刻という明確なネガティブ出来事はあるが、それを前向きに意味づける再解釈は成立していません。「少し寝られたから」と試みても、本人は結局よかったとは言い切れていないためです。\"},{\"event\":\"バイトでミスして注意されたこと\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"ミスして注意されたというネガティブ出来事は明示されていますが、それ自体を成長や良い面に変える再解釈はありません。全体としてうまくいかなかったと述べているだけです。\"},{\"event\":\"かなり落ち込みました\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"落ち込んだというネガティブ感情は明確ですが、その感情を別の意味に捉え直す表現はありません。\"}],\"n_events\":3,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1041,
+   "completion_tokens": 283,
+   "total_tokens": 1324,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

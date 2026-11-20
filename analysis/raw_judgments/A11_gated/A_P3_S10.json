@@ -1,0 +1,92 @@
+{
+ "tag": "A_P3_S10",
+ "cond": "A",
+ "pid": "P3",
+ "session": 10,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "締め切りを勘違いしていた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "締め切りの勘違いという negative event は明確にあるが、それを前向きに捉え直す表現はない。出来事を説明しているだけで、再解釈はされていない。"
+   },
+   {
+    "event": "夕方に気づいたときはかなり焦った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "焦りという否定的感情は明示されているが、そこから意味を変えるような肯定的・成長的な捉え直しはない。単なる感情の記述に留まっている。"
+   },
+   {
+    "event": "急いで仕上げることになって疲れが残った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "急ぎと疲労という負の出来事はあるが、その負の出来事を価値あるものに転換する再解釈が見当たらない。結果のしんどさをそのまま述べているだけである。"
+   },
+   {
+    "event": "発表準備で少し進められたのに、最後に課題でバタバタした",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "前半に進捗はあるが、後半は課題で慌ただしくなったという否定的状況が述べられている。これを『学びになった』『対応力がついた』などと捉え直していないため、reframe にはならない。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1MuitHDIX6trYmW1U6yDc1bBkC",
+  "object": "chat.completion",
+  "created": 1795166192,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"締め切りを勘違いしていた\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"締め切りの勘違いという negative event は明確にあるが、それを前向きに捉え直す表現はない。出来事を説明しているだけで、再解釈はされていない。\"\n    },\n    {\n      \"event\": \"夕方に気づいたときはかなり焦った\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"焦りという否定的感情は明示されているが、そこから意味を変えるような肯定的・成長的な捉え直しはない。単なる感情の記述に留まっている。\"\n    },\n    {\n      \"event\": \"急いで仕上げることになって疲れが残った\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"急ぎと疲労という負の出来事はあるが、その負の出来事を価値あるものに転換する再解釈が見当たらない。結果のしんどさをそのまま述べているだけである。\"\n    },\n    {\n      \"event\": \"発表準備で少し進められたのに、最後に課題でバタバタした\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"前半に進捗はあるが、後半は課題で慌ただしくなったという否定的状況が述べられている。これを『学びになった』『対応力がついた』などと捉え直していないため、reframe にはならない。\"\n    }\n  ],\n  \"n_events\": 4,\n  \"y_sum\": 0\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 992,
+   "completion_tokens": 534,
+   "total_tokens": 1526,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

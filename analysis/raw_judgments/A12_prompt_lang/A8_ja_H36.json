@@ -1,0 +1,12 @@
+{
+ "id": "H36",
+ "prompt": "A8",
+ "lang": "ja",
+ "gold": 1,
+ "verdict": 1,
+ "parsed": {
+  "srr": 1,
+  "reasoning": "R1: the candidate clearly refers to the same negative stress about an imaginary thing like time; R2(e): it reinterprets the situation as a self-directed need to build patience, a resilience/self-affirmation shift about the same problem; R3: the reframe is self-generated and not an echoed prompt."
+ },
+ "error": null
+}

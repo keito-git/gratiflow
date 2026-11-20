@@ -1,0 +1,92 @@
+{
+ "tag": "A_P3_S10",
+ "cond": "A",
+ "pid": "P3",
+ "session": 10,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "締め切りを勘違いしていた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "締め切りの勘違いというネガティブな出来事は述べられていますが、前向きな言い換えや意味づけはありません。単に状況を説明しているだけです."
+   },
+   {
+    "event": "夕方に気づいたときはかなり焦りました",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "焦りというネガティブな感情が明確にありますが、それを別の意味に捉え直す表現はありません。感情の描写のみです."
+   },
+   {
+    "event": "急いで仕上げることになって疲れが残っている",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "急いだことで疲れが残ったという否定的な出来事・状態が述べられていますが、そこからのポジティブな再解釈はありません。"
+   },
+   {
+    "event": "発表準備は少し進められたが、最後に課題でバタバタした",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F5",
+    "reason": "発表準備が進んだこと自体は良い面ですが、これは締め切りの焦りという負の出来事を前向きに言い換えたものではありません。別の出来事の सकारात्मक面を述べているだけです."
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF68T968U2K5Cmt7ahOqMNcCGXML",
+  "object": "chat.completion",
+  "created": 1795166488,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"締め切りを勘違いしていた\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"締め切りの勘違いというネガティブな出来事は述べられていますが、前向きな言い換えや意味づけはありません。単に状況を説明しているだけです.\"\n    },\n    {\n      \"event\": \"夕方に気づいたときはかなり焦りました\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"焦りというネガティブな感情が明確にありますが、それを別の意味に捉え直す表現はありません。感情の描写のみです.\"\n    },\n    {\n      \"event\": \"急いで仕上げることになって疲れが残っている\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"急いだことで疲れが残ったという否定的な出来事・状態が述べられていますが、そこからのポジティブな再解釈はありません。\"\n    },\n    {\n      \"event\": \"発表準備は少し進められたが、最後に課題でバタバタした\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F5\",\n      \"reason\": \"発表準備が進んだこと自体は良い面ですが、これは締め切りの焦りという負の出来事を前向きに言い換えたものではありません。別の出来事の सकारात्मक面を述べているだけです.\"\n    }\n  ],\n  \"n_events\": 4,\n  \"y_sum\": 0\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 992,
+   "completion_tokens": 492,
+   "total_tokens": 1484,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

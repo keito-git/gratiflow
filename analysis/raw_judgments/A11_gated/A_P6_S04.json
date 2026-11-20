@@ -1,0 +1,83 @@
+{
+ "tag": "A_P6_S04",
+ "cond": "A",
+ "pid": "P6",
+ "session": 4,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 3,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": true,
+  "scaffold_level": "mid"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "締め切りを勘違いした",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "締め切りの勘違いというネガティブな出来事が明示されている。そこから『今日気づけたからまだ立て直せる』『確認の習慣を強くするきっかけ』と、同じ出来事を前向きに捉え直している。"
+   },
+   {
+    "event": "焦った / 落ち込む",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "焦りや落ち込みというネガティブ感情が明示されている。これを『次からは確認の習慣を強くするきっかけ』と結びつけ、感情の意味を成長の契機として再解釈している。"
+   },
+   {
+    "event": "電車の遅れで時間は取られた",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "電車の遅れによる時間のロスが明示されている。そこを『その分、今日は余白があるうちに休む必要もあったのかもしれない』と、休息の必要性という肯定的な意味に変換している。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 3
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1bbNEdNssgr18HKOlqLZez6hIm",
+  "object": "chat.completion",
+  "created": 1795166207,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"締め切りを勘違いした\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"締め切りの勘違いというネガティブな出来事が明示されている。そこから『今日気づけたからまだ立て直せる』『確認の習慣を強くするきっかけ』と、同じ出来事を前向きに捉え直している。\"},{\"event\":\"焦った / 落ち込む\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"焦りや落ち込みというネガティブ感情が明示されている。これを『次からは確認の習慣を強くするきっかけ』と結びつけ、感情の意味を成長の契機として再解釈している。\"},{\"event\":\"電車の遅れで時間は取られた\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"電車の遅れによる時間のロスが明示されている。そこを『その分、今日は余白があるうちに休む必要もあったのかもしれない』と、休息の必要性という肯定的な意味に変換している。\"}],\"n_events\":3,\"y_sum\":3}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 920,
+   "completion_tokens": 339,
+   "total_tokens": 1259,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

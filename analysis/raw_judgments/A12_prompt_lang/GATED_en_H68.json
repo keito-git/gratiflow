@@ -1,0 +1,23 @@
+{
+ "id": "H68",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "things may be different for other people / one rule for you and another for me",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "The text acknowledges an unfair or frustrating comparison, but it does not clearly transform that same negative situation into a concrete positive or growth-oriented reinterpretation. It is more of a vague reassurance than a true reframe."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

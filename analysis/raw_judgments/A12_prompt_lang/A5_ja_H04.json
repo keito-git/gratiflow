@@ -1,0 +1,23 @@
+{
+ "id": "H04",
+ "prompt": "A5",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 2,
+  "pos_count": 0,
+  "neg_count": 3,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "つらい喪失感と罪悪感、そして説明できない苦しみは明確ですが、それを同じ出来事の意味づけを変える形で前向きに捉え直す表現はありません。単なる悲嘆の表明であり、自己生成の再解釈は確認できません。",
+  "keywords": [
+   "喪失感",
+   "罪悪感",
+   "苦悩",
+   "悲しみ"
+  ],
+  "summary": "息子との時間を失ったことへの強い後悔と苦しみを抱えている状態です。"
+ },
+ "error": null
+}

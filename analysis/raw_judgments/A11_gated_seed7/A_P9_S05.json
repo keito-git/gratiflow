@@ -1,0 +1,83 @@
+{
+ "tag": "A_P9_S05",
+ "cond": "A",
+ "pid": "P9",
+ "session": 5,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "雨に濡れてしまって、帰り道はかなり大変でした",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "Negative event is clearly stated, but the text only describes how difficult it was and does not transform it into a positive or growth-oriented meaning. It also does not appear to be a self-generated reframe."
+   },
+   {
+    "event": "傘を持っていなかったので、服も少し冷たくなってしまいました",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "This is a negative consequence of being caught in the rain, but no deliberate reinterpretation is offered. It remains a straightforward complaint-like description rather than a reframing."
+   },
+   {
+    "event": "家に着いたときは、少し疲れていました",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "The user explicitly reports fatigue, which is a negative feeling, but provides no silver lining or new positive perspective on it. It is not a reframing."
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6TsYfW61cluHiVCQmasVKKxnCk",
+  "object": "chat.completion",
+  "created": 1795166509,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"雨に濡れてしまって、帰り道はかなり大変でした\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"Negative event is clearly stated, but the text only describes how difficult it was and does not transform it into a positive or growth-oriented meaning. It also does not appear to be a self-generated reframe.\"},{\"event\":\"傘を持っていなかったので、服も少し冷たくなってしまいました\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"This is a negative consequence of being caught in the rain, but no deliberate reinterpretation is offered. It remains a straightforward complaint-like description rather than a reframing.\"},{\"event\":\"家に着いたときは、少し疲れていました\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"The user explicitly reports fatigue, which is a negative feeling, but provides no silver lining or new positive perspective on it. It is not a reframing.\"}],\"n_events\":3,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1011,
+   "completion_tokens": 267,
+   "total_tokens": 1278,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

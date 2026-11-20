@@ -1,0 +1,12 @@
+{
+ "id": "H22",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "X4/F2: the candidate is a vague positive description of the bath, but it does not explicitly or clearly reframe the same negative state of being overheated or stressed; it lacks a meaningful cognitive shift about the event. R2 is not clearly met."
+ },
+ "error": null
+}

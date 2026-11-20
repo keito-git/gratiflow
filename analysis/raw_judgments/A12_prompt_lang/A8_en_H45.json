@@ -1,0 +1,12 @@
+{
+ "id": "H45",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 1,
+ "parsed": {
+  "srr": 1,
+  "reasoning": "R1: the context clearly describes a negative day filled with fighting and exhaustion; R2(b): \"it is over with now\" is an event-linked acceptance reinterpreting the same conflict as ended and less threatening; R3: the candidate presents this as the speaker's own reflection, not an external prompt echo."
+ },
+ "error": null
+}

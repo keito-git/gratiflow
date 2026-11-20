@@ -1,0 +1,83 @@
+{
+ "tag": "A_P8_S05",
+ "cond": "A",
+ "pid": "P8",
+ "session": 5,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "mid"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "寝坊した",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "Negative event is explicit, and the user reframes it as being due to body fatigue, which makes it feel less bad and not entirely a failure. This wording is self-generated and not a direct echo of the coach's prior phrasing."
+   },
+   {
+    "event": "自分の準備不足だった感じ",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "This is a negative self-assessment, but it is not transformed into a positive or growth-oriented reinterpretation. It is presented as a reason the user feels dissatisfied, not as a reframe."
+   },
+   {
+    "event": "発表で少し褒めてもらえた",
+    "R1": false,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F1",
+    "reason": "This is only a positive event and does not reframe a negative one."
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 1
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6PCRdHIiPUNRsI4T8PoXJUFv3t",
+  "object": "chat.completion",
+  "created": 1795166505,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"寝坊した\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"Negative event is explicit, and the user reframes it as being due to body fatigue, which makes it feel less bad and not entirely a failure. This wording is self-generated and not a direct echo of the coach's prior phrasing.\"},{\"event\":\"自分の準備不足だった感じ\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"This is a negative self-assessment, but it is not transformed into a positive or growth-oriented reinterpretation. It is presented as a reason the user feels dissatisfied, not as a reframe.\"},{\"event\":\"発表で少し褒めてもらえた\",\"R1\":false,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F1\",\"reason\":\"This is only a positive event and does not reframe a negative one.\"}],\"n_events\":3,\"y_sum\":1}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 970,
+   "completion_tokens": 235,
+   "total_tokens": 1205,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

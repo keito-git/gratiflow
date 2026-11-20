@@ -1,0 +1,92 @@
+{
+ "tag": "A_P5_S10",
+ "cond": "A",
+ "pid": "P5",
+ "session": 10,
+ "stored": {
+  "neg_count_reframe": 5,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "mid"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "眠さがあって少し大変だった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "眠さによる大変さは明確ですが、これを前向きに捉え直す表現はありません。単に状況を説明しているだけです。"
+   },
+   {
+    "event": "ゼミで発表の順番が早く決まったときは焦った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "焦りという負の感情は明示されていますが、その出来事を成長や良い面に変える再解釈は示されていません。"
+   },
+   {
+    "event": "図書館でも資料がなかなか見つからなくて予定より時間がかかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "資料が見つからない困難はありますが、そこからポジティブな意味づけをする記述がありません。"
+   },
+   {
+    "event": "家に帰ってからも課題が多くて気持ちはあまり楽ではなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "課題の多さによるつらさは述べられていますが、同じ出来事を前向きに捉え直す要素はありません。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6G651pswFnJIcSgOH2jBJrOXlh",
+  "object": "chat.completion",
+  "created": 1795166496,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"眠さがあって少し大変だった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"眠さによる大変さは明確ですが、これを前向きに捉え直す表現はありません。単に状況を説明しているだけです。\"},{\"event\":\"ゼミで発表の順番が早く決まったときは焦った\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"焦りという負の感情は明示されていますが、その出来事を成長や良い面に変える再解釈は示されていません。\"},{\"event\":\"図書館でも資料がなかなか見つからなくて予定より時間がかかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"資料が見つからない困難はありますが、そこからポジティブな意味づけをする記述がありません。\"},{\"event\":\"家に帰ってからも課題が多くて気持ちはあまり楽ではなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"課題の多さによるつらさは述べられていますが、同じ出来事を前向きに捉え直す要素はありません。\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 868,
+   "completion_tokens": 353,
+   "total_tokens": 1221,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "id": "H02",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "R1 is present via the odd/negative scene in the context, but R2 is not clearly met: the candidate mainly offers a future behavioral plan and self-referential judgment rather than reinterpreting the same event. This fits X1 (pure future plan) and does not show a direct cognitive reframe of the man standing in boxers."
+ },
+ "error": null
+}

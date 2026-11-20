@@ -1,0 +1,83 @@
+{
+ "tag": "A_P4_S04",
+ "cond": "A",
+ "pid": "P4",
+ "session": 4,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 2,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": true,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "朝少しだるくて起きるのが大変だった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "起きるのが大変だったという負の状態が明確にあります。それを「ちゃんと大学に行けた」「それだけでも自分はえらかった」と意味づけし直しており、本人の言葉で生成されています。"
+   },
+   {
+    "event": "授業も最初は集中できるか不安だった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "集中できるか不安だったという否定的な感情が明示されています。その後に「先生の話が前よりわかって、少しずつ調子を取り戻せた」と捉え直しており、ユーザー自身の再解釈です。"
+   },
+   {
+    "event": "しんどさだけの日じゃなくて",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "一日のしんどさという負の面が示されています。それに対して「ちゃんと良いところもあった一日だった」と、同じ日の意味を前向きに再評価しています。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 3
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6AUrpk74bOcLgNKJZv8FWZGLxQ",
+  "object": "chat.completion",
+  "created": 1795166490,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"朝少しだるくて起きるのが大変だった\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"起きるのが大変だったという負の状態が明確にあります。それを「ちゃんと大学に行けた」「それだけでも自分はえらかった」と意味づけし直しており、本人の言葉で生成されています。\"},{\"event\":\"授業も最初は集中できるか不安だった\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"集中できるか不安だったという否定的な感情が明示されています。その後に「先生の話が前よりわかって、少しずつ調子を取り戻せた」と捉え直しており、ユーザー自身の再解釈です。\"},{\"event\":\"しんどさだけの日じゃなくて\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"一日のしんどさという負の面が示されています。それに対して「ちゃんと良いところもあった一日だった」と、同じ日の意味を前向きに再評価しています。\"}],\"n_events\":3,\"y_sum\":3}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1026,
+   "completion_tokens": 306,
+   "total_tokens": 1332,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

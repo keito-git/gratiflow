@@ -1,0 +1,23 @@
+{
+ "id": "H52",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 1,
+ "parsed": {
+  "events": [
+   {
+    "event": "feels like ive written for hours but I still seem to be no further forward",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "The user explicitly describes frustration and feeling no progress. They then deliberately reframe the same situation as gradual progress toward finishing, which is a positive, growth-oriented reinterpretation generated in their own words."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 1
+ },
+ "error": null
+}

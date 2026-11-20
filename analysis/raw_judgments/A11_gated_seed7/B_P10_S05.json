@@ -1,0 +1,83 @@
+{
+ "tag": "B_P10_S05",
+ "cond": "B",
+ "pid": "P10",
+ "session": 5,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "英語の授業で当てられたとき、準備が足りていなくて、うまく答えられなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "Negative event and emotion are clearly present. However, the user only describes the setback and being unable to answer; there is no positive reinterpretation, and the phrasing closely matches the coach's prior example rather than a self-generated reframe."
+   },
+   {
+    "event": "途中で詰まってしまって、少し焦った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "This is an explicit negative emotional reaction. It is stated descriptively without any reinterpretation into a positive or growth-oriented meaning."
+   },
+   {
+    "event": "終わったあとも落ち込んだままだった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "The user clearly reports lingering discouragement. No reframe or silver-lining perspective is offered for this same feeling."
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF76I4hmK3jlGCgNgvnh8AdxV6mQ",
+  "object": "chat.completion",
+  "created": 1795166548,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"英語の授業で当てられたとき、準備が足りていなくて、うまく答えられなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"Negative event and emotion are clearly present. However, the user only describes the setback and being unable to answer; there is no positive reinterpretation, and the phrasing closely matches the coach's prior example rather than a self-generated reframe.\"},{\"event\":\"途中で詰まってしまって、少し焦った\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"This is an explicit negative emotional reaction. It is stated descriptively without any reinterpretation into a positive or growth-oriented meaning.\"},{\"event\":\"終わったあとも落ち込んだままだった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"The user clearly reports lingering discouragement. No reframe or silver-lining perspective is offered for this same feeling.\"}],\"n_events\":3,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 975,
+   "completion_tokens": 266,
+   "total_tokens": 1241,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

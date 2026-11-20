@@ -1,0 +1,1090 @@
+{
+  "b1": {
+    "n_items": 70,
+    "judges_complete": [
+      "gpt-5.4-mini",
+      "claude-sonnet-4-5",
+      "gemini-2.5-flash",
+      "qwen3-235b-a22b"
+    ],
+    "vs_human": {
+      "gpt-5.4-mini": {
+        "family": "OpenAI",
+        "model": "gpt-5.4-mini",
+        "kappa": 0.4295302013422818,
+        "kappa_ci95": [
+          0.197452229299363,
+          0.6455994293683658
+        ],
+        "accuracy": 0.7571428571428571,
+        "precision": 0.6190476190476191,
+        "recall": 0.5909090909090909,
+        "f1": 0.6046511627906977,
+        "positive_rate": 0.3,
+        "confusion": {
+          "TP": 13,
+          "FP": 8,
+          "FN": 9,
+          "TN": 40
+        }
+      },
+      "claude-sonnet-4-5": {
+        "family": "Anthropic",
+        "model": "claude-sonnet-4-5-20250929",
+        "kappa": 0.4696969696969697,
+        "kappa_ci95": [
+          0.23686818632309228,
+          0.6808510638297872
+        ],
+        "accuracy": 0.7714285714285715,
+        "precision": 0.6363636363636364,
+        "recall": 0.6363636363636364,
+        "f1": 0.6363636363636364,
+        "positive_rate": 0.3142857142857143,
+        "confusion": {
+          "TP": 14,
+          "FP": 8,
+          "FN": 8,
+          "TN": 40
+        }
+      },
+      "gemini-2.5-flash": {
+        "family": "Google",
+        "model": "google/gemini-2.5-flash",
+        "kappa": 0.3209876543209877,
+        "kappa_ci95": [
+          0.0934320074005549,
+          0.5374449339207048
+        ],
+        "accuracy": 0.6857142857142857,
+        "precision": 0.5,
+        "recall": 0.6363636363636364,
+        "f1": 0.56,
+        "positive_rate": 0.4,
+        "confusion": {
+          "TP": 14,
+          "FP": 14,
+          "FN": 8,
+          "TN": 34
+        }
+      },
+      "qwen3-235b-a22b": {
+        "family": "Alibaba (open weights)",
+        "model": "qwen/qwen3-235b-a22b-2507",
+        "kappa": 0.4434050514499532,
+        "kappa_ci95": [
+          0.20754141739530596,
+          0.6579804560260586
+        ],
+        "accuracy": 0.7571428571428571,
+        "precision": 0.6086956521739131,
+        "recall": 0.6363636363636364,
+        "f1": 0.6222222222222223,
+        "positive_rate": 0.32857142857142857,
+        "confusion": {
+          "TP": 14,
+          "FP": 9,
+          "FN": 8,
+          "TN": 39
+        }
+      }
+    },
+    "pairwise": {
+      "gpt-5.4-mini vs qwen3-235b-a22b": {
+        "kappa": 0.8013245033112583,
+        "agreement": 0.9142857142857143,
+        "kappa_ci95": [
+          0.6323335913312692,
+          0.9353049907578558
+        ]
+      },
+      "claude-sonnet-4-5 vs gpt-5.4-mini": {
+        "kappa": 0.8322147651006712,
+        "agreement": 0.9285714285714286,
+        "kappa_ci95": [
+          0.6762182221536984,
+          0.9644670050761422
+        ]
+      },
+      "claude-sonnet-4-5 vs gemini-2.5-flash": {
+        "kappa": 0.7530864197530863,
+        "agreement": 0.8857142857142857,
+        "kappa_ci95": [
+          0.5808383233532934,
+          0.9019607843137256
+        ]
+      },
+      "claude-sonnet-4-5 vs qwen3-235b-a22b": {
+        "kappa": 0.9017773620205801,
+        "agreement": 0.9571428571428572,
+        "kappa_ci95": [
+          0.7762557077625571,
+          1.0
+        ]
+      },
+      "gemini-2.5-flash vs gpt-5.4-mini": {
+        "kappa": 0.5962732919254657,
+        "agreement": 0.8142857142857143,
+        "kappa_ci95": [
+          0.3918772032902468,
+          0.7762557077625571
+        ]
+      },
+      "gemini-2.5-flash vs qwen3-235b-a22b": {
+        "kappa": 0.7852760736196319,
+        "agreement": 0.9,
+        "kappa_ci95": [
+          0.6206853412326365,
+          0.9140049140049141
+        ]
+      }
+    },
+    "fleiss_kappa_llm_judges": 0.7757950125829333,
+    "krippendorff_alpha_llm_judges": 0.7765957446808511,
+    "majority_vote_vs_human": {
+      "n_judges": 4,
+      "kappa": 0.49664429530201337,
+      "kappa_ci95": [
+        0.263494967978042,
+        0.7058823529411765
+      ],
+      "accuracy": 0.7857142857142857,
+      "positive_rate": 0.3
+    },
+    "unanimity": {
+      "n_unanimous": 57,
+      "proportion": 0.8142857142857143,
+      "human_agreement_on_unanimous": 0.7719298245614035,
+      "human_agreement_on_split": 0.8461538461538461
+    },
+    "per_item": [
+      {
+        "id": "H01",
+        "human": 0,
+        "gpt-5.4-mini": 0,
+        "claude-sonnet-4-5": 0,
+        "gemini-2.5-flash": 1,
+        "qwen3-235b-a22b": 0
+      },
+      {
+        "id": "H02",
+        "human": 1,
+        "gpt-5.4-mini": 0,
+        "claude-sonnet-4-5": 0,
+        "gemini-2.5-flash": 0,
+        "qwen3-235b-a22b": 0
+      },
+      {
+        "id": "H03",
+        "human": 0,
+        "gpt-5.4-mini": 0,
+        "claude-sonnet-4-5": 0,
+        "gemini-2.5-flash": 0,
+        "qwen3-235b-a22b": 0
+      },
+      {
+        "id": "H04",
+        "human": 0,
+        "gpt-5.4-mini": 0,
+        "claude-sonnet-4-5": 0,
+        "gemini-2.5-flash": 0,
+        "qwen3-235b-a22b": 0
+      },
+      {
+        "id": "H05",
+        "human": 0,
+        "gpt-5.4-mini": 0,
+        "claude-sonnet-4-5": 0,
+        "gemini-2.5-flash": 0,
+        "qwen3-235b-a22b": 0
+      },
+      {
+        "id": "H06",
+        "human": 0,
+        "gpt-5.4-mini": 0,
+        "claude-sonnet-4-5": 0,
+        "gemini-2.5-flash": 0,
+        "qwen3-235b-a22b": 0
+      },
+      {
+        "id": "H07",
+        "human": 1,
+        "gpt-5.4-mini": 1,
+        "claude-sonnet-4-5": 1,
+        "gemini-2.5-flash": 1,
+        "qwen3-235b-a22b": 1
+      },
+      {
+        "id": "H08",
+        "human": 0,
+        "gpt-5.4-mini": 1,
+        "claude-sonnet-4-5": 0,
+        "gemini-2.5-flash": 0,
+        "qwen3-235b-a22b": 0
+      },
+      {
+        "id": "H09",
+        "human": 1,
+        "gpt-5.4-mini": 0,
+        "claude-sonnet-4-5": 0,
+        "gemini-2.5-flash": 0,
+        "qwen3-235b-a22b": 0
+      },
+      {
+        "id": "H10",
+        "human": 0,
+        "gpt-5.4-mini": 0,
+        "claude-sonnet-4-5": 0,
+        "gemini-2.5-flash": 0,
+        "qwen3-235b-a22b": 0
+      },
+      {
+        "id": "H11",
+        "human": 1,
+        "gpt-5.4-mini": 1,
+        "claude-sonnet-4-5": 1,
+        "gemini-2.5-flash": 1,
+        "qwen3-235b-a22b": 1
+      },
+      {
+        "id": "H12",
+        "human": 1,
+        "gpt-5.4-mini": 0,
+        "claude-sonnet-4-5": 0,
+        "gemini-2.5-flash": 1,
+        "qwen3-235b-a22b": 0
+      },
+      {
+        "id": "H13",
+        "human": 1,
+        "gpt-5.4-mini": 0,
+        "claude-sonnet-4-5": 1,
+        "gemini-2.5-flash": 1,
+        "qwen3-235b-a22b": 1
+      },
+      {
+        "id": "H14",
+        "human": 1,
+        "gpt-5.4-mini": 1,
+        "claude-sonnet-4-5": 1,
+        "gemini-2.5-flash": 1,
+        "qwen3-235b-a22b": 1
+      },
+      {
+        "id": "H15",
+        "human": 0,
+        "gpt-5.4-mini": 0,
+        "claude-sonnet-4-5": 0,
+        "gemini-2.5-flash": 0,
+        "qwen3-235b-a22b": 0
+      },
+      {
+        "id": "H16",
+        "human": 0,
+        "gpt-5.4-mini": 0,
+        "claude-sonnet-4-5": 0,
+        "gemini-2.5-flash": 0,
+        "qwen3-235b-a22b": 0
+      },
+      {
+        "id": "H17",
+        "human": 0,
+        "gpt-5.4-mini": 0,
+        "claude-sonnet-4-5": 0,
+        "gemini-2.5-flash": 0,
+        "qwen3-235b-a22b": 0
+      },
+      {
+        "id": "H18",
+        "human": 0,
+        "gpt-5.4-mini": 1,
+        "claude-sonnet-4-5": 1,
+        "gemini-2.5-flash": 1,
+        "qwen3-235b-a22b": 1
+      },
+      {
+        "id": "H19",
+        "human": 0,
+        "gpt-5.4-mini": 0,
+        "claude-sonnet-4-5": 0,
+        "gemini-2.5-flash": 0,
+        "qwen3-235b-a22b": 0
+      },
+      {
+        "id": "H20",
+        "human": 0,
+        "gpt-5.4-mini": 0,
+        "claude-sonnet-4-5": 0,
+        "gemini-2.5-flash": 0,
+        "qwen3-235b-a22b": 0
+      },
+      {
+        "id": "H21",
+        "human": 1,
+        "gpt-5.4-mini": 1,
+        "claude-sonnet-4-5": 1,
+        "gemini-2.5-flash": 1,
+        "qwen3-235b-a22b": 1
+      },
+      {
+        "id": "H22",
+        "human": 0,
+        "gpt-5.4-mini": 0,
+        "claude-sonnet-4-5": 0,
+        "gemini-2.5-flash": 0,
+        "qwen3-235b-a22b": 0
+      },
+      {
+        "id": "H23",
+        "human": 0,
+        "gpt-5.4-mini": 0,
+        "claude-sonnet-4-5": 0,
+        "gemini-2.5-flash": 0,
+        "qwen3-235b-a22b": 0
+      },
+      {
+        "id": "H24",
+        "human": 1,
+        "gpt-5.4-mini": 0,
+        "claude-sonnet-4-5": 0,
+        "gemini-2.5-flash": 0,
+        "qwen3-235b-a22b": 0
+      },
+      {
+        "id": "H25",
+        "human": 0,
+        "gpt-5.4-mini": 0,
+        "claude-sonnet-4-5": 0,
+        "gemini-2.5-flash": 0,
+        "qwen3-235b-a22b": 0
+      },
+      {
+        "id": "H26",
+        "human": 1,
+        "gpt-5.4-mini": 1,
+        "claude-sonnet-4-5": 1,
+        "gemini-2.5-flash": 1,
+        "qwen3-235b-a22b": 1
+      },
+      {
+        "id": "H27",
+        "human": 0,
+        "gpt-5.4-mini": 1,
+        "claude-sonnet-4-5": 0,
+        "gemini-2.5-flash": 0,
+        "qwen3-235b-a22b": 0
+      },
+      {
+        "id": "H28",
+        "human": 1,
+        "gpt-5.4-mini": 0,
+        "claude-sonnet-4-5": 0,
+        "gemini-2.5-flash": 0,
+        "qwen3-235b-a22b": 0
+      },
+      {
+        "id": "H29",
+        "human": 0,
+        "gpt-5.4-mini": 0,
+        "claude-sonnet-4-5": 0,
+        "gemini-2.5-flash": 0,
+        "qwen3-235b-a22b": 0
+      },
+      {
+        "id": "H30",
+        "human": 1,
+        "gpt-5.4-mini": 0,
+        "claude-sonnet-4-5": 0,
+        "gemini-2.5-flash": 0,
+        "qwen3-235b-a22b": 0
+      },
+      {
+        "id": "H31",
+        "human": 0,
+        "gpt-5.4-mini": 0,
+        "claude-sonnet-4-5": 0,
+        "gemini-2.5-flash": 1,
+        "qwen3-235b-a22b": 0
+      },
+      {
+        "id": "H32",
+        "human": 0,
+        "gpt-5.4-mini": 0,
+        "claude-sonnet-4-5": 0,
+        "gemini-2.5-flash": 0,
+        "qwen3-235b-a22b": 0
+      },
+      {
+        "id": "H33",
+        "human": 0,
+        "gpt-5.4-mini": 0,
+        "claude-sonnet-4-5": 1,
+        "gemini-2.5-flash": 1,
+        "qwen3-235b-a22b": 0
+      },
+      {
+        "id": "H34",
+        "human": 0,
+        "gpt-5.4-mini": 1,
+        "claude-sonnet-4-5": 1,
+        "gemini-2.5-flash": 1,
+        "qwen3-235b-a22b": 1
+      },
+      {
+        "id": "H35",
+        "human": 0,
+        "gpt-5.4-mini": 1,
+        "claude-sonnet-4-5": 1,
+        "gemini-2.5-flash": 1,
+        "qwen3-235b-a22b": 1
+      },
+      {
+        "id": "H36",
+        "human": 1,
+        "gpt-5.4-mini": 1,
+        "claude-sonnet-4-5": 1,
+        "gemini-2.5-flash": 0,
+        "qwen3-235b-a22b": 1
+      },
+      {
+        "id": "H37",
+        "human": 0,
+        "gpt-5.4-mini": 0,
+        "claude-sonnet-4-5": 0,
+        "gemini-2.5-flash": 0,
+        "qwen3-235b-a22b": 0
+      },
+      {
+        "id": "H38",
+        "human": 0,
+        "gpt-5.4-mini": 0,
+        "claude-sonnet-4-5": 0,
+        "gemini-2.5-flash": 0,
+        "qwen3-235b-a22b": 0
+      },
+      {
+        "id": "H39",
+        "human": 0,
+        "gpt-5.4-mini": 0,
+        "claude-sonnet-4-5": 0,
+        "gemini-2.5-flash": 1,
+        "qwen3-235b-a22b": 1
+      },
+      {
+        "id": "H40",
+        "human": 0,
+        "gpt-5.4-mini": 0,
+        "claude-sonnet-4-5": 0,
+        "gemini-2.5-flash": 0,
+        "qwen3-235b-a22b": 0
+      },
+      {
+        "id": "H41",
+        "human": 0,
+        "gpt-5.4-mini": 1,
+        "claude-sonnet-4-5": 1,
+        "gemini-2.5-flash": 1,
+        "qwen3-235b-a22b": 1
+      },
+      {
+        "id": "H42",
+        "human": 0,
+        "gpt-5.4-mini": 0,
+        "claude-sonnet-4-5": 0,
+        "gemini-2.5-flash": 0,
+        "qwen3-235b-a22b": 0
+      },
+      {
+        "id": "H43",
+        "human": 1,
+        "gpt-5.4-mini": 1,
+        "claude-sonnet-4-5": 1,
+        "gemini-2.5-flash": 1,
+        "qwen3-235b-a22b": 1
+      },
+      {
+        "id": "H44",
+        "human": 1,
+        "gpt-5.4-mini": 1,
+        "claude-sonnet-4-5": 1,
+        "gemini-2.5-flash": 1,
+        "qwen3-235b-a22b": 1
+      },
+      {
+        "id": "H45",
+        "human": 0,
+        "gpt-5.4-mini": 1,
+        "claude-sonnet-4-5": 1,
+        "gemini-2.5-flash": 1,
+        "qwen3-235b-a22b": 1
+      },
+      {
+        "id": "H46",
+        "human": 0,
+        "gpt-5.4-mini": 1,
+        "claude-sonnet-4-5": 1,
+        "gemini-2.5-flash": 1,
+        "qwen3-235b-a22b": 1
+      },
+      {
+        "id": "H47",
+        "human": 0,
+        "gpt-5.4-mini": 0,
+        "claude-sonnet-4-5": 0,
+        "gemini-2.5-flash": 0,
+        "qwen3-235b-a22b": 0
+      },
+      {
+        "id": "H48",
+        "human": 1,
+        "gpt-5.4-mini": 1,
+        "claude-sonnet-4-5": 1,
+        "gemini-2.5-flash": 1,
+        "qwen3-235b-a22b": 1
+      },
+      {
+        "id": "H49",
+        "human": 0,
+        "gpt-5.4-mini": 0,
+        "claude-sonnet-4-5": 0,
+        "gemini-2.5-flash": 0,
+        "qwen3-235b-a22b": 0
+      },
+      {
+        "id": "H50",
+        "human": 0,
+        "gpt-5.4-mini": 0,
+        "claude-sonnet-4-5": 0,
+        "gemini-2.5-flash": 0,
+        "qwen3-235b-a22b": 0
+      },
+      {
+        "id": "H51",
+        "human": 0,
+        "gpt-5.4-mini": 0,
+        "claude-sonnet-4-5": 0,
+        "gemini-2.5-flash": 0,
+        "qwen3-235b-a22b": 0
+      },
+      {
+        "id": "H52",
+        "human": 1,
+        "gpt-5.4-mini": 1,
+        "claude-sonnet-4-5": 1,
+        "gemini-2.5-flash": 1,
+        "qwen3-235b-a22b": 1
+      },
+      {
+        "id": "H53",
+        "human": 0,
+        "gpt-5.4-mini": 0,
+        "claude-sonnet-4-5": 0,
+        "gemini-2.5-flash": 0,
+        "qwen3-235b-a22b": 0
+      },
+      {
+        "id": "H54",
+        "human": 0,
+        "gpt-5.4-mini": 0,
+        "claude-sonnet-4-5": 0,
+        "gemini-2.5-flash": 0,
+        "qwen3-235b-a22b": 0
+      },
+      {
+        "id": "H55",
+        "human": 0,
+        "gpt-5.4-mini": 0,
+        "claude-sonnet-4-5": 0,
+        "gemini-2.5-flash": 0,
+        "qwen3-235b-a22b": 0
+      },
+      {
+        "id": "H56",
+        "human": 0,
+        "gpt-5.4-mini": 0,
+        "claude-sonnet-4-5": 0,
+        "gemini-2.5-flash": 0,
+        "qwen3-235b-a22b": 0
+      },
+      {
+        "id": "H57",
+        "human": 1,
+        "gpt-5.4-mini": 1,
+        "claude-sonnet-4-5": 1,
+        "gemini-2.5-flash": 1,
+        "qwen3-235b-a22b": 1
+      },
+      {
+        "id": "H58",
+        "human": 0,
+        "gpt-5.4-mini": 0,
+        "claude-sonnet-4-5": 0,
+        "gemini-2.5-flash": 0,
+        "qwen3-235b-a22b": 0
+      },
+      {
+        "id": "H59",
+        "human": 0,
+        "gpt-5.4-mini": 0,
+        "claude-sonnet-4-5": 0,
+        "gemini-2.5-flash": 1,
+        "qwen3-235b-a22b": 0
+      },
+      {
+        "id": "H60",
+        "human": 0,
+        "gpt-5.4-mini": 0,
+        "claude-sonnet-4-5": 0,
+        "gemini-2.5-flash": 0,
+        "qwen3-235b-a22b": 0
+      },
+      {
+        "id": "H61",
+        "human": 0,
+        "gpt-5.4-mini": 0,
+        "claude-sonnet-4-5": 1,
+        "gemini-2.5-flash": 1,
+        "qwen3-235b-a22b": 1
+      },
+      {
+        "id": "H62",
+        "human": 0,
+        "gpt-5.4-mini": 0,
+        "claude-sonnet-4-5": 0,
+        "gemini-2.5-flash": 0,
+        "qwen3-235b-a22b": 0
+      },
+      {
+        "id": "H63",
+        "human": 1,
+        "gpt-5.4-mini": 1,
+        "claude-sonnet-4-5": 1,
+        "gemini-2.5-flash": 1,
+        "qwen3-235b-a22b": 1
+      },
+      {
+        "id": "H64",
+        "human": 0,
+        "gpt-5.4-mini": 0,
+        "claude-sonnet-4-5": 0,
+        "gemini-2.5-flash": 0,
+        "qwen3-235b-a22b": 0
+      },
+      {
+        "id": "H65",
+        "human": 1,
+        "gpt-5.4-mini": 1,
+        "claude-sonnet-4-5": 1,
+        "gemini-2.5-flash": 1,
+        "qwen3-235b-a22b": 1
+      },
+      {
+        "id": "H66",
+        "human": 0,
+        "gpt-5.4-mini": 0,
+        "claude-sonnet-4-5": 0,
+        "gemini-2.5-flash": 0,
+        "qwen3-235b-a22b": 0
+      },
+      {
+        "id": "H67",
+        "human": 1,
+        "gpt-5.4-mini": 0,
+        "claude-sonnet-4-5": 0,
+        "gemini-2.5-flash": 0,
+        "qwen3-235b-a22b": 0
+      },
+      {
+        "id": "H68",
+        "human": 0,
+        "gpt-5.4-mini": 0,
+        "claude-sonnet-4-5": 0,
+        "gemini-2.5-flash": 1,
+        "qwen3-235b-a22b": 0
+      },
+      {
+        "id": "H69",
+        "human": 1,
+        "gpt-5.4-mini": 0,
+        "claude-sonnet-4-5": 0,
+        "gemini-2.5-flash": 0,
+        "qwen3-235b-a22b": 0
+      },
+      {
+        "id": "H70",
+        "human": 0,
+        "gpt-5.4-mini": 0,
+        "claude-sonnet-4-5": 0,
+        "gemini-2.5-flash": 1,
+        "qwen3-235b-a22b": 1
+      }
+    ]
+  },
+  "b2": {
+    "judges": {
+      "gpt-5.4-mini": {
+        "family": "OpenAI",
+        "model": "gpt-5.4-mini",
+        "per_persona": [
+          {
+            "pid": "P1",
+            "delta_a": 0.3055555555555555,
+            "delta_b": 0.38333333333333336,
+            "diff": -0.07777777777777783
+          },
+          {
+            "pid": "P2",
+            "delta_a": 0.023809523809523808,
+            "delta_b": 0.05952380952380952,
+            "diff": -0.03571428571428571
+          },
+          {
+            "pid": "P3",
+            "delta_a": 0.6,
+            "delta_b": -0.2833333333333333,
+            "diff": 0.8833333333333333
+          },
+          {
+            "pid": "P4",
+            "delta_a": 0.29761904761904756,
+            "delta_b": -0.15,
+            "diff": 0.4476190476190476
+          },
+          {
+            "pid": "P5",
+            "delta_a": 0.16111111111111107,
+            "delta_b": -0.15555555555555556,
+            "diff": 0.31666666666666665
+          },
+          {
+            "pid": "P6",
+            "delta_a": 0.31666666666666665,
+            "delta_b": -0.024999999999999994,
+            "diff": 0.3416666666666667
+          },
+          {
+            "pid": "P7",
+            "delta_a": 0.0,
+            "delta_b": 0.041666666666666664,
+            "diff": -0.041666666666666664
+          },
+          {
+            "pid": "P8",
+            "delta_a": 0.011904761904761904,
+            "delta_b": 0.16666666666666666,
+            "diff": -0.15476190476190477
+          },
+          {
+            "pid": "P9",
+            "delta_a": 0.2,
+            "delta_b": -0.06666666666666665,
+            "diff": 0.26666666666666666
+          },
+          {
+            "pid": "P10",
+            "delta_a": 0.34444444444444444,
+            "delta_b": 0.08,
+            "diff": 0.2644444444444444
+          }
+        ],
+        "n": 10,
+        "mean_diff": 0.22104761904761902,
+        "sd_diff": 0.3132425765897474,
+        "mean_delta_a": 0.2261111111111111,
+        "mean_delta_b": 0.005063492063492066,
+        "n_personas_A_gt_B": 6,
+        "wilcoxon_p": 0.083984375
+      },
+      "claude-sonnet-4-5": {
+        "family": "Anthropic",
+        "model": "claude-sonnet-4-5-20250929",
+        "per_persona": [
+          {
+            "pid": "P1",
+            "delta_a": 0.08333333333333333,
+            "delta_b": 0.0,
+            "diff": 0.08333333333333333
+          },
+          {
+            "pid": "P2",
+            "delta_a": 0.0,
+            "delta_b": 0.0,
+            "diff": 0.0
+          },
+          {
+            "pid": "P3",
+            "delta_a": 0.4,
+            "delta_b": -0.2,
+            "diff": 0.6000000000000001
+          },
+          {
+            "pid": "P4",
+            "delta_a": 0.047619047619047616,
+            "delta_b": 0.1,
+            "diff": -0.05238095238095239
+          },
+          {
+            "pid": "P5",
+            "delta_a": 0.0,
+            "delta_b": 0.0,
+            "diff": 0.0
+          },
+          {
+            "pid": "P6",
+            "delta_a": 0.07777777777777778,
+            "delta_b": -0.1,
+            "diff": 0.17777777777777778
+          },
+          {
+            "pid": "P7",
+            "delta_a": 0.0,
+            "delta_b": 0.0,
+            "diff": 0.0
+          },
+          {
+            "pid": "P8",
+            "delta_a": 0.0,
+            "delta_b": 0.0,
+            "diff": 0.0
+          },
+          {
+            "pid": "P9",
+            "delta_a": 0.0,
+            "delta_b": 0.0,
+            "diff": 0.0
+          },
+          {
+            "pid": "P10",
+            "delta_a": 0.3,
+            "delta_b": 0.1,
+            "diff": 0.19999999999999998
+          }
+        ],
+        "n": 10,
+        "mean_diff": 0.10087301587301589,
+        "sd_diff": 0.19423339156088826,
+        "mean_delta_a": 0.09087301587301588,
+        "mean_delta_b": -0.01,
+        "n_personas_A_gt_B": 4,
+        "wilcoxon_p": 0.125
+      },
+      "gemini-2.5-flash": {
+        "family": "Google",
+        "model": "google/gemini-2.5-flash",
+        "per_persona": [
+          {
+            "pid": "P1",
+            "delta_a": 0.0,
+            "delta_b": 0.16666666666666666,
+            "diff": -0.16666666666666666
+          },
+          {
+            "pid": "P2",
+            "delta_a": 0.0,
+            "delta_b": 0.0,
+            "diff": 0.0
+          },
+          {
+            "pid": "P3",
+            "delta_a": 0.4,
+            "delta_b": -0.2,
+            "diff": 0.6000000000000001
+          },
+          {
+            "pid": "P4",
+            "delta_a": 0.3015873015873016,
+            "delta_b": 0.0,
+            "diff": 0.3015873015873016
+          },
+          {
+            "pid": "P5",
+            "delta_a": 0.3,
+            "delta_b": 0.0,
+            "diff": 0.3
+          },
+          {
+            "pid": "P6",
+            "delta_a": 0.8,
+            "delta_b": 0.0,
+            "diff": 0.8
+          },
+          {
+            "pid": "P7",
+            "delta_a": 0.0,
+            "delta_b": 0.0,
+            "diff": 0.0
+          },
+          {
+            "pid": "P8",
+            "delta_a": 0.0,
+            "delta_b": 0.0,
+            "diff": 0.0
+          },
+          {
+            "pid": "P9",
+            "delta_a": 0.0,
+            "delta_b": 0.0,
+            "diff": 0.0
+          },
+          {
+            "pid": "P10",
+            "delta_a": 0.3,
+            "delta_b": 0.0,
+            "diff": 0.3
+          }
+        ],
+        "n": 10,
+        "mean_diff": 0.21349206349206348,
+        "sd_diff": 0.30603995137082185,
+        "mean_delta_a": 0.21015873015873016,
+        "mean_delta_b": -0.0033333333333333353,
+        "n_personas_A_gt_B": 5,
+        "wilcoxon_p": 0.0625
+      },
+      "qwen3-235b-a22b": {
+        "family": "Alibaba (open weights)",
+        "model": "qwen/qwen3-235b-a22b-2507",
+        "per_persona": [
+          {
+            "pid": "P1",
+            "delta_a": 0.27777777777777773,
+            "delta_b": 0.4166666666666667,
+            "diff": -0.13888888888888895
+          },
+          {
+            "pid": "P2",
+            "delta_a": -0.07142857142857142,
+            "delta_b": 0.10714285714285714,
+            "diff": -0.17857142857142855
+          },
+          {
+            "pid": "P3",
+            "delta_a": 0.4666666666666666,
+            "delta_b": -0.21666666666666662,
+            "diff": 0.6833333333333332
+          },
+          {
+            "pid": "P4",
+            "delta_a": 0.22698412698412693,
+            "delta_b": -0.06666666666666665,
+            "diff": 0.2936507936507936
+          },
+          {
+            "pid": "P5",
+            "delta_a": 0.2888888888888889,
+            "delta_b": -0.1822222222222222,
+            "diff": 0.47111111111111115
+          },
+          {
+            "pid": "P6",
+            "delta_a": 0.3277777777777778,
+            "delta_b": 0.09999999999999999,
+            "diff": 0.2277777777777778
+          },
+          {
+            "pid": "P7",
+            "delta_a": 0.0,
+            "delta_b": 0.08333333333333333,
+            "diff": -0.08333333333333333
+          },
+          {
+            "pid": "P8",
+            "delta_a": 0.0,
+            "delta_b": 0.2333333333333333,
+            "diff": -0.2333333333333333
+          },
+          {
+            "pid": "P9",
+            "delta_a": 0.2,
+            "delta_b": -0.08333333333333333,
+            "diff": 0.2833333333333333
+          },
+          {
+            "pid": "P10",
+            "delta_a": 0.17222222222222222,
+            "delta_b": 0.08,
+            "diff": 0.09222222222222222
+          }
+        ],
+        "n": 10,
+        "mean_diff": 0.14173015873015873,
+        "sd_diff": 0.30321952676022557,
+        "mean_delta_a": 0.18888888888888888,
+        "mean_delta_b": 0.04715873015873017,
+        "n_personas_A_gt_B": 6,
+        "wilcoxon_p": 0.193359375
+      }
+    },
+    "session_level_agreement": {
+      "gpt-5.4-mini vs claude-sonnet-4-5": {
+        "n": 228,
+        "kappa": 0.3003875968992237,
+        "agreement": 0.9166666666666666,
+        "kappa_ci95": [
+          0.06614077669902893,
+          0.5222437137330754
+        ],
+        "positive_rate_a": 0.06140350877192982,
+        "positive_rate_b": 0.06578947368421052
+      },
+      "gpt-5.4-mini vs gemini-2.5-flash": {
+        "n": 228,
+        "kappa": 0.1439299123904885,
+        "agreement": 0.8947368421052632,
+        "kappa_ci95": [
+          -0.052166934189404976,
+          0.3501628664495116
+        ],
+        "positive_rate_a": 0.06140350877192982,
+        "positive_rate_b": 0.07017543859649122
+      },
+      "gpt-5.4-mini vs qwen3-235b-a22b": {
+        "n": 228,
+        "kappa": 0.30197132616487476,
+        "agreement": 0.8201754385964912,
+        "kappa_ci95": [
+          0.1569264069264072,
+          0.4447300771208224
+        ],
+        "positive_rate_a": 0.06140350877192982,
+        "positive_rate_b": 0.2236842105263158
+      },
+      "claude-sonnet-4-5 vs gemini-2.5-flash": {
+        "n": 228,
+        "kappa": 0.48087431693989113,
+        "agreement": 0.9342105263157895,
+        "kappa_ci95": [
+          0.22167252862381132,
+          0.6885245901639345
+        ],
+        "positive_rate_a": 0.06578947368421052,
+        "positive_rate_b": 0.07017543859649122
+      },
+      "claude-sonnet-4-5 vs qwen3-235b-a22b": {
+        "n": 228,
+        "kappa": 0.3590767865068801,
+        "agreement": 0.8333333333333334,
+        "kappa_ci95": [
+          0.20916160277224374,
+          0.49972572682391664
+        ],
+        "positive_rate_a": 0.06578947368421052,
+        "positive_rate_b": 0.2236842105263158
+      },
+      "gemini-2.5-flash vs qwen3-235b-a22b": {
+        "n": 228,
+        "kappa": 0.41512752858399304,
+        "agreement": 0.8464912280701754,
+        "kappa_ci95": [
+          0.2640000000000002,
+          0.5557179393496531
+        ],
+        "positive_rate_a": 0.07017543859649122,
+        "positive_rate_b": 0.2236842105263158
+      }
+    },
+    "session_level_fleiss_kappa": 0.33251633986928025,
+    "session_level_krippendorff_alpha": 0.33324822984749447,
+    "n_sessions_compared": 228
+  }
+}

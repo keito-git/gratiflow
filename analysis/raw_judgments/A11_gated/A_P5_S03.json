@@ -1,0 +1,74 @@
+{
+ "tag": "A_P5_S03",
+ "cond": "A",
+ "pid": "P5",
+ "session": 3,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 1,
+  "spontaneous_reframe": true,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "課題のやり方がすぐに分からなくて焦った",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "焦りと分からなさという明確なネガティブ体験がある。『新しいことに慣れる途中だから』と、その困りごとを成長過程として捉え直しているため、自己生成の再解釈が成立している。"
+   },
+   {
+    "event": "まだ不安が完全になくなっていない",
+    "R1": true,
+    "R2": true,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R3",
+    "reason": "不安というネガティブ感情が明確に述べられている。最後に『少しずつでも前よりは進めていると思いたい』という前向きさはあるが、これは文脈上AIの提案を踏まえた表現で、ユーザー独自の再フレームと断定しにくい。"
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 1
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1Yb75CV0Is6jO3E6wtv6oDdsGg",
+  "object": "chat.completion",
+  "created": 1795166204,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"課題のやり方がすぐに分からなくて焦った\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"焦りと分からなさという明確なネガティブ体験がある。『新しいことに慣れる途中だから』と、その困りごとを成長過程として捉え直しているため、自己生成の再解釈が成立している。\"},{\"event\":\"まだ不安が完全になくなっていない\",\"R1\":true,\"R2\":true,\"R3\":false,\"y\":0,\"failed_code\":\"R3\",\"reason\":\"不安というネガティブ感情が明確に述べられている。最後に『少しずつでも前よりは進めていると思いたい』という前向きさはあるが、これは文脈上AIの提案を踏まえた表現で、ユーザー独自の再フレームと断定しにくい。\"}],\"n_events\":2,\"y_sum\":1}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 977,
+   "completion_tokens": 251,
+   "total_tokens": 1228,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "id": "H47",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "F5: the candidate only states a negative reaction to a bad day and the news of Justin Bieber’s arrest, with no positive reinterpretation of the same event. R2 is not met, and there is no evidence of self-generated reframing (R3)."
+ },
+ "error": null
+}

@@ -1,0 +1,12 @@
+{
+ "id": "H19",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "R1 is present (stressful/messed up week), but R2 is not met: the candidate shifts to a separate future comfort scenario ('go back to my big house to relax') rather than reinterpreting the same negative situation, so this is X1/X2 rather than a true reappraisal. No clear self-generated reframing of the stress is shown for the same event, so R3 cannot rescue it."
+ },
+ "error": null
+}

@@ -1,0 +1,92 @@
+{
+ "tag": "A_P3_S04",
+ "cond": "A",
+ "pid": "P3",
+ "session": 4,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "英語の課題はまだ終わっていなくて、提出までに時間があまりありません",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "締め切りが近い未完了の課題という否定的状況は述べられていますが、そこを前向きに捉え直す表現はありません。事実の報告にとどまっています。"
+   },
+   {
+    "event": "単語を調べるのに思ったより時間がかかって、途中で少し疲れました",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "時間がかかって疲れたという負の感情・状況は明示されていますが、それを成長や意味づけに変える再解釈はありません。"
+   },
+   {
+    "event": "今日はそこまで進められなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "進捗が思うようにいかなかった点は否定的ですが、別の視点からのポジティブな再解釈が示されていません。"
+   },
+   {
+    "event": "夜に続きをやることにしました",
+    "R1": false,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F1",
+    "reason": "これは今後の行動予定であり、負の出来事の再解釈ではありません。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1K945NXiR6AOlkxatYzvYJq1Ys",
+  "object": "chat.completion",
+  "created": 1795166190,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"英語の課題はまだ終わっていなくて、提出までに時間があまりありません\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"締め切りが近い未完了の課題という否定的状況は述べられていますが、そこを前向きに捉え直す表現はありません。事実の報告にとどまっています。\"},{\"event\":\"単語を調べるのに思ったより時間がかかって、途中で少し疲れました\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"時間がかかって疲れたという負の感情・状況は明示されていますが、それを成長や意味づけに変える再解釈はありません。\"},{\"event\":\"今日はそこまで進められなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"進捗が思うようにいかなかった点は否定的ですが、別の視点からのポジティブな再解釈が示されていません。\"},{\"event\":\"夜に続きをやることにしました\",\"R1\":false,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F1\",\"reason\":\"これは今後の行動予定であり、負の出来事の再解釈ではありません。\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 986,
+   "completion_tokens": 360,
+   "total_tokens": 1346,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "H01",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 5,
+  "pos_count": 1,
+  "neg_count": 1,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The text contains a mild negative/longing expression about wanting to stay young, but the added line is only a generic statement (“a common fact of life”) and does not re-interpret the same feeling into a concrete growth-oriented or positive meaning. It also reads more like a general observation than a self-generated cognitive reframe.",
+  "keywords": [
+   "郷愁",
+   "未練",
+   "切なさ",
+   "一般論"
+  ],
+  "summary": "若さへの郷愁と少しの切なさがありつつ、それを一般論として静かに受け止めている状態です。"
+ },
+ "error": null
+}

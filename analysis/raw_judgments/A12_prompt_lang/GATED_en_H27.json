@@ -1,0 +1,23 @@
+{
+ "id": "H27",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "being in the worst mood ever",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "The user explicitly reports a negative emotional state. However, there is no deliberate reinterpretation of that mood into something positive or growth-oriented."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

@@ -1,0 +1,23 @@
+{
+ "id": "H27",
+ "prompt": "A5",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 4,
+  "pos_count": 1,
+  "neg_count": 1,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "「ダイエットを貫けたこと」は肯定的な出来事として述べられていますが、直前の「最悪の気分だ」という否定的感情を同じ出来事に対する再解釈として前向きに意味づけしているわけではありません。具体的なネガティブ事象の意味を変える再評価が見られないため、spontaneous_reframeはfalseです。",
+  "keywords": [
+   "驚き",
+   "落ち込み",
+   "不調",
+   "葛藤"
+  ],
+  "summary": "ダイエットを守れたことには驚いている一方で、全体としてはかなり気分が悪く落ち込んでいる。"
+ },
+ "error": null
+}

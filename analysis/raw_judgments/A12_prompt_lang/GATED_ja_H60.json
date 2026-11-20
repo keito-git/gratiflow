@@ -1,0 +1,23 @@
+{
+ "id": "H60",
+ "prompt": "GATED",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "試験がいつの間にか近づいてきた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "試験が近づいてきたことは否定的状況として述べられているが、意味を前向きに捉え直す再解釈はない。単に状況の進行を述べているだけで、本人によるリフレーミングも見られない。"
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

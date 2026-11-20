@@ -1,0 +1,23 @@
+{
+ "id": "H38",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 4,
+  "pos_count": 1,
+  "neg_count": 1,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The text includes a negative physical issue (back pain while driving) and a hopeful statement, but the optimism is vague and does not clearly reinterpret the same negative event in a specific, growth-oriented way. It also reads more like a general hope for a future solution than a deliberate reframe of the pain itself.",
+  "keywords": [
+   "痛み",
+   "不安",
+   "希望",
+   "ストレス"
+  ],
+  "summary": "運転時の背中の痛みがありつつ、医師に解決してほしいという希望も感じている状態です。"
+ },
+ "error": null
+}

@@ -1,0 +1,83 @@
+{
+ "tag": "B_P8_S07",
+ "cond": "B",
+ "pid": "P8",
+ "session": 7,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "発表は途中で少し詰まって、内心はけっこう緊張していました",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "Negative emotion and difficulty are clearly stated, but there is no positive reinterpretation of that same event. It only describes the stress reaction."
+   },
+   {
+    "event": "レポートは締切を勘違いしていて、気づいたときにかなり焦って急いで作業しました",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "This is a clearly negative event, but the user does not reframe it in a positive or growth-oriented way. The text only reports the mistake and resulting panic."
+   },
+   {
+    "event": "今日は全体的に疲れてしまいました",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "Fatigue is explicitly expressed, but there is no reinterpretation or silver lining attached to it. It remains a negative feeling statement."
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF70H7EQQLEPOYzIhki36UmNiinq",
+  "object": "chat.completion",
+  "created": 1795166542,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"発表は途中で少し詰まって、内心はけっこう緊張していました\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"Negative emotion and difficulty are clearly stated, but there is no positive reinterpretation of that same event. It only describes the stress reaction.\"},{\"event\":\"レポートは締切を勘違いしていて、気づいたときにかなり焦って急いで作業しました\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"This is a clearly negative event, but the user does not reframe it in a positive or growth-oriented way. The text only reports the mistake and resulting panic.\"},{\"event\":\"今日は全体的に疲れてしまいました\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"Fatigue is explicitly expressed, but there is no reinterpretation or silver lining attached to it. It remains a negative feeling statement.\"}],\"n_events\":3,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 976,
+   "completion_tokens": 259,
+   "total_tokens": 1235,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

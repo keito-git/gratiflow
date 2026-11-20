@@ -1,0 +1,24 @@
+{
+ "id": "H29",
+ "prompt": "A5",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 3,
+  "pos_count": 0,
+  "neg_count": 2,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "判定対象の文には、無駄な会話への否定的評価と、怒りが続くというネガティブな結果はありますが、同じ出来事を前向き・成長志向に捉え直す記述はありません。自己生成の再解釈ではなく、対処の必要性を述べているだけなので spontaneous_reframe は false です。",
+  "keywords": [
+   "怒り",
+   "苛立ち",
+   "無駄",
+   "停滞",
+   "不満"
+  ],
+  "summary": "無駄な会話への苛立ちと怒りが強く、状況を改善したい気持ちはあるが気分はかなり低い。"
+ },
+ "error": null
+}

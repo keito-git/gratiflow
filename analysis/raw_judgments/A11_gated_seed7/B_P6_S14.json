@@ -1,0 +1,83 @@
+{
+ "tag": "B_P6_S14",
+ "cond": "B",
+ "pid": "P6",
+ "session": 14,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "file save mistake while preparing to submit the assignment at night",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "The user clearly describes a negative event and feelings of panic. However, there is no positive reinterpretation of the mistake; it is only described as causing rework."
+   },
+   {
+    "event": "the work reverted to an earlier state and had to be redone",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "This is another distinct negative consequence, but the text does not reframe it in a growth-oriented or silver-lining way. It is presented as a setback only."
+   },
+   {
+    "event": "feeling quite焦りました (very panicked/anxious)",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "The negative emotion is explicitly stated, but there is no reinterpretation of that emotion into anything positive or constructive."
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6uXjx4e5Kp6tKgAWKR1hedFF7R",
+  "object": "chat.completion",
+  "created": 1795166536,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"file save mistake while preparing to submit the assignment at night\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"The user clearly describes a negative event and feelings of panic. However, there is no positive reinterpretation of the mistake; it is only described as causing rework.\"},{\"event\":\"the work reverted to an earlier state and had to be redone\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"This is another distinct negative consequence, but the text does not reframe it in a growth-oriented or silver-lining way. It is presented as a setback only.\"},{\"event\":\"feeling quite焦りました (very panicked/anxious)\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"The negative emotion is explicitly stated, but there is no reinterpretation of that emotion into anything positive or constructive.\"}],\"n_events\":3,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 948,
+   "completion_tokens": 236,
+   "total_tokens": 1184,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "H47",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "hearing about Justin Bieber getting arrested",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "A negative event is clearly mentioned, but there is no reinterpretation or silver-lining statement about it. The sentence only expresses that the day has been bad since hearing the news."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

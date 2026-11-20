@@ -1,0 +1,74 @@
+{
+ "tag": "B_P3_S09",
+ "cond": "B",
+ "pid": "P3",
+ "session": 9,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "帰ってからレポートを進めようとしたら思ったより時間がかかって、予定していたところまで終わりませんでした",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "レポートが思ったより進まず、予定通り終わらなかったという否定的な出来事は明確です。ただし、この文ではその出来事を前向きに捉え直す表現がなく、単に結果を述べているだけです。"
+   },
+   {
+    "event": "今日は全体的に少し疲れました",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "疲れたという否定的な感情は明示されていますが、その疲れを意味づけし直す再解釈はありません。したがってリフレーミングには当たりません。"
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6jVH4OKZ2wKD4lVrOc62da4KmK",
+  "object": "chat.completion",
+  "created": 1795166525,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"帰ってからレポートを進めようとしたら思ったより時間がかかって、予定していたところまで終わりませんでした\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"レポートが思ったより進まず、予定通り終わらなかったという否定的な出来事は明確です。ただし、この文ではその出来事を前向きに捉え直す表現がなく、単に結果を述べているだけです。\"},{\"event\":\"今日は全体的に少し疲れました\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"疲れたという否定的な感情は明示されていますが、その疲れを意味づけし直す再解釈はありません。したがってリフレーミングには当たりません。\"}],\"n_events\":2,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1025,
+   "completion_tokens": 231,
+   "total_tokens": 1256,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

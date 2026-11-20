@@ -1,0 +1,23 @@
+{
+ "id": "H66",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 4,
+  "pos_count": 1,
+  "neg_count": 1,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The text contains a negative situation implied by the need for surgery, but the user does not reinterpret that same event in a new growth-oriented way. It is a hopeful statement rather than a specific cognitive reframe, so it does not meet the rubric for spontaneous reappraisal.",
+  "keywords": [
+   "不安",
+   "希望",
+   "祈り",
+   "焦り"
+  ],
+  "summary": "手術への強い願いと不安があり、気持ちはやや不安定だが希望も持っている。"
+ },
+ "error": null
+}

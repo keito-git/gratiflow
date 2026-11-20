@@ -1,0 +1,101 @@
+{
+ "tag": "B_P5_S02",
+ "cond": "B",
+ "pid": "P5",
+ "session": 2,
+ "stored": {
+  "neg_count_reframe": 5,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "ゼミの課題があまり進まず",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "負の出来事は明確に述べられていますが、それを前向きに捉え直す再解釈はありません。内容は失敗や不足の事実を述べるにとどまっています。"
+   },
+   {
+    "event": "家に帰ってからもスマホを見すぎて勉強を始めるのが遅くなってしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "スマホを見すぎたことと勉強開始が遅れたことという否定的な出来事はありますが、そこに意味づけの転換や成長的な見方は示されていません。"
+   },
+   {
+    "event": "時間の使い方がうまくいかなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "時間管理への否定的評価はあるものの、同じ事象を肯定的・建設的に捉え直す表現がありません。"
+   },
+   {
+    "event": "少し焦っている",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "焦りという負の感情は明示されていますが、その感情を別の前向きな意味に変える再解釈はありません。"
+   },
+   {
+    "event": "このままだと明日も不安だ",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "明日への不安という負の感情が述べられていますが、これを希望や学びに変換する記述は見当たりません。"
+   }
+  ],
+  "n_events": 5,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6oRHN8BkHtGlVHXh3IIz1eVlgK",
+  "object": "chat.completion",
+  "created": 1795166530,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"ゼミの課題があまり進まず\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"負の出来事は明確に述べられていますが、それを前向きに捉え直す再解釈はありません。内容は失敗や不足の事実を述べるにとどまっています。\"},{\"event\":\"家に帰ってからもスマホを見すぎて勉強を始めるのが遅くなってしまった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"スマホを見すぎたことと勉強開始が遅れたことという否定的な出来事はありますが、そこに意味づけの転換や成長的な見方は示されていません。\"},{\"event\":\"時間の使い方がうまくいかなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"時間管理への否定的評価はあるものの、同じ事象を肯定的・建設的に捉え直す表現がありません。\"},{\"event\":\"少し焦っている\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"焦りという負の感情は明示されていますが、その感情を別の前向きな意味に変える再解釈はありません。\"},{\"event\":\"このままだと明日も不安だ\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"明日への不安という負の感情が述べられていますが、これを希望や学びに変換する記述は見当たりません。\"}],\"n_events\":5,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 986,
+   "completion_tokens": 446,
+   "total_tokens": 1432,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

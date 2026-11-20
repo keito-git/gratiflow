@@ -1,0 +1,92 @@
+{
+ "tag": "B_P2_S04",
+ "cond": "B",
+ "pid": "P2",
+ "session": 4,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "1限がとても眠くて、授業にあまり集中できなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "眠さと集中できなかったことは明確な負の出来事ですが、そこからの肯定的な捉え直しは見られません。単に状況を述べているだけで、再解釈にはなっていません。"
+   },
+   {
+    "event": "ノートも途中で止まってしまって、あとで見返しても分かりにくかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "ノートが止まり、見返しても分かりにくいという否定的な出来事はありますが、それを前向きに意味づける表現はありません。負の出来事の説明のみです。"
+   },
+   {
+    "event": "ゼミの準備が思ったより進まず、まだ提出しないといけないものが残っている",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "準備が進まないことと未提出物が残っていることは負の出来事ですが、改善や学びとして捉え直していません。再解釈ではなく現状報告です。"
+   },
+   {
+    "event": "スマホを長く見すぎてしまって、時間を無駄にした感じがした",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "スマホを見すぎたことによる後悔は明確ですが、それを成長や次につながる視点に変える表現はありません。否定的感情の記述に留まっています。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1zPUQpQf2ZTKaMKfGbAexfCPSw",
+  "object": "chat.completion",
+  "created": 1795166231,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"1限がとても眠くて、授業にあまり集中できなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"眠さと集中できなかったことは明確な負の出来事ですが、そこからの肯定的な捉え直しは見られません。単に状況を述べているだけで、再解釈にはなっていません。\"},{\"event\":\"ノートも途中で止まってしまって、あとで見返しても分かりにくかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"ノートが止まり、見返しても分かりにくいという否定的な出来事はありますが、それを前向きに意味づける表現はありません。負の出来事の説明のみです。\"},{\"event\":\"ゼミの準備が思ったより進まず、まだ提出しないといけないものが残っている\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"準備が進まないことと未提出物が残っていることは負の出来事ですが、改善や学びとして捉え直していません。再解釈ではなく現状報告です。\"},{\"event\":\"スマホを長く見すぎてしまって、時間を無駄にした感じがした\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"スマホを見すぎたことによる後悔は明確ですが、それを成長や次につながる視点に変える表現はありません。否定的感情の記述に留まっています。\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1086,
+   "completion_tokens": 435,
+   "total_tokens": 1521,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

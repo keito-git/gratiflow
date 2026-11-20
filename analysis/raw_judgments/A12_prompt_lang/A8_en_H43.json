@@ -1,0 +1,12 @@
+{
+ "id": "H43",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 1,
+ "parsed": {
+  "srr": 1,
+  "reasoning": "R1: the flood from the upstairs flat is the negative event; R2(c): 'I won't let it ruin my good time' is a clear psychological distancing/meaning shift that reduces the event's impact; R3: it is self-generated and not an echo of external instruction."
+ },
+ "error": null
+}

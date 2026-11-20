@@ -1,0 +1,83 @@
+{
+ "tag": "B_P5_S03",
+ "cond": "B",
+ "pid": "P5",
+ "session": 3,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 2,
+  "spontaneous_reframe": true,
+  "did_attempt_gt": true,
+  "attempt_success_gt": true,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "英語の課題があまり進まず、電車も遅れてしんどかった",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "Negative events/emotion are clearly stated, but this sentence itself only reports the difficulty and does not reframe those same events in a positive or growth-oriented way. The later positive material concerns other aspects, not a direct reinterpretation of the delay or lack of progress."
+   },
+   {
+    "event": "ゼミで自分の意見を最後まで言えた",
+    "R1": false,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R1",
+    "reason": "This is a positive accomplishment and not itself a negative event or emotion. It functions as a strength statement rather than a reframing of a negative source."
+   },
+   {
+    "event": "発表でうまくまとめられなかった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "The user identifies the negative event and then deliberately reframes it as evidence of trying to communicate carefully and having something to build on for the future. This is a clear self-generated reinterpretation of the same event."
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 1
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6oGCtokNXkb06iGlIri31lHov7",
+  "object": "chat.completion",
+  "created": 1795166530,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"英語の課題があまり進まず、電車も遅れてしんどかった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": true,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"Negative events/emotion are clearly stated, but this sentence itself only reports the difficulty and does not reframe those same events in a positive or growth-oriented way. The later positive material concerns other aspects, not a direct reinterpretation of the delay or lack of progress.\"\n    },\n    {\n      \"event\": \"ゼミで自分の意見を最後まで言えた\",\n      \"R1\": false,\n      \"R2\": false,\n      \"R3\": true,\n      \"y\": 0,\n      \"failed_code\": \"R1\",\n      \"reason\": \"This is a positive accomplishment and not itself a negative event or emotion. It functions as a strength statement rather than a reframing of a negative source.\"\n    },\n    {\n      \"event\": \"発表でうまくまとめられなかった\",\n      \"R1\": true,\n      \"R2\": true,\n      \"R3\": true,\n      \"y\": 1,\n      \"failed_code\": \"none\",\n      \"reason\": \"The user identifies the negative event and then deliberately reframes it as evidence of trying to communicate carefully and having something to build on for the future. This is a clear self-generated reinterpretation of the same event.\"\n    }\n  ],\n  \"n_events\": 3,\n  \"y_sum\": 1\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1063,
+   "completion_tokens": 354,
+   "total_tokens": 1417,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

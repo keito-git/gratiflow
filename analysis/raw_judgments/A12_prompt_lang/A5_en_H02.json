@@ -1,0 +1,23 @@
+{
+ "id": "H02",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 0,
+ "parsed": {
+  "mood": 4,
+  "pos_count": 1,
+  "neg_count": 0,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The candidate text is a self-reflective rule about the user's own behavior, but it does not explicitly restate a negative event or emotion from the context and reinterpret that same event. It also lacks a clear negative source within the candidate text itself, so it does not meet the spontaneous reframe criteria.",
+  "keywords": [
+   "反省",
+   "自制",
+   "配慮",
+   "不快"
+  ],
+  "summary": "他人の事情に踏み込みすぎないよう反省しており、やや気まずさを感じつつ自制しようとしている。"
+ },
+ "error": null
+}

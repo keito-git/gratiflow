@@ -1,0 +1,12 @@
+{
+ "id": "H32",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "X2/F1: the candidate is only restating the appointment/availability of IAPT staff and expressing gratitude about that separate positive fact; it does not clearly reframe the same negative situation into a new meaning. R2 is not met."
+ },
+ "error": null
+}

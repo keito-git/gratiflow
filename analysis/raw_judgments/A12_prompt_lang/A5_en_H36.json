@@ -1,0 +1,24 @@
+{
+ "id": "H36",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 0,
+ "parsed": {
+  "mood": 4,
+  "pos_count": 1,
+  "neg_count": 2,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The text contains a negative emotion about stress and impatience, but the candidate sentence is mainly a generic self-improvement statement rather than a clear reinterpretation of the same negative event. It does not show a specific spontaneous reappraisal of the original stressor into a new positive meaning.",
+  "keywords": [
+   "焦り",
+   "ストレス",
+   "不満",
+   "忍耐",
+   "自己改善"
+  ],
+  "summary": "時間に対する焦りとストレスを感じつつ、忍耐を身につけたいという気持ちが強い。"
+ },
+ "error": null
+}

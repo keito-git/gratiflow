@@ -1,0 +1,83 @@
+{
+ "tag": "A_P3_S05",
+ "cond": "A",
+ "pid": "P3",
+ "session": 5,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "雨に濡れて帰り道の気分が下がった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "雨に濡れたことによる気分の落ち込みは明確です。ただし、文中にはその出来事を前向きに捉え直す表現がなく、単に残念さを述べています。"
+   },
+   {
+    "event": "傘を持っておらず、服も荷物もびしょびしょになった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "傘がなく服や荷物が濡れたという否定的な出来事はありますが、そこに対する意味づけの転換や銀の裏面は示されていません。"
+   },
+   {
+    "event": "授業やレポートを進めたあとに最後は残念な気持ちで終わった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "最後に残念な気持ちで終わったという負の感情は明確です。しかし、それを別の前向きな価値へ転換する再解釈は含まれていません。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1KfOoUccOptiwitRIURt2jGlin",
+  "object": "chat.completion",
+  "created": 1795166190,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"雨に濡れて帰り道の気分が下がった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"雨に濡れたことによる気分の落ち込みは明確です。ただし、文中にはその出来事を前向きに捉え直す表現がなく、単に残念さを述べています。\"},{\"event\":\"傘を持っておらず、服も荷物もびしょびしょになった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"傘がなく服や荷物が濡れたという否定的な出来事はありますが、そこに対する意味づけの転換や銀の裏面は示されていません。\"},{\"event\":\"授業やレポートを進めたあとに最後は残念な気持ちで終わった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"最後に残念な気持ちで終わったという負の感情は明確です。しかし、それを別の前向きな価値へ転換する再解釈は含まれていません。\"}],\"n_events\":3,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 993,
+   "completion_tokens": 318,
+   "total_tokens": 1311,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

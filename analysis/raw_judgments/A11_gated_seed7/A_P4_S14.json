@@ -1,0 +1,83 @@
+{
+ "tag": "A_P4_S14",
+ "cond": "A",
+ "pid": "P4",
+ "session": 14,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "low"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "レポートを確認したら、まだ書けていない部分が思ったより多くて焦った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "焦りという負の感情と、未完成部分が多いという否定的状況は明確です。ただし、この文にはその状況を前向きに捉え直す再解釈がありません。"
+   },
+   {
+    "event": "今日は早めに終わらせるつもりだったが、結局あまり進められなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "予定通り進まなかったという否定的出来事が述べられていますが、そこから意味を変えるようなポジティブな見方は示されていません。"
+   },
+   {
+    "event": "締め切りが近い",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "締め切りが近いことは負荷のある状況として表れていますが、この点についての再解釈や成長的な意味づけはありません。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6ELs12nyXTNowW4uGiQaTcV7ZZ",
+  "object": "chat.completion",
+  "created": 1795166494,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"レポートを確認したら、まだ書けていない部分が思ったより多くて焦った\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"焦りという負の感情と、未完成部分が多いという否定的状況は明確です。ただし、この文にはその状況を前向きに捉え直す再解釈がありません。\"\n    },\n    {\n      \"event\": \"今日は早めに終わらせるつもりだったが、結局あまり進められなかった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"予定通り進まなかったという否定的出来事が述べられていますが、そこから意味を変えるようなポジティブな見方は示されていません。\"\n    },\n    {\n      \"event\": \"締め切りが近い\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"締め切りが近いことは負荷のある状況として表れていますが、この点についての再解釈や成長的な意味づけはありません。\"\n    }\n  ],\n  \"n_events\": 3,\n  \"y_sum\": 0\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 815,
+   "completion_tokens": 375,
+   "total_tokens": 1190,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

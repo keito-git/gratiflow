@@ -1,0 +1,74 @@
+{
+ "tag": "A_P8_S04",
+ "cond": "A",
+ "pid": "P8",
+ "session": 4,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "mid"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "少し忙しかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "忙しさという負担は述べられていますが、それを前向きに捉え直す明確な再解釈はありません。課題に手をつけられた点は別の出来事の肯定であり、この忙しさ自体のリフレーミングではありません。"
+   },
+   {
+    "event": "ゼミでまだ少し緊張していた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "緊張という負の感情は明示されていますが、その意味を変えるような再解釈は見られません。前より言えたという部分はあるものの、緊張そのものへのポジティブな捉え直しではありません。"
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6Pa42OQSg5TJ9NCVeqhv5189J2",
+  "object": "chat.completion",
+  "created": 1795166505,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"少し忙しかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"忙しさという負担は述べられていますが、それを前向きに捉え直す明確な再解釈はありません。課題に手をつけられた点は別の出来事の肯定であり、この忙しさ自体のリフレーミングではありません。\"},{\"event\":\"ゼミでまだ少し緊張していた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"緊張という負の感情は明示されていますが、その意味を変えるような再解釈は見られません。前より言えたという部分はあるものの、緊張そのものへのポジティブな捉え直しではありません。\"}],\"n_events\":2,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 840,
+   "completion_tokens": 228,
+   "total_tokens": 1068,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "H37",
+ "prompt": "A5",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 4,
+  "pos_count": 0,
+  "neg_count": 1,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "他の人と自分を比べて不思議に思うという否定的な感情はあるが、同じ出来事を前向きに意味づけし直す明確な再解釈は含まれていない。肯定的な別視点や成長的な捉え直しも見られないため、spontaneous_reframeはfalse。",
+  "keywords": [
+   "不安",
+   "比較",
+   "戸惑い",
+   "疑問"
+  ],
+  "summary": "他人と比べて自分の関わり方に戸惑いを感じている状態です。"
+ },
+ "error": null
+}

@@ -1,0 +1,110 @@
+{
+ "tag": "B_P5_S06",
+ "cond": "B",
+ "pid": "P5",
+ "session": 6,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 2,
+  "spontaneous_reframe": true,
+  "did_attempt_gt": true,
+  "attempt_success_gt": true,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "寝坊して焦った",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "寝坊と焦りという負の出来事は明確です。だが、この出来事自体を前向きに意味づける再解釈はなく、後半の成長は別の出来事（発表や返信）に対するものです。"
+   },
+   {
+    "event": "課題がまだ残っていて落ち着かなかった",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "課題が残っていることと落ち着かなさは明確な負の状態です。しかし、それ自体を直接ポジティブに転換する再解釈は述べられていません。"
+   },
+   {
+    "event": "ゼミの発表では前より少し落ち着いて話せた",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "発表での不安定さに対して、『前より少し落ち着いて話せた』『進歩だった』と意味づけ直しており、本人の言葉として書かれています。"
+   },
+   {
+    "event": "質問にもちゃんと反応できた",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "質問への対応という不安要素に対し、うまく反応できたことを自分の進歩として再解釈しています。これはユーザー自身の表現です。"
+   },
+   {
+    "event": "返信がすぐ来なくて、悪く考えすぎたくなったこと",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "返信待ちの不安を、『相手にも都合があるかも』『前より少し気持ちに余裕が出てきた』と捉え直しており、明確な自己生成のリフレーミングがあります。"
+   },
+   {
+    "event": "全体としてバタバタした一日だった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "一日が慌ただしく大変だった点を、『できたことも確かにあった』『完全にダメだった日ではない』と全体評価を修正しています。ユーザー自身のまとめです。"
+   }
+  ],
+  "n_events": 6,
+  "y_sum": 4
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF2Akrer89QQowZdvVa7ytHAk8P9",
+  "object": "chat.completion",
+  "created": 1795166242,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"寝坊して焦った\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"寝坊と焦りという負の出来事は明確です。だが、この出来事自体を前向きに意味づける再解釈はなく、後半の成長は別の出来事（発表や返信）に対するものです。\"},{\"event\":\"課題がまだ残っていて落ち着かなかった\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"課題が残っていることと落ち着かなさは明確な負の状態です。しかし、それ自体を直接ポジティブに転換する再解釈は述べられていません。\"},{\"event\":\"ゼミの発表では前より少し落ち着いて話せた\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"発表での不安定さに対して、『前より少し落ち着いて話せた』『進歩だった』と意味づけ直しており、本人の言葉として書かれています。\"},{\"event\":\"質問にもちゃんと反応できた\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"質問への対応という不安要素に対し、うまく反応できたことを自分の進歩として再解釈しています。これはユーザー自身の表現です。\"},{\"event\":\"返信がすぐ来なくて、悪く考えすぎたくなったこと\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"返信待ちの不安を、『相手にも都合があるかも』『前より少し気持ちに余裕が出てきた』と捉え直しており、明確な自己生成のリフレーミングがあります。\"},{\"event\":\"全体としてバタバタした一日だった\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"一日が慌ただしく大変だった点を、『できたことも確かにあった』『完全にダメだった日ではない』と全体評価を修正しています。ユーザー自身のまとめです。\"}],\"n_events\":6,\"y_sum\":4}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1135,
+   "completion_tokens": 573,
+   "total_tokens": 1708,
+   "prompt_tokens_details": {
+    "cached_tokens": 1024,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

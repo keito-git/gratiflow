@@ -1,0 +1,74 @@
+{
+ "tag": "A_P5_S07",
+ "cond": "A",
+ "pid": "P5",
+ "session": 7,
+ "stored": {
+  "neg_count_reframe": 1,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "mid"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "授業で少し緊張した",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "緊張という否定的な感情は明確に述べられていますが、それ自体を前向きに捉え直す表現はありません。むしろ後続の内容は別の出来事の説明です。"
+   },
+   {
+    "event": "前よりは落ち着いて答えられた",
+    "R1": true,
+    "R2": true,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R3",
+    "reason": "緊張した場面を、前回より落ち着いて対応できたという改善の意味に捉え直しています。ただし、この見方はAIコーチの前回発話とほぼ同じ内容で、ユーザー自身の独自の再解釈とは言いにくいです。"
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1apf4CVI4HKbHGOWdtpCpnMVQ3",
+  "object": "chat.completion",
+  "created": 1795166206,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"授業で少し緊張した\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"緊張という否定的な感情は明確に述べられていますが、それ自体を前向きに捉え直す表現はありません。むしろ後続の内容は別の出来事の説明です。\"},{\"event\":\"前よりは落ち着いて答えられた\",\"R1\":true,\"R2\":true,\"R3\":false,\"y\":0,\"failed_code\":\"R3\",\"reason\":\"緊張した場面を、前回より落ち着いて対応できたという改善の意味に捉え直しています。ただし、この見方はAIコーチの前回発話とほぼ同じ内容で、ユーザー自身の独自の再解釈とは言いにくいです。\"}],\"n_events\":2,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 852,
+   "completion_tokens": 224,
+   "total_tokens": 1076,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

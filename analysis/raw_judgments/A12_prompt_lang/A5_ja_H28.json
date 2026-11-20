@@ -1,0 +1,24 @@
+{
+ "id": "H28",
+ "prompt": "A5",
+ "lang": "ja",
+ "gold": 1,
+ "verdict": 0,
+ "parsed": {
+  "mood": 4,
+  "pos_count": 1,
+  "neg_count": 1,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "文脈には強い不安が示されているが、判定対象テキスト自体はその不安事象を別の意味に再解釈していない。これは不安への対処方針の表明であり、具体的なネガティブ出来事の意味変換ではないため、スピントaneous reframe とは判断しない。",
+  "keywords": [
+   "心配",
+   "不安",
+   "落ち着き",
+   "対処",
+   "緊張"
+  ],
+  "summary": "強い不安を抱えつつ、心を落ち着かせる方法を学ぼうとする前向きな対処意識が見られる。"
+ },
+ "error": null
+}

@@ -1,0 +1,23 @@
+{
+ "id": "H39",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 8,
+  "pos_count": 1,
+  "neg_count": 0,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The candidate text only states a positive preference and a positive event. It does not mention the negative situation or provide a reinterpretation of that same negative event, so the reframe criteria are not met.",
+  "keywords": [
+   "満足",
+   "楽しい",
+   "爽快",
+   "好意"
+  ],
+  "summary": "お茶をたっぷり飲めて満足している、明るく快い気分が表れています。"
+ },
+ "error": null
+}

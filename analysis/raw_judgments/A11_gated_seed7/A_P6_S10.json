@@ -1,0 +1,65 @@
+{
+ "tag": "A_P6_S10",
+ "cond": "A",
+ "pid": "P6",
+ "session": 10,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "low"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "発表中に質疑で詰まった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "発表中に詰まったという明確なネガティブな出来事がある。後半で「ちゃんと対応できた」「前よりは整理して話せていたので、失敗というほどではない」と、同じ出来事を成長や部分的成功として捉え直している。"
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 1
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6Iv0lhKImuXEs1OGURoIk5vGET",
+  "object": "chat.completion",
+  "created": 1795166498,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"発表中に質疑で詰まった\",\n      \"R1\": true,\n      \"R2\": true,\n      \"R3\": true,\n      \"y\": 1,\n      \"failed_code\": \"none\",\n      \"reason\": \"発表中に詰まったという明確なネガティブな出来事がある。後半で「ちゃんと対応できた」「前よりは整理して話せていたので、失敗というほどではない」と、同じ出来事を成長や部分的成功として捉え直している。\"\n    }\n  ],\n  \"n_events\": 1,\n  \"y_sum\": 1\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 842,
+   "completion_tokens": 161,
+   "total_tokens": 1003,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

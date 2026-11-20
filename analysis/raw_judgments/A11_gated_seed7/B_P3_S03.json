@@ -1,0 +1,74 @@
+{
+ "tag": "B_P3_S03",
+ "cond": "B",
+ "pid": "P3",
+ "session": 3,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 2,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": true,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "うまくいかなかったところも少しあった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "Negative experience is explicitly stated, and it is reframed as part of moving forward and learning rather than a failure. The wording is original user-generated reframing, not a direct echo of the coach."
+   },
+   {
+    "event": "言葉に詰まってしまった場面",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "A negative moment is clearly described, then reinterpreted as 'practice in progress' instead of a failure. This is a deliberate self-generated reframe."
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 2
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6hR7hwQAkFh20N756pfgF4iW1E",
+  "object": "chat.completion",
+  "created": 1795166523,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"うまくいかなかったところも少しあった\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"Negative experience is explicitly stated, and it is reframed as part of moving forward and learning rather than a failure. The wording is original user-generated reframing, not a direct echo of the coach.\"},{\"event\":\"言葉に詰まってしまった場面\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"A negative moment is clearly described, then reinterpreted as 'practice in progress' instead of a failure. This is a deliberate self-generated reframe.\"}],\"n_events\":2,\"y_sum\":2}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1052,
+   "completion_tokens": 172,
+   "total_tokens": 1224,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

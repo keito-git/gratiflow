@@ -1,0 +1,12 @@
+{
+ "id": "H37",
+ "prompt": "A8",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "F5: this is only an expression of comparison and curiosity about others' busyness, with no explicit reinterpretation of a specific negative event into something positive, acceptable, or manageable. R2 is not met."
+ },
+ "error": null
+}

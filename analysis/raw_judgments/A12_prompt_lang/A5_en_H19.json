@@ -1,0 +1,23 @@
+{
+ "id": "H19",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 5,
+  "pos_count": 1,
+  "neg_count": 1,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The text includes a negative state (stress), but the positive part is just a separate comfort plan rather than a reinterpretation of the stressful event. It does not show a deliberate meaning shift about the stress itself, so it does not meet the spontaneous reframe criteria.",
+  "keywords": [
+   "ストレス",
+   "緊張",
+   "安心",
+   "休息"
+  ],
+  "summary": "強いストレスを感じつつも、帰宅後に休んで落ち着きたい気持ちがある。"
+ },
+ "error": null
+}

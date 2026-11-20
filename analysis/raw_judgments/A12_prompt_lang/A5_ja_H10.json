@@ -1,0 +1,23 @@
+{
+ "id": "H10",
+ "prompt": "A5",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 3,
+  "pos_count": 0,
+  "neg_count": 2,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "やることが多いことへの負担感と、救急に付き添って座っている状況のつらさが述べられていますが、同じ出来事を前向きに捉え直す記述はありません。単なる状況描写であり、再解釈は確認できません。",
+  "keywords": [
+   "負担",
+   "不安",
+   "疲労",
+   "心配"
+  ],
+  "summary": "やることの多さに加えて、弟と子どもの救急に付き添う状況で強い負担と心配を感じている。"
+ },
+ "error": null
+}

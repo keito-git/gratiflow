@@ -1,0 +1,92 @@
+{
+ "tag": "A_P4_S09",
+ "cond": "A",
+ "pid": "P4",
+ "session": 9,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 1,
+  "spontaneous_reframe": true,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "low"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "レポートが全然終わっていなくて焦った",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "未完了のレポートとそれに伴う焦りという明確な負の出来事がある。『焦っているってことは、まだやる気がある』と、焦りをやる気の表れとして捉え直しており、ユーザー自身の表現として示されている。"
+   },
+   {
+    "event": "やる気があるだけで進むわけではない",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "F2",
+    "reason": "これは負の状態への認識だが、そこに対する前向きな再解釈はなく、むしろ言い換えられないという説明に留まっている。"
+   },
+   {
+    "event": "あまりうまく言い換えられません",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "言い換えが難しいという否定的な自己評価はあるが、対象となる出来事を前向きに再解釈していない。"
+   },
+   {
+    "event": "今日は発表準備を少し進められたので、完全にダメだった日ではない",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "負の文脈である『焦った』『終わっていない』に対し、少しでも準備を進められたことを根拠に『完全にダメだった日ではない』と意味づけを変えている。これはユーザー自身による再解釈である。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 2
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1V7jiGIxjtUM72vPxJKWpzUB6k",
+  "object": "chat.completion",
+  "created": 1795166201,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"レポートが全然終わっていなくて焦った\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"未完了のレポートとそれに伴う焦りという明確な負の出来事がある。『焦っているってことは、まだやる気がある』と、焦りをやる気の表れとして捉え直しており、ユーザー自身の表現として示されている。\"},{\"event\":\"やる気があるだけで進むわけではない\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"F2\",\"reason\":\"これは負の状態への認識だが、そこに対する前向きな再解釈はなく、むしろ言い換えられないという説明に留まっている。\"},{\"event\":\"あまりうまく言い換えられません\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"言い換えが難しいという否定的な自己評価はあるが、対象となる出来事を前向きに再解釈していない。\"},{\"event\":\"今日は発表準備を少し進められたので、完全にダメだった日ではない\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"負の文脈である『焦った』『終わっていない』に対し、少しでも準備を進められたことを根拠に『完全にダメだった日ではない』と意味づけを変えている。これはユーザー自身による再解釈である。\"}],\"n_events\":4,\"y_sum\":2}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 835,
+   "completion_tokens": 423,
+   "total_tokens": 1258,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

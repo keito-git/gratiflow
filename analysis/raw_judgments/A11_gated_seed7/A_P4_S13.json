@@ -1,0 +1,83 @@
+{
+ "tag": "A_P4_S13",
+ "cond": "A",
+ "pid": "P4",
+ "session": 13,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 2,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": true,
+  "scaffold_level": "low"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "ゼミの課題が思ったより進まなかった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "課題が進まなかったという明確なネガティブ事象がある。これを『止まっているところを見つけるチャンス』『大きい収穫』と捉え直しており、ユーザー自身の自発的な再解釈と判断できる。"
+   },
+   {
+    "event": "まだ全部できていない",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "未完了という否定的状況が示されている。そこを『分からない部分を早めに確認できた』『次にやることが見えた』という前向きな意味に変えており、自己生成のリフレーミングがある。"
+   },
+   {
+    "event": "焦る",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "焦りというネガティブな感情が明示されている。これを『一歩ずつ進めば大丈夫』という落ち着いた見方に変換しており、ユーザー自身の再解釈といえる。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 3
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6DKXYw2Ej2LfqhcX4400SBo5tk",
+  "object": "chat.completion",
+  "created": 1795166493,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"ゼミの課題が思ったより進まなかった\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"課題が進まなかったという明確なネガティブ事象がある。これを『止まっているところを見つけるチャンス』『大きい収穫』と捉え直しており、ユーザー自身の自発的な再解釈と判断できる。\"},{\"event\":\"まだ全部できていない\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"未完了という否定的状況が示されている。そこを『分からない部分を早めに確認できた』『次にやることが見えた』という前向きな意味に変えており、自己生成のリフレーミングがある。\"},{\"event\":\"焦る\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"焦りというネガティブな感情が明示されている。これを『一歩ずつ進めば大丈夫』という落ち着いた見方に変換しており、ユーザー自身の再解釈といえる。\"}],\"n_events\":3,\"y_sum\":3}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 837,
+   "completion_tokens": 319,
+   "total_tokens": 1156,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "id": "H19",
+ "prompt": "A8",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "X1/F2: The candidate mainly states a future coping plan ('帰ってリラックスするつもり') rather than reinterpreting the same stressful situation in a new way. It acknowledges stress but does not clearly transform the meaning of the negative event, so R2 is not met."
+ },
+ "error": null
+}

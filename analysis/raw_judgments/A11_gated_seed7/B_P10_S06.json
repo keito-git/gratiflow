@@ -1,0 +1,83 @@
+{
+ "tag": "B_P10_S06",
+ "cond": "B",
+ "pid": "P10",
+ "session": 6,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "夜にゼミの課題を見たら、まだ全然まとまっていなくて焦りました",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "焦りという負の感情は明確ですが、この文にはその出来事を前向きに捉え直す表現がありません。単にネガティブな状態の説明にとどまっています."
+   },
+   {
+    "event": "提出までに間に合うか少し不安になって、そのあともあまり落ち着かなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "不安や落ち着かなさという負の感情はありますが、同じ不安を別の意味に変える再解釈は示されていません。感情の継続を述べているだけです."
+   },
+   {
+    "event": "課題のことを考えると気持ちが重くなりました",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "気持ちが重いという負の感情は明示されていますが、それに対する肯定的な見方の転換はありません。ネガティブな感情の描写のみです."
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF76WJJWzlJvPCWKFuuFFWa68Ahf",
+  "object": "chat.completion",
+  "created": 1795166548,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"夜にゼミの課題を見たら、まだ全然まとまっていなくて焦りました\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"焦りという負の感情は明確ですが、この文にはその出来事を前向きに捉え直す表現がありません。単にネガティブな状態の説明にとどまっています.\"},{\"event\":\"提出までに間に合うか少し不安になって、そのあともあまり落ち着かなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"不安や落ち着かなさという負の感情はありますが、同じ不安を別の意味に変える再解釈は示されていません。感情の継続を述べているだけです.\"},{\"event\":\"課題のことを考えると気持ちが重くなりました\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"気持ちが重いという負の感情は明示されていますが、それに対する肯定的な見方の転換はありません。ネガティブな感情の描写のみです.\"}],\"n_events\":3,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 999,
+   "completion_tokens": 320,
+   "total_tokens": 1319,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

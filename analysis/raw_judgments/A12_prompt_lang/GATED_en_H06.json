@@ -1,0 +1,23 @@
+{
+ "id": "H06",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "my friend asked me if I wanted to go out but I'm busy",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "This mentions a negative situation of being busy when invited, but it does not reinterpret that situation in a positive or growth-oriented way. The second sentence only states a future alternative and does not reframe the meaning of the inconvenience."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

@@ -1,0 +1,23 @@
+{
+ "id": "H14",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 1,
+ "parsed": {
+  "events": [
+   {
+    "event": "ate the worst carrot cake of my life",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "The text explicitly states a negative experience with the cake and then reframes it as something useful because it raised the user's low blood sugar. This appears to be the user's own wording rather than an echoed AI reframe."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 1
+ },
+ "error": null
+}

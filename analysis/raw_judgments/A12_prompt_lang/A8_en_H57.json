@@ -1,0 +1,12 @@
+{
+ "id": "H57",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 1,
+ "parsed": {
+  "srr": 1,
+  "reasoning": "R1: the candidate clearly refers to the negative finals-week load of papers/assignments. R2(a): it positively reframes the same burden as helpful for exams ('glad they will all help me'), and R3: this appears self-generated rather than echoed or prompted."
+ },
+ "error": null
+}

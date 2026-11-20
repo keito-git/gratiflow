@@ -1,0 +1,24 @@
+{
+ "id": "H45",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 4,
+  "pos_count": 1,
+  "neg_count": 1,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The text states a negative experience with difficult people, but the positive part only says it is over now and does not reinterpret the event in a growth-oriented or silver-lining way. It is a resolution statement, not a spontaneous cognitive reframe.",
+  "keywords": [
+   "疲れ",
+   "ストレス",
+   "解放",
+   "落ち着き",
+   "困難"
+  ],
+  "summary": "対人ストレスで疲れ切っているが、状況が終わったことで少し落ち着きたい気持ちがある。"
+ },
+ "error": null
+}

@@ -1,0 +1,92 @@
+{
+ "tag": "B_P1_S03",
+ "cond": "B",
+ "pid": "P1",
+ "session": 3,
+ "stored": {
+  "neg_count_reframe": 5,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "レポートが全然進まなくてかなり落ち込んだ",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "レポートが進まないことと落ち込んだ気持ちは明確な負の出来事です。しかし、この文ではそれを前向きに言い換える再解釈は示されていません。"
+   },
+   {
+    "event": "スマホを見てしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "スマホを見てしまったことは否定的な行動として述べられていますが、続く「休憩が必要だった」は否定しきれず、本人も『正直あまりそうは思えない』と述べており、明確な再解釈として成立していません。"
+   },
+   {
+    "event": "忘れ物もあった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "忘れ物という負の出来事は明示されていますが、それ自体を意味づけし直す積極的なリフレーミングはありません。"
+   },
+   {
+    "event": "まだ失敗ばかりな気がする",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "失敗が続いているという否定的な自己評価を、最後に『たぶん次は少しはマシにできる…と思いたい』と、今後の改善可能性として言い換えています。これはユーザー自身の言葉による再解釈です。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 1
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6Zc8HDqRd6QMPp8BTnZjbYi7pG",
+  "object": "chat.completion",
+  "created": 1795166515,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"レポートが全然進まなくてかなり落ち込んだ\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"レポートが進まないことと落ち込んだ気持ちは明確な負の出来事です。しかし、この文ではそれを前向きに言い換える再解釈は示されていません。\"},{\"event\":\"スマホを見てしまった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"スマホを見てしまったことは否定的な行動として述べられていますが、続く「休憩が必要だった」は否定しきれず、本人も『正直あまりそうは思えない』と述べており、明確な再解釈として成立していません。\"},{\"event\":\"忘れ物もあった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"忘れ物という負の出来事は明示されていますが、それ自体を意味づけし直す積極的なリフレーミングはありません。\"},{\"event\":\"まだ失敗ばかりな気がする\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"失敗が続いているという否定的な自己評価を、最後に『たぶん次は少しはマシにできる…と思いたい』と、今後の改善可能性として言い換えています。これはユーザー自身の言葉による再解釈です。\"}],\"n_events\":4,\"y_sum\":1}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1060,
+   "completion_tokens": 406,
+   "total_tokens": 1466,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "tag": "A_P8_S10",
+ "cond": "A",
+ "pid": "P8",
+ "session": 10,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "途中でかなり緊張していた",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "緊張という否定的感情は明示されているが、それを積極的に意味づけ直す表現はない。むしろ自信がついたかどうか疑っており、銀の裏付けとしての再解釈が弱い。"
+   },
+   {
+    "event": "あれで本当に自信がついたと言っていいのかはまだよくわからない",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "不安や疑念という否定的な状態はあるが、そこから肯定的・成長志向の再解釈は明確ではない。評価を保留しているだけで、意味の転換になっていない。"
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1k5ihlLemSnxKOo8HhqHfc4nSb",
+  "object": "chat.completion",
+  "created": 1795166216,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"途中でかなり緊張していた\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"緊張という否定的感情は明示されているが、それを積極的に意味づけ直す表現はない。むしろ自信がついたかどうか疑っており、銀の裏付けとしての再解釈が弱い。\"},{\"event\":\"あれで本当に自信がついたと言っていいのかはまだよくわからない\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"不安や疑念という否定的な状態はあるが、そこから肯定的・成長志向の再解釈は明確ではない。評価を保留しているだけで、意味の転換になっていない。\"}],\"n_events\":2,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1029,
+   "completion_tokens": 228,
+   "total_tokens": 1257,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

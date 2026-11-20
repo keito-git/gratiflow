@@ -1,0 +1,23 @@
+{
+ "id": "H37",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "other people are involved in more things than I am",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "The user describes a comparison that may feel negative or self-doubting, but there is no clear positive reinterpretation of that situation. It reads as curiosity or wondering, not a deliberate reframing."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

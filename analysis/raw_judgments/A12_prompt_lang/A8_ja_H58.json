@@ -1,0 +1,12 @@
+{
+ "id": "H58",
+ "prompt": "A8",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "F5: the text only states a negative realization and predicts a worse presentation; it does not reinterpret the mistake in a positive, accepting, distancing, gratitude, or self-affirming way. R2 is not met."
+ },
+ "error": null
+}

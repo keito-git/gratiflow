@@ -1,0 +1,12 @@
+{
+ "id": "H20",
+ "prompt": "A8",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "F5/X4: The text only expresses tiredness and a desire to relax; it does not clearly reframe a specific negative event into a new meaning. No explicit positive reinterpretation, acceptance linked to a prior event, or self-affirmation is present, so R2 is not met."
+ },
+ "error": null
+}

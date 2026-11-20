@@ -1,0 +1,12 @@
+{
+ "id": "H30",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "F2/X4: the candidate offers a generic public-health platitude and future-oriented optimism ('come out stronger') without reinterpreting the speaker's specific losses of university closure, lost income, and cancelled gig. R2 is not met, and no clear self-generated cognitive reappraisal of the same negative event is shown."
+ },
+ "error": null
+}

@@ -1,0 +1,32 @@
+{
+ "id": "H14",
+ "prompt": "GATED",
+ "lang": "ja",
+ "gold": 1,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "人生で最悪のキャロットケーキを食べた",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "The negative event is clearly present. However, the text does not reinterpret the bad cake as having any positive meaning; it only adds that low blood sugar improved, which is a different outcome."
+   },
+   {
+    "event": "低血糖をなんとか改善できた",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "F5",
+    "reason": "Low blood sugar is a negative condition, but the sentence presents a positive result about health rather than reframing the cake experience itself. The positive aspect concerns a different event, not a reinterpretation of the bad cake."
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 0
+ },
+ "error": null
+}

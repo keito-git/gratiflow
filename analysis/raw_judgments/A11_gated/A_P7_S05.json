@@ -1,0 +1,110 @@
+{
+ "tag": "A_P7_S05",
+ "cond": "A",
+ "pid": "P7",
+ "session": 5,
+ "stored": {
+  "neg_count_reframe": 6,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "寝坊して1限に遅れた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "Negative event is clearly stated, but there is no positive reinterpretation of the lateness itself. The sentence only describes the hardship and concludes the day was unlucky."
+   },
+   {
+    "event": "急いで駅まで走ってかなり疲れた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "The user mentions fatigue caused by rushing, but does not reframe it as having any positive meaning or silver lining. It remains a negative consequence."
+   },
+   {
+    "event": "電車が遅れて気分が落ちた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "This is a clearly negative experience, but the text gives no reinterpretation of the delay. It is simply presented as another setback."
+   },
+   {
+    "event": "授業の発表もうまく話せず、先生の反応もよくなくて恥ずかしかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "The user explicitly describes embarrassment and poor feedback, but does not transform this event into a constructive or positive perspective. No reframing is present."
+   },
+   {
+    "event": "帰りに雨が降って傘もなく靴も濡れた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "The rain and wet shoes are negative events, but there is no silver-lining reinterpretation. The text only adds them to the list of bad things that happened."
+   },
+   {
+    "event": "最後までついていない一日だった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "This is a negative overall appraisal, but it is not a reframe into a positive meaning. It summarizes the day as unlucky rather than reinterpret it."
+   }
+  ],
+  "n_events": 6,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1gDEGpFo1oL5HCOUClOW8wMlVT",
+  "object": "chat.completion",
+  "created": 1795166212,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"寝坊して1限に遅れた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"Negative event is clearly stated, but there is no positive reinterpretation of the lateness itself. The sentence only describes the hardship and concludes the day was unlucky.\"},{\"event\":\"急いで駅まで走ってかなり疲れた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"The user mentions fatigue caused by rushing, but does not reframe it as having any positive meaning or silver lining. It remains a negative consequence.\"},{\"event\":\"電車が遅れて気分が落ちた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"This is a clearly negative experience, but the text gives no reinterpretation of the delay. It is simply presented as another setback.\"},{\"event\":\"授業の発表もうまく話せず、先生の反応もよくなくて恥ずかしかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"The user explicitly describes embarrassment and poor feedback, but does not transform this event into a constructive or positive perspective. No reframing is present.\"},{\"event\":\"帰りに雨が降って傘もなく靴も濡れた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"The rain and wet shoes are negative events, but there is no silver-lining reinterpretation. The text only adds them to the list of bad things that happened.\"},{\"event\":\"最後までついていない一日だった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"This is a negative overall appraisal, but it is not a reframe into a positive meaning. It summarizes the day as unlucky rather than reinterpret it.\"}],\"n_events\":6,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1026,
+   "completion_tokens": 470,
+   "total_tokens": 1496,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

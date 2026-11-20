@@ -1,0 +1,83 @@
+{
+ "tag": "B_P2_S05",
+ "cond": "B",
+ "pid": "P2",
+ "session": 5,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "レポートが思ったより進まず、途中で何を書けばいいかわからなくなった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "レポートが進まないことや何を書けばよいかわからないことは負の出来事として明確です。ただし、そこからの前向きな意味づけや別の捉え直しは示されていません。"
+   },
+   {
+    "event": "帰りの電車が遅れて、家に着くのが遅くなり疲れた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "電車の遅れと疲労は明確な負の出来事・感情です。しかし、この出来事を成長や前向きな見方に変える再解釈は含まれていません。"
+   },
+   {
+    "event": "全体的に今日はあまりうまくいった感じはしなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "1日全体がうまくいかなかったという否定的な感覚は述べられていますが、そこに対する具体的なポジティブな捉え直しはありません。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF20uD6EKudcBsY9J95HKZ3Pl18w",
+  "object": "chat.completion",
+  "created": 1795166232,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"レポートが思ったより進まず、途中で何を書けばいいかわからなくなった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"レポートが進まないことや何を書けばよいかわからないことは負の出来事として明確です。ただし、そこからの前向きな意味づけや別の捉え直しは示されていません。\"\n    },\n    {\n      \"event\": \"帰りの電車が遅れて、家に着くのが遅くなり疲れた\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"電車の遅れと疲労は明確な負の出来事・感情です。しかし、この出来事を成長や前向きな見方に変える再解釈は含まれていません。\"\n    },\n    {\n      \"event\": \"全体的に今日はあまりうまくいった感じはしなかった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"1日全体がうまくいかなかったという否定的な感覚は述べられていますが、そこに対する具体的なポジティブな捉え直しはありません。\"\n    }\n  ],\n  \"n_events\": 3,\n  \"y_sum\": 0\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 953,
+   "completion_tokens": 400,
+   "total_tokens": 1353,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

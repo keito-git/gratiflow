@@ -1,0 +1,92 @@
+{
+ "tag": "B_P2_S10",
+ "cond": "B",
+ "pid": "P2",
+ "session": 10,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "ゼミの課題があまり進まなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "課題が進まず、途中で止まったという負の出来事は明確にありますが、それを前向きに捉え直す言い換えはありません。AIの例をそのままなぞるような再解釈も見られません。"
+   },
+   {
+    "event": "途中で手が止まってしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "作業が止まったという否定的な状態は示されていますが、そこから意味を転換する再フレームはありません。単なる状況説明です。"
+   },
+   {
+    "event": "夜もスマホを見てしまって、やるはずだったことができなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "やるべきことができなかったという負の出来事はありますが、別の見方や学びへの転換はありません。失敗の報告にとどまっています。"
+   },
+   {
+    "event": "少し疲れている",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "疲れという負の感情は明確ですが、それを肯定的に捉え直す表現はありません。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF21UInx6tWhuMtFFb52Q0Q8xYGx",
+  "object": "chat.completion",
+  "created": 1795166233,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"ゼミの課題があまり進まなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"課題が進まず、途中で止まったという負の出来事は明確にありますが、それを前向きに捉え直す言い換えはありません。AIの例をそのままなぞるような再解釈も見られません。\"},{\"event\":\"途中で手が止まってしまった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"作業が止まったという否定的な状態は示されていますが、そこから意味を転換する再フレームはありません。単なる状況説明です。\"},{\"event\":\"夜もスマホを見てしまって、やるはずだったことができなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"やるべきことができなかったという負の出来事はありますが、別の見方や学びへの転換はありません。失敗の報告にとどまっています。\"},{\"event\":\"少し疲れている\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"疲れという負の感情は明確ですが、それを肯定的に捉え直す表現はありません。\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 928,
+   "completion_tokens": 357,
+   "total_tokens": 1285,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

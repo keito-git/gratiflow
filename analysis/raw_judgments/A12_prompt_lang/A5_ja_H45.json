@@ -1,0 +1,23 @@
+{
+ "id": "H45",
+ "prompt": "A5",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 4,
+  "pos_count": 1,
+  "neg_count": 1,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "「難しい人たちと向き合ってきた」という否定的な出来事はあるが、それを同じ出来事に対する意味の転換として前向きに解釈し直してはいない。「もう終わった」は単なる終了の事実で、リフレームとしては不十分である。",
+  "keywords": [
+   "疲労",
+   "困難",
+   "解放",
+   "消耗"
+  ],
+  "summary": "人間関係の負担でかなり消耗しているが、状況が終わったことで少し解放感もある。"
+ },
+ "error": null
+}

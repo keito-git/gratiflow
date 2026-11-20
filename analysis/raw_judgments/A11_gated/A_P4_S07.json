@@ -1,0 +1,92 @@
+{
+ "tag": "A_P4_S07",
+ "cond": "A",
+ "pid": "P4",
+ "session": 7,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 2,
+  "spontaneous_reframe": true,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "mid"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "締め切りに間に合わないかもと思うとかなり焦る",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "締め切りに遅れそうで焦るという負の感情は明確です。ただし、この部分自体を前向きに言い換える再解釈はなく、後半の意欲は別の発言です。"
+   },
+   {
+    "event": "進まなかったのは全部自分がだめだからではなく、今日は頭が重くてうまく動けなかっただけ",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "作業が進まなかったという否定的な状況を、自己否定ではなく体調やコンディションの問題として捉え直しています。これはユーザー自身の言葉でなされた再解釈です。"
+   },
+   {
+    "event": "レポートが書けなかった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "レポートが書けなかったという否定的出来事を、「つまずく場所が分かった」と意味づけし直しています。これは同じ出来事への明確な銀の裏地のある再解釈です。"
+   },
+   {
+    "event": "遅れている事実は変わらない",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "遅れが続いているという否定的事実の認識はありますが、そこにポジティブな再解釈は付いていません。むしろ前向きになれないという現状確認です。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 2
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1Vx0EtRumoo9p2ovhXHbrzIfmH",
+  "object": "chat.completion",
+  "created": 1795166201,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"締め切りに間に合わないかもと思うとかなり焦る\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"締め切りに遅れそうで焦るという負の感情は明確です。ただし、この部分自体を前向きに言い換える再解釈はなく、後半の意欲は別の発言です。\"},{\"event\":\"進まなかったのは全部自分がだめだからではなく、今日は頭が重くてうまく動けなかっただけ\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"作業が進まなかったという否定的な状況を、自己否定ではなく体調やコンディションの問題として捉え直しています。これはユーザー自身の言葉でなされた再解釈です。\"},{\"event\":\"レポートが書けなかった\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"レポートが書けなかったという否定的出来事を、「つまずく場所が分かった」と意味づけし直しています。これは同じ出来事への明確な銀の裏地のある再解釈です。\"},{\"event\":\"遅れている事実は変わらない\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"遅れが続いているという否定的事実の認識はありますが、そこにポジティブな再解釈は付いていません。むしろ前向きになれないという現状確認です。\"}],\"n_events\":4,\"y_sum\":2}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1084,
+   "completion_tokens": 419,
+   "total_tokens": 1503,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "tag": "A_P3_S14",
+ "cond": "A",
+ "pid": "P3",
+ "session": 14,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 2,
+  "spontaneous_reframe": true,
+  "did_attempt_gt": true,
+  "attempt_success_gt": true,
+  "scaffold_level": "low"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "今日は少し疲れていた",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "疲れていたという負の状態が明確にあり、それを『自分のペースを意識できた』『無理せず続ける大切さを実感できた』という成長の視点に転換している。内容はユーザー自身の文章であり、AIの言い回しの反復ではない。"
+   },
+   {
+    "event": "うまくいかないことがあった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "うまくいかない出来事が明示されており、それに対して『立ち止まらずに、落ち着いてできることを一つずつ進められたのは成長』と肯定的に再解釈している。ユーザー自身の自発的なリフレーミングと判断できる。"
+   },
+   {
+    "event": "完璧ではなかった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "不完全さという否定的評価が述べられているが、『そういう日があるからこそ、無理せず続ける大切さを実感できた』と学びに変えている。表現もユーザー独自で、AIの模倣ではない。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 3
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1PetBNu4HAaPIwJEwUhdi9QTGF",
+  "object": "chat.completion",
+  "created": 1795166195,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"今日は少し疲れていた\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"疲れていたという負の状態が明確にあり、それを『自分のペースを意識できた』『無理せず続ける大切さを実感できた』という成長の視点に転換している。内容はユーザー自身の文章であり、AIの言い回しの反復ではない。\"},{\"event\":\"うまくいかないことがあった\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"うまくいかない出来事が明示されており、それに対して『立ち止まらずに、落ち着いてできることを一つずつ進められたのは成長』と肯定的に再解釈している。ユーザー自身の自発的なリフレーミングと判断できる。\"},{\"event\":\"完璧ではなかった\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"不完全さという否定的評価が述べられているが、『そういう日があるからこそ、無理せず続ける大切さを実感できた』と学びに変えている。表現もユーザー独自で、AIの模倣ではない。\"}],\"n_events\":3,\"y_sum\":3}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 854,
+   "completion_tokens": 353,
+   "total_tokens": 1207,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

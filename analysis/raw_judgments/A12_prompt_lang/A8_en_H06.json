@@ -1,0 +1,12 @@
+{
+ "id": "H06",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "X1/X3: the candidate only states a scheduling conflict and a future plan to hang out later; it does not reappraise the annoyance of being hit up last minute or change the meaning of the negative situation. R2 is not met."
+ },
+ "error": null
+}

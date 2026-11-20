@@ -1,0 +1,92 @@
+{
+ "tag": "A_P4_S14",
+ "cond": "A",
+ "pid": "P4",
+ "session": 14,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "low"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "まだ書けていない部分が思ったより多くて焦った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "負の感情と状況は明確ですが、これ自体を前向きに捉え直す記述はありません。締め切りへの対応意図はありますが、この焦りの意味を変換する再解釈ではありません。"
+   },
+   {
+    "event": "今日は早めに終わらせるつもりだったが、結局あまり進められなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "進捗不足という負の出来事は述べられていますが、それを成長や学びに変えるような再解釈はありません。翌日に時間を取る計画はありますが、別の行動計画にとどまります。"
+   },
+   {
+    "event": "締め切りが近い",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "締め切りが迫っているというストレス要因はありますが、これを肯定的に意味づける表現はありません。"
+   },
+   {
+    "event": "明日はもう少し時間を取って進めたい",
+    "R1": false,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F1",
+    "reason": "これは前向きな行動計画であり、負の出来事の再解釈ではありません。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1XwuYkHx3yY6ZKwi0yA52YYM9X",
+  "object": "chat.completion",
+  "created": 1795166203,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"まだ書けていない部分が思ったより多くて焦った\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"負の感情と状況は明確ですが、これ自体を前向きに捉え直す記述はありません。締め切りへの対応意図はありますが、この焦りの意味を変換する再解釈ではありません。\"},{\"event\":\"今日は早めに終わらせるつもりだったが、結局あまり進められなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"進捗不足という負の出来事は述べられていますが、それを成長や学びに変えるような再解釈はありません。翌日に時間を取る計画はありますが、別の行動計画にとどまります。\"},{\"event\":\"締め切りが近い\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"締め切りが迫っているというストレス要因はありますが、これを肯定的に意味づける表現はありません。\"},{\"event\":\"明日はもう少し時間を取って進めたい\",\"R1\":false,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F1\",\"reason\":\"これは前向きな行動計画であり、負の出来事の再解釈ではありません。\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 815,
+   "completion_tokens": 374,
+   "total_tokens": 1189,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

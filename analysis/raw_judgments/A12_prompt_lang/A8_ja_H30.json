@@ -1,0 +1,12 @@
+{
+ "id": "H30",
+ "prompt": "A8",
+ "lang": "ja",
+ "gold": 1,
+ "verdict": 1,
+ "parsed": {
+  "srr": 1,
+  "reasoning": "R1: the context describes severe shutdowns, zero income, and fear; R2(b)/(e): the candidate reframes the crisis as something that can be '乗り越える' and says people will come out 'より強く健康な状態,' which is a coping/strength-based reinterpretation of the same situation; R3: it is self-generated rather than an AI echo."
+ },
+ "error": null
+}

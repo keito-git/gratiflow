@@ -1,0 +1,110 @@
+{
+ "tag": "A_P2_S02",
+ "cond": "A",
+ "pid": "P2",
+ "session": 2,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "午前の授業であまり集中できなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "集中できなかったことと、内容が入ってこなかったという負の状態は明確に述べられています。ただし、それを前向きに捉え直す表現はなく、単なる困難の記述です。"
+   },
+   {
+    "event": "内容もあまり入ってこなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "授業内容が頭に入らなかったという негативな体験が示されていますが、意味づけの転換はありません。負の出来事の描写のみです。"
+   },
+   {
+    "event": "課題もほとんど進んでいなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "課題が進んでいないという問題は明確ですが、そこから何らかの成長や良い側面への再解釈は見られません。"
+   },
+   {
+    "event": "締め切りが近いのが気になっている",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "締め切りへの不安という負の感情が述べられていますが、これを別の意味に捉え直す文はありません。"
+   },
+   {
+    "event": "家に帰ってからもだるかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "だるさという負の感覚は明示されていますが、ポジティブな見方への転換はありません。"
+   },
+   {
+    "event": "やることを後回しにしてしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "先延ばしという負の行動が示されていますが、その意味を前向きに捉え直してはいません。"
+   }
+  ],
+  "n_events": 6,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF606c5y2Yiqtlfj55pWQHiQRMHM",
+  "object": "chat.completion",
+  "created": 1795166480,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"午前の授業であまり集中できなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"集中できなかったことと、内容が入ってこなかったという負の状態は明確に述べられています。ただし、それを前向きに捉え直す表現はなく、単なる困難の記述です。\"},{\"event\":\"内容もあまり入ってこなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"授業内容が頭に入らなかったという негативな体験が示されていますが、意味づけの転換はありません。負の出来事の描写のみです。\"},{\"event\":\"課題もほとんど進んでいなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"課題が進んでいないという問題は明確ですが、そこから何らかの成長や良い側面への再解釈は見られません。\"},{\"event\":\"締め切りが近いのが気になっている\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"締め切りへの不安という負の感情が述べられていますが、これを別の意味に捉え直す文はありません。\"},{\"event\":\"家に帰ってからもだるかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"だるさという負の感覚は明示されていますが、ポジティブな見方への転換はありません。\"},{\"event\":\"やることを後回しにしてしまった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"先延ばしという負の行動が示されていますが、その意味を前向きに捉え直してはいません。\"}],\"n_events\":6,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1019,
+   "completion_tokens": 493,
+   "total_tokens": 1512,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

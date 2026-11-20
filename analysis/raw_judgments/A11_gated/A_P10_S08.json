@@ -1,0 +1,83 @@
+{
+ "tag": "A_P10_S08",
+ "cond": "A",
+ "pid": "P10",
+ "session": 8,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "発表のあと、少し声が小さかった",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "声が小さかったことは明確なネガティブ要素です。ただし、その点を積極的に良い意味へ転換する再解釈はなく、むしろ悔しさの確認にとどまっています。"
+   },
+   {
+    "event": "発表後に悔しかった",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "悔しさというネガティブ感情が明示されています。一方で、その感情自体を前向きな意味に変える形の再解釈はありません。"
+   },
+   {
+    "event": "緊張した",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "緊張は明確なネガティブ状態です。それでも最後まで言えたので「失敗というほどではない」「少しずつ進んでる途中」と捉え直しており、本人自身の再解釈が確認できます。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 1
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1qqlh8LMA2BSfQ1KNcsNqLtEHU",
+  "object": "chat.completion",
+  "created": 1795166222,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"発表のあと、少し声が小さかった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": true,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"声が小さかったことは明確なネガティブ要素です。ただし、その点を積極的に良い意味へ転換する再解釈はなく、むしろ悔しさの確認にとどまっています。\"\n    },\n    {\n      \"event\": \"発表後に悔しかった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": true,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"悔しさというネガティブ感情が明示されています。一方で、その感情自体を前向きな意味に変える形の再解釈はありません。\"\n    },\n    {\n      \"event\": \"緊張した\",\n      \"R1\": true,\n      \"R2\": true,\n      \"R3\": true,\n      \"y\": 1,\n      \"failed_code\": \"none\",\n      \"reason\": \"緊張は明確なネガティブ状態です。それでも最後まで言えたので「失敗というほどではない」「少しずつ進んでる途中」と捉え直しており、本人自身の再解釈が確認できます。\"\n    }\n  ],\n  \"n_events\": 3,\n  \"y_sum\": 1\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1055,
+   "completion_tokens": 364,
+   "total_tokens": 1419,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

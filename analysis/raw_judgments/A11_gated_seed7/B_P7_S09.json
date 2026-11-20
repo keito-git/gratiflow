@@ -1,0 +1,92 @@
+{
+ "tag": "B_P7_S09",
+ "cond": "B",
+ "pid": "P7",
+ "session": 9,
+ "stored": {
+  "neg_count_reframe": 5,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "眠くて最後までいるのがけっこうしんどかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "眠さやしんどさという負の अनुभवは明確です。ただし、それを前向きに捉え直す表現はなく、単なる出来事の説明です。"
+   },
+   {
+    "event": "提出課題の締切を勘違いしていたことに気づいてかなり焦った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "締切の勘違いと焦りという負の出来事は述べられていますが、そこからの意味づけの転換はありません。"
+   },
+   {
+    "event": "まだ終わっていないところもあって、そのことを考えると気分が悪かった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "未完了の課題による気分の悪さが明確に示されていますが、銀の裏側や成長的な再解釈はありません。"
+   },
+   {
+    "event": "帰りは電車も遅れていて、予定より時間がかかって疲れた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "電車の遅れによる疲れという負の出来事がありますが、それを肯定的に捉え直してはいません。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6wPBsiOB5YHQ13KHsOBtWGtThm",
+  "object": "chat.completion",
+  "created": 1795166538,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"眠くて最後までいるのがけっこうしんどかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"眠さやしんどさという負の अनुभवは明確です。ただし、それを前向きに捉え直す表現はなく、単なる出来事の説明です。\"},{\"event\":\"提出課題の締切を勘違いしていたことに気づいてかなり焦った\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"締切の勘違いと焦りという負の出来事は述べられていますが、そこからの意味づけの転換はありません。\"},{\"event\":\"まだ終わっていないところもあって、そのことを考えると気分が悪かった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"未完了の課題による気分の悪さが明確に示されていますが、銀の裏側や成長的な再解釈はありません。\"},{\"event\":\"帰りは電車も遅れていて、予定より時間がかかって疲れた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"電車の遅れによる疲れという負の出来事がありますが、それを肯定的に捉え直してはいません。\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1019,
+   "completion_tokens": 365,
+   "total_tokens": 1384,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

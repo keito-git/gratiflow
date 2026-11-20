@@ -1,0 +1,92 @@
+{
+ "tag": "B_P7_S01",
+ "cond": "B",
+ "pid": "P7",
+ "session": 1,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "気分が上がらなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "気分の落ち込みは明確に述べられていますが、それを前向きに捉え直す表現はありません。単に状態を説明しているだけです。"
+   },
+   {
+    "event": "授業も課題も思ったよりうまくいかなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "うまくいかなかったという否定的な出来事はありますが、その意味を変える再解釈は含まれていません。失敗の描写にとどまっています。"
+   },
+   {
+    "event": "電車が遅れて待つ時間が長くてしんどかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "電車遅延によるつらさが明示されていますが、そこからのポジティブな意味づけはありません。負担の記述のみです。"
+   },
+   {
+    "event": "全体として疲れた一日だった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "一日の疲労感は述べられていますが、疲れた一日を成長や学びとして捉え直してはいません。総括的なネガティブ感情の表明です。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF2Fh7rUHhsV43HaftbxUY77UdqO",
+  "object": "chat.completion",
+  "created": 1795166247,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"気分が上がらなかった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"気分の落ち込みは明確に述べられていますが、それを前向きに捉え直す表現はありません。単に状態を説明しているだけです。\"\n    },\n    {\n      \"event\": \"授業も課題も思ったよりうまくいかなかった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"うまくいかなかったという否定的な出来事はありますが、その意味を変える再解釈は含まれていません。失敗の描写にとどまっています。\"\n    },\n    {\n      \"event\": \"電車が遅れて待つ時間が長くてしんどかった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"電車遅延によるつらさが明示されていますが、そこからのポジティブな意味づけはありません。負担の記述のみです。\"\n    },\n    {\n      \"event\": \"全体として疲れた一日だった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"一日の疲労感は述べられていますが、疲れた一日を成長や学びとして捉え直してはいません。総括的なネガティブ感情の表明です。\"\n    }\n  ],\n  \"n_events\": 4,\n  \"y_sum\": 0\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 975,
+   "completion_tokens": 467,
+   "total_tokens": 1442,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

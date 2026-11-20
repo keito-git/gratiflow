@@ -1,0 +1,92 @@
+{
+ "tag": "A_P7_S12",
+ "cond": "A",
+ "pid": "P7",
+ "session": 12,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "眠くて最後まで座っているだけで精一杯だった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "眠気としんどさという負の状態は明確ですが、それを前向きに捉え直す言い換えはありません。AIの例文を自分の言葉で再解釈した形にも見えません。"
+   },
+   {
+    "event": "友だちと学食で少し話したが、あまり気分は上がらなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "気分が上がらないという否定的感情はありますが、その出来事の意味を変える再解釈は示されていません。単なる状態説明にとどまっています。"
+   },
+   {
+    "event": "レポートを締め切りまで放置してかなり焦った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "先延ばしと焦りは明確な負の出来事ですが、そこからポジティブな意味づけへの転換はありません。AIの文をなぞったような再フレームも見当たりません。"
+   },
+   {
+    "event": "家に帰ってからもだるくて何もできなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "だるさと無力感という負の経験は述べられていますが、それを成長や学びとして捉え直す表現はありません。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6MfH3Nb3cQaDgAbNSGY6ZNFRlu",
+  "object": "chat.completion",
+  "created": 1795166502,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"眠くて最後まで座っているだけで精一杯だった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"眠気としんどさという負の状態は明確ですが、それを前向きに捉え直す言い換えはありません。AIの例文を自分の言葉で再解釈した形にも見えません。\"},{\"event\":\"友だちと学食で少し話したが、あまり気分は上がらなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"気分が上がらないという否定的感情はありますが、その出来事の意味を変える再解釈は示されていません。単なる状態説明にとどまっています。\"},{\"event\":\"レポートを締め切りまで放置してかなり焦った\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"先延ばしと焦りは明確な負の出来事ですが、そこからポジティブな意味づけへの転換はありません。AIの文をなぞったような再フレームも見当たりません。\"},{\"event\":\"家に帰ってからもだるくて何もできなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"だるさと無力感という負の経験は述べられていますが、それを成長や学びとして捉え直す表現はありません。\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1042,
+   "completion_tokens": 398,
+   "total_tokens": 1440,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

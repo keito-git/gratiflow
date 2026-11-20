@@ -1,0 +1,92 @@
+{
+ "tag": "B_P2_S07",
+ "cond": "B",
+ "pid": "P2",
+ "session": 7,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "レポートが進まなかった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "レポートが進まないという明確なネガティブ出来事がある。『止まったところがわかっただけでも次につながるかも』と、その出来事を次に活かせる材料として捉え直しているため、再解釈が成立している。"
+   },
+   {
+    "event": "やっぱりだめだったなと思った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "自己否定的な感情・評価は明確だが、それを肯定的に転換する再解釈は示されていない。後半の『少しはましだった』は別の意味づけだが、この自己評価そのものの変換にはなっていない。"
+   },
+   {
+    "event": "「でも結局進んでないし」と感じて納得できていない",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "ネガティブな反発や未消化感はあるが、それ自体をポジティブに言い換える明確な再解釈はない。むしろ再フレームに対する抵抗の表明である。"
+   },
+   {
+    "event": "何も考えないよりは少しはましだった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "『あまり納得はできていない』というネガティブさを含みつつも、考えようとしたこと自体を多少は有益だったと捉え直している。自分の言葉での小さな意味づけなので、自己生成の再フレームと判断できる。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 2
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1xER000aAcBCMry23D0c6q9EYb",
+  "object": "chat.completion",
+  "created": 1795166229,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"レポートが進まなかった\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"レポートが進まないという明確なネガティブ出来事がある。『止まったところがわかっただけでも次につながるかも』と、その出来事を次に活かせる材料として捉え直しているため、再解釈が成立している。\"},{\"event\":\"やっぱりだめだったなと思った\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"自己否定的な感情・評価は明確だが、それを肯定的に転換する再解釈は示されていない。後半の『少しはましだった』は別の意味づけだが、この自己評価そのものの変換にはなっていない。\"},{\"event\":\"「でも結局進んでないし」と感じて納得できていない\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"ネガティブな反発や未消化感はあるが、それ自体をポジティブに言い換える明確な再解釈はない。むしろ再フレームに対する抵抗の表明である。\"},{\"event\":\"何も考えないよりは少しはましだった\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"『あまり納得はできていない』というネガティブさを含みつつも、考えようとしたこと自体を多少は有益だったと捉え直している。自分の言葉での小さな意味づけなので、自己生成の再フレームと判断できる。\"}],\"n_events\":4,\"y_sum\":2}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 998,
+   "completion_tokens": 451,
+   "total_tokens": 1449,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

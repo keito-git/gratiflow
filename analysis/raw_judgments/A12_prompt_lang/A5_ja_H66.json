@@ -1,0 +1,24 @@
+{
+ "id": "H66",
+ "prompt": "A5",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 4,
+  "pos_count": 1,
+  "neg_count": 0,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "判定対象の文には明確な否定的出来事や感情の記述はなく、手術への希望的な信念が述べられているだけです。したがって、否定的体験を再解釈した自発的リフレームとは判断できません。",
+  "keywords": [
+   "祈り",
+   "信頼",
+   "不安",
+   "希望",
+   "手術"
+  ],
+  "summary": "手術への不安は背景にありつつ、祈りと信念でうまくいくことを願う気持ちが表れています。"
+ },
+ "error": null
+}

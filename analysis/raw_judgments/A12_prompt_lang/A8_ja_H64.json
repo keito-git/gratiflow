@@ -1,0 +1,12 @@
+{
+ "id": "H64",
+ "prompt": "A8",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "F5: the text only expresses negative emotion and exhaustion ('やる気が出ない', 'ストレスが溜まる', 'うんざり') with no positive reinterpretation of any specific event. R2 is not met."
+ },
+ "error": null
+}

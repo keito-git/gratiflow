@@ -1,0 +1,12 @@
+{
+ "id": "H61",
+ "prompt": "A8",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 1,
+ "parsed": {
+  "srr": 1,
+  "reasoning": "R1: the speaker describes a week where things are not going well; R2(a/e): the same negative situation is reinterpreted as a chance to clear the mind and as evidence of competence ('いつも物事を把握できる', '戦略を考えるつもり'); R3: this reads as self-generated reappraisal, not an external prompt. "
+ },
+ "error": null
+}

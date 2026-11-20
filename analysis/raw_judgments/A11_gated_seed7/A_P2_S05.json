@@ -1,0 +1,83 @@
+{
+ "tag": "A_P2_S05",
+ "cond": "A",
+ "pid": "P2",
+ "session": 5,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "mid"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "締め切りを忘れそうになってかなり焦った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "Negative event and emotion are clearly stated, but the user does not reinterpret it into a positive or growth-oriented meaning. The text only reports the stress."
+   },
+   {
+    "event": "課題があまり進んでいない、今日もあまりできなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "This is a negative status about progress, but there is no deliberate reframing or silver lining attached to it. It remains a straightforward complaint."
+   },
+   {
+    "event": "疲れていて早く休みたい",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "Fatigue is explicitly present, yet the user does not transform it into a positive interpretation. The statement is only a description of tiredness."
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF62RHcZb9UdcG2uxbc5CIWR1XS0",
+  "object": "chat.completion",
+  "created": 1795166482,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"締め切りを忘れそうになってかなり焦った\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"Negative event and emotion are clearly stated, but the user does not reinterpret it into a positive or growth-oriented meaning. The text only reports the stress.\"\n    },\n    {\n      \"event\": \"課題があまり進んでいない、今日もあまりできなかった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"This is a negative status about progress, but there is no deliberate reframing or silver lining attached to it. It remains a straightforward complaint.\"\n    },\n    {\n      \"event\": \"疲れていて早く休みたい\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"Fatigue is explicitly present, yet the user does not transform it into a positive interpretation. The statement is only a description of tiredness.\"\n    }\n  ],\n  \"n_events\": 3,\n  \"y_sum\": 0\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 841,
+   "completion_tokens": 310,
+   "total_tokens": 1151,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

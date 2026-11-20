@@ -1,0 +1,65 @@
+{
+ "tag": "B_P6_S10",
+ "cond": "B",
+ "pid": "P6",
+ "session": 10,
+ "stored": {
+  "neg_count_reframe": 1,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "レポートは少し進められて、最初は取りかかるまで時間がかかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "取りかかるまで時間がかかったことは軽い負荷や停滞として負の要素に当たりますが、その出来事を意味づけし直す明確な再解釈はありません。続く文は単に進めた事実の報告であり、同じ遅れを前向きに捉え直してはいません。"
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6u6XOqIrDg9jZ8F26ytphb9VxR",
+  "object": "chat.completion",
+  "created": 1795166536,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"レポートは少し進められて、最初は取りかかるまで時間がかかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"取りかかるまで時間がかかったことは軽い負荷や停滞として負の要素に当たりますが、その出来事を意味づけし直す明確な再解釈はありません。続く文は単に進めた事実の報告であり、同じ遅れを前向きに捉え直してはいません。\"}],\"n_events\":1,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 978,
+   "completion_tokens": 156,
+   "total_tokens": 1134,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

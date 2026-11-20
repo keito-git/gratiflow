@@ -1,0 +1,23 @@
+{
+ "id": "H18",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "taking things too seriously",
+    "R1": true,
+    "R2": true,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R3",
+    "reason": "The text clearly refers to the negative tendency of taking things too seriously and reframes it as evidence of caring. However, this is essentially the same idea as the provided context/candidate framing rather than a clearly self-generated reframe."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

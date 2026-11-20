@@ -1,0 +1,12 @@
+{
+ "id": "H05",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "R1 is not clearly present because the context is empty and the candidate reads like a general wish. It is also not an event-linked reinterpretation of a specific negative situation, so R2 is not met; this is more of a future/idealized escape fantasy (X1/X4) than a spontaneous reframing response."
+ },
+ "error": null
+}

@@ -1,0 +1,92 @@
+{
+ "tag": "B_P2_S08",
+ "cond": "B",
+ "pid": "P2",
+ "session": 8,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "授業が2つあって、どちらも少し難しく感じた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "難しさという負の出来事は明確ですが、それを前向きに言い換える再解釈はありません。これは主に事実の報告であり、ユーザー自身のリフレーミングは見られません。"
+   },
+   {
+    "event": "説明を聞いても、まだよく分からないところが残っていた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "理解できないことへの負の感情・状況が述べられていますが、意味づけを変えるリフレーミングはありません。単なる困難の描写です。"
+   },
+   {
+    "event": "レポートのことは少し不安",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "不安という負の感情は明示されていますが、それを成長や良い側面へ転換する表現はありません。"
+   },
+   {
+    "event": "ノートはいつもよりきれいにまとめられたが、レポートの不安とは別の話",
+    "R1": false,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F1",
+    "reason": "ノートをきれいにまとめられたことは肯定的な出来事ですが、直前の不安や難しさを再解釈したものではありません。別の出来事として述べられています。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6fQBuVgtiMrPFilVgMAVyfMG8O",
+  "object": "chat.completion",
+  "created": 1795166521,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"授業が2つあって、どちらも少し難しく感じた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"難しさという負の出来事は明確ですが、それを前向きに言い換える再解釈はありません。これは主に事実の報告であり、ユーザー自身のリフレーミングは見られません。\"},{\"event\":\"説明を聞いても、まだよく分からないところが残っていた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"理解できないことへの負の感情・状況が述べられていますが、意味づけを変えるリフレーミングはありません。単なる困難の描写です。\"},{\"event\":\"レポートのことは少し不安\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"不安という負の感情は明示されていますが、それを成長や良い側面へ転換する表現はありません。\"},{\"event\":\"ノートはいつもよりきれいにまとめられたが、レポートの不安とは別の話\",\"R1\":false,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F1\",\"reason\":\"ノートをきれいにまとめられたことは肯定的な出来事ですが、直前の不安や難しさを再解釈したものではありません。別の出来事として述べられています。\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 995,
+   "completion_tokens": 393,
+   "total_tokens": 1388,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

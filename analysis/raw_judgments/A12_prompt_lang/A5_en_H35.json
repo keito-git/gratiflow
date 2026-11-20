@@ -1,0 +1,23 @@
+{
+ "id": "H35",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 1,
+ "parsed": {
+  "mood": 5,
+  "pos_count": 2,
+  "neg_count": 2,
+  "reframe_count": 1,
+  "spontaneous_reframe": true,
+  "srr_reasoning": "The text includes a clear negative event/emotion about having a hard time dealing with customer service, and it also offers a specific reinterpretation that the staff were probably having a hard day. This is a self-generated silver-lining reframe of the same event, not just vague optimism or a separate positive event.",
+  "keywords": [
+   "つらさ",
+   "感謝",
+   "安心",
+   "苛立ち"
+  ],
+  "summary": "顧客対応でつらさはあったが、最終的に解決して感謝と少しの安心があり、相手への理解も示している。"
+ },
+ "error": null
+}

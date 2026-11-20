@@ -1,0 +1,92 @@
+{
+ "tag": "B_P1_S11",
+ "cond": "B",
+ "pid": "P1",
+ "session": 11,
+ "stored": {
+  "neg_count_reframe": 5,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "寝坊して1限の準備があまりできなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "寝坊と準備不足という否定的出来事は明確に述べられていますが、それを前向きに捉え直す表現はありません。後半は別の良かった点の列挙で、同じ出来事の再解釈ではありません。"
+   },
+   {
+    "event": "提出課題が途中までしか進まず、時間が足りなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "課題が進まなかったという負の出来事はありますが、そこから意味を変えるような再解釈は見られません。単に状況説明にとどまっています。"
+   },
+   {
+    "event": "帰り道の雨で靴も服も少し濡れてしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "雨で濡れたという不快な出来事が述べられていますが、これを成長や前向きな意味に変える言い換えはありません。"
+   },
+   {
+    "event": "ゼミで先生の話を聞けたし、友だちと少し話せた",
+    "R1": false,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F1",
+    "reason": "これは肯定的な出来事の記述であり、負の出来事の再解釈ではありません。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1uhX0iI5yStoDqayjnavp6Hyg2",
+  "object": "chat.completion",
+  "created": 1795166226,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"寝坊して1限の準備があまりできなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"寝坊と準備不足という否定的出来事は明確に述べられていますが、それを前向きに捉え直す表現はありません。後半は別の良かった点の列挙で、同じ出来事の再解釈ではありません。\"},{\"event\":\"提出課題が途中までしか進まず、時間が足りなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"課題が進まなかったという負の出来事はありますが、そこから意味を変えるような再解釈は見られません。単に状況説明にとどまっています。\"},{\"event\":\"帰り道の雨で靴も服も少し濡れてしまった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"雨で濡れたという不快な出来事が述べられていますが、これを成長や前向きな意味に変える言い換えはありません。\"},{\"event\":\"ゼミで先生の話を聞けたし、友だちと少し話せた\",\"R1\":false,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F1\",\"reason\":\"これは肯定的な出来事の記述であり、負の出来事の再解釈ではありません。\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1006,
+   "completion_tokens": 385,
+   "total_tokens": 1391,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "id": "H68",
+ "prompt": "A8",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "R1: the context implies frustration with unequal rules and annoyance; however R2 is not met because the candidate is a generic self-assurance statement ('I know it is okay') without a clear, event-linked reinterpretation of the same negative situation. This is closest to F2/X4 (vague optimism / platitude) rather than a deliberate cognitive reappraisal."
+ },
+ "error": null
+}

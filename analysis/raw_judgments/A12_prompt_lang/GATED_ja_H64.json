@@ -1,0 +1,41 @@
+{
+ "id": "H64",
+ "prompt": "GATED",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "何にもやる気が出ない",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "やる気が出ないという明確な否定的状態は述べられているが、それを前向きに捉え直す表現はない。"
+   },
+   {
+    "event": "ちょっとしたことでストレスが溜まる",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "ストレスが溜まるという否定的感情は明示されているが、同じ出来事への再解釈や成長的な見方は含まれていない。"
+   },
+   {
+    "event": "もううんざり",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "うんざりしているという否定的感情はあるが、そこから肯定的な意味づけへの転換はない。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null
+}

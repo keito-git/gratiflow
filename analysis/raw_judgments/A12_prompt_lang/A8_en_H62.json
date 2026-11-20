@@ -1,0 +1,12 @@
+{
+ "id": "H62",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "R1 is only weakly implied by the lengthy to-do list, but R2 is not met: the candidate mainly states the burden and a future vacation timeline without reinterpreting the current stress. This is closest to X1/F5 (future-oriented mention plus negative description), with no clear positive reappraisal, acceptance, or self-affirmation."
+ },
+ "error": null
+}

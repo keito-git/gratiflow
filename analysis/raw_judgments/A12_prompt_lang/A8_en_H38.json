@@ -1,0 +1,12 @@
+{
+ "id": "H38",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "R1 is present via the back pain while driving, but R2 is not: the candidate mainly expresses hope for a future solution from doctors rather than reinterpreting the current negative experience. This fits X1/F2 (future-oriented coping without clear cognitive reappraisal of the same event), so SRR is not met."
+ },
+ "error": null
+}

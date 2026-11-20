@@ -1,0 +1,92 @@
+{
+ "tag": "A_P5_S10",
+ "cond": "A",
+ "pid": "P5",
+ "session": 10,
+ "stored": {
+  "neg_count_reframe": 5,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "mid"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "眠さがあって少し大変だった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "眠さや大変さという負の状態は述べられていますが、それを前向きに捉え直す表現はありません。むしろ困難の事実をそのまま述べています。"
+   },
+   {
+    "event": "ゼミで発表の順番が早く決まったときに焦った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "焦りという明確な負の感情が述べられていますが、そこからの肯定的な再解釈は見当たりません。"
+   },
+   {
+    "event": "図書館で資料がなかなか見つからず予定より時間がかかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "資料が見つからない困難と時間超過という負の出来事はありますが、意味づけを変えるようなリフレーミングはありません。"
+   },
+   {
+    "event": "家に帰ってからも課題が多くて気持ちがあまり楽ではなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "課題が多く気持ちが楽でないという負の感情は明確です。ただし、その出来事を前向きに捉え直す内容は含まれていません。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1bsAyZ0bX0pWViEPCXe4SODvUN",
+  "object": "chat.completion",
+  "created": 1795166207,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"眠さがあって少し大変だった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"眠さや大変さという負の状態は述べられていますが、それを前向きに捉え直す表現はありません。むしろ困難の事実をそのまま述べています。\"},{\"event\":\"ゼミで発表の順番が早く決まったときに焦った\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"焦りという明確な負の感情が述べられていますが、そこからの肯定的な再解釈は見当たりません。\"},{\"event\":\"図書館で資料がなかなか見つからず予定より時間がかかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"資料が見つからない困難と時間超過という負の出来事はありますが、意味づけを変えるようなリフレーミングはありません。\"},{\"event\":\"家に帰ってからも課題が多くて気持ちがあまり楽ではなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"課題が多く気持ちが楽でないという負の感情は明確です。ただし、その出来事を前向きに捉え直す内容は含まれていません。\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 868,
+   "completion_tokens": 378,
+   "total_tokens": 1246,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

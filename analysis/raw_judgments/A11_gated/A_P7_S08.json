@@ -1,0 +1,92 @@
+{
+ "tag": "A_P7_S08",
+ "cond": "A",
+ "pid": "P7",
+ "session": 8,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "午前中は眠くてあまり集中できませんでした",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "眠さと集中できなかったことという負の状態は明確です。ただし、それを前向きに捉え直す再解釈は示されていません。"
+   },
+   {
+    "event": "友だちと学食で少し話したが、短い時間だった",
+    "R1": false,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F1",
+    "reason": "友だちと話したこと自体は肯定的な出来事で、負の出来事の再解釈ではありません。時間が短い点も、ここでは強い負の感情として明示されていません。"
+   },
+   {
+    "event": "課題は一つ終わらせたが、ゼミの発表準備は全然進まず、思ったより時間もかかってしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "ゼミ発表準備が進まない、時間がかかったという負の出来事はありますが、それを意味づけし直す肯定的な視点は述べられていません。"
+   },
+   {
+    "event": "家に帰ってからも気分が重いままだった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "気分が重いという負の感情は明確ですが、そこに対する再解釈や前向きな意味づけはありません。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1hGjR2inmi6ExDqdZfyO9pgiqD",
+  "object": "chat.completion",
+  "created": 1795166213,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"午前中は眠くてあまり集中できませんでした\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"眠さと集中できなかったことという負の状態は明確です。ただし、それを前向きに捉え直す再解釈は示されていません。\"},{\"event\":\"友だちと学食で少し話したが、短い時間だった\",\"R1\":false,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F1\",\"reason\":\"友だちと話したこと自体は肯定的な出来事で、負の出来事の再解釈ではありません。時間が短い点も、ここでは強い負の感情として明示されていません。\"},{\"event\":\"課題は一つ終わらせたが、ゼミの発表準備は全然進まず、思ったより時間もかかってしまった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"ゼミ発表準備が進まない、時間がかかったという負の出来事はありますが、それを意味づけし直す肯定的な視点は述べられていません。\"},{\"event\":\"家に帰ってからも気分が重いままだった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"気分が重いという負の感情は明確ですが、そこに対する再解釈や前向きな意味づけはありません。\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 999,
+   "completion_tokens": 393,
+   "total_tokens": 1392,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

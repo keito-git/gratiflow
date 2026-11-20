@@ -1,0 +1,23 @@
+{
+ "id": "H12",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 0,
+ "parsed": {
+  "mood": 4,
+  "pos_count": 1,
+  "neg_count": 1,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The text includes a negative feeling of not knowing what to ask the boss, but the second clause is only a vague coping/optimism statement rather than a clear reinterpretation of that same problem. It does not meet the threshold for a spontaneous cognitive reframe.",
+  "keywords": [
+   "不安",
+   "ストレス",
+   "困惑",
+   "焦り"
+  ],
+  "summary": "上司への質問が思いつかず不安とストレスを感じつつ、なんとか考えようとしている状態です。"
+ },
+ "error": null
+}

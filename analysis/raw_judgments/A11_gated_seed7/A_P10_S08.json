@@ -1,0 +1,74 @@
+{
+ "tag": "A_P10_S08",
+ "cond": "A",
+ "pid": "P10",
+ "session": 8,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "発表のあと、少し声が小さかった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "声が小さかったことへの悔しさという否定的な出来事が明示されています。それを、緊張していた中でも最後まで言えたので「失敗というほどではない」「少しずつ進んでる途中」と捉え直しており、ユーザー自身の表現です。"
+   },
+   {
+    "event": "緊張した中でも最後まで言えた",
+    "R1": true,
+    "R2": true,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R1",
+    "reason": "これは否定的な出来事ではなく、むしろ達成や肯定的結果として述べられています。したがって、負の事象からの再解釈という構造にはなっていません。"
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 1
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6XRaIfWoy2OTMMVxcw0AhDOuCN",
+  "object": "chat.completion",
+  "created": 1795166513,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"発表のあと、少し声が小さかった\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"声が小さかったことへの悔しさという否定的な出来事が明示されています。それを、緊張していた中でも最後まで言えたので「失敗というほどではない」「少しずつ進んでる途中」と捉え直しており、ユーザー自身の表現です。\"},{\"event\":\"緊張した中でも最後まで言えた\",\"R1\":true,\"R2\":true,\"R3\":false,\"y\":0,\"failed_code\":\"R1\",\"reason\":\"これは否定的な出来事ではなく、むしろ達成や肯定的結果として述べられています。したがって、負の事象からの再解釈という構造にはなっていません。\"}],\"n_events\":2,\"y_sum\":1}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1055,
+   "completion_tokens": 224,
+   "total_tokens": 1279,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

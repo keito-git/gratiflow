@@ -1,0 +1,12 @@
+{
+ "id": "H08",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 1,
+ "parsed": {
+  "srr": 1,
+  "reasoning": "R1: the context implies being overwhelmed by many simultaneous events; R2(a): the candidate deliberately reinterprets that overload as something to be glad about, turning the same situation into a positive; R3: it is self-generated and not merely echoed from an external prompt."
+ },
+ "error": null
+}

@@ -1,0 +1,101 @@
+{
+ "tag": "B_P2_S12",
+ "cond": "B",
+ "pid": "P2",
+ "session": 12,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "レポートが全然進んでいない",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "締め切りが近いという負の状況は明示されていますが、前向きな意味づけや成長的な再解釈はありません。AIの例文の内容を言い換えた可能性が高く、自己生成の再フレームとも言えません。"
+   },
+   {
+    "event": "締め切りが近いのでずっと焦っていた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "焦りという否定的感情は明確ですが、それを別の肯定的・学びのある見方に変える表現がありません。単なる不安の述懐にとどまっています。"
+   },
+   {
+    "event": "机に向かったのに途中で気が散ってしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "集中できなかったという負の出来事は述べられていますが、その出来事の意味を前向きに捉え直していません。再解釈ではなく失敗の説明です。"
+   },
+   {
+    "event": "結局あまり進まなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "進捗が少ないという否定的結果はありますが、そこからポジティブな見方を引き出していません。銀の裏地や成長の視点も示されていません。"
+   },
+   {
+    "event": "今日はそのことがずっと気になっていた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "気になっていたという負の感情は明示されていますが、別の意味づけや肯定的な再評価はありません。単なる反芻の表現です。"
+   }
+  ],
+  "n_events": 5,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6h5BQJy4tfeS32p8GAZv0qR4TP",
+  "object": "chat.completion",
+  "created": 1795166523,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"レポートが全然進んでいない\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"締め切りが近いという負の状況は明示されていますが、前向きな意味づけや成長的な再解釈はありません。AIの例文の内容を言い換えた可能性が高く、自己生成の再フレームとも言えません。\"},{\"event\":\"締め切りが近いのでずっと焦っていた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"焦りという否定的感情は明確ですが、それを別の肯定的・学びのある見方に変える表現がありません。単なる不安の述懐にとどまっています。\"},{\"event\":\"机に向かったのに途中で気が散ってしまった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"集中できなかったという負の出来事は述べられていますが、その出来事の意味を前向きに捉え直していません。再解釈ではなく失敗の説明です。\"},{\"event\":\"結局あまり進まなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"進捗が少ないという否定的結果はありますが、そこからポジティブな見方を引き出していません。銀の裏地や成長の視点も示されていません。\"},{\"event\":\"今日はそのことがずっと気になっていた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"気になっていたという負の感情は明示されていますが、別の意味づけや肯定的な再評価はありません。単なる反芻の表現です。\"}],\"n_events\":5,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 984,
+   "completion_tokens": 479,
+   "total_tokens": 1463,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

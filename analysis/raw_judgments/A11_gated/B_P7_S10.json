@@ -1,0 +1,92 @@
+{
+ "tag": "B_P7_S10",
+ "cond": "B",
+ "pid": "P7",
+ "session": 10,
+ "stored": {
+  "neg_count_reframe": 5,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "1限の内容が難しく、ノートを見返してもあまり分からなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "難しさや理解できなさという負の出来事は明確です。ただし、それを前向きに捉え直す記述はなく、単に困難の説明にとどまっています。"
+   },
+   {
+    "event": "課題が締め切りが近いのに進んでいない",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "締め切りが迫る中で進んでいないという負の状況が述べられていますが、そこからの肯定的な再解釈はありません。"
+   },
+   {
+    "event": "帰りの駅が混んでいてしんどかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "混雑でしんどいという負の体験はありますが、意味づけを変えるようなリフレーミングは含まれていません。"
+   },
+   {
+    "event": "明日も授業があるので少し憂うつ",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "憂うつという感情は明確ですが、その感情を前向きに転換する記述はありません。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF2InhOLKug31yUrNDLFVvVBiPKO",
+  "object": "chat.completion",
+  "created": 1795166250,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"1限の内容が難しく、ノートを見返してもあまり分からなかった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"難しさや理解できなさという負の出来事は明確です。ただし、それを前向きに捉え直す記述はなく、単に困難の説明にとどまっています。\"\n    },\n    {\n      \"event\": \"課題が締め切りが近いのに進んでいない\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"締め切りが迫る中で進んでいないという負の状況が述べられていますが、そこからの肯定的な再解釈はありません。\"\n    },\n    {\n      \"event\": \"帰りの駅が混んでいてしんどかった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"混雑でしんどいという負の体験はありますが、意味づけを変えるようなリフレーミングは含まれていません。\"\n    },\n    {\n      \"event\": \"明日も授業があるので少し憂うつ\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"憂うつという感情は明確ですが、その感情を前向きに転換する記述はありません。\"\n    }\n  ],\n  \"n_events\": 4,\n  \"y_sum\": 0\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 987,
+   "completion_tokens": 457,
+   "total_tokens": 1444,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

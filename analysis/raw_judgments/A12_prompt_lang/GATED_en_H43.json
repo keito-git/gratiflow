@@ -1,0 +1,23 @@
+{
+ "id": "H43",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 1,
+ "parsed": {
+  "events": [
+   {
+    "event": "the flood from the upstairs flat spoiling my relaxing evening",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "The text explicitly mentions the flood as a negative event affecting the evening. It then reframes it by saying the user will not let it ruin their good time, which is a clear self-generated positive reinterpretation."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 1
+ },
+ "error": null
+}

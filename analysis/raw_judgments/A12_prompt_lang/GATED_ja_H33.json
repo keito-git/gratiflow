@@ -1,0 +1,23 @@
+{
+ "id": "H33",
+ "prompt": "GATED",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "taking this class / this class is so ridiculous",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "The text clearly refers to the negative situation of being stuck in a frustrating class. However, it does not truly reinterpret that situation into a positive or growth-oriented meaning; it only tells oneself to endure it because it lasts one term."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

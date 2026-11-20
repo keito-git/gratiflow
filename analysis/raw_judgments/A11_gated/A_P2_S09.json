@@ -1,0 +1,92 @@
+{
+ "tag": "A_P2_S09",
+ "cond": "A",
+ "pid": "P2",
+ "session": 9,
+ "stored": {
+  "neg_count_reframe": 5,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "mid"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "朝からだるくて集中できなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "Negative state is clearly present, but the user gives no positive reinterpretation of it. This is only a description of difficulty and lack of focus."
+   },
+   {
+    "event": "ゼミの課題も進まないままで不安が残った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "The user explicitly describes the task not progressing and lingering anxiety, but does not reframe this into a growth-oriented or silver-lining perspective."
+   },
+   {
+    "event": "図書館でもスマホを見てしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "This is a negative behavior/event, but there is no reinterpretation that changes its meaning positively. It remains a straightforward setback."
+   },
+   {
+    "event": "夜のレポートもほとんど手につかなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "The user notes that the report was barely started, which is a negative outcome, but provides no reframe of that outcome."
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1DvmXZuJJ1FDHbm5VFhS2uNgoz",
+  "object": "chat.completion",
+  "created": 1795166183,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"朝からだるくて集中できなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"Negative state is clearly present, but the user gives no positive reinterpretation of it. This is only a description of difficulty and lack of focus.\"},{\"event\":\"ゼミの課題も進まないままで不安が残った\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"The user explicitly describes the task not progressing and lingering anxiety, but does not reframe this into a growth-oriented or silver-lining perspective.\"},{\"event\":\"図書館でもスマホを見てしまった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"This is a negative behavior/event, but there is no reinterpretation that changes its meaning positively. It remains a straightforward setback.\"},{\"event\":\"夜のレポートもほとんど手につかなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"The user notes that the report was barely started, which is a negative outcome, but provides no reframe of that outcome.\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 912,
+   "completion_tokens": 300,
+   "total_tokens": 1212,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

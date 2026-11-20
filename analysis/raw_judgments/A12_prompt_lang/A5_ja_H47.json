@@ -1,0 +1,23 @@
+{
+ "id": "H47",
+ "prompt": "A5",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 2,
+  "pos_count": 0,
+  "neg_count": 2,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "逮捕のニュースを受けて「一日がずっと最悪」と述べており、明確な否定的感情はあるが、その出来事を前向きに捉え直す再解釈は含まれていません。別の肯定的側面もなく、自己生成のリフレーム条件を満たしません。",
+  "keywords": [
+   "最悪",
+   "動揺",
+   "落胆",
+   "不快"
+  ],
+  "summary": "ニュースをきっかけに強い落胆と不快感を抱え、一日全体を悪く感じている状態です。"
+ },
+ "error": null
+}

@@ -1,0 +1,92 @@
+{
+ "tag": "A_P8_S13",
+ "cond": "A",
+ "pid": "P8",
+ "session": 13,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "ゼミの発表の準備がぎりぎりでかなり大変だった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "準備が大変だったという負担は述べられていますが、その出来事を前向きに捉え直す表現はありません。単に状況説明にとどまっています。"
+   },
+   {
+    "event": "午後の講義で途中から集中が切れて、ノートもあまり取れなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "集中できなかったことと記録が十分に取れなかったことは明確ですが、それを意味づけし直す再解釈はありません。ネガティブな出来事の記述のみです。"
+   },
+   {
+    "event": "課題がまだ進んでいない",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "課題が進んでいないという負の状態は述べられていますが、そこからのポジティブな見方への転換は見当たりません。"
+   },
+   {
+    "event": "家に帰ってからも気持ちが落ち着かなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "落ち着かなかったという感情は明確ですが、その感情を成長や学びにつなげるような再解釈はありません。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1mBQvRZGbPXviW85sxmJ9EwKrn",
+  "object": "chat.completion",
+  "created": 1795166218,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"ゼミの発表の準備がぎりぎりでかなり大変だった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"準備が大変だったという負担は述べられていますが、その出来事を前向きに捉え直す表現はありません。単に状況説明にとどまっています。\"\n    },\n    {\n      \"event\": \"午後の講義で途中から集中が切れて、ノートもあまり取れなかった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"集中できなかったことと記録が十分に取れなかったことは明確ですが、それを意味づけし直す再解釈はありません。ネガティブな出来事の記述のみです。\"\n    },\n    {\n      \"event\": \"課題がまだ進んでいない\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"課題が進んでいないという負の状態は述べられていますが、そこからのポジティブな見方への転換は見当たりません。\"\n    },\n    {\n      \"event\": \"家に帰ってからも気持ちが落ち着かなかった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"落ち着かなかったという感情は明確ですが、その感情を成長や学びにつなげるような再解釈はありません。\"\n    }\n  ],\n  \"n_events\": 4,\n  \"y_sum\": 0\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 966,
+   "completion_tokens": 470,
+   "total_tokens": 1436,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

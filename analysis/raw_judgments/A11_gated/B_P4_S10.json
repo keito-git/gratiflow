@@ -1,0 +1,74 @@
+{
+ "tag": "B_P4_S10",
+ "cond": "B",
+ "pid": "P4",
+ "session": 10,
+ "stored": {
+  "neg_count_reframe": 1,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "授業で先生に当てられたとき、最初は少し緊張した",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "緊張という負の感情が明確にあり、それを「前より落ち着いて答えられた」と成長として捉え直している。AIの表現をそのまま繰り返したというより、ユーザー自身の体験として述べている。"
+   },
+   {
+    "event": "夜は課題を少し進めたが、まだ全部は終わっていない",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "課題が終わっていないという未完了の負の状況はあるが、それ自体を前向きに再解釈する文はない。単に進捗を述べているだけで、明確なリフレーミングは見られない。"
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 1
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF25GZ4LLWVwsVMKDzmJALiFlFXB",
+  "object": "chat.completion",
+  "created": 1795166237,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"授業で先生に当てられたとき、最初は少し緊張した\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"緊張という負の感情が明確にあり、それを「前より落ち着いて答えられた」と成長として捉え直している。AIの表現をそのまま繰り返したというより、ユーザー自身の体験として述べている。\"},{\"event\":\"夜は課題を少し進めたが、まだ全部は終わっていない\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"課題が終わっていないという未完了の負の状況はあるが、それ自体を前向きに再解釈する文はない。単に進捗を述べているだけで、明確なリフレーミングは見られない。\"}],\"n_events\":2,\"y_sum\":1}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1002,
+   "completion_tokens": 252,
+   "total_tokens": 1254,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

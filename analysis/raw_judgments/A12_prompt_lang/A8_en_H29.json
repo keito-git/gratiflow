@@ -1,0 +1,12 @@
+{
+ "id": "H29",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "X1/F5: the candidate is mainly a future-oriented action plan ('I must stop') and restates the negative situation of unproductive conversations and anger, but does not clearly reinterpret the same event’s meaning. No explicit positive/acceptance/distancing reappraisal (R2) is present."
+ },
+ "error": null
+}

@@ -1,0 +1,12 @@
+{
+ "id": "H25",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "F5/X3: the candidate only restates the negative event in milder terms ('my day could have gone better in the doctor's office') without any clear reappraisal, acceptance, gratitude, or self-affirmation. It does not transform the meaning of the same event, so R2 is not met."
+ },
+ "error": null
+}

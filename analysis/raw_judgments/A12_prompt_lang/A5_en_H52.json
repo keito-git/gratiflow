@@ -1,0 +1,24 @@
+{
+ "id": "H52",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 0,
+ "parsed": {
+  "mood": 6,
+  "pos_count": 1,
+  "neg_count": 1,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The candidate text contains a negative situation (hours of writing for coursework) and a positive reinterpretation, but it appears to be responding to the provided context rather than showing clearly independent spontaneous reframing. Because R3 is not established from the candidate text alone, spontaneous_reframe is marked false.",
+  "keywords": [
+   "疲労",
+   "焦り",
+   "前進",
+   "希望",
+   "達成感"
+  ],
+  "summary": "長時間の課題に疲れと焦りはあるが、少しずつゴールに近づいているという前向きさも感じている。"
+ },
+ "error": null
+}

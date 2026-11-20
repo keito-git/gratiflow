@@ -1,0 +1,74 @@
+{
+ "tag": "B_P9_S10",
+ "cond": "B",
+ "pid": "P9",
+ "session": 10,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": true,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "ゼミの発表準備がまだ十分に進んでいなくて焦る",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "発表準備が進んでいないことへの焦りという負の感情が明確にある。続けて、それを「完全に止まっているわけではない」「前に進めている分だけまし」と捉え直しており、ユーザー自身の言葉での再解釈になっている。"
+   },
+   {
+    "event": "まだ不安はある",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "不安という負の感情が明示されている。直後に、その不安を抱えつつも「何もできていないよりは前に進めている分だけまし」と意味づけし直しており、ユーザー独自の前向きな再解釈がある。"
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 2
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF75Osbyh06FxJRqfVdDhRWnbSXC",
+  "object": "chat.completion",
+  "created": 1795166547,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"ゼミの発表準備がまだ十分に進んでいなくて焦る\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"発表準備が進んでいないことへの焦りという負の感情が明確にある。続けて、それを「完全に止まっているわけではない」「前に進めている分だけまし」と捉え直しており、ユーザー自身の言葉での再解釈になっている。\"},{\"event\":\"まだ不安はある\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"不安という負の感情が明示されている。直後に、その不安を抱えつつも「何もできていないよりは前に進めている分だけまし」と意味づけし直しており、ユーザー独自の前向きな再解釈がある。\"}],\"n_events\":2,\"y_sum\":2}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 984,
+   "completion_tokens": 250,
+   "total_tokens": 1234,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

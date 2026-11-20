@@ -1,0 +1,74 @@
+{
+ "tag": "B_P5_S08",
+ "cond": "B",
+ "pid": "P5",
+ "session": 8,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "午後の課題はあまり進まず、締め切りまでに間に合うか不安だった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "課題が進まないことへの不安という否定的な出来事はあるが、それを前向きに捉え直す表現はない。主に状況の説明にとどまっている。"
+   },
+   {
+    "event": "家に帰ってからも疲れていて、うまく集中できなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "疲労と集中できないつらさは明確に述べられているが、その意味を変える再解釈は示されていない。ネガティブな状態の報告のみである。"
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6pqq4jZQOcs0IhWL5kw06EPK7P",
+  "object": "chat.completion",
+  "created": 1795166531,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"午後の課題はあまり進まず、締め切りまでに間に合うか不安だった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"課題が進まないことへの不安という否定的な出来事はあるが、それを前向きに捉え直す表現はない。主に状況の説明にとどまっている。\"\n    },\n    {\n      \"event\": \"家に帰ってからも疲れていて、うまく集中できなかった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"疲労と集中できないつらさは明確に述べられているが、その意味を変える再解釈は示されていない。ネガティブな状態の報告のみである。\"\n    }\n  ],\n  \"n_events\": 2,\n  \"y_sum\": 0\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1011,
+   "completion_tokens": 273,
+   "total_tokens": 1284,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

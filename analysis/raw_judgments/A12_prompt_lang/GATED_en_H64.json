@@ -1,0 +1,41 @@
+{
+ "id": "H64",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "not in the mood for anything",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "This expresses a negative emotional state, but there is no reinterpretation or silver-lining perspective. It is only a description of feeling disengaged."
+   },
+   {
+    "event": "every little thing is stressing me out",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "The text clearly states stress and overwhelm, but does not reframe that stress into anything positive or growth-oriented."
+   },
+   {
+    "event": "sick of it",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "This is a negative emotion indicating frustration or exhaustion, with no deliberate reinterpretation of the situation."
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null
+}

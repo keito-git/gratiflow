@@ -1,0 +1,92 @@
+{
+ "tag": "B_P9_S09",
+ "cond": "B",
+ "pid": "P9",
+ "session": 9,
+ "stored": {
+  "neg_count_reframe": 5,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "発表のときはやっぱり緊張して、話している間も少し手がこわばっていました",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "緊張や手がこわばるという負の状態は明確に述べられていますが、それを前向きに捉え直す表現はありません。単なる状況説明で、再解釈は見られません。"
+   },
+   {
+    "event": "途中で言い方を迷ったところもあって",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "発表中に言い方を迷ったという困難が示されていますが、その意味を肯定的に変える再解釈はありません。否定的事実の記述にとどまっています。"
+   },
+   {
+    "event": "終わったあとはどっと疲れました",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "強い疲れという否定的感情はありますが、それを成長や学びとして捉え直してはいません。ポジティブな含意は述べられていません。"
+   },
+   {
+    "event": "夜に課題を始めるのはまだ少し重かった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "課題開始が重いという負担感は明確ですが、その負担を別の意味に変える再解釈はありません。あくまでつらさの描写です。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF75mk24gE0CRtr9TRdMRfVFNKEO",
+  "object": "chat.completion",
+  "created": 1795166547,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"発表のときはやっぱり緊張して、話している間も少し手がこわばっていました\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"緊張や手がこわばるという負の状態は明確に述べられていますが、それを前向きに捉え直す表現はありません。単なる状況説明で、再解釈は見られません。\"},{\"event\":\"途中で言い方を迷ったところもあって\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"発表中に言い方を迷ったという困難が示されていますが、その意味を肯定的に変える再解釈はありません。否定的事実の記述にとどまっています。\"},{\"event\":\"終わったあとはどっと疲れました\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"強い疲れという否定的感情はありますが、それを成長や学びとして捉え直してはいません。ポジティブな含意は述べられていません。\"},{\"event\":\"夜に課題を始めるのはまだ少し重かった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"課題開始が重いという負担感は明確ですが、その負担を別の意味に変える再解釈はありません。あくまでつらさの描写です。\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 985,
+   "completion_tokens": 397,
+   "total_tokens": 1382,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

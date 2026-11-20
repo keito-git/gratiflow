@@ -1,0 +1,12 @@
+{
+ "id": "H36",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 1,
+ "parsed": {
+  "srr": 1,
+  "reasoning": "R1: the candidate directly references the same negative situation of stress over time/patience; R2(e): it reframes this as a self-directed capacity-building goal ('grow my patience') in response to the same event, which functions as self-affirmation/reappraisal rather than mere planning; R3: it is self-generated and not an external prompt echo."
+ },
+ "error": null
+}

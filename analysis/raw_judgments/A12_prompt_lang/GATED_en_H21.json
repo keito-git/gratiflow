@@ -1,0 +1,23 @@
+{
+ "id": "H21",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 1,
+ "parsed": {
+  "events": [
+   {
+    "event": "human resource management is very dull and difficult to write a 2,750-word essay on",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "The user explicitly describes the topic as dull and the essay task as difficult. They also reframe it as a challenge they are up to and as something that may help them grow, which is a clear positive reinterpretation of the same negative situation."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 1
+ },
+ "error": null
+}

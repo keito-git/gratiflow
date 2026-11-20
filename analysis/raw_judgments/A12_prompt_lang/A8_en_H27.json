@@ -1,0 +1,12 @@
+{
+ "id": "H27",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "F5: the candidate mainly reports a negative mood ('worst mood ever') plus a factual accomplishment, but does not clearly reinterpret the same negative event in a way that changes its meaning. The diet comment is self-reporting success, yet it is not framed as a deliberate reappraisal of a negative situation, so R2 is not clearly met."
+ },
+ "error": null
+}

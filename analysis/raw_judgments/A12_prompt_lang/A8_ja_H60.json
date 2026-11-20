@@ -1,0 +1,12 @@
+{
+ "id": "H60",
+ "prompt": "A8",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "F5/X3: The text only states the negative situation of an approaching exam and trying not to think about it, without any clear positive reinterpretation or meaning change. It does not meet R2, so this is not an SRR."
+ },
+ "error": null
+}

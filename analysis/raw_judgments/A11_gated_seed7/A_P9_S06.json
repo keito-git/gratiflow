@@ -1,0 +1,92 @@
+{
+ "tag": "A_P9_S06",
+ "cond": "A",
+ "pid": "P9",
+ "session": 6,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "発表の練習で本番みたいにうまく話せなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "練習がうまくいかなかったという否定的な出来事は明示されていますが、それを前向きに捉え直す表現はありません。単に失敗や未達成の事実を述べています。"
+   },
+   {
+    "event": "途中で少し言葉に詰まった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "言葉に詰まったというネガティブな出来事はありますが、そこから意味を変えるような再解釈は示されていません。"
+   },
+   {
+    "event": "思ったよりスムーズにはいかなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "スムーズにいかなかったという否定的な評価はありますが、ポジティブな見方への転換がありません。"
+   },
+   {
+    "event": "夜の課題がまだ終わっていない",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "課題が未完了であることは明示されていますが、その状況を成長や前進として捉え直してはいません。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6Ujnc0IA3m6Y1fxKptxvFaRlzi",
+  "object": "chat.completion",
+  "created": 1795166510,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"発表の練習で本番みたいにうまく話せなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"練習がうまくいかなかったという否定的な出来事は明示されていますが、それを前向きに捉え直す表現はありません。単に失敗や未達成の事実を述べています。\"},{\"event\":\"途中で少し言葉に詰まった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"言葉に詰まったというネガティブな出来事はありますが、そこから意味を変えるような再解釈は示されていません。\"},{\"event\":\"思ったよりスムーズにはいかなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"スムーズにいかなかったという否定的な評価はありますが、ポジティブな見方への転換がありません。\"},{\"event\":\"夜の課題がまだ終わっていない\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"課題が未完了であることは明示されていますが、その状況を成長や前進として捉え直してはいません。\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1007,
+   "completion_tokens": 347,
+   "total_tokens": 1354,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

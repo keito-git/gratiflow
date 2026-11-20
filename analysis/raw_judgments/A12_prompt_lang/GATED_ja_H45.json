@@ -1,0 +1,23 @@
+{
+ "id": "H45",
+ "prompt": "GATED",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "一日中難しい人たちと向き合ってきた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "困難な人たちと向き合ったという否定的な状況は明示されています。ただし、これを前向きな意味に変える再解釈はなく、単に『もう終わった』と述べているだけです。"
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

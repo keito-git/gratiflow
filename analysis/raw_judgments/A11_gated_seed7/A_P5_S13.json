@@ -1,0 +1,74 @@
+{
+ "tag": "A_P5_S13",
+ "cond": "A",
+ "pid": "P5",
+ "session": 13,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": true,
+  "scaffold_level": "mid"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "ゼミの準備が思ったより進まず焦った",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "準備が進まず焦ったという明確な負の出来事がある。そこを『理解を深める時間』『急いで形だけ整えるより納得して進めたほうがよい』と前向きに捉え直しているため、自己生成の再解釈と判断できる。"
+   },
+   {
+    "event": "今日は疲れた",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "疲労という否定的感情が明示されている。『全部が無駄だったわけではなくて、理解を深める時間にはなっていた』と、その疲れを学びの時間として意味づけ直している。"
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 2
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6G2TxmSCISy8CcwHaCOlEU97G0",
+  "object": "chat.completion",
+  "created": 1795166496,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"ゼミの準備が思ったより進まず焦った\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"準備が進まず焦ったという明確な負の出来事がある。そこを『理解を深める時間』『急いで形だけ整えるより納得して進めたほうがよい』と前向きに捉え直しているため、自己生成の再解釈と判断できる。\"},{\"event\":\"今日は疲れた\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"疲労という否定的感情が明示されている。『全部が無駄だったわけではなくて、理解を深める時間にはなっていた』と、その疲れを学びの時間として意味づけ直している。\"}],\"n_events\":2,\"y_sum\":2}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 908,
+   "completion_tokens": 225,
+   "total_tokens": 1133,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

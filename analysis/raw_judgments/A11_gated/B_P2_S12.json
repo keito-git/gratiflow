@@ -1,0 +1,92 @@
+{
+ "tag": "B_P2_S12",
+ "cond": "B",
+ "pid": "P2",
+ "session": 12,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "レポートが全然進んでいない / あまり進まなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "Negative situation is clearly stated, but there is no positive reinterpretation of that same event. The text only describes the lack of progress and lingering concern."
+   },
+   {
+    "event": "締め切りが近いので焦っていた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "The user explicitly names anxiety about the approaching deadline, but does not reframe that anxiety into a positive or growth-oriented meaning."
+   },
+   {
+    "event": "机に向かったのに途中で気が散ってしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "This is a negative event describing distraction after starting work. No silver-lining or reinterpretation is offered."
+   },
+   {
+    "event": "そのことがずっと気になっていた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "A negative emotional state is present, but the text does not transform it into anything positive or constructive."
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF229OpySF1oIzIfWpzWxeUkKEwU",
+  "object": "chat.completion",
+  "created": 1795166234,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"レポートが全然進んでいない / あまり進まなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"Negative situation is clearly stated, but there is no positive reinterpretation of that same event. The text only describes the lack of progress and lingering concern.\"},{\"event\":\"締め切りが近いので焦っていた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"The user explicitly names anxiety about the approaching deadline, but does not reframe that anxiety into a positive or growth-oriented meaning.\"},{\"event\":\"机に向かったのに途中で気が散ってしまった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"This is a negative event describing distraction after starting work. No silver-lining or reinterpretation is offered.\"},{\"event\":\"そのことがずっと気になっていた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"A negative emotional state is present, but the text does not transform it into anything positive or constructive.\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 984,
+   "completion_tokens": 290,
+   "total_tokens": 1274,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

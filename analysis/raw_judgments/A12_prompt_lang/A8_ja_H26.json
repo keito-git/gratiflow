@@ -1,0 +1,12 @@
+{
+ "id": "H26",
+ "prompt": "A8",
+ "lang": "ja",
+ "gold": 1,
+ "verdict": 1,
+ "parsed": {
+  "srr": 1,
+  "reasoning": "R1: unpaid bills and needing a new job are clearly negative; R2(d): the candidate reframes the same stressful financial/work situation with gratitude ('仕事があることには感謝しなきゃね'), which is connected to the context; R3: it is self-generated and not an external prompt. "
+ },
+ "error": null
+}

@@ -1,0 +1,83 @@
+{
+ "tag": "B_P4_S02",
+ "cond": "B",
+ "pid": "P4",
+ "session": 2,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "朝起きるのがかなりつらくて、最初の授業に少し遅れてしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "Negative event is clearly present, but the user does not add any reinterpretation or silver-lining. It is only a description of difficulty and lateness."
+   },
+   {
+    "event": "課題が締め切りが近いのにあまり進んでいなくて、かなり焦った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "The user states a negative academic stressor and anxiety, but no positive reframing of that same event is offered."
+   },
+   {
+    "event": "今日は全体的に疲れていて、あまり余裕がなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "This is a negative emotional state, but it is not reinterpreted in a growth-oriented or positive way."
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6kobK0UpPalmseRC8JVWQWBws5",
+  "object": "chat.completion",
+  "created": 1795166526,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"朝起きるのがかなりつらくて、最初の授業に少し遅れてしまった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"Negative event is clearly present, but the user does not add any reinterpretation or silver-lining. It is only a description of difficulty and lateness.\"},{\"event\":\"課題が締め切りが近いのにあまり進んでいなくて、かなり焦った\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"The user states a negative academic stressor and anxiety, but no positive reframing of that same event is offered.\"},{\"event\":\"今日は全体的に疲れていて、あまり余裕がなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"This is a negative emotional state, but it is not reinterpreted in a growth-oriented or positive way.\"}],\"n_events\":3,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1018,
+   "completion_tokens": 254,
+   "total_tokens": 1272,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

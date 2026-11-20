@@ -1,0 +1,12 @@
+{
+ "id": "H54",
+ "prompt": "A8",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "F5: つらい状況やメンタル崩壊を述べるだけで、同じ負の出来事の意味を変える再解釈がない。R2が満たされずSRRではない。"
+ },
+ "error": null
+}

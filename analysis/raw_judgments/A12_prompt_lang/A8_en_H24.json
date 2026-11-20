@@ -1,0 +1,12 @@
+{
+ "id": "H24",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "X1/F2: the candidate only describes a future plan to have fun tomorrow, without any explicit reinterpretation of the current negative feeling of being fed up or wanting to forget the world. No event-linked cognitive reappraisal is expressed, so R2 is not met."
+ },
+ "error": null
+}

@@ -1,0 +1,83 @@
+{
+ "tag": "B_P2_S11",
+ "cond": "B",
+ "pid": "P2",
+ "session": 11,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "発表でうまく話せなくて、途中で止まってしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "失敗した発表という負の出来事は明示されていますが、前向きな言い換えや意味づけはありません。AIの例にあった内容をそのまま並べているだけで、自作のリフレーミングも見当たりません。"
+   },
+   {
+    "event": "締め切りを勘違いして、かなり急いで課題をやることになった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "締め切りの勘違いと急ぎの負担という負の出来事はありますが、それを成長や利点に変える再解釈がありません。前向きな見方は述べられていません。"
+   },
+   {
+    "event": "帰りに雨に濡れて、服も冷たくて大変だった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "雨で濡れてつらかったという負の状況は明確ですが、そこからのポジティブな再解釈はありません。単なる出来事の列挙です。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF22hwVq9aduMBLjAr9loRKCJRZP",
+  "object": "chat.completion",
+  "created": 1795166234,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"発表でうまく話せなくて、途中で止まってしまった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"失敗した発表という負の出来事は明示されていますが、前向きな言い換えや意味づけはありません。AIの例にあった内容をそのまま並べているだけで、自作のリフレーミングも見当たりません。\"},{\"event\":\"締め切りを勘違いして、かなり急いで課題をやることになった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"締め切りの勘違いと急ぎの負担という負の出来事はありますが、それを成長や利点に変える再解釈がありません。前向きな見方は述べられていません。\"},{\"event\":\"帰りに雨に濡れて、服も冷たくて大変だった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"雨で濡れてつらかったという負の状況は明確ですが、そこからのポジティブな再解釈はありません。単なる出来事の列挙です。\"}],\"n_events\":3,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 993,
+   "completion_tokens": 331,
+   "total_tokens": 1324,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "id": "H41",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 4,
+  "pos_count": 1,
+  "neg_count": 1,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The text includes a clear negative event (a $2000 bill), but the positive wording is only a coping statement and does not meaningfully reinterpret the event itself. It also reads like simple reassurance rather than a specific user-generated cognitive reframe tied to new meaning.",
+  "keywords": [
+   "不安",
+   "困惑",
+   "安心",
+   "冷静",
+   "請求"
+  ],
+  "summary": "突然の高額請求に困惑はあるが、誤請求だと考えて気持ちを落ち着けようとしている状態です。"
+ },
+ "error": null
+}

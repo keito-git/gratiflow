@@ -1,0 +1,83 @@
+{
+ "tag": "A_P4_S03",
+ "cond": "A",
+ "pid": "P4",
+ "session": 3,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "レポートの課題が思っていたより難しく、まだ手をつけられていない",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "Negative event/emotion is clearly present: the report feels difficult and remains untouched. However, there is no reinterpretation that turns this specific difficulty into a positive or growth-oriented meaning."
+   },
+   {
+    "event": "期限も近いので、少し焦っている",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "The user explicitly states anxiety about the approaching deadline. This is described as a negative feeling, but it is not reframed in a positive way."
+   },
+   {
+    "event": "課題のことを考えるとやっぱり気になる",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "This expresses lingering concern about the assignment. There is no deliberate reinterpretation of that concern into a silver lining or constructive perspective."
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6AKX47u2afoRSgzy36zFlGrapE",
+  "object": "chat.completion",
+  "created": 1795166490,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"レポートの課題が思っていたより難しく、まだ手をつけられていない\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"Negative event/emotion is clearly present: the report feels difficult and remains untouched. However, there is no reinterpretation that turns this specific difficulty into a positive or growth-oriented meaning.\"},{\"event\":\"期限も近いので、少し焦っている\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"The user explicitly states anxiety about the approaching deadline. This is described as a negative feeling, but it is not reframed in a positive way.\"},{\"event\":\"課題のことを考えるとやっぱり気になる\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"This expresses lingering concern about the assignment. There is no deliberate reinterpretation of that concern into a silver lining or constructive perspective.\"}],\"n_events\":3,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 954,
+   "completion_tokens": 248,
+   "total_tokens": 1202,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

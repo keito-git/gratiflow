@@ -1,0 +1,23 @@
+{
+ "id": "H33",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "this ridiculous class",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F2",
+    "reason": "The user clearly expresses frustration about taking the class. However, the sentence only offers a vague coping thought about the class ending soon, not a true reinterpretation of the class's meaning, and it does not appear as a user-generated reframe distinct from the prompt context."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

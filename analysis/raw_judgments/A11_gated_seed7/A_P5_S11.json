@@ -1,0 +1,65 @@
+{
+ "tag": "A_P5_S11",
+ "cond": "A",
+ "pid": "P5",
+ "session": 11,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 1,
+  "spontaneous_reframe": true,
+  "did_attempt_gt": true,
+  "attempt_success_gt": true,
+  "scaffold_level": "mid"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "レポートのミスがいくつも見つかった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "ミスが複数見つかってへこんだという明確な負の出来事がある。今の段階で気づけたことで大きく直しすぎずに済む、さらに「間違いを見つけられた日」と捉え直しているため、自己生成の前向きな再解釈がある。"
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 1
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6GOg3JcLumgCRoVec8yvCf6GAJ",
+  "object": "chat.completion",
+  "created": 1795166496,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"レポートのミスがいくつも見つかった\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"ミスが複数見つかってへこんだという明確な負の出来事がある。今の段階で気づけたことで大きく直しすぎずに済む、さらに「間違いを見つけられた日」と捉え直しているため、自己生成の前向きな再解釈がある。\"}],\"n_events\":1,\"y_sum\":1}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 987,
+   "completion_tokens": 144,
+   "total_tokens": 1131,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

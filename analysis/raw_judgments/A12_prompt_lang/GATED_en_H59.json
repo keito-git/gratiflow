@@ -1,0 +1,23 @@
+{
+ "id": "H59",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "being nervous about riding terribly in tomorrow's lesson",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F2",
+    "reason": "The text clearly includes a negative emotion and situation. However, the response is a generic positive assurance and does not specifically reinterpret the nervousness or riding concern into a new growth-oriented meaning."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

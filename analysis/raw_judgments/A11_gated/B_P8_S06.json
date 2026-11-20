@@ -1,0 +1,101 @@
+{
+ "tag": "B_P8_S06",
+ "cond": "B",
+ "pid": "P8",
+ "session": 6,
+ "stored": {
+  "neg_count_reframe": 5,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "午後からゼミで発言できず",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "Negative experience is clearly stated, but there is no positive reinterpretation of not being able to speak up. This is a description of the setback only."
+   },
+   {
+    "event": "帰りも雨で濡れてしまって",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "Being soaked by rain is a negative event, but the user does not reframe it into anything positive or growth-oriented."
+   },
+   {
+    "event": "家でも課題に集中できませんでした",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "The user explicitly reports difficulty concentrating, but offers no reinterpretation or silver lining for this event."
+   },
+   {
+    "event": "スマホを触ってしまって、思っていたより何も進められなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "This is a negative self-assessment about being distracted and not making progress, with no reframing of that same issue."
+   },
+   {
+    "event": "後半はあまりいい流れではなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "The overall negative flow is acknowledged, but it is not reinterpreted in a constructive or positive way."
+   }
+  ],
+  "n_events": 5,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF2LQ2AfKFfo0J9QOp3Vf4MsdCO4",
+  "object": "chat.completion",
+  "created": 1795166253,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"午後からゼミで発言できず\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"Negative experience is clearly stated, but there is no positive reinterpretation of not being able to speak up. This is a description of the setback only.\"},{\"event\":\"帰りも雨で濡れてしまって\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"Being soaked by rain is a negative event, but the user does not reframe it into anything positive or growth-oriented.\"},{\"event\":\"家でも課題に集中できませんでした\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"The user explicitly reports difficulty concentrating, but offers no reinterpretation or silver lining for this event.\"},{\"event\":\"スマホを触ってしまって、思っていたより何も進められなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"This is a negative self-assessment about being distracted and not making progress, with no reframing of that same issue.\"},{\"event\":\"後半はあまりいい流れではなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"The overall negative flow is acknowledged, but it is not reinterpreted in a constructive or positive way.\"}],\"n_events\":5,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1052,
+   "completion_tokens": 350,
+   "total_tokens": 1402,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "tag": "A_P9_S12",
+ "cond": "A",
+ "pid": "P9",
+ "session": 12,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "ゼミの発表準備が全然まとまっていなくて、自分は遅いなと思った",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "準備が進んでいないことと、それによる自己否定感が明確に述べられている。『まだ途中なだけ』『何もしていないわけではない』と、その状況を前向きに捉え直しているため、本人による再解釈がある。"
+   },
+   {
+    "event": "焦っている",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "焦りという負の感情が明示されている。『焦っているのも必要なことだと思えばいいのかもしれません』と、その感情を意味づけし直しており、ユーザー自身の再フレーミングが示されている。"
+   },
+   {
+    "event": "今はまだ「大丈夫」とまではあまり思えず、少し無理やりな感じがあります",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "不安や無理やりさという負の感情はあるが、これ自体に対応する明確な肯定的再解釈は述べられていない。むしろ再解釈がしっくり来ていないという評価であり、再フレーミングとしては成立していない。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 2
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6U9I7SVXXOYdqMqLF0X43tPo5s",
+  "object": "chat.completion",
+  "created": 1795166510,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"ゼミの発表準備が全然まとまっていなくて、自分は遅いなと思った\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"準備が進んでいないことと、それによる自己否定感が明確に述べられている。『まだ途中なだけ』『何もしていないわけではない』と、その状況を前向きに捉え直しているため、本人による再解釈がある。\"},{\"event\":\"焦っている\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"焦りという負の感情が明示されている。『焦っているのも必要なことだと思えばいいのかもしれません』と、その感情を意味づけし直しており、ユーザー自身の再フレーミングが示されている。\"},{\"event\":\"今はまだ「大丈夫」とまではあまり思えず、少し無理やりな感じがあります\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"不安や無理やりさという負の感情はあるが、これ自体に対応する明確な肯定的再解釈は述べられていない。むしろ再解釈がしっくり来ていないという評価であり、再フレーミングとしては成立していない。\"}],\"n_events\":3,\"y_sum\":2}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1018,
+   "completion_tokens": 369,
+   "total_tokens": 1387,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "tag": "A_P10_S01",
+ "cond": "A",
+ "pid": "P10",
+ "session": 1,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "レポートの締め切りを勘違いしていて、夜になってから気づいた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "締め切りを勘違いしたという負の出来事は明示されていますが、そこから意味を前向きに捉え直す表現はありません。AIの例文にあった再解釈も含まれておらず、事実の述べ直しにとどまっています."
+   },
+   {
+    "event": "提出準備が全然終わっていなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "準備が終わっていないという負の状況は明確ですが、それを成長や学びとして捉え直していません。焦ったことの説明に留まっています."
+   },
+   {
+    "event": "かなり焦った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "焦りという負の感情は述べられていますが、その感情を別の意味づけに変える再解釈はありません。単なる感情描写です."
+   },
+   {
+    "event": "今日中に終わらせるつもりだったことが一つ終わらず、少し嫌な気持ちになった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "予定していたことが終わらなかったという負の出来事と不快感はありますが、前向きな捉え直しは見られません。出来事の否定的な受け止めをそのまま述べています."
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1o0tqLscNsDHtV5dcSkdRM047O",
+  "object": "chat.completion",
+  "created": 1795166220,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"レポートの締め切りを勘違いしていて、夜になってから気づいた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"締め切りを勘違いしたという負の出来事は明示されていますが、そこから意味を前向きに捉え直す表現はありません。AIの例文にあった再解釈も含まれておらず、事実の述べ直しにとどまっています.\"},{\"event\":\"提出準備が全然終わっていなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"準備が終わっていないという負の状況は明確ですが、それを成長や学びとして捉え直していません。焦ったことの説明に留まっています.\"},{\"event\":\"かなり焦った\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"焦りという負の感情は述べられていますが、その感情を別の意味づけに変える再解釈はありません。単なる感情描写です.\"},{\"event\":\"今日中に終わらせるつもりだったことが一つ終わらず、少し嫌な気持ちになった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"予定していたことが終わらなかったという負の出来事と不快感はありますが、前向きな捉え直しは見られません。出来事の否定的な受け止めをそのまま述べています.\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 973,
+   "completion_tokens": 423,
+   "total_tokens": 1396,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

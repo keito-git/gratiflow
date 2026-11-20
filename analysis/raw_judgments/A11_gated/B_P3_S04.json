@@ -1,0 +1,74 @@
+{
+ "tag": "B_P3_S04",
+ "cond": "B",
+ "pid": "P3",
+ "session": 4,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "授業が多くて、正直ちょっとしんどかった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "忙しさによるしんどさという否定的な感情が明確にある。その上で「忙しい日は充実している」「全部が大変だったわけではない」と、同じ忙しい一日を前向きに捉え直している。"
+   },
+   {
+    "event": "やっぱり疲れた",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "疲労という負の感情は述べられているが、それ自体を別の意味に転換する再解釈はない。最後に「完全にいい一日だったとまでは言い切れない」とあるだけで、疲れの意味づけは変わっていない。"
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 1
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF20vPc7WymYPaDXMYH8ZrT4M6cM",
+  "object": "chat.completion",
+  "created": 1795166232,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"授業が多くて、正直ちょっとしんどかった\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"忙しさによるしんどさという否定的な感情が明確にある。その上で「忙しい日は充実している」「全部が大変だったわけではない」と、同じ忙しい一日を前向きに捉え直している。\"},{\"event\":\"やっぱり疲れた\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"疲労という負の感情は述べられているが、それ自体を別の意味に転換する再解釈はない。最後に「完全にいい一日だったとまでは言い切れない」とあるだけで、疲れの意味づけは変わっていない。\"}],\"n_events\":2,\"y_sum\":1}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1008,
+   "completion_tokens": 231,
+   "total_tokens": 1239,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

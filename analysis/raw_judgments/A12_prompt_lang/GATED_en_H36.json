@@ -1,0 +1,23 @@
+{
+ "id": "H36",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "stressing over something as imaginary as time / lacking patience",
+    "R1": true,
+    "R2": true,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R3",
+    "reason": "The text clearly refers to a negative emotion and situation: impatience and stress about time. It also reframes this as needing to grow patience, but this reads like a direct paraphrase of the prompt/context rather than a clearly user-generated reframe."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

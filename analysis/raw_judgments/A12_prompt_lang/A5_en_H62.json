@@ -1,0 +1,23 @@
+{
+ "id": "H62",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 4,
+  "pos_count": 0,
+  "neg_count": 2,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The text contains negative pressure and overwhelm about a long to-do list, but no deliberate reinterpretation of that same situation into a positive or growth-oriented meaning. It also does not include a user-generated reframe, only a description of the burden.",
+  "keywords": [
+   "不安",
+   "負担",
+   "焦り",
+   "圧迫感"
+  ],
+  "summary": "休暇を楽しみにしつつも、仕事と家の大量のやることに強い負担と焦りを感じている。"
+ },
+ "error": null
+}

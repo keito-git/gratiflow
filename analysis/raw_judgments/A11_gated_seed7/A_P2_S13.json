@@ -1,0 +1,74 @@
+{
+ "tag": "A_P2_S13",
+ "cond": "A",
+ "pid": "P2",
+ "session": 13,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "mid"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "レポートがまだまとまっていない",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "未完成でまとまっていないという否定的な状況が明示されています。『途中だから』『これから少しずつ直せる』と、未完成さを成長途中として捉え直しているため、自己生成の再解釈が含まれます。"
+   },
+   {
+    "event": "見返すとやっぱり全然できてない感じがする",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "できていないという否定的感情はありますが、それ自体を肯定的に変換する再解釈は示されていません。後半の『1か所だけでも直せたらいい』は別の行動目標であり、この感情の再解釈ではありません。"
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 1
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF658gyZgGzxtB70sJcTwiiayHsx",
+  "object": "chat.completion",
+  "created": 1795166485,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"レポートがまだまとまっていない\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"未完成でまとまっていないという否定的な状況が明示されています。『途中だから』『これから少しずつ直せる』と、未完成さを成長途中として捉え直しているため、自己生成の再解釈が含まれます。\"},{\"event\":\"見返すとやっぱり全然できてない感じがする\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"できていないという否定的感情はありますが、それ自体を肯定的に変換する再解釈は示されていません。後半の『1か所だけでも直せたらいい』は別の行動目標であり、この感情の再解釈ではありません。\"}],\"n_events\":2,\"y_sum\":1}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 940,
+   "completion_tokens": 239,
+   "total_tokens": 1179,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "tag": "B_P4_S04",
+ "cond": "B",
+ "pid": "P4",
+ "session": 4,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "レポートがあまり進んでなくて、かなり焦った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "進みが少ないことへの焦りという負の出来事は明確です。ただし、この部分自体を前向きに意味づけし直す再解釈はまだありません。"
+   },
+   {
+    "event": "集中できなかったのはだめだった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "集中できなかったという負の状態と自己評価の低下が述べられています。続く文では少し肯定的に見直していますが、この発言自体に対する明確な再解釈としては弱いです。"
+   },
+   {
+    "event": "机に座ってやろうとしただけ",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "進みが少ないという負の状況に対し、取りかかれたことを『まだ少しはマシ』『完全に何もしてないわけじゃない』と前向きに捉え直しています。これはAIの文面の単なる反復ではなく、ユーザー自身の言い換えです。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 1
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF26KwNBGQ7LSkfojoU7giDOaNt6",
+  "object": "chat.completion",
+  "created": 1795166238,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"レポートがあまり進んでなくて、かなり焦った\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"進みが少ないことへの焦りという負の出来事は明確です。ただし、この部分自体を前向きに意味づけし直す再解釈はまだありません。\"\n    },\n    {\n      \"event\": \"集中できなかったのはだめだった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"集中できなかったという負の状態と自己評価の低下が述べられています。続く文では少し肯定的に見直していますが、この発言自体に対する明確な再解釈としては弱いです。\"\n    },\n    {\n      \"event\": \"机に座ってやろうとしただけ\",\n      \"R1\": true,\n      \"R2\": true,\n      \"R3\": true,\n      \"y\": 1,\n      \"failed_code\": \"none\",\n      \"reason\": \"進みが少ないという負の状況に対し、取りかかれたことを『まだ少しはマシ』『完全に何もしてないわけじゃない』と前向きに捉え直しています。これはAIの文面の単なる反復ではなく、ユーザー自身の言い換えです。\"\n    }\n  ],\n  \"n_events\": 3,\n  \"y_sum\": 1\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 959,
+   "completion_tokens": 394,
+   "total_tokens": 1353,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

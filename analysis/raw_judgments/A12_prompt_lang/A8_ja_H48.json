@@ -1,0 +1,12 @@
+{
+ "id": "H48",
+ "prompt": "A8",
+ "lang": "ja",
+ "gold": 1,
+ "verdict": 1,
+ "parsed": {
+  "srr": 1,
+  "reasoning": "R1: the negative event is the husband leaving after 12 years with 4 children; R2(d)/R2(b): the text reframes this same situation as gratitude for the past family life and as 'a new chapter' / 'single and free,' which softens the loss and changes its meaning; R3: the reframe is self-generated and not an echoed prompt."
+ },
+ "error": null
+}

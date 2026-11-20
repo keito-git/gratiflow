@@ -1,0 +1,101 @@
+{
+ "tag": "B_P1_S10",
+ "cond": "B",
+ "pid": "P1",
+ "session": 10,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "ゼミの課題の締め切りを勘違いしていて、明日が提出だと分かって焦った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "締め切りを勘違いして焦ったという負の出来事は明確です。ただし、これは不安や焦りを述べているだけで、この同じ出来事を前向きに捉え直す再解釈はありません。"
+   },
+   {
+    "event": "まだ全部終わっていない",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "未完了であることへの負担感は示されていますが、これを別の意味に転換する表現はありません。単なる現状の記述です。"
+   },
+   {
+    "event": "帰り道もそのことばかり考えてしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "反芻してしまうという負の状態は明示されていますが、そこに対するポジティブな再解釈はありません。"
+   },
+   {
+    "event": "まだ不安が残っている",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "不安という負の感情は明確ですが、この不安を成長や良い側面に結びつける再フレーミングは見られません。"
+   },
+   {
+    "event": "今日は図書館で少し進められた",
+    "R1": false,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F1",
+    "reason": "これは肯定的な進捗の記述で、負の出来事を別の意味に言い換えたものではありません。"
+   }
+  ],
+  "n_events": 5,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1xw0UROZKGdkfqcXfDneTxLg3i",
+  "object": "chat.completion",
+  "created": 1795166229,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"ゼミの課題の締め切りを勘違いしていて、明日が提出だと分かって焦った\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"締め切りを勘違いして焦ったという負の出来事は明確です。ただし、これは不安や焦りを述べているだけで、この同じ出来事を前向きに捉え直す再解釈はありません。\"},{\"event\":\"まだ全部終わっていない\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"未完了であることへの負担感は示されていますが、これを別の意味に転換する表現はありません。単なる現状の記述です。\"},{\"event\":\"帰り道もそのことばかり考えてしまった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"反芻してしまうという負の状態は明示されていますが、そこに対するポジティブな再解釈はありません。\"},{\"event\":\"まだ不安が残っている\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"不安という負の感情は明確ですが、この不安を成長や良い側面に結びつける再フレーミングは見られません。\"},{\"event\":\"今日は図書館で少し進められた\",\"R1\":false,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F1\",\"reason\":\"これは肯定的な進捗の記述で、負の出来事を別の意味に言い換えたものではありません。\"}],\"n_events\":5,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 959,
+   "completion_tokens": 441,
+   "total_tokens": 1400,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

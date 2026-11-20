@@ -1,0 +1,83 @@
+{
+ "tag": "A_P10_S03",
+ "cond": "A",
+ "pid": "P10",
+ "session": 3,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "レポートは思ったより進まず、必要な資料もすぐには見つからなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "進まないことや資料が見つからないことという否定的な出来事は明確です。ただし、これはその出来事を前向きに捉え直す言い換えではなく、失敗や困難の説明にとどまっています。"
+   },
+   {
+    "event": "帰りに雨が強くなって、靴とズボンが少し濡れた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "雨で濡れたという不快な出来事が述べられていますが、そこに対する積極的な再解釈はありません。単なる事実の報告で、ポジティブな意味づけにはなっていません。"
+   },
+   {
+    "event": "今日はうまくいかないことが重なって、かなり疲れた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "疲れたという否定的感情と、うまくいかないことが重なったという認識は明確です。しかし、これを何か意味ある経験として捉え直す表現はなく、負の感想の表明にとどまっています。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6WSegSiqQSkggW3xWZVBBk8zHz",
+  "object": "chat.completion",
+  "created": 1795166512,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"レポートは思ったより進まず、必要な資料もすぐには見つからなかった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"進まないことや資料が見つからないことという否定的な出来事は明確です。ただし、これはその出来事を前向きに捉え直す言い換えではなく、失敗や困難の説明にとどまっています。\"\n    },\n    {\n      \"event\": \"帰りに雨が強くなって、靴とズボンが少し濡れた\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"雨で濡れたという不快な出来事が述べられていますが、そこに対する積極的な再解釈はありません。単なる事実の報告で、ポジティブな意味づけにはなっていません。\"\n    },\n    {\n      \"event\": \"今日はうまくいかないことが重なって、かなり疲れた\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"疲れたという否定的感情と、うまくいかないことが重なったという認識は明確です。しかし、これを何か意味ある経験として捉え直す表現はなく、負の感想の表明にとどまっています。\"\n    }\n  ],\n  \"n_events\": 3,\n  \"y_sum\": 0\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1006,
+   "completion_tokens": 430,
+   "total_tokens": 1436,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

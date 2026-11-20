@@ -1,0 +1,32 @@
+{
+ "id": "H34",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "everyone is finding out that they got in places that I applied to and I'm not hearing anything",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "The user clearly describes a negative situation of others getting accepted while they have not heard back. However, the reply only says they will stop stressing; it does not reinterpret that specific event into a positive or growth-oriented meaning."
+   },
+   {
+    "event": "I feel sick to my stomach / worrying",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "The user explicitly names distress and worry. The sentence expresses an intention to avoid stress, but it does not transform the negative feeling into a new positive meaning about the situation."
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 0
+ },
+ "error": null
+}

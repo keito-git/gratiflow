@@ -1,0 +1,83 @@
+{
+ "tag": "B_P2_S03",
+ "cond": "B",
+ "pid": "P2",
+ "session": 3,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "課題の提出をまたぎりぎりまで忘れていて、結局あまり丁寧にできませんでした",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "提出を忘れたことや丁寧にできなかったことという否定的な出来事は明確です。ただし、それを前向きに捉え直す表現はなく、むしろ失敗の描写にとどまっています。"
+   },
+   {
+    "event": "やることがたまっている感じがして、少ししんどいです",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "やることがたまってしんどいという否定的な感情が述べられています。しかし、その感情を別の意味づけに変える再解釈は示されていません。"
+   },
+   {
+    "event": "今日はそこが一番気になって、あまり気持ちが楽にはなりませんでした",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "気がかりで気持ちが楽にならなかったという否定的な状態が述べられています。肯定的な見方への転換はなく、単なる気分の記述です。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1ziqs02vmaRkPrUT7KEZPbuycF",
+  "object": "chat.completion",
+  "created": 1795166231,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"課題の提出をまたぎりぎりまで忘れていて、結局あまり丁寧にできませんでした\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"提出を忘れたことや丁寧にできなかったことという否定的な出来事は明確です。ただし、それを前向きに捉え直す表現はなく、むしろ失敗の描写にとどまっています。\"\n    },\n    {\n      \"event\": \"やることがたまっている感じがして、少ししんどいです\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"やることがたまってしんどいという否定的な感情が述べられています。しかし、その感情を別の意味づけに変える再解釈は示されていません。\"\n    },\n    {\n      \"event\": \"今日はそこが一番気になって、あまり気持ちが楽にはなりませんでした\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"気がかりで気持ちが楽にならなかったという否定的な状態が述べられています。肯定的な見方への転換はなく、単なる気分の記述です。\"\n    }\n  ],\n  \"n_events\": 3,\n  \"y_sum\": 0\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 991,
+   "completion_tokens": 407,
+   "total_tokens": 1398,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

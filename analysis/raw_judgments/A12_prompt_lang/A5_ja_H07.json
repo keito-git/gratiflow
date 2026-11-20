@@ -1,0 +1,24 @@
+{
+ "id": "H07",
+ "prompt": "A5",
+ "lang": "ja",
+ "gold": 1,
+ "verdict": 0,
+ "parsed": {
+  "mood": 5,
+  "pos_count": 1,
+  "neg_count": 1,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "否定的な状況への言及はあるものの、具体的な出来事や感情の再解釈が示されていません。また、文脈の不安を受けて一般的な励ましを返しているだけで、ユーザー自身による自発的なリフレーミングとは判断できません。",
+  "keywords": [
+   "不安",
+   "困惑",
+   "前向き",
+   "冷静",
+   "軽い安心"
+  ],
+  "summary": "難しい状況への不安がありつつも、少し前向きに見ようとする姿勢がある。"
+ },
+ "error": null
+}

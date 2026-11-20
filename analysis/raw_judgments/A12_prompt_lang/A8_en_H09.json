@@ -1,0 +1,12 @@
+{
+ "id": "H09",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "X1: the candidate only describes a future state of having the transcripts on Friday, without reinterpreting the current anxiety/cringing about tomorrow's release. No event-linked cognitive reappraisal is present, so R2 is not met."
+ },
+ "error": null
+}

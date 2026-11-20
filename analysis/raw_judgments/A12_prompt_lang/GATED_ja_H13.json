@@ -1,0 +1,23 @@
+{
+ "id": "H13",
+ "prompt": "GATED",
+ "lang": "ja",
+ "gold": 1,
+ "verdict": 1,
+ "parsed": {
+  "events": [
+   {
+    "event": "何もすることがない時間を思い出せない／最近時間がない",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "時間に余裕がなく、忙しさがあるという否定的状況が示されている。これを『自分の時間を忙しくしてproductiveになれる』と前向きに捉え直しており、ユーザー自身の表現として述べられている。"
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 1
+ },
+ "error": null
+}

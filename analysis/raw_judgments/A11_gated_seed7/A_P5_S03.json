@@ -1,0 +1,74 @@
+{
+ "tag": "A_P5_S03",
+ "cond": "A",
+ "pid": "P5",
+ "session": 3,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 1,
+  "spontaneous_reframe": true,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "課題のやり方がすぐに分からなくて焦った",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "不安や焦りという否定的な感情が明確に示されている。『新しいことに慣れる途中だから』と、その出来事を成長過程として捉え直そうとしており、ユーザー自身の言葉で述べているため条件を満たす。"
+   },
+   {
+    "event": "まだ不安が完全になくなったわけではない",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "不安という否定的な感情はあるが、それ自体を別の意味に捉え直す明確な再解釈はない。単に不安が残っていることの説明であり、リフレームではない。"
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 1
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6E8sUnG3tvLJhPJYAwglIZKyzH",
+  "object": "chat.completion",
+  "created": 1795166494,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"課題のやり方がすぐに分からなくて焦った\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"不安や焦りという否定的な感情が明確に示されている。『新しいことに慣れる途中だから』と、その出来事を成長過程として捉え直そうとしており、ユーザー自身の言葉で述べているため条件を満たす。\"},{\"event\":\"まだ不安が完全になくなったわけではない\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"不安という否定的な感情はあるが、それ自体を別の意味に捉え直す明確な再解釈はない。単に不安が残っていることの説明であり、リフレームではない。\"}],\"n_events\":2,\"y_sum\":1}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 977,
+   "completion_tokens": 233,
+   "total_tokens": 1210,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "tag": "A_P9_S02",
+ "cond": "A",
+ "pid": "P9",
+ "session": 2,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "締め切りを勘違いして、今日やる予定だったところまで進められなかった",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "締め切りの勘違いと進められなかったこと、焦りは明確な否定的出来事です。ただし、この文自体はその出来事を前向きに再解釈しておらず、次の行動予定を述べているだけです。"
+   },
+   {
+    "event": "夜になってから気づいて、少し焦った",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "焦りという否定的感情は明示されています。しかし、それを意味づけし直すような肯定的・成長志向の再解釈は示されていません。"
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1lrYhZNwgVUDgTd6Cgwq0RFhCk",
+  "object": "chat.completion",
+  "created": 1795166217,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"締め切りを勘違いして、今日やる予定だったところまで進められなかった\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"締め切りの勘違いと進められなかったこと、焦りは明確な否定的出来事です。ただし、この文自体はその出来事を前向きに再解釈しておらず、次の行動予定を述べているだけです。\"},{\"event\":\"夜になってから気づいて、少し焦った\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"焦りという否定的感情は明示されています。しかし、それを意味づけし直すような肯定的・成長志向の再解釈は示されていません。\"}],\"n_events\":2,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 906,
+   "completion_tokens": 226,
+   "total_tokens": 1132,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

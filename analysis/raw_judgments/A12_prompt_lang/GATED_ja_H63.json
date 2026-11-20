@@ -1,0 +1,23 @@
+{
+ "id": "H63",
+ "prompt": "GATED",
+ "lang": "ja",
+ "gold": 1,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "クリスマスの後の仕事の日々は大変",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "仕事の日々が大変だという否定的状況は明示されているが、それを別の意味に捉え直す明確な再解釈はない。後半は仕事への感謝であり、同じつらさの意味転換ではない。"
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

@@ -1,0 +1,92 @@
+{
+ "tag": "B_P10_S06",
+ "cond": "B",
+ "pid": "P10",
+ "session": 6,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "夜にゼミの課題を見たら、まだ全然まとまっていなくて焦った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "焦りという負の感情は明確ですが、課題の状況を前向きに捉え直す再解釈はありません。AIの例文のようなポジティブな意味づけも含まれていません。"
+   },
+   {
+    "event": "提出までに間に合うか少し不安になった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "不安という負の感情は述べられていますが、それを成長や学びとして捉え直す表現はありません。単に不安を述べているだけです。"
+   },
+   {
+    "event": "そのあともあまり落ち着かなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "落ち着かなさという負の状態は明示されていますが、これに対する再解釈や前向きな意味づけはありません。"
+   },
+   {
+    "event": "課題のことを考えると気持ちが重くなった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "気持ちが重くなるという負の感情はありますが、同じ課題についての肯定的な見方への言い換えがありません。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF2SLajgB4a8v5sAUNpWyPV3icPn",
+  "object": "chat.completion",
+  "created": 1795166260,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"夜にゼミの課題を見たら、まだ全然まとまっていなくて焦った\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"焦りという負の感情は明確ですが、課題の状況を前向きに捉え直す再解釈はありません。AIの例文のようなポジティブな意味づけも含まれていません。\"},{\"event\":\"提出までに間に合うか少し不安になった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"不安という負の感情は述べられていますが、それを成長や学びとして捉え直す表現はありません。単に不安を述べているだけです。\"},{\"event\":\"そのあともあまり落ち着かなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"落ち着かなさという負の状態は明示されていますが、これに対する再解釈や前向きな意味づけはありません。\"},{\"event\":\"課題のことを考えると気持ちが重くなった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"気持ちが重くなるという負の感情はありますが、同じ課題についての肯定的な見方への言い換えがありません。\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 999,
+   "completion_tokens": 375,
+   "total_tokens": 1374,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "H13",
+ "prompt": "A5",
+ "lang": "ja",
+ "gold": 1,
+ "verdict": 0,
+ "parsed": {
+  "mood": 7,
+  "pos_count": 2,
+  "neg_count": 0,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "判定対象の文には否定的な出来事や感情の明示がなく、忙しさを前向きに捉える自己表現のみが含まれています。したがって、負の出来事を同一対象として再解釈した形ではなく、spontaneous_reframeの条件を満たしません。",
+  "keywords": [
+   "前向き",
+   "忙しい",
+   "生産的",
+   "意欲"
+  ],
+  "summary": "忙しさを前向きに受け止めて、生産的に過ごそうとする意欲が強い状態です。"
+ },
+ "error": null
+}

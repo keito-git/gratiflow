@@ -1,0 +1,92 @@
+{
+ "tag": "B_P9_S07",
+ "cond": "B",
+ "pid": "P9",
+ "session": 7,
+ "stored": {
+  "neg_count_reframe": 5,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "1つ目の講義の内容が難しくて途中からノートが追いつかなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "困難さや焦りは明確に述べられていますが、それを前向きに捉え直す表現はありません。負の出来事の描写のみです。"
+   },
+   {
+    "event": "午後は図書館でレポートを進めるつもりだったが、スマホを見てあまり進まなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "作業が進まなかったという負の出来事はありますが、そこから意味づけを変える再解釈は示されていません。"
+   },
+   {
+    "event": "提出期限を勘違いしていた課題がまだ終わっていないことに気づいてかなり焦った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "焦りという否定的感情と未完了の課題は述べられていますが、銀の裏返しや成長的な捉え直しはありません。"
+   },
+   {
+    "event": "帰り道で雨に降られて、傘もなく少し濡れた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "不快な出来事は明確ですが、それを肯定的に言い換える再解釈はありません。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF75rg9OiylW6GSb7UUJUUDGaBJ0",
+  "object": "chat.completion",
+  "created": 1795166547,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"1つ目の講義の内容が難しくて途中からノートが追いつかなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"困難さや焦りは明確に述べられていますが、それを前向きに捉え直す表現はありません。負の出来事の描写のみです。\"},{\"event\":\"午後は図書館でレポートを進めるつもりだったが、スマホを見てあまり進まなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"作業が進まなかったという負の出来事はありますが、そこから意味づけを変える再解釈は示されていません。\"},{\"event\":\"提出期限を勘違いしていた課題がまだ終わっていないことに気づいてかなり焦った\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"焦りという否定的感情と未完了の課題は述べられていますが、銀の裏返しや成長的な捉え直しはありません。\"},{\"event\":\"帰り道で雨に降られて、傘もなく少し濡れた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"不快な出来事は明確ですが、それを肯定的に言い換える再解釈はありません。\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1020,
+   "completion_tokens": 384,
+   "total_tokens": 1404,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

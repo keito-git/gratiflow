@@ -1,0 +1,23 @@
+{
+ "id": "H01",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "wanting to stay young instead of growing up",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "The text clearly refers to the negative/longing emotion of wishing to stay young rather than grow up. However, the response states a general fact of life rather than reframing this feeling into a positive or growth-oriented meaning."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

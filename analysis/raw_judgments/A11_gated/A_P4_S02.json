@@ -1,0 +1,74 @@
+{
+ "tag": "A_P4_S02",
+ "cond": "A",
+ "pid": "P4",
+ "session": 2,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "英語の課題が全然進まなかった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "英語の課題が進まなかったという明確な負の出来事があり、それを「たまたま集中できない日だった」「こういう日もある」と捉え直している。表現はユーザー自身の言葉で、AIの文面をそのまま繰り返してはいない。"
+   },
+   {
+    "event": "英語を後回しにした言い訳っぽく感じて、あまり納得しきれていない",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "自己批判や納得できなさという負の感情は明確だが、それを肯定的・成長志向の意味に変える再解釈は示されていない。むしろ再フレームに懐疑的で、AIの提案をなぞった形にも見える。"
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 1
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1PvqkCtjMuOnlWwbW3Zokhw3Vp",
+  "object": "chat.completion",
+  "created": 1795166195,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"英語の課題が全然進まなかった\",\n      \"R1\": true,\n      \"R2\": true,\n      \"R3\": true,\n      \"y\": 1,\n      \"failed_code\": \"none\",\n      \"reason\": \"英語の課題が進まなかったという明確な負の出来事があり、それを「たまたま集中できない日だった」「こういう日もある」と捉え直している。表現はユーザー自身の言葉で、AIの文面をそのまま繰り返してはいない。\"\n    },\n    {\n      \"event\": \"英語を後回しにした言い訳っぽく感じて、あまり納得しきれていない\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"自己批判や納得できなさという負の感情は明確だが、それを肯定的・成長志向の意味に変える再解釈は示されていない。むしろ再フレームに懐疑的で、AIの提案をなぞった形にも見える。\"\n    }\n  ],\n  \"n_events\": 2,\n  \"y_sum\": 1\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1089,
+   "completion_tokens": 315,
+   "total_tokens": 1404,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

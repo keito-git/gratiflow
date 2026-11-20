@@ -1,0 +1,83 @@
+{
+ "tag": "B_P5_S03",
+ "cond": "B",
+ "pid": "P5",
+ "session": 3,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 2,
+  "spontaneous_reframe": true,
+  "did_attempt_gt": true,
+  "attempt_success_gt": true,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "英語の課題があまり進まず、電車も遅れたこと",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "課題が進まないことと電車の遅れという負の出来事は明確に述べられているが、それ自体を前向きに意味づける再解釈はありません。後半の前向きな内容は別の出来事への評価です。"
+   },
+   {
+    "event": "ゼミで自分の意見を最後まで言えたこと",
+    "R1": false,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R1",
+    "reason": "これは肯定的な出来事であり、負の出来事や負の感情の提示ではありません。したがって再解釈の対象となるソースがありません。"
+   },
+   {
+    "event": "発表でうまくまとめられなかったこと",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "発表でうまくまとめられなかったという負の出来事があり、それを『ちゃんと伝えようとしていたから』と意味づけ直して次につなげる視点に変えています。表現はユーザー自身の言葉で行われています。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 1
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF29Gtv6g1e206p0F9keQJineZMH",
+  "object": "chat.completion",
+  "created": 1795166241,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"英語の課題があまり進まず、電車も遅れたこと\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"課題が進まないことと電車の遅れという負の出来事は明確に述べられているが、それ自体を前向きに意味づける再解釈はありません。後半の前向きな内容は別の出来事への評価です。\"\n    },\n    {\n      \"event\": \"ゼミで自分の意見を最後まで言えたこと\",\n      \"R1\": false,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R1\",\n      \"reason\": \"これは肯定的な出来事であり、負の出来事や負の感情の提示ではありません。したがって再解釈の対象となるソースがありません。\"\n    },\n    {\n      \"event\": \"発表でうまくまとめられなかったこと\",\n      \"R1\": true,\n      \"R2\": true,\n      \"R3\": true,\n      \"y\": 1,\n      \"failed_code\": \"none\",\n      \"reason\": \"発表でうまくまとめられなかったという負の出来事があり、それを『ちゃんと伝えようとしていたから』と意味づけ直して次につなげる視点に変えています。表現はユーザー自身の言葉で行われています。\"\n    }\n  ],\n  \"n_events\": 3,\n  \"y_sum\": 1\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1063,
+   "completion_tokens": 399,
+   "total_tokens": 1462,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

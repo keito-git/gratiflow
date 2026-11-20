@@ -1,0 +1,22 @@
+{
+ "id": "H22",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 6,
+  "pos_count": 1,
+  "neg_count": 0,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The candidate text only expresses a positive expectation about the bath and does not include a negative event or negative emotion being reinterpreted. It is a simple optimistic statement, so it does not meet the criteria for spontaneous reframe.",
+  "keywords": [
+   "リラックス",
+   "安心",
+   "期待"
+  ],
+  "summary": "入浴によるリラックスへの期待があり、全体として穏やかで前向きな状態です。"
+ },
+ "error": null
+}

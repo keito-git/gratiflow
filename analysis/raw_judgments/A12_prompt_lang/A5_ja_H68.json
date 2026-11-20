@@ -1,0 +1,23 @@
+{
+ "id": "H68",
+ "prompt": "A5",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 6,
+  "pos_count": 1,
+  "neg_count": 0,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "判定対象の文は前向きな受け止めを示していますが、明確な否定的出来事や感情を同じ文内で再解釈している形ではありません。文脈はあるものの、対象テキスト単体ではR1とR2を満たす再評価とは言えません。",
+  "keywords": [
+   "安心",
+   "受容",
+   "落ち着き",
+   "前向き"
+  ],
+  "summary": "他者との差異を受け入れつつ、落ち着いて大丈夫だと感じている状態です。"
+ },
+ "error": null
+}

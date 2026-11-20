@@ -1,0 +1,23 @@
+{
+ "id": "H60",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "thoughts of exams have snuck up on me",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "The user describes an unwanted negative experience: exam thoughts returning despite trying to avoid them. There is no deliberate positive reinterpretation of this event, only the negative occurrence itself."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

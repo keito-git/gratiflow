@@ -1,0 +1,92 @@
+{
+ "tag": "A_P2_S04",
+ "cond": "A",
+ "pid": "P2",
+ "session": 4,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 2,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "授業が入らなかった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "授業が入らなかったことは明確なネガティブ要因です。これを「今は準備期間みたいなもの」と捉え直しており、ユーザー自身の言い換えなので条件を満たします。"
+   },
+   {
+    "event": "課題も進まなかった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "課題が進まなかったという失敗感があり、それに対して「机には向かったので、まったく何もしていないよりはまし」と再解釈しています。AIの文言の単純な反復ではなく、ユーザー自身の再フレーミングです。"
+   },
+   {
+    "event": "今日はダメな日だった",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "ネガティブな自己評価はありますが、それ自体を前向きに意味づける再解釈にはなっていません。『一応言い聞かせています』は慰めに近く、明確な肯定的転換とは言いにくいです。"
+   },
+   {
+    "event": "全部無駄だったわけではない",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "「全部無駄だったわけではない」という部分は、うまくいかなかった出来事を完全な失敗ではないと捉え直しています。これはユーザー自身の再評価で、同じネガティブ経験の意味を和らげています。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 3
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF611i5QaWEHOv1pQ31zOEJIhVSM",
+  "object": "chat.completion",
+  "created": 1795166481,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"授業が入らなかった\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"授業が入らなかったことは明確なネガティブ要因です。これを「今は準備期間みたいなもの」と捉え直しており、ユーザー自身の言い換えなので条件を満たします。\"},{\"event\":\"課題も進まなかった\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"課題が進まなかったという失敗感があり、それに対して「机には向かったので、まったく何もしていないよりはまし」と再解釈しています。AIの文言の単純な反復ではなく、ユーザー自身の再フレーミングです。\"},{\"event\":\"今日はダメな日だった\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"ネガティブな自己評価はありますが、それ自体を前向きに意味づける再解釈にはなっていません。『一応言い聞かせています』は慰めに近く、明確な肯定的転換とは言いにくいです。\"},{\"event\":\"全部無駄だったわけではない\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"「全部無駄だったわけではない」という部分は、うまくいかなかった出来事を完全な失敗ではないと捉え直しています。これはユーザー自身の再評価で、同じネガティブ経験の意味を和らげています。\"}],\"n_events\":4,\"y_sum\":3}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1046,
+   "completion_tokens": 417,
+   "total_tokens": 1463,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

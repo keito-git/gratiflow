@@ -1,0 +1,92 @@
+{
+ "tag": "A_P7_S02",
+ "cond": "A",
+ "pid": "P7",
+ "session": 2,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "レポートの締切が近いのに、今日はほとんど進められなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "締切が近いのに進んでいないという負の状況は明確です。ただし、これを前向きに捉え直す表現はなく、資料を少し探せたことも別の事実として述べられているだけです。"
+   },
+   {
+    "event": "かなり焦った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "焦りという否定的感情は明示されていますが、その感情を意味づけ直す再解釈はありません。"
+   },
+   {
+    "event": "やることがまだ多くて、考えるだけで憂うつだった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "やることの多さによる憂うつさが述べられていますが、同じ出来事を成長や良い面として捉え直す内容はありません。"
+   },
+   {
+    "event": "資料は少し探せたが、全然足りていない感じがして不安だった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "資料が足りず不安という負の状態はありますが、そこから肯定的な意味づけへの転換は見られません。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1eGM5xZ3FVKOmWflc72snIuGcK",
+  "object": "chat.completion",
+  "created": 1795166210,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"レポートの締切が近いのに、今日はほとんど進められなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"締切が近いのに進んでいないという負の状況は明確です。ただし、これを前向きに捉え直す表現はなく、資料を少し探せたことも別の事実として述べられているだけです。\"},{\"event\":\"かなり焦った\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"焦りという否定的感情は明示されていますが、その感情を意味づけ直す再解釈はありません。\"},{\"event\":\"やることがまだ多くて、考えるだけで憂うつだった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"やることの多さによる憂うつさが述べられていますが、同じ出来事を成長や良い面として捉え直す内容はありません。\"},{\"event\":\"資料は少し探せたが、全然足りていない感じがして不安だった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"資料が足りず不安という負の状態はありますが、そこから肯定的な意味づけへの転換は見られません。\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 969,
+   "completion_tokens": 375,
+   "total_tokens": 1344,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

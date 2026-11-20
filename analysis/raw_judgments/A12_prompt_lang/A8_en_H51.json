@@ -1,0 +1,12 @@
+{
+ "id": "H51",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "F5: the candidate only expresses fatigue and confusion ('so tired', 'make absolutely no sense') with no positive reinterpretation of the situation. Since there is no R2(a-e) reframe or acceptance/meaning shift, SRR is not met."
+ },
+ "error": null
+}

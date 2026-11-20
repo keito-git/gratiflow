@@ -1,0 +1,12 @@
+{
+ "id": "H53",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "X2: the candidate expresses happiness for the brother’s wedding, which is a separate positive event, but it does not reinterpret the speaker’s own exhaustion, stress, or financial strain from planning. R2 is not met."
+ },
+ "error": null
+}

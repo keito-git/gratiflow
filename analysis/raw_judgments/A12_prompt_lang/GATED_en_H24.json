@@ -1,0 +1,23 @@
+{
+ "id": "H24",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "\"Had enough now\" / feeling overwhelmed or fed up",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "The context expresses a clear negative emotion of being fed up or overwhelmed. However, the candidate text does not directly reframe that same negativity; it simply shifts to a plan to have fun tomorrow."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

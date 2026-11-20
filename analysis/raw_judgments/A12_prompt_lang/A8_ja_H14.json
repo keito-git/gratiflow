@@ -1,0 +1,12 @@
+{
+ "id": "H14",
+ "prompt": "A8",
+ "lang": "ja",
+ "gold": 1,
+ "verdict": 1,
+ "parsed": {
+  "srr": 1,
+  "reasoning": "R1: the candidate refers to the same negative event of eating the worst carrot cake; R2(a): it reinterprets that unpleasant event positively by framing it as helping improve low blood sugar and feeling glad about that outcome; R3: the reframe is self-generated and not an external prompt echo."
+ },
+ "error": null
+}

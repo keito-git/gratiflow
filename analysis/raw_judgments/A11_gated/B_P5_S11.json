@@ -1,0 +1,101 @@
+{
+ "tag": "B_P5_S11",
+ "cond": "B",
+ "pid": "P5",
+ "session": 11,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "ゼミの資料で自分の理解が浅いと分かった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "理解が浅いと分かったという否定的な出来事が明示されています。早めに気づけた分だけまだマシ、明日は準備を整えたいという再解釈がこの出来事に結びついており、ユーザー自身の言葉です。"
+   },
+   {
+    "event": "見直すたびに混乱する",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "混乱という否定的な感情は述べられていますが、それ自体への明確なポジティブな再解釈はありません。"
+   },
+   {
+    "event": "雨で濡れた",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "雨で濡れて気分が落ちたという負の出来事はありますが、これを積極的に意味づけ直す再解釈はありません。『仕方ない』は受容に近く、銀の裏面の再解釈とは言いにくいです。"
+   },
+   {
+    "event": "気持ちが落ちたままだった",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "気分の落ち込みが明確に述べられていますが、その感情を変換するような再解釈は示されていません。"
+   },
+   {
+    "event": "全部だめだったわけではない",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "F5",
+    "reason": "全体としての否定を和らげていますが、特定の負の出来事を前向きに捉え直しているというより、別の全体評価に留まっています。"
+   }
+  ],
+  "n_events": 5,
+  "y_sum": 1
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF2Clu5dGJX4LlApXiq6zdUpMtXK",
+  "object": "chat.completion",
+  "created": 1795166244,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"ゼミの資料で自分の理解が浅いと分かった\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"理解が浅いと分かったという否定的な出来事が明示されています。早めに気づけた分だけまだマシ、明日は準備を整えたいという再解釈がこの出来事に結びついており、ユーザー自身の言葉です。\"},{\"event\":\"見直すたびに混乱する\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"混乱という否定的な感情は述べられていますが、それ自体への明確なポジティブな再解釈はありません。\"},{\"event\":\"雨で濡れた\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"雨で濡れて気分が落ちたという負の出来事はありますが、これを積極的に意味づけ直す再解釈はありません。『仕方ない』は受容に近く、銀の裏面の再解釈とは言いにくいです。\"},{\"event\":\"気持ちが落ちたままだった\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"気分の落ち込みが明確に述べられていますが、その感情を変換するような再解釈は示されていません。\"},{\"event\":\"全部だめだったわけではない\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"F5\",\"reason\":\"全体としての否定を和らげていますが、特定の負の出来事を前向きに捉え直しているというより、別の全体評価に留まっています。\"}],\"n_events\":5,\"y_sum\":1}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1074,
+   "completion_tokens": 467,
+   "total_tokens": 1541,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

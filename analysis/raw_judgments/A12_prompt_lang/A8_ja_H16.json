@@ -1,0 +1,12 @@
+{
+ "id": "H16",
+ "prompt": "A8",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "F5/X3: The text only restates a negative situation about the speaker’s parents not receiving a note and implies neglect, but it does not include a deliberate reinterpretation of that same event into a more positive, accepting, distancing, grateful, or self-affirming frame. R2 is not met."
+ },
+ "error": null
+}

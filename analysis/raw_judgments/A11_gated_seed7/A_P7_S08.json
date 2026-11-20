@@ -1,0 +1,92 @@
+{
+ "tag": "A_P7_S08",
+ "cond": "A",
+ "pid": "P7",
+ "session": 8,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "午前中は眠くてあまり集中できなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "Negative state is clearly present, but the user does not reinterpret it in a positive or growth-oriented way. This is only a description of the difficulty."
+   },
+   {
+    "event": "友だちと話したが、短い時間だった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "The text implies a minor limitation or disappointment about the short conversation, but gives no positive reinterpretation of that event. It is simply reported as a fact."
+   },
+   {
+    "event": "課題は一つ終わらせたが、ゼミの発表準備は全然進まず、思ったより時間もかかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "The user describes frustration about the presentation preparation not progressing and taking longer than expected, but does not transform that specific setback into a silver lining. The completion of one assignment is separate and not a reframe of the negative part."
+   },
+   {
+    "event": "家に帰ってからも気分が重いままだった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "A negative emotion is explicitly stated, but there is no deliberate reinterpretation of that feeling. It remains a straightforward report of low mood."
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6MT2pt3n29O9FW7TkUMuxoR2Wf",
+  "object": "chat.completion",
+  "created": 1795166502,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"午前中は眠くてあまり集中できなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"Negative state is clearly present, but the user does not reinterpret it in a positive or growth-oriented way. This is only a description of the difficulty.\"},{\"event\":\"友だちと話したが、短い時間だった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"The text implies a minor limitation or disappointment about the short conversation, but gives no positive reinterpretation of that event. It is simply reported as a fact.\"},{\"event\":\"課題は一つ終わらせたが、ゼミの発表準備は全然進まず、思ったより時間もかかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"The user describes frustration about the presentation preparation not progressing and taking longer than expected, but does not transform that specific setback into a silver lining. The completion of one assignment is separate and not a reframe of the negative part.\"},{\"event\":\"家に帰ってからも気分が重いままだった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"A negative emotion is explicitly stated, but there is no deliberate reinterpretation of that feeling. It remains a straightforward report of low mood.\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 999,
+   "completion_tokens": 346,
+   "total_tokens": 1345,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

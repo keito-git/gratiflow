@@ -1,0 +1,23 @@
+{
+ "id": "H29",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 3,
+  "pos_count": 0,
+  "neg_count": 2,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The text states a negative emotion and a frustrating situation, but it does not clearly transform that same event into a positive or growth-oriented reinterpretation. It is more of a directive or coping statement than a spontaneous cognitive reframe.",
+  "keywords": [
+   "怒り",
+   "不満",
+   "苛立ち",
+   "疲労"
+  ],
+  "summary": "無駄な会話への強い不満と怒りがあり、状況を変えたい気持ちはあるが前向きな再解釈はまだ見られない。"
+ },
+ "error": null
+}

@@ -1,0 +1,92 @@
+{
+ "tag": "B_P8_S14",
+ "cond": "B",
+ "pid": "P8",
+ "session": 14,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "午後の授業で途中から集中が切れてスマホを見てしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "集中できなかったことやスマホを見てしまったことは負の出来事として明確です。ただし、これを前向きに捉え直す表現はなく、単に失敗の აღწ述にとどまっています。"
+   },
+   {
+    "event": "ノートもあまり取れなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "授業中にノートを十分取れなかったという否定的な出来事が述べられていますが、意味づけの転換や学びとしての再解釈はありません。"
+   },
+   {
+    "event": "帰ってからやる予定だった課題が疲れていてあまり進まなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "課題が進まなかったことと疲労感は明確な負の内容です。ですが、その状況を成長や次に活かす視点に変える記述はなく、事実の報告に留まっています。"
+   },
+   {
+    "event": "今日はそのあたりがうまくいかなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "うまくいかなかったという総括的な否定感情は示されていますが、そこからの前向きな再解釈はありません。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF2N2nHlIFZAFpgPdfh5oA3jb4C3",
+  "object": "chat.completion",
+  "created": 1795166255,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"午後の授業で途中から集中が切れてスマホを見てしまった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"集中できなかったことやスマホを見てしまったことは負の出来事として明確です。ただし、これを前向きに捉え直す表現はなく、単に失敗の აღწ述にとどまっています。\"\n    },\n    {\n      \"event\": \"ノートもあまり取れなかった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"授業中にノートを十分取れなかったという否定的な出来事が述べられていますが、意味づけの転換や学びとしての再解釈はありません。\"\n    },\n    {\n      \"event\": \"帰ってからやる予定だった課題が疲れていてあまり進まなかった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"課題が進まなかったことと疲労感は明確な負の内容です。ですが、その状況を成長や次に活かす視点に変える記述はなく、事実の報告に留まっています。\"\n    },\n    {\n      \"event\": \"今日はそのあたりがうまくいかなかった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"うまくいかなかったという総括的な否定感情は示されていますが、そこからの前向きな再解釈はありません。\"\n    }\n  ],\n  \"n_events\": 4,\n  \"y_sum\": 0\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 967,
+   "completion_tokens": 486,
+   "total_tokens": 1453,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

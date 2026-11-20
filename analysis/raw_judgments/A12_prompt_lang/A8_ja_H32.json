@@ -1,0 +1,12 @@
+{
+ "id": "H32",
+ "prompt": "A8",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "F1/X2: the candidate expresses gratitude for the staff’s presence, but this is a separate positive fact rather than a reinterpretation of a clearly negative event in the context. No explicit negative emotion or meaning-shift about the same event is present, so R2 is not met."
+ },
+ "error": null
+}

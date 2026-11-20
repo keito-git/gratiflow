@@ -1,0 +1,92 @@
+{
+ "tag": "B_P7_S11",
+ "cond": "B",
+ "pid": "P7",
+ "session": 11,
+ "stored": {
+  "neg_count_reframe": 5,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "電車が遅れていて疲れた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "遅延による疲れという負の出来事は明確ですが、それを前向きに捉え直す表現はありません。AIの例示にあったような再解釈ではなく、単なる出来事の列挙です。"
+   },
+   {
+    "event": "1限の授業が難しくて理解できなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "授業内容が難しく理解できなかったという否定的な出来事が述べられていますが、そこに意味づけの転換や成長の視点はありません。"
+   },
+   {
+    "event": "ゼミの連絡を見落として資料を忘れた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "連絡の見落としと資料忘れという失敗は明示されていますが、これを別の見方に変える再解釈は含まれていません。"
+   },
+   {
+    "event": "細かいミスが重なって落ち着かない一日だった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "全体的に落ち着かないという否定的感情は明確ですが、そこからポジティブな学びや良い面への転換は示されていません。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6yKWDulPeUDF7a1Gktw8I4HkOQ",
+  "object": "chat.completion",
+  "created": 1795166540,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"電車が遅れていて疲れた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"遅延による疲れという負の出来事は明確ですが、それを前向きに捉え直す表現はありません。AIの例示にあったような再解釈ではなく、単なる出来事の列挙です。\"},{\"event\":\"1限の授業が難しくて理解できなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"授業内容が難しく理解できなかったという否定的な出来事が述べられていますが、そこに意味づけの転換や成長の視点はありません。\"},{\"event\":\"ゼミの連絡を見落として資料を忘れた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"連絡の見落としと資料忘れという失敗は明示されていますが、これを別の見方に変える再解釈は含まれていません。\"},{\"event\":\"細かいミスが重なって落ち着かない一日だった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"全体的に落ち着かないという否定的感情は明確ですが、そこからポジティブな学びや良い面への転換は示されていません。\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1017,
+   "completion_tokens": 379,
+   "total_tokens": 1396,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

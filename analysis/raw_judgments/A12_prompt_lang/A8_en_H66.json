@@ -1,0 +1,12 @@
+{
+ "id": "H66",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "F2/X4: the candidate expresses wishful optimism and a prayer-based hope, but it does not reappraise the same negative situation in a cognitive way. It lacks an explicit reinterpretation of the surgery delay or crisis, so R2 is not met."
+ },
+ "error": null
+}

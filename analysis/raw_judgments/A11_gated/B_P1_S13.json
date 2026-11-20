@@ -1,0 +1,74 @@
+{
+ "tag": "B_P1_S13",
+ "cond": "B",
+ "pid": "P1",
+ "session": 13,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 2,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": true,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "課題が思ったより難しくて少し焦った",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "Negative emotion and difficulty are explicitly stated. The user reframes it as practice, improved understanding, and a chance to devise strategies, which is a self-generated growth-oriented reinterpretation."
+   },
+   {
+    "event": "うまくいかない時間があった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "This is a clear negative experience. The user interprets it positively by saying that it allowed them to think more creatively and that this was beneficial, which is a deliberate reframe from themselves."
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 2
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1wmHM352g7hbrck3Lmfy03kbh6",
+  "object": "chat.completion",
+  "created": 1795166228,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"課題が思ったより難しくて少し焦った\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"Negative emotion and difficulty are explicitly stated. The user reframes it as practice, improved understanding, and a chance to devise strategies, which is a self-generated growth-oriented reinterpretation.\"},{\"event\":\"うまくいかない時間があった\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"This is a clear negative experience. The user interprets it positively by saying that it allowed them to think more creatively and that this was beneficial, which is a deliberate reframe from themselves.\"}],\"n_events\":2,\"y_sum\":2}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1053,
+   "completion_tokens": 175,
+   "total_tokens": 1228,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "tag": "B_P4_S14",
+ "cond": "B",
+ "pid": "P4",
+ "session": 14,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 1,
+  "spontaneous_reframe": true,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "朝がすごくつらい",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "つらさという負の感情は明示されていますが、その苦しさ自体を別の意味に捉え直す再解釈はありません。後半は別の出来事の肯定に移っています。"
+   },
+   {
+    "event": "レポートのこともあって全体的にしんどかった",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "しんどさという負の状態は明確ですが、それを成長や前向きな意味に変える再解釈は示されていません。"
+   },
+   {
+    "event": "遅れそうになった / 準備が遅かった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "遅れそうになったことを『時間を意識できた』と捉え直そうとしており、同じ出来事への意味づけの転換があります。さらに、その後に自分の言葉で否定も加えつつも、再解釈自体は本人の表現です。"
+   },
+   {
+    "event": "授業で少し発言できた",
+    "R1": false,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "F1",
+    "reason": "これは肯定的な出来事として述べられており、負の出来事の再解釈ではありません。"
+   },
+   {
+    "event": "ゼミでも一回は答えられた",
+    "R1": false,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "F1",
+    "reason": "これも肯定的な出来事の記述で、負の出来事に対する見方の転換ではありません。"
+   },
+   {
+    "event": "何もできなかった日ではない",
+    "R1": false,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "F1",
+    "reason": "全体のまとめとして前向きですが、特定の負の出来事を再解釈しているわけではありません。"
+   },
+   {
+    "event": "完全に前向きにはなれない",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "前向きになれないという否定的な自己評価はありますが、それを積極的に再解釈する内容はありません。"
+   },
+   {
+    "event": "少しは進めた日だった",
+    "R1": false,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "F5",
+    "reason": "これは日全体への肯定的まとめであり、朝のつらさやレポートの重さといった負の出来事の意味を変える再解釈としては明確ではありません。"
+   }
+  ],
+  "n_events": 8,
+  "y_sum": 1
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6nFsKVJdKd8yugMhtur4sVNneb",
+  "object": "chat.completion",
+  "created": 1795166529,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"朝がすごくつらい\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"つらさという負の感情は明示されていますが、その苦しさ自体を別の意味に捉え直す再解釈はありません。後半は別の出来事の肯定に移っています。\"},{\"event\":\"レポートのこともあって全体的にしんどかった\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"しんどさという負の状態は明確ですが、それを成長や前向きな意味に変える再解釈は示されていません。\"},{\"event\":\"遅れそうになった / 準備が遅かった\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"遅れそうになったことを『時間を意識できた』と捉え直そうとしており、同じ出来事への意味づけの転換があります。さらに、その後に自分の言葉で否定も加えつつも、再解釈自体は本人の表現です。\"},{\"event\":\"授業で少し発言できた\",\"R1\":false,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"F1\",\"reason\":\"これは肯定的な出来事として述べられており、負の出来事の再解釈ではありません。\"},{\"event\":\"ゼミでも一回は答えられた\",\"R1\":false,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"F1\",\"reason\":\"これも肯定的な出来事の記述で、負の出来事に対する見方の転換ではありません。\"},{\"event\":\"何もできなかった日ではない\",\"R1\":false,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"F1\",\"reason\":\"全体のまとめとして前向きですが、特定の負の出来事を再解釈しているわけではありません。\"},{\"event\":\"完全に前向きにはなれない\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"前向きになれないという否定的な自己評価はありますが、それを積極的に再解釈する内容はありません。\"},{\"event\":\"少しは進めた日だった\",\"R1\":false,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"F5\",\"reason\":\"これは日全体への肯定的まとめであり、朝のつらさやレポートの重さといった負の出来事の意味を変える再解釈としては明確ではありません。\"}],\"n_events\":8,\"y_sum\":1}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1091,
+   "completion_tokens": 668,
+   "total_tokens": 1759,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

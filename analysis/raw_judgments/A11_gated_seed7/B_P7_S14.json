@@ -1,0 +1,101 @@
+{
+ "tag": "B_P7_S14",
+ "cond": "B",
+ "pid": "P7",
+ "session": 14,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "午前中からあまり集中できなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "集中できなかったという否定的な状態は明確に述べられていますが、それを前向きに捉え直す表現はありません。AIの例文をなぞった形でもなく、そもそも再解釈が見当たりません。"
+   },
+   {
+    "event": "課題の途中で何度も手が止まってしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "作業が止まったという否定的出来事はありますが、そこから意味を転換する記述がありません。単なる事実の列挙です。"
+   },
+   {
+    "event": "予定していたところまで終わらず、また遅れてしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "遅れたことは明確ですが、その遅れを何か良い意味に捉え直してはいません。否定的な結果のままです。"
+   },
+   {
+    "event": "友達からの連絡にすぐ返せなくて、少し気まずく感じた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "気まずさという負の感情は示されていますが、それに対するポジティブな再解釈はありません。"
+   },
+   {
+    "event": "全体的に疲れていて、あまりうまくいった感じはしなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "疲労感とうまくいかなかった感覚が述べられていますが、肯定的な捉え直しはありません。"
+   }
+  ],
+  "n_events": 5,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6zbIxlJObnfcnZiv1l0tSQZw5v",
+  "object": "chat.completion",
+  "created": 1795166541,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"午前中からあまり集中できなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"集中できなかったという否定的な状態は明確に述べられていますが、それを前向きに捉え直す表現はありません。AIの例文をなぞった形でもなく、そもそも再解釈が見当たりません。\"},{\"event\":\"課題の途中で何度も手が止まってしまった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"作業が止まったという否定的出来事はありますが、そこから意味を転換する記述がありません。単なる事実の列挙です。\"},{\"event\":\"予定していたところまで終わらず、また遅れてしまった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"遅れたことは明確ですが、その遅れを何か良い意味に捉え直してはいません。否定的な結果のままです。\"},{\"event\":\"友達からの連絡にすぐ返せなくて、少し気まずく感じた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"気まずさという負の感情は示されていますが、それに対するポジティブな再解釈はありません。\"},{\"event\":\"全体的に疲れていて、あまりうまくいった感じはしなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"疲労感とうまくいかなかった感覚が述べられていますが、肯定的な捉え直しはありません。\"}],\"n_events\":5,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1036,
+   "completion_tokens": 453,
+   "total_tokens": 1489,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

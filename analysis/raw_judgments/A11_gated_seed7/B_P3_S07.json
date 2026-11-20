@@ -1,0 +1,74 @@
+{
+ "tag": "B_P3_S07",
+ "cond": "B",
+ "pid": "P3",
+ "session": 7,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 2,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": true,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "午前中の講義で集中が続かなくて、ノートもあまりうまく取れなかった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "集中できないことやノートがうまく取れないことは明確な困りごととして述べられている。その上で、それが「どこでつまずいているかがはっきりした」という前向きな意味に言い換えられており、ユーザー自身の表現である。"
+   },
+   {
+    "event": "課題はまだ不安",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "課題への不安という負の感情が明示されている。続けて「今日は全部がダメだったわけではなくて、理解を立て直すきっかけがあった日だった」と再解釈しており、ユーザー独自のリフレーミングになっている。"
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 2
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6itDskXZz9YVMKuUqEkGQBvnXB",
+  "object": "chat.completion",
+  "created": 1795166524,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"午前中の講義で集中が続かなくて、ノートもあまりうまく取れなかった\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"集中できないことやノートがうまく取れないことは明確な困りごととして述べられている。その上で、それが「どこでつまずいているかがはっきりした」という前向きな意味に言い換えられており、ユーザー自身の表現である。\"},{\"event\":\"課題はまだ不安\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"課題への不安という負の感情が明示されている。続けて「今日は全部がダメだったわけではなくて、理解を立て直すきっかけがあった日だった」と再解釈しており、ユーザー独自のリフレーミングになっている。\"}],\"n_events\":2,\"y_sum\":2}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1059,
+   "completion_tokens": 256,
+   "total_tokens": 1315,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

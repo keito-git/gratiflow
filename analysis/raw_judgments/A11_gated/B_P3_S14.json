@@ -1,0 +1,74 @@
+{
+ "tag": "B_P3_S14",
+ "cond": "B",
+ "pid": "P3",
+ "session": 14,
+ "stored": {
+  "neg_count_reframe": 1,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "ゼミでの発表の準備に時間がかかって少し大変だった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "準備に時間がかかって大変だったという負担は明確です。ただし、その大変さを前向きに意味づける再解釈はこの文中にはありません。"
+   },
+   {
+    "event": "前よりは整理して話せた",
+    "R1": true,
+    "R2": true,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R3",
+    "reason": "発表が以前より整理して話せたことは、発表の難しさを改善として捉える再解釈です。ただし、これはAIの前回文を受けた表現にかなり近く、ユーザー自身が独自に生み出した再構成だとまでは判断しにくいです。"
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF23ipzCiUH2Ou6L9QHhkS0stAiJ",
+  "object": "chat.completion",
+  "created": 1795166235,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"ゼミでの発表の準備に時間がかかって少し大変だった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"準備に時間がかかって大変だったという負担は明確です。ただし、その大変さを前向きに意味づける再解釈はこの文中にはありません。\"},{\"event\":\"前よりは整理して話せた\",\"R1\":true,\"R2\":true,\"R3\":false,\"y\":0,\"failed_code\":\"R3\",\"reason\":\"発表が以前より整理して話せたことは、発表の難しさを改善として捉える再解釈です。ただし、これはAIの前回文を受けた表現にかなり近く、ユーザー自身が独自に生み出した再構成だとまでは判断しにくいです。\"}],\"n_events\":2,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 996,
+   "completion_tokens": 228,
+   "total_tokens": 1224,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

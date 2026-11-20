@@ -1,0 +1,24 @@
+{
+ "id": "H05",
+ "prompt": "A5",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 3,
+  "pos_count": 0,
+  "neg_count": 1,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "否定的な状況から逃れたいという願望は示されていますが、その出来事や感情を別の意味に再解釈する具体的な表現はありません。単なる逃避願望であり、自己生成のリフレーミングには当たりません。",
+  "keywords": [
+   "逃避",
+   "願望",
+   "疲労",
+   "無関心",
+   "解放"
+  ],
+  "summary": "現実の負担から逃れて何も気にせず過ごしたいという、強い逃避願望が感じられる状態です。"
+ },
+ "error": null
+}

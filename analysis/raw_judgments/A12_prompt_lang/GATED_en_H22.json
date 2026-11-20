@@ -1,0 +1,13 @@
+{
+ "id": "H22",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "events": [],
+  "n_events": 0,
+  "y_sum": 0
+ },
+ "error": null
+}

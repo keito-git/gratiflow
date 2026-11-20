@@ -1,0 +1,12 @@
+{
+ "id": "H59",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 1,
+ "parsed": {
+  "srr": 1,
+  "reasoning": "R1: the speaker is nervous about riding terribly in tomorrow’s lesson; R2(e): the candidate reinterprets that same anxiety with self-affirmation and confidence ('I am sure I will do well'); R3: it is self-generated and not an echoed prompt."
+ },
+ "error": null
+}

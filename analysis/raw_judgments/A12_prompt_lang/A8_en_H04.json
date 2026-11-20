@@ -1,0 +1,12 @@
+{
+ "id": "H04",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "F5: the candidate only expresses regret, guilt, and distress about missing his son's life; there is no positive reinterpretation, acceptance, distancing, gratitude, or self-affirmation of the same event. R2 is not met."
+ },
+ "error": null
+}

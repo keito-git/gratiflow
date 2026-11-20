@@ -1,0 +1,23 @@
+{
+ "id": "H63",
+ "prompt": "A5",
+ "lang": "ja",
+ "gold": 1,
+ "verdict": 0,
+ "parsed": {
+  "mood": 6,
+  "pos_count": 1,
+  "neg_count": 1,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "仕事の日々が大変だという否定的な感情はあるが、感謝しているという前向き表現はその状況を具体的に再解釈したものではない。否定的な出来事を意味づけしている再評価は明確でなく、一般的なポジティブ表現にとどまる。",
+  "keywords": [
+   "大変",
+   "疲労",
+   "感謝",
+   "前向き"
+  ],
+  "summary": "仕事復帰後の忙しさに大変さを感じつつも、仕事への感謝で気持ちを支えている状態。"
+ },
+ "error": null
+}

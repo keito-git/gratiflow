@@ -1,0 +1,92 @@
+{
+ "tag": "B_P8_S10",
+ "cond": "B",
+ "pid": "P8",
+ "session": 10,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "朝寝坊して1限に少し遅れた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "Negative event is clearly stated, but there is no positive reinterpretation or silver lining. The sentence only reports the problem."
+   },
+   {
+    "event": "提出期限を勘違いしていた課題があった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "A negative mistake is explicitly described, but the user does not reframe it positively. It is only a factual report of the setback."
+   },
+   {
+    "event": "急いで直すことになった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "This is a consequence of the earlier mistake and remains negative; no growth-oriented reinterpretation is offered."
+   },
+   {
+    "event": "全然集中できず、時間だけ過ぎた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "A negative emotional/behavioral state is present, but there is no reframing into something positive or constructive."
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF2K4cMGUMbeOlssgxPq5JzK4jEw",
+  "object": "chat.completion",
+  "created": 1795166252,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"朝寝坊して1限に少し遅れた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"Negative event is clearly stated, but there is no positive reinterpretation or silver lining. The sentence only reports the problem.\"},{\"event\":\"提出期限を勘違いしていた課題があった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"A negative mistake is explicitly described, but the user does not reframe it positively. It is only a factual report of the setback.\"},{\"event\":\"急いで直すことになった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"This is a consequence of the earlier mistake and remains negative; no growth-oriented reinterpretation is offered.\"},{\"event\":\"全然集中できず、時間だけ過ぎた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"A negative emotional/behavioral state is present, but there is no reframing into something positive or constructive.\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1025,
+   "completion_tokens": 281,
+   "total_tokens": 1306,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

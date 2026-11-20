@@ -1,0 +1,83 @@
+{
+ "tag": "A_P7_S06",
+ "cond": "A",
+ "pid": "P7",
+ "session": 6,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "締め切りをまた勘違いしていて、提出が遅れそうになった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "締め切りの勘違いという否定的な出来事は明確に述べられていますが、そこを前向きに捉え直す表現はありません。単に失敗とその結果の説明にとどまっています。"
+   },
+   {
+    "event": "自分でちゃんと確認できていなかったせいで、後から修正する時間も減ってしまって焦った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "確認不足による焦りと時間の減少という負の感情・事態が示されていますが、意味を変える再解釈はありません。ネガティブな影響の記述のみです。"
+   },
+   {
+    "event": "夜になってもそのことがずっと気になって、気分が重かった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "気分の重さという負の感情は明確ですが、それを成長や学びとして言い換える部分はありません。気持ちの描写に留まっています。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1eaN2nWi8mfth3Cj0yChjz65Yw",
+  "object": "chat.completion",
+  "created": 1795166210,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"締め切りをまた勘違いしていて、提出が遅れそうになった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"締め切りの勘違いという否定的な出来事は明確に述べられていますが、そこを前向きに捉え直す表現はありません。単に失敗とその結果の説明にとどまっています。\"\n    },\n    {\n      \"event\": \"自分でちゃんと確認できていなかったせいで、後から修正する時間も減ってしまって焦った\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"確認不足による焦りと時間の減少という負の感情・事態が示されていますが、意味を変える再解釈はありません。ネガティブな影響の記述のみです。\"\n    },\n    {\n      \"event\": \"夜になってもそのことがずっと気になって、気分が重かった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"気分の重さという負の感情は明確ですが、それを成長や学びとして言い換える部分はありません。気持ちの描写に留まっています。\"\n    }\n  ],\n  \"n_events\": 3,\n  \"y_sum\": 0\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 963,
+   "completion_tokens": 401,
+   "total_tokens": 1364,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

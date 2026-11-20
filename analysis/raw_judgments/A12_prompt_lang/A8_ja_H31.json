@@ -1,0 +1,12 @@
+{
+ "id": "H31",
+ "prompt": "A8",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "X4/F2: the candidate offers a vague optimism/platitude ('すべてがうまくいく') tied only loosely to the situation, without a clear cognitive reappraisal of the same negative event. It does not explicitly transform the meaning of the long, difficult path in a self-generated way, so R2 is not clearly met."
+ },
+ "error": null
+}

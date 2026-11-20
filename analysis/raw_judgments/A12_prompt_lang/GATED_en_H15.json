@@ -1,0 +1,23 @@
+{
+ "id": "H15",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "popped the high e string on my guitar",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "The user explicitly states a negative event: the guitar high e string popped, and expresses frustration. However, there is no deliberate positive reinterpretation of that event in the candidate text."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

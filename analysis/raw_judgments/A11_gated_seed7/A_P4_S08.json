@@ -1,0 +1,74 @@
+{
+ "tag": "A_P4_S08",
+ "cond": "A",
+ "pid": "P4",
+ "session": 8,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 2,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": true,
+  "scaffold_level": "mid"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "締め切りが近くて焦った",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "焦りという負の感情が明確に示されている。『今気づけたからまだ立て直す時間はある』『前進かな』と、その焦りを立て直しや成長の機会として捉え直している。これはユーザー自身の表現であり、AIの前回文の単純な繰り返しではない。"
+   },
+   {
+    "event": "課題が多いのは大変",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "課題が多くて大変という負担感が明示されている。『少しずつ進める練習』『次からも落ち着いて動けるかもしれない』と、その大変さを練習や今後の力につながるものとして再解釈している。ユーザー独自の言い回しとして成立している。"
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 2
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6BpXbvKGRHQBdDclkdBH6a561s",
+  "object": "chat.completion",
+  "created": 1795166491,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"締め切りが近くて焦った\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"焦りという負の感情が明確に示されている。『今気づけたからまだ立て直す時間はある』『前進かな』と、その焦りを立て直しや成長の機会として捉え直している。これはユーザー自身の表現であり、AIの前回文の単純な繰り返しではない。\"},{\"event\":\"課題が多いのは大変\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"課題が多くて大変という負担感が明示されている。『少しずつ進める練習』『次からも落ち着いて動けるかもしれない』と、その大変さを練習や今後の力につながるものとして再解釈している。ユーザー独自の言い回しとして成立している。\"}],\"n_events\":2,\"y_sum\":2}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 906,
+   "completion_tokens": 269,
+   "total_tokens": 1175,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

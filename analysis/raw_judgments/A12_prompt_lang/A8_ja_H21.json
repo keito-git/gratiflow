@@ -1,0 +1,12 @@
+{
+ "id": "H21",
+ "prompt": "A8",
+ "lang": "ja",
+ "gold": 1,
+ "verdict": 1,
+ "parsed": {
+  "srr": 1,
+  "reasoning": "R1: the context/candidate contain the negative situation of finding HR management boring and having to write a 2,750-word essay. R2(a): it positively reappraises the same task as a challenge that may help the speaker grow ('挑戦したい', '成長する手助け'); R3: the reframe is self-generated and not echoed from an external prompt."
+ },
+ "error": null
+}

@@ -1,0 +1,101 @@
+{
+ "tag": "B_P4_S04",
+ "cond": "B",
+ "pid": "P4",
+ "session": 4,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "レポートがあまり進んでなくて、正直かなり焦りました",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "進捗不足への焦りという負の感情が明確です。ただし、この部分自体には意味を転換する再解釈がまだありません。"
+   },
+   {
+    "event": "集中できなかった",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "集中できなかったという否定的な状態が述べられていますが、これを直接ポジティブに捉え直す表現はありません。"
+   },
+   {
+    "event": "机に座ってやろうとしただけ、まだ少しはマシだった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "進まなかったことや集中できなかったことを踏まえつつ、着手できた点を少しでも良かったと再評価しています。前向きな意味づけがあり、ユーザー自身の言葉です。"
+   },
+   {
+    "event": "完全に何もしてないわけじゃない",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "何もできていないという否定的な見方を、ゼロではない進みがあったという肯定的な見方に変えています。ユーザー自身の再解釈です。"
+   },
+   {
+    "event": "今日はその点だけでもよかったことにしておきたい",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "うまくいかなかった日でも、着手できた点を良かったこととして受け止め直しています。これは同じ負の状況への自発的なリフレーミングです。"
+   }
+  ],
+  "n_events": 5,
+  "y_sum": 3
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6lCz1L266dkMGlkgNnShMrQbX6",
+  "object": "chat.completion",
+  "created": 1795166527,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"レポートがあまり進んでなくて、正直かなり焦りました\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"進捗不足への焦りという負の感情が明確です。ただし、この部分自体には意味を転換する再解釈がまだありません。\"},{\"event\":\"集中できなかった\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"集中できなかったという否定的な状態が述べられていますが、これを直接ポジティブに捉え直す表現はありません。\"},{\"event\":\"机に座ってやろうとしただけ、まだ少しはマシだった\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"進まなかったことや集中できなかったことを踏まえつつ、着手できた点を少しでも良かったと再評価しています。前向きな意味づけがあり、ユーザー自身の言葉です。\"},{\"event\":\"完全に何もしてないわけじゃない\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"何もできていないという否定的な見方を、ゼロではない進みがあったという肯定的な見方に変えています。ユーザー自身の再解釈です。\"},{\"event\":\"今日はその点だけでもよかったことにしておきたい\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"うまくいかなかった日でも、着手できた点を良かったこととして受け止め直しています。これは同じ負の状況への自発的なリフレーミングです。\"}],\"n_events\":5,\"y_sum\":3}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 959,
+   "completion_tokens": 449,
+   "total_tokens": 1408,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

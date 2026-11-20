@@ -1,0 +1,83 @@
+{
+ "tag": "A_P9_S03",
+ "cond": "A",
+ "pid": "P9",
+ "session": 3,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "午前にゼミの資料を少し進められたけれど、まだ全部は終わっていません",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "資料がまだ終わっていないという負の側面はありますが、そこに対する前向きな意味づけや捉え直しはありません。単に状況を述べているだけで、自己生成の再解釈も見られません。"
+   },
+   {
+    "event": "午後の授業が思ったより難しくて、途中から理解が追いつきませんでした",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "難しい授業で理解が追いつかなかったという否定的出来事は明確ですが、成長や学びへの転換は示されていません。AIの言い換えを再利用した形でもなく、再解釈自体がないため y にはなりません。"
+   },
+   {
+    "event": "帰りに雨が降ってきたのに傘を持っていなくて、かなり濡れてしまって疲れました",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "雨で濡れて疲れたという負の出来事は述べられていますが、それを別の価値や学びとして捉え直す表現はありません。したがって再フレームではなく、単なる事実の記述です。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6SbtE32felO7W8huhwOkbpzoJd",
+  "object": "chat.completion",
+  "created": 1795166508,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"午前にゼミの資料を少し進められたけれど、まだ全部は終わっていません\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"資料がまだ終わっていないという負の側面はありますが、そこに対する前向きな意味づけや捉え直しはありません。単に状況を述べているだけで、自己生成の再解釈も見られません。\"},{\"event\":\"午後の授業が思ったより難しくて、途中から理解が追いつきませんでした\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"難しい授業で理解が追いつかなかったという否定的出来事は明確ですが、成長や学びへの転換は示されていません。AIの言い換えを再利用した形でもなく、再解釈自体がないため y にはなりません。\"},{\"event\":\"帰りに雨が降ってきたのに傘を持っていなくて、かなり濡れてしまって疲れました\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"雨で濡れて疲れたという負の出来事は述べられていますが、それを別の価値や学びとして捉え直す表現はありません。したがって再フレームではなく、単なる事実の記述です。\"}],\"n_events\":3,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1028,
+   "completion_tokens": 377,
+   "total_tokens": 1405,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

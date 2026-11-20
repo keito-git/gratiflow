@@ -1,0 +1,83 @@
+{
+ "tag": "A_P9_S08",
+ "cond": "A",
+ "pid": "P9",
+ "session": 8,
+ "stored": {
+  "neg_count_reframe": 5,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "午後の課題が思ったより進まず、締め切りが近いのに手が止まってしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "課題が進まないことや手が止まることは明確な負の出来事です。しかし、これを別の意味に捉え直す表現はなく、単に状況を説明しているだけです。"
+   },
+   {
+    "event": "雨が強くなって靴が濡れ、気分が下がった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "雨で靴が濡れて気分が下がったという負の出来事・感情が述べられています。ただし、そこからの前向きな再解釈はありません。"
+   },
+   {
+    "event": "夜は疲れていて、何もする気が起きなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "疲れて何もする気が起きないのは明確なネガティブな感情・状態です。ですが、これを成長や前向きな意味に変える再解釈は示されていません。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6UO1WYfiCUH3MquXGP6Oy2mGFY",
+  "object": "chat.completion",
+  "created": 1795166510,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"午後の課題が思ったより進まず、締め切りが近いのに手が止まってしまった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"課題が進まないことや手が止まることは明確な負の出来事です。しかし、これを別の意味に捉え直す表現はなく、単に状況を説明しているだけです。\"},{\"event\":\"雨が強くなって靴が濡れ、気分が下がった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"雨で靴が濡れて気分が下がったという負の出来事・感情が述べられています。ただし、そこからの前向きな再解釈はありません。\"},{\"event\":\"夜は疲れていて、何もする気が起きなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"疲れて何もする気が起きないのは明確なネガティブな感情・状態です。ですが、これを成長や前向きな意味に変える再解釈は示されていません。\"}],\"n_events\":3,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1051,
+   "completion_tokens": 321,
+   "total_tokens": 1372,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

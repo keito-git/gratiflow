@@ -1,0 +1,23 @@
+{
+ "id": "H17",
+ "prompt": "A5",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 3,
+  "pos_count": 0,
+  "neg_count": 1,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "対象文は、過去問を公開しない決定への不満と説明要求を示しているだけで、同じ否定的出来事を前向きに捉え直す再解釈はありません。肯定的な意味づけもなく、自己生成のリフレーミング条件を満たしません。",
+  "keywords": [
+   "不満",
+   "困惑",
+   "納得できない",
+   "疑問"
+  ],
+  "summary": "過去問を公開しない決定に対して困惑と不満があり、説明を求めている状態です。"
+ },
+ "error": null
+}

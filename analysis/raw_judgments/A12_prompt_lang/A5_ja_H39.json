@@ -1,0 +1,22 @@
+{
+ "id": "H39",
+ "prompt": "A5",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 7,
+  "pos_count": 2,
+  "neg_count": 0,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "テキストには否定的な出来事や感情は含まれておらず、アイスティーを楽しんでいる肯定的な描写のみです。したがって、負の出来事を再解釈したスパontaneous reframe には当たりません。",
+  "keywords": [
+   "嬉しい",
+   "爽快",
+   "満足"
+  ],
+  "summary": "冷たくておいしいアイスティーを楽しんでいて、全体的に満足した気分です。"
+ },
+ "error": null
+}

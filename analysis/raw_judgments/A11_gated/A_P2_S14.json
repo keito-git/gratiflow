@@ -1,0 +1,110 @@
+{
+ "tag": "A_P2_S14",
+ "cond": "A",
+ "pid": "P2",
+ "session": 14,
+ "stored": {
+  "neg_count_reframe": 5,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "mid"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "ゼミの課題が思ったより進まない",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "課題が進まなかったことや焦りは明確に述べられていますが、それを前向きに捉え直す表現はありません。単なる状況説明で、再解釈もユーザー自身の新規のものではありません。"
+   },
+   {
+    "event": "資料を読んでもあまり頭に入らない",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "理解が進まずつらいという否定的状態はありますが、そこから意味を変えるような肯定的な捉え直しは示されていません。"
+   },
+   {
+    "event": "かなり焦った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "焦りという否定的感情は明示されていますが、その焦りを成長や学びに結びつける再解釈はありません。"
+   },
+   {
+    "event": "駅でも電車が遅れていて、帰るのに時間がかかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "電車遅延による負担は述べられていますが、これを別の意味に捉え直す文はありません。"
+   },
+   {
+    "event": "疲れた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "疲労という否定的状態はありますが、そこにポジティブな意味づけや銀の裏地は示されていません。"
+   },
+   {
+    "event": "家に帰ってから眠くて、勉強しようと思っていたことがほとんどできなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "予定していた勉強ができなかったという負の出来事は明確ですが、それを前向きに再解釈する要素はありません。"
+   }
+  ],
+  "n_events": 6,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1H6NQmwOdfUibCGDwxc21du7SF",
+  "object": "chat.completion",
+  "created": 1795166187,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"ゼミの課題が思ったより進まない\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"課題が進まなかったことや焦りは明確に述べられていますが、それを前向きに捉え直す表現はありません。単なる状況説明で、再解釈もユーザー自身の新規のものではありません。\"},{\"event\":\"資料を読んでもあまり頭に入らない\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"理解が進まずつらいという否定的状態はありますが、そこから意味を変えるような肯定的な捉え直しは示されていません。\"},{\"event\":\"かなり焦った\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"焦りという否定的感情は明示されていますが、その焦りを成長や学びに結びつける再解釈はありません。\"},{\"event\":\"駅でも電車が遅れていて、帰るのに時間がかかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"電車遅延による負担は述べられていますが、これを別の意味に捉え直す文はありません。\"},{\"event\":\"疲れた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"疲労という否定的状態はありますが、そこにポジティブな意味づけや銀の裏地は示されていません。\"},{\"event\":\"家に帰ってから眠くて、勉強しようと思っていたことがほとんどできなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"予定していた勉強ができなかったという負の出来事は明確ですが、それを前向きに再解釈する要素はありません。\"}],\"n_events\":6,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 899,
+   "completion_tokens": 515,
+   "total_tokens": 1414,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

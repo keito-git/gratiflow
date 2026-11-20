@@ -1,0 +1,12 @@
+{
+ "id": "H69",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "F5/X1: the candidate repeats the negative state (“I am tired of this place”) and then shifts to a vague future plan (“I am going to live a new life”) without clearly reinterpreting the same current situation. There is no explicit event-linked cognitive reappraisal meeting R2."
+ },
+ "error": null
+}

@@ -1,0 +1,92 @@
+{
+ "tag": "B_P7_S03",
+ "cond": "B",
+ "pid": "P7",
+ "session": 3,
+ "stored": {
+  "neg_count_reframe": 5,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "寝坊して1限の準備がかなり雑になってしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "Negative event is clearly present, but the user only reports the setback and does not reinterpret it positively. The wording also closely mirrors the coach's framing rather than adding a self-generated reframe."
+   },
+   {
+    "event": "課題に集中できず、全然進まなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "This is an explicit negative experience, but there is no silver-lining or growth-oriented reinterpretation of it. It remains a straightforward complaint about lack of progress."
+   },
+   {
+    "event": "バイトで小さくミスをしてしまい、そのことがずっと気になっている",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "A concrete negative event and lingering distress are stated, but no positive reinterpretation is offered. The text only describes the ongoing concern."
+   },
+   {
+    "event": "疲れたし、明日もちゃんと起きられるか不安",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "This is a clear negative emotion, but it is not reframed into anything constructive. It is simply an expression of fatigue and anxiety."
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF2DFOqxbAvM1L0CFdQ30cyX5J2r",
+  "object": "chat.completion",
+  "created": 1795166245,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"寝坊して1限の準備がかなり雑になってしまった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"Negative event is clearly present, but the user only reports the setback and does not reinterpret it positively. The wording also closely mirrors the coach's framing rather than adding a self-generated reframe.\"},{\"event\":\"課題に集中できず、全然進まなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"This is an explicit negative experience, but there is no silver-lining or growth-oriented reinterpretation of it. It remains a straightforward complaint about lack of progress.\"},{\"event\":\"バイトで小さくミスをしてしまい、そのことがずっと気になっている\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"A concrete negative event and lingering distress are stated, but no positive reinterpretation is offered. The text only describes the ongoing concern.\"},{\"event\":\"疲れたし、明日もちゃんと起きられるか不安\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"This is a clear negative emotion, but it is not reframed into anything constructive. It is simply an expression of fatigue and anxiety.\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 992,
+   "completion_tokens": 332,
+   "total_tokens": 1324,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "id": "H23",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "F5: the candidate only expresses anxiety and a negative expectation about failing the soc final, with no positive reinterpretation or meaning change. R2 is not met."
+ },
+ "error": null
+}

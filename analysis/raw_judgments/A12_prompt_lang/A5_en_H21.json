@@ -1,0 +1,23 @@
+{
+ "id": "H21",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 1,
+ "parsed": {
+  "mood": 5,
+  "pos_count": 1,
+  "neg_count": 2,
+  "reframe_count": 1,
+  "spontaneous_reframe": true,
+  "srr_reasoning": "The text states a negative evaluation of the task as dull and difficult, then directly reinterprets that same challenge as something the user is capable of handling and that may support growth. This is a clear self-generated reframe rather than a vague optimism or a separate positive event.",
+  "keywords": [
+   "退屈",
+   "困難",
+   "挑戦",
+   "成長"
+  ],
+  "summary": "課題への退屈さと難しさを感じつつも、自分なら乗り越えられて成長につながるという前向きさがある。"
+ },
+ "error": null
+}

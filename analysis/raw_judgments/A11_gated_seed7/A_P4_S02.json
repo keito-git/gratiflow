@@ -1,0 +1,92 @@
+{
+ "tag": "A_P4_S02",
+ "cond": "A",
+ "pid": "P4",
+ "session": 2,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "英語の課題が全然進まなかった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "英語課題が進まなかったという明確な負の出来事があり、それを「たまたま集中できない日だった」「こういう日もある」と捉え直しています。この表現はユーザー自身の言葉で書かれており、AIの文言の単純な繰り返しではありません。"
+   },
+   {
+    "event": "うまく進められなかったのは残念",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "残念だったという否定的感情は明示されていますが、同じ出来事を前向きに意味づける明確な再解釈はありません。後続の文は別の出来事（ゼミ資料）への言及です。"
+   },
+   {
+    "event": "ゼミの資料は少しできた",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "F5",
+    "reason": "これは英語課題の失敗とは別の出来事についての肯定的な情報です。英語課題の負の出来事そのものを意味づけ直してはいません。"
+   },
+   {
+    "event": "英語を後回しにした言い訳っぽくも感じてしまって、あまり納得しきれていない",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "自己評価としての違和感や納得のなさは示されていますが、そこから肯定的・成長的な再解釈には至っていません。むしろ再フレームへの抵抗が述べられています。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 1
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6A1q7yg85hgzzIyj36R7UxQRQB",
+  "object": "chat.completion",
+  "created": 1795166490,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"英語の課題が全然進まなかった\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"英語課題が進まなかったという明確な負の出来事があり、それを「たまたま集中できない日だった」「こういう日もある」と捉え直しています。この表現はユーザー自身の言葉で書かれており、AIの文言の単純な繰り返しではありません。\"},{\"event\":\"うまく進められなかったのは残念\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"残念だったという否定的感情は明示されていますが、同じ出来事を前向きに意味づける明確な再解釈はありません。後続の文は別の出来事（ゼミ資料）への言及です。\"},{\"event\":\"ゼミの資料は少しできた\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"F5\",\"reason\":\"これは英語課題の失敗とは別の出来事についての肯定的な情報です。英語課題の負の出来事そのものを意味づけ直してはいません。\"},{\"event\":\"英語を後回しにした言い訳っぽくも感じてしまって、あまり納得しきれていない\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"自己評価としての違和感や納得のなさは示されていますが、そこから肯定的・成長的な再解釈には至っていません。むしろ再フレームへの抵抗が述べられています。\"}],\"n_events\":4,\"y_sum\":1}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1089,
+   "completion_tokens": 433,
+   "total_tokens": 1522,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

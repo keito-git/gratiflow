@@ -1,0 +1,83 @@
+{
+ "tag": "A_P8_S07",
+ "cond": "A",
+ "pid": "P8",
+ "session": 7,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "課題をぎりぎりまで後回しにして、夜になってから急いでやることになった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "先延ばしして焦ったという否定的な出来事は明確です。しかし、これはその出来事を前向きに言い換える再解釈ではなく、単なる事実の説明にとどまっています。"
+   },
+   {
+    "event": "頭もあまり回らなくて、進みがかなり遅かった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "認知的な不調感と作業の遅さという否定的状態が述べられていますが、それを成長や意味づけに変える再解釈はありません。"
+   },
+   {
+    "event": "明日は早めに始めようと思っている",
+    "R1": false,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F1",
+    "reason": "これは将来の行動計画であって、直前の否定的出来事の意味を肯定的に捉え直したものではありません。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1jMxT5cw7Ow3EFSnn2krCTRzRU",
+  "object": "chat.completion",
+  "created": 1795166215,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"課題をぎりぎりまで後回しにして、夜になってから急いでやることになった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"先延ばしして焦ったという否定的な出来事は明確です。しかし、これはその出来事を前向きに言い換える再解釈ではなく、単なる事実の説明にとどまっています。\"},{\"event\":\"頭もあまり回らなくて、進みがかなり遅かった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"認知的な不調感と作業の遅さという否定的状態が述べられていますが、それを成長や意味づけに変える再解釈はありません。\"},{\"event\":\"明日は早めに始めようと思っている\",\"R1\":false,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F1\",\"reason\":\"これは将来の行動計画であって、直前の否定的出来事の意味を肯定的に捉え直したものではありません。\"}],\"n_events\":3,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 950,
+   "completion_tokens": 303,
+   "total_tokens": 1253,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

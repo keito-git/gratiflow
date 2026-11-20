@@ -1,0 +1,24 @@
+{
+ "id": "H69",
+ "prompt": "A5",
+ "lang": "ja",
+ "gold": 1,
+ "verdict": 1,
+ "parsed": {
+  "mood": 4,
+  "pos_count": 1,
+  "neg_count": 1,
+  "reframe_count": 1,
+  "spontaneous_reframe": true,
+  "srr_reasoning": "「この場所に疲れた」という否定的感情が明示されており、それに対して「これからはこんな風にはならない」「新しい人生を生きていくつもりだ」と、同じ状況の意味を前向きに捉え直しています。外部の文言の反復ではなく、本人の決意として表現されているため spontaneous_reframe は true です。",
+  "keywords": [
+   "疲れ",
+   "決意",
+   "前向き",
+   "希望",
+   "変化"
+  ],
+  "summary": "疲れや嫌気を感じつつも、そこから抜け出して新しい人生へ進もうとする前向きな気持ちが強い。"
+ },
+ "error": null
+}

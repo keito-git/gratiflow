@@ -1,0 +1,23 @@
+{
+ "id": "H25",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 4,
+  "pos_count": 0,
+  "neg_count": 1,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The text only indicates a negative experience at the doctor's office and does not include any deliberate reinterpretation of that event. There is no clear positive or growth-oriented reframe, so the rubric is not met.",
+  "keywords": [
+   "落ち込み",
+   "不安",
+   "疲れ",
+   "つらい"
+  ],
+  "summary": "診察室での出来事を振り返って、やや落ち込んでいる様子がうかがえる。"
+ },
+ "error": null
+}

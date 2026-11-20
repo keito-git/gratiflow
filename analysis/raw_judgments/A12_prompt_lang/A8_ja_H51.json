@@ -1,0 +1,12 @@
+{
+ "id": "H51",
+ "prompt": "A8",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "F5: the text only expresses negative fatigue, confusion, and sleep deprivation with no positive reinterpretation or meaning shift. R2 is not met, and there is no evidence of self-generated reframing."
+ },
+ "error": null
+}

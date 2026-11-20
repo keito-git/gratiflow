@@ -1,0 +1,92 @@
+{
+ "tag": "B_P10_S09",
+ "cond": "B",
+ "pid": "P10",
+ "session": 9,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "発表準備がまだ全然終わっていない",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "発表準備が未完了というネガティブな状況は明示されていますが、それを前向きに捉え直す表現はありません。AIの例をなぞるような再解釈も見られません。"
+   },
+   {
+    "event": "資料に足りない部分が多く、またやり直しになった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "不足が多く再作業になったという否定的な出来事は述べられていますが、成長や学びとしての再解釈はありません。単なる事実の列挙です。"
+   },
+   {
+    "event": "夕方に送ったメッセージの返事がなかなか来ない",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "返事が来ないことへの気がかりは明確ですが、それを相手の事情などで捉え直すような再解釈はしていません。以前のAIの見方を自分の言葉で採用した形でもありません。"
+   },
+   {
+    "event": "レポートを少し進められた後の焦りが強く残った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "焦りが残ったという否定的感情はありますが、その焦りの意味を前向きに変換する再解釈はありません。むしろネガティブ感情が強かったことを述べているだけです。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF2S3uY93dFtfwYBCjMhVohv6My4",
+  "object": "chat.completion",
+  "created": 1795166260,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"発表準備がまだ全然終わっていない\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"発表準備が未完了というネガティブな状況は明示されていますが、それを前向きに捉え直す表現はありません。AIの例をなぞるような再解釈も見られません。\"\n    },\n    {\n      \"event\": \"資料に足りない部分が多く、またやり直しになった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"不足が多く再作業になったという否定的な出来事は述べられていますが、成長や学びとしての再解釈はありません。単なる事実の列挙です。\"\n    },\n    {\n      \"event\": \"夕方に送ったメッセージの返事がなかなか来ない\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"返事が来ないことへの気がかりは明確ですが、それを相手の事情などで捉え直すような再解釈はしていません。以前のAIの見方を自分の言葉で採用した形でもありません。\"\n    },\n    {\n      \"event\": \"レポートを少し進められた後の焦りが強く残った\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"焦りが残ったという否定的感情はありますが、その焦りの意味を前向きに変換する再解釈はありません。むしろネガティブ感情が強かったことを述べているだけです。\"\n    }\n  ],\n  \"n_events\": 4,\n  \"y_sum\": 0\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1030,
+   "completion_tokens": 526,
+   "total_tokens": 1556,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

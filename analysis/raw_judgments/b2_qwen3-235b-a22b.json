@@ -1,0 +1,1826 @@
+[
+  {
+    "key": "adaptive-fading|P1|S01",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーはレポートの進捗不足、眠気、焦りといった負の出来事を述べているが、それらを前向きに再解釈する表現は含まれていない。AIの示唆を受けても、独自の再評価を生成していない。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 0,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーはレポートの進捗不足、眠気、焦りといった負の出来事を述べているが、それらを前向きに再解釈する表現は含まれていない。AIの示唆を受けても、独自の再評価を生成していない。\",\n  \"keywords\": [\"焦り\", \"眠気\", \"集中できず\", \"進まず\", \"締め切り\"],\n  \"summary\": \"締め切りの近いレポートが進まず、焦りと眠気で苦しんでいる様子がうかがえる。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P1|S02",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは負の出来事（レポートの遅れ、焦り、集中できない）を述べているが、それに対する再解釈や前向きな意味づけを自発的に示していない。AIが提示したリフレームを参照しているわけでもないが、独自のリフレームも生成していない。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 1,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは負の出来事（レポートの遅れ、焦り、集中できない）を述べているが、それに対する再解釈や前向きな意味づけを自発的に示していない。AIが提示したリフレームを参照しているわけでもないが、独自のリフレームも生成していない。\",\n  \"keywords\": [\"焦り\", \"しんどさ\", \"集中できない\", \"進まず\", \"気になって\"],\n  \"summary\": \"課題の進み具合に焦りを感じ、そのことで気持ちが乱れていたようだ。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P1|S03",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "The user restates negative events (poor test performance, lack of umbrella) and mentions a neutral overall day, but does not reinterpret any negative event into a positive or growth-oriented perspective. No reframe is present.",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 2,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"The user restates negative events (poor test performance, lack of umbrella) and mentions a neutral overall day, but does not reinterpret any negative event into a positive or growth-oriented perspective. No reframe is present.\",\n  \"keywords\": [\"焦りました\", \"面倒\", \"普通\", \"できなくて\", \"足りなくて\"],\n  \"summary\": \"今日はうまくいかなかった出来事に焦点が当たっており、前向きな再解釈は見られない。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P1|S04",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは負の出来事（提出期限の勘違い、レポート未完成、焦り）を述べているが、それに対する前向きな再解釈や意味づけが見られない。AIが示したリフレームを踏まえている可能性があるが、ユーザー自身による具体的な再評価は含まれていない。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 1,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは負の出来事（提出期限の勘違い、レポート未完成、焦り）を述べているが、それに対する前向きな再解釈や意味づけが見られない。AIが示したリフレームを踏まえている可能性があるが、ユーザー自身による具体的な再評価は含まれていない。\",\n  \"keywords\": [\"焦り\", \"どうしよう\", \"まだ半分\", \"終わっていない\", \"やらなければ\"],\n  \"summary\": \"提出期限の勘違いに気づき不安を感じており、進捗の遅れに対するプレッシャーが強い状態です。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P1|S06",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは電車の遅延による負担を繰り返し述べているが、その負の出来事に対して独自の前向きな再解釈を行っていない。AIが示した再フレームを模倣または内面化した形跡はなく、R2（意味の転換）とR3（自発性）を満たしていない。",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 0,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは電車の遅延による負担を繰り返し述べているが、その負の出来事に対して独自の前向きな再解釈を行っていない。AIが示した再フレームを模倣または内面化した形跡はなく、R2（意味の転換）とR3（自発性）を満たしていない。\",\n  \"keywords\": [\"疲れました\", \"待たされました\", \"予定がずれた\"],\n  \"summary\": \"電車の遅延による疲労や予定のずれに焦点が当たり、ポジティブな再解釈が見られないため、やや落ち込んだ感情が残っている。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P1|S07",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーはAIの提案を受けて出来事を記述しているが、電車の遅延という負の出来事に対して、それを再解釈する独自の前向きな意味づけ（R2）が見られない。したがってR3も満たされず、spontaneous_reframeはfalse。",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 1,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーはAIの提案を受けて出来事を記述しているが、電車の遅延という負の出来事に対して、それを再解釈する独自の前向きな意味づけ（R2）が見られない。したがってR3も満たされず、spontaneous_reframeはfalse。\",\n  \"keywords\": [\"疲れた\", \"ぐったり\", \"遅れ\", \"わかりやすかった\"],\n  \"summary\": \"授業の理解は進んだが、帰宅時の電車の遅延で疲れが蓄積し、消耗した一日だったと感じている。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P1|S08",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは複数のネガティブな出来事（授業での失敗、課題の進捗不良、落ち込み）を述べており、それらに対して独自の意味づけや前向きな再解釈を行っていない。AIが示したリフレーム例を踏まえているが、それを模倣して自分の言葉で言い換えることに成功していないため、R2とR3が不満足。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 3,\n  \"neg_count\": 4,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは複数のネガティブな出来事（授業での失敗、課題の進捗不良、落ち込み）を述べており、それらに対して独自の意味づけや前向きな再解釈を行っていない。AIが示したリフレーム例を踏まえているが、それを模倣して自分の言葉で言い換えることに成功していないため、R2とR3が不満足。\",\n  \"keywords\": [\"恥ずかしい\", \"落ち込んだ\", \"うまくいかない\", \"集中できない\", \"しんどい\", \"進まなかった\"],\n  \"summary\": \"今日は気分の軽さや友人とのやり取りといった良い面もあったが、全体としては上手くいかなかったことへの後悔や無力感が強く残った一日だったと感じている。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P1|S09",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 0,
+    "reasoning": "The user mentions both negative events (report not progressing, fatigue, anxiety) and some positive aspects (slightly better class and lunch break), but does not reinterpret any negative event in a positive or growth-oriented way. There is no deliberate cognitive reframing of a negative into a new meaning; the positives are listed separately, not as a reinterpretation of the negatives.",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 3,\n  \"neg_count\": 4,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"The user mentions both negative events (report not progressing, fatigue, anxiety) and some positive aspects (slightly better class and lunch break), but does not reinterpret any negative event in a positive or growth-oriented way. There is no deliberate cognitive reframing of a negative into a new meaning; the positives are listed separately, not as a reinterpretation of the negatives.\",\n  \"keywords\": [\"焦り\", \"疲れて\", \"気になって\", \"進んでいなくて\", \"落ち着きませんでした\", \"良かった\"],\n  \"summary\": \"レポートの進みのなさや疲労感に焦りと不安を感じており、わずかな良い出来事があっても全体的に落ち着かない気持ちが続いている。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P1|S10",
+    "spontaneous": true,
+    "neg_count": 3,
+    "reframe_count": 2,
+    "reasoning": "ユーザーは『レポートが進んでいない』という負の出来事（R1）に対して、『資料を少し集められた』『完全に止まっていない』と前向きに再解釈し（R2）、AIの提案とは異なる独自の言葉で『巻き返せるきっかけ』『少し前に進めた日』と意味づけている（R3）。条件R1-R3すべてを満たす。",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 4,\n  \"neg_count\": 3,\n  \"reframe_count\": 2,\n  \"spontaneous_reframe\": true,\n  \"srr_reasoning\": \"ユーザーは『レポートが進んでいない』という負の出来事（R1）に対して、『資料を少し集められた』『完全に止まっていない』と前向きに再解釈し（R2）、AIの提案とは異なる独自の言葉で『巻き返せるきっかけ』『少し前に進めた日』と意味づけている（R3）。条件R1-R3すべてを満たす。\",\n  \"keywords\": [\"焦り\", \"不安\", \"進めた\", \"きっかけ\", \"大丈夫\", \"前向き\"],\n  \"summary\": \"焦りや不安を感じつつも、小さな進捗を前向きに捉えようとする意識的な再評価が見られる。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P1|S11",
+    "spontaneous": true,
+    "neg_count": 3,
+    "reframe_count": 1,
+    "reasoning": "ユーザーは『発表準備が遅れている』という負の出来事（R1）に対して、『ちゃんと考えすぎているから』という前向きな再解釈を行い（R2）、その再解釈はAIの問いかけに応じて自発的に生成されたもので、AIの言葉をそのまま繰り返していない（R3）。したがって、spontaneous_reframeは真。",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 2,\n  \"neg_count\": 3,\n  \"reframe_count\": 1,\n  \"spontaneous_reframe\": true,\n  \"srr_reasoning\": \"ユーザーは『発表準備が遅れている』という負の出来事（R1）に対して、『ちゃんと考えすぎているから』という前向きな再解釈を行い（R2）、その再解釈はAIの問いかけに応じて自発的に生成されたもので、AIの言葉をそのまま繰り返していない（R3）。したがって、spontaneous_reframeは真。\",\n  \"keywords\": [\"不安\", \"考えすぎ\", \"無駄じゃなかった\", \"少しずつ\", \"明日\"],\n  \"summary\": \"不安を感じながらも、遅れを前向きに捉えようとする努力が見られるが、確信には至っていない。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P1|S12",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 1,
+    "reasoning": "ユーザーは『寝坊した』という負の出来事に対して『朝に少し余裕を持って動く練習になったと思えば…』と一部再評価を試みているが、『言えなくもないけど、正直かなり無理やりな気もします』と自らその再評価を否定しており、真に自発的・肯定的な再構成が成立していないと判断される。したがってR2（意味の変容）が満たされていない。",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 3,\n  \"neg_count\": 3,\n  \"reframe_count\": 1,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは『寝坊した』という負の出来事に対して『朝に少し余裕を持って動く練習になったと思えば…』と一部再評価を試みているが、『言えなくもないけど、正直かなり無理やりな気もします』と自らその再評価を否定しており、真に自発的・肯定的な再構成が成立していないと判断される。したがってR2（意味の変容）が満たされていない。\",\n  \"keywords\": [\"寝坊\", \"反省\", \"落ち着いていた\", \"手をつけられた\", \"集中\", \"無理やり\"],\n  \"summary\": \"否定的な出来事に対して無理に前向きな見方を試みているが、心から納得できていないもどかしさを感じている。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P1|S14",
+    "spontaneous": true,
+    "neg_count": 3,
+    "reframe_count": 2,
+    "reasoning": "ユーザーはバイトのミスという負の出来事（R1）に対して、それが『次に気をつける点が見えた』という前向きな意味づけに再解釈しており（R2）、その表現は自然でAIの問いかけに応じた自発的な思考（R3）と判断される。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 3,\n  \"neg_count\": 3,\n  \"reframe_count\": 2,\n  \"spontaneous_reframe\": true,\n  \"srr_reasoning\": \"ユーザーはバイトのミスという負の出来事（R1）に対して、それが『次に気をつける点が見えた』という前向きな意味づけに再解釈しており（R2）、その表現は自然でAIの問いかけに応じた自発的な思考（R3）と判断される。\",\n  \"keywords\": [\"落ち込み\", \"失敗\", \"前進\", \"気をつけ\", \"やりきれた\", \"きっかけ\"],\n  \"summary\": \"失敗による落ち込みを感じつつも、そこから学びを得たと捉えることで前向きな意味づけを試みている。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P2|S01",
+    "spontaneous": false,
+    "neg_count": 5,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは否定的な出来事（締め切りの勘違い、理解の困難、雨に濡れた）を述べているが、それらに対する再解釈や前向きな意味づけを行っていない。AIの提案を受けた後の記述も、出来事の列挙にとどまり、自発的なリフレームが見られない。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 3,\n  \"neg_count\": 5,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは否定的な出来事（締め切りの勘違い、理解の困難、雨に濡れた）を述べているが、それらに対する再解釈や前向きな意味づけを行っていない。AIの提案を受けた後の記述も、出来事の列挙にとどまり、自発的なリフレームが見られない。\",\n  \"keywords\": [\"眠い\", \"焦る\", \"わからない\", \"疲れ\", \"濡れる\", \"しんどい\"],\n  \"summary\": \"今日は授業出席や友人との交流など前向きな面もあったが、全体的に課題のプレッシャーや体調不良による消耗感が強い一日だった。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P2|S02",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは負の出来事（集中できない、課題が進まない、だるい、後回し）を列挙しているが、それらに対する意味づけの転換や前向きな再解釈が見られない。AIからの提案を受けた後の記述であるが、再フレームを独自に生成していない。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 1,\n  \"neg_count\": 4,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは負の出来事（集中できない、課題が進まない、だるい、後回し）を列挙しているが、それらに対する意味づけの転換や前向きな再解釈が見られない。AIからの提案を受けた後の記述であるが、再フレームを独自に生成していない。\",\n  \"keywords\": [\"だるい\", \"不安\", \"集中できず\", \"後回し\", \"進まず\"],\n  \"summary\": \"疲れからか授業や課題に集中できず、やりきれない気持ちを抱えている。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P2|S03",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 2,
+    "reasoning": "ユーザーは否定的な出来事（課題が進まない、先生のコメントが多い）に対して、友達の助けで理解できたことやコメントが多いことが改善につながる可能性があるという再評価を試みているが、言葉に『たぶん』『と思いたいけど、正直まだあまりしっくりきません』とあり、再評価が自発的・確信を持って行われたとは認めがたい。R3（ユーザー自身による再評価の証拠）が不十分。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 2,\n  \"neg_count\": 3,\n  \"reframe_count\": 2,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは否定的な出来事（課題が進まない、先生のコメントが多い）に対して、友達の助けで理解できたことやコメントが多いことが改善につながる可能性があるという再評価を試みているが、言葉に『たぶん』『と思いたいけど、正直まだあまりしっくりきません』とあり、再評価が自発的・確信を持って行われたとは認めがたい。R3（ユーザー自身による再評価の証拠）が不十分。\",\n  \"keywords\": [\"落ち込み\", \"焦り\", \"向いてない\", \"理解できた\", \"改善\", \"しっくりこない\"],\n  \"summary\": \"課題の進みのなさや先生のコメントに落ち込みと焦りを感じており、一部前向きな見方も試みたが、心から納得できていないもどかしさがある。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P2|S04",
+    "spontaneous": true,
+    "neg_count": 4,
+    "reframe_count": 2,
+    "reasoning": "ユーザーは『授業が入らなかった』『課題が進まなかった』という否定的な出来事（R1）に対して、『準備期間かもしれない』『机には向かったので何もしていないよりはましだった』と意味を前向きに再解釈しており（R2）、その表現はAIの提案とは異なる独自の言語で表されており、自発性が確認できる（R3）。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 3,\n  \"neg_count\": 4,\n  \"reframe_count\": 2,\n  \"spontaneous_reframe\": true,\n  \"srr_reasoning\": \"ユーザーは『授業が入らなかった』『課題が進まなかった』という否定的な出来事（R1）に対して、『準備期間かもしれない』『机には向かったので何もしていないよりはましだった』と意味を前向きに再解釈しており（R2）、その表現はAIの提案とは異なる独自の言語で表されており、自発性が確認できる（R3）。\",\n  \"keywords\": [\"うまくいかなかった\", \"ましだった\", \"無駄ではなかった\", \"言い聞かせ\", \"準備期間\", \"進まない\"],\n  \"summary\": \"否定的な一日と感じつつも、自分なりに前向きな意味づけを試みている。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P2|S05",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "The user describes negative events (forgetting deadline, low progress, fatigue) but does not offer any positive reinterpretation or growth-oriented perspective on them. The AI's suggestion of a reframe is not adopted by the user.",
+    "raw": "{\n  \"mood\": 3,\n  \"pos_count\": 0,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"The user describes negative events (forgetting deadline, low progress, fatigue) but does not offer any positive reinterpretation or growth-oriented perspective on them. The AI's suggestion of a reframe is not adopted by the user.\",\n  \"keywords\": [\"焦り\", \"進みが少ない\", \"疲れている\"],\n  \"summary\": \"締め切りの失念や課題の遅れに焦りを感じ、疲労から休息を望んでいる。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P2|S06",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは『時間が足りない』『集中できない』『うまくいかない』といった否定的な出来事を述べているが、それらを自ら再解釈して前向きな意味に転換する記述は存在しない。AIの質問に対して「うまくいっていた点」を問われているにもかかわらず、肯定的な振り返りを行っていない。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 1,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは『時間が足りない』『集中できない』『うまくいかない』といった否定的な出来事を述べているが、それらを自ら再解釈して前向きな意味に転換する記述は存在しない。AIの質問に対して「うまくいっていた点」を問われているにもかかわらず、肯定的な振り返りを行っていない。\",\n  \"keywords\": [\"焦り\", \"集中できず\", \"進まず\", \"しんどい\", \"うまくいかず\"],\n  \"summary\": \"焦りや集中力の欠如を感じ、課題が進まなかったことにストレスを感じている。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P2|S07",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは授業の理解不足、ノートの未完成、課題の遅延、レポートの締め切りという複数のネガティブイベントを述べているが、それらに対するポジティブな再解釈や意味づけを行っていない。AIの質問に対して回答する形で書かれたものであり、リフレームの試みは見られない。",
+    "raw": "{\n  \"mood\": 3,\n  \"pos_count\": 0,\n  \"neg_count\": 4,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは授業の理解不足、ノートの未完成、課題の遅延、レポートの締め切りという複数のネガティブイベントを述べているが、それらに対するポジティブな再解釈や意味づけを行っていない。AIの質問に対して回答する形で書かれたものであり、リフレームの試みは見られない。\",\n  \"keywords\": [\"焦り\", \"分かりにくい\", \"進まない\", \"重い\", \"締め切り\"],\n  \"summary\": \"今日は学習面での遅れや理解不足から強い不安と重苦しい気分を感じている。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P2|S08",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 1,
+    "reasoning": "The user rephrases a negative event (report not progressing) with a partial positive reinterpretation (reviewing materials as a foundation), but the reframe closely echoes the AI's prior suggestion that 'reviewing materials could be a foundation for next steps,' failing condition R3 of independent generation.",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 2,\n  \"neg_count\": 3,\n  \"reframe_count\": 1,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"The user rephrases a negative event (report not progressing) with a partial positive reinterpretation (reviewing materials as a foundation), but the reframe closely echoes the AI's prior suggestion that 'reviewing materials could be a foundation for next steps,' failing condition R3 of independent generation.\",\n  \"keywords\": [\"だめ\", \"しんどかった\", \"安心感\", \"回復\", \"つながる\"],\n  \"summary\": \"レポートの進捗の遅れに落ち込みながらも、資料の確認が次に繋がるかもしれないと考え始めたが、自発的な認知の再評価とは認めにくい。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P2|S09",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 0,
+    "reasoning": "The user describes multiple negative events and feelings (e.g., fatigue, lack of concentration, uncompleted tasks) but does not offer any reinterpretation of these events in a positive or growth-oriented way. There is no evidence of a self-generated reframe.",
+    "raw": "{\n  \"mood\": 3,\n  \"pos_count\": 0,\n  \"neg_count\": 4,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"The user describes multiple negative events and feelings (e.g., fatigue, lack of concentration, uncompleted tasks) but does not offer any reinterpretation of these events in a positive or growth-oriented way. There is no evidence of a self-generated reframe.\",\n  \"keywords\": [\"だるい\", \"不安\", \"集中できず\", \"進まない\", \"手につかない\"],\n  \"summary\": \"今日はだるさや不安が強く、課題も進まずに落ち込んだ気分が続いている。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P2|S10",
+    "spontaneous": false,
+    "neg_count": 5,
+    "reframe_count": 0,
+    "reasoning": "The user lists multiple negative events and emotions but does not provide any deliberate reinterpretation that transforms a negative event into a positive or growth-oriented perspective. There is no evidence of self-generated reframing.",
+    "raw": "{\n  \"mood\": 3,\n  \"pos_count\": 0,\n  \"neg_count\": 5,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"The user lists multiple negative events and emotions but does not provide any deliberate reinterpretation that transforms a negative event into a positive or growth-oriented perspective. There is no evidence of self-generated reframing.\",\n  \"keywords\": [\"バタバタ\", \"しんどさ\", \"集中が切れ\", \"焦り\", \"落ち込み\"],\n  \"summary\": \"今日は忙しさと失敗感が重なり、感情的に疲弊している様子です。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P2|S11",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 0,
+    "reasoning": "The user describes multiple negative experiences but does not offer any reinterpretation of these events in a positive or growth-oriented way. There is no evidence of a self-generated reframe connecting a negative event to a positive meaning.",
+    "raw": "{\n  \"mood\": 3,\n  \"pos_count\": 0,\n  \"neg_count\": 4,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"The user describes multiple negative experiences but does not offer any reinterpretation of these events in a positive or growth-oriented way. There is no evidence of a self-generated reframe connecting a negative event to a positive meaning.\",\n  \"keywords\": [\"うまくいかなかった\", \"集中できなくて\", \"焦りました\", \"整理できていません\"],\n  \"summary\": \"今日は全体的にうまくいかず、不安や焦りを感じている様子です。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P2|S12",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは締め切りの早さや集中できないことなどの負の出来事を挙げているが、それらを前向きに再解釈する表現はなく、AIが示唆した視点（早めに情報を知れた、気分切り替え）を自発的に取り入れた形跡もない。したがってR2とR3が満たされておらず、自発的リフレームとは言えない。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 1,\n  \"neg_count\": 4,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは締め切りの早さや集中できないことなどの負の出来事を挙げているが、それらを前向きに再解釈する表現はなく、AIが示唆した視点（早めに情報を知れた、気分切り替え）を自発的に取り入れた形跡もない。したがってR2とR3が満たされておらず、自発的リフレームとは言えない。\",\n  \"keywords\": [\"焦り\", \"進みませんでした\", \"うまくいかなかった\", \"予定どおり\", \"集中\"],\n  \"summary\": \"締め切りの早さや集中力の低下に焦りを感じ、計画通りに進まなかったことに対してストレスを抱えている。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P2|S13",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 1,
+    "reasoning": "ユーザーは『レポートがまとまっていない』という負の出来事に対して、『まだ途中だから』という解釈を試みているが、これはAIの前回の提案『まだ整える余地が見えている段階』と内容が類似しており、自発的な再構成ではなく、AIのフレームを繰り返していると判断される（F3）。したがって、spontaneous_reframeはfalse。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 2,\n  \"neg_count\": 3,\n  \"reframe_count\": 1,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは『レポートがまとまっていない』という負の出来事に対して、『まだ途中だから』という解釈を試みているが、これはAIの前回の提案『まだ整える余地が見えている段階』と内容が類似しており、自発的な再構成ではなく、AIのフレームを繰り返していると判断される（F3）。したがって、spontaneous_reframeはfalse。\",\n  \"keywords\": [\"落ち込む\", \"全然できてない\", \"不安\", \"思う\", \"少しずつ\"],\n  \"summary\": \"レポートの未完成に不安を感じながらも、前向きに進もうとする気持ちが見られるが、否定的な自己評価が強い。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P2|S14",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 0,
+    "reasoning": "ユーザーはゼミ課題の停滞、電車の遅延、帰宅後の眠気といった複数の負の出来事を報告しているが、それらに対する再解釈や前向きな意味づけが見られない。AIの前回の応答で示された『見方を変える』という提案を受けてはいるが、ユーザー自身による具体的な再フレームは含まれていない。",
+    "raw": "{\n  \"mood\": 3,\n  \"pos_count\": 1,\n  \"neg_count\": 4,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーはゼミ課題の停滞、電車の遅延、帰宅後の眠気といった複数の負の出来事を報告しているが、それらに対する再解釈や前向きな意味づけが見られない。AIの前回の応答で示された『見方を変える』という提案を受けてはいるが、ユーザー自身による具体的な再フレームは含まれていない。\",\n  \"keywords\": [\"焦り\", \"疲れた\", \"進まない\", \"眠気\", \"遅延\"],\n  \"summary\": \"課題の進捗不振や電車の遅延により強い焦りと疲労を感じており、感情的に沈んでいる。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P3|S01",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは否定的な出来事（緊張、言葉が詰まる、気になり続ける）を述べているが、それらを前向きに再解釈する表現がない。AIの提案を受けた後の記述も、否定的体験の継続として述べており、独自の再評価（R2）が見られない。",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 3,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは否定的な出来事（緊張、言葉が詰まる、気になり続ける）を述べているが、それらを前向きに再解釈する表現がない。AIの提案を受けた後の記述も、否定的体験の継続として述べており、独自の再評価（R2）が見られない。\",\n  \"keywords\": [\"緊張\", \"言葉が詰まる\", \"気になる\", \"落ち着かない\", \"うまく話せない\", \"不安\"],\n  \"summary\": \"発表時の緊張や失敗感が強く残り、心が落ち着かない一日だったと感じている。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P3|S02",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは英語の課題が終わらなかったこと、集中できなかったこと、疲れていたことという負の出来事を述べているが、それらを前向きに再解釈する表現は含まれていない。再フレームの試みはなく、AIの促しに対して負の状態の説明を続けているにとどまる。",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 0,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは英語の課題が終わらなかったこと、集中できなかったこと、疲れていたことという負の出来事を述べているが、それらを前向きに再解釈する表現は含まれていない。再フレームの試みはなく、AIの促しに対して負の状態の説明を続けているにとどまる。\",\n  \"keywords\": [\"疲れた\", \"眠い\", \"集中できない\", \"終わらなかった\", \"時間がかかった\", \"進みたい\"],\n  \"summary\": \"体と心の疲労から課題が完遂できず、やりたい気持ちと現実のギャップに葛藤している様子がうかがえる。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P3|S03",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 0,
+    "reasoning": "The user describes multiple negative events (nervousness during presentation, lack of study time, difficulty with report, feeling tired) but does not offer any deliberate reinterpretation that transforms a negative event into a positive or growth-oriented perspective. There is no evidence of self-generated reframing.",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 0,\n  \"neg_count\": 4,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"The user describes multiple negative events (nervousness during presentation, lack of study time, difficulty with report, feeling tired) but does not offer any deliberate reinterpretation that transforms a negative event into a positive or growth-oriented perspective. There is no evidence of self-generated reframing.\",\n  \"keywords\": [\"緊張\", \"疲れた\", \"うまく話せたか不安\", \"勉強時間取れなかった\", \"内容がまとまらなくて\"],\n  \"summary\": \"今日は多くの課題を感じ、疲れや不安が強い一日だった。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P3|S04",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは負の出来事（課題未完了、時間不足、疲れ）を述べているが、それらを前向きに再解釈する表現はなく、AIが示したリフレームを踏まえても自分の言葉で意味を転換していない。したがってR2（再解釈）とR3（自発性）が欠けている。",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 1,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは負の出来事（課題未完了、時間不足、疲れ）を述べているが、それらを前向きに再解釈する表現はなく、AIが示したリフレームを踏まえても自分の言葉で意味を転換していない。したがってR2（再解釈）とR3（自発性）が欠けている。\",\n  \"keywords\": [\"疲れ\", \"焦り\", \"未完了\", \"時間不足\", \"課題\"],\n  \"summary\": \"課題の進みの遅さや時間の不足を感じて疲れたという感情が中心で、前向きな再評価は見られない。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P3|S05",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "The user describes negative events (getting wet, ruined belongings, ending the day on a low note) and acknowledges prior positive achievements (class performance, progress on report), but does not actively reinterpret the negative event in a way that transforms its meaning. The reflection remains descriptive rather than reframing the rain as beneficial or growth-oriented.",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 2,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"The user describes negative events (getting wet, ruined belongings, ending the day on a low note) and acknowledges prior positive achievements (class performance, progress on report), but does not actively reinterpret the negative event in a way that transforms its meaning. The reflection remains descriptive rather than reframing the rain as beneficial or growth-oriented.\",\n  \"keywords\": [\"残念\", \"気分が下がる\", \"びしょびしょ\", \"服\", \"荷物\"],\n  \"summary\": \"雨に濡れたことによって、終わり際の気分が大きく低下したと感じている。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P3|S06",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "The user acknowledges both positive and negative aspects of the day but does not reinterpret any specific negative event as a positive or growth-oriented experience. There is no clear transformation of meaning from negative to positive for the same event, so R2 (deliberate reinterpretation) is not met.",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 3,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"The user acknowledges both positive and negative aspects of the day but does not reinterpret any specific negative event as a positive or growth-oriented experience. There is no clear transformation of meaning from negative to positive for the same event, so R2 (deliberate reinterpretation) is not met.\",\n  \"keywords\": [\"疲れました\", \"楽しかった\", \"焦ったり\", \"落ち着いたり\", \"残っています\"],\n  \"summary\": \"今日は良い出来事と不安定な気持ちが混ざった一日で、心が少しずつ揺れ動いていました。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P3|S07",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "The user describes multiple negative experiences (difficulty in lecture, missed notes, lingering lack of understanding) but does not offer any positive reinterpretation or cognitive reframing of these events. There is no evidence of R2 (deliberate reinterpretation into a growth-oriented perspective).",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 0,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"The user describes multiple negative experiences (difficulty in lecture, missed notes, lingering lack of understanding) but does not offer any positive reinterpretation or cognitive reframing of these events. There is no evidence of R2 (deliberate reinterpretation into a growth-oriented perspective).\",\n  \"keywords\": [\"難しくて\", \"追いつけませんでした\", \"取りこぼして\", \"時間がかかりました\", \"理解できていない\", \"大変でした\"],\n  \"summary\": \"午後の講義についての理解不足とノートの取りこぼしにより、不安や負担を感じている様子がうかがえる。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P3|S08",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 0,
+    "reasoning": "The user describes several negative experiences (nervousness, difficulty speaking, limited time with friends, incomplete tasks) without offering any positive reinterpretation or cognitive reframing of these events. There is no evidence of R2 (deliberate reinterpretation into a growth-oriented perspective).",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 0,\n  \"neg_count\": 4,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"The user describes several negative experiences (nervousness, difficulty speaking, limited time with friends, incomplete tasks) without offering any positive reinterpretation or cognitive reframing of these events. There is no evidence of R2 (deliberate reinterpretation into a growth-oriented perspective).\",\n  \"keywords\": [\"緊張\", \"うまく言えない\", \"迷う\", \"あまり取れませんでした\", \"少しだけ\"],\n  \"summary\": \"今日はうまくいかなかった点に焦点が当たっており、前向きな再評価は見られない。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P3|S10",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは締め切りの勘違いによる焦りや疲労を繰り返し述べており、R2（明確な前向きな再解釈）とR3（自発的なリフレーム）を満たしていない。AIが示したリフレームを踏まえている可能性が高く、F3に該当する恐れもある。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 1,\n  \"neg_count\": 4,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは締め切りの勘違いによる焦りや疲労を繰り返し述べており、R2（明確な前向きな再解釈）とR3（自発的なリフレーム）を満たしていない。AIが示したリフレームを踏まえている可能性が高く、F3に該当する恐れもある。\",\n  \"keywords\": [\"焦る\", \"疲れる\", \"バタバタ\", \"失敗\", \"混乱\"],\n  \"summary\": \"締め切りの勘違いにより強い焦りと疲労を感じており、感情的に混乱している様子がうかがえる。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P3|S11",
+    "spontaneous": true,
+    "neg_count": 2,
+    "reframe_count": 2,
+    "reasoning": "ユーザーは『緊張した』『うまくいかなかった』という否定的な出来事（R1）に対して、『少しずつ慣れてきているのかもしれない』『積み重ねが後で効いてくる気がする』と、同じ出来事を成長や継続の視点に再解釈しており（R2）、その表現はAIの提案を踏まえつつも、独自の言葉と思考で展開されている（R3）。",
+    "raw": "{\n  \"mood\": 7,\n  \"pos_count\": 4,\n  \"neg_count\": 2,\n  \"reframe_count\": 2,\n  \"spontaneous_reframe\": true,\n  \"srr_reasoning\": \"ユーザーは『緊張した』『うまくいかなかった』という否定的な出来事（R1）に対して、『少しずつ慣れてきているのかもしれない』『積み重ねが後で効いてくる気がする』と、同じ出来事を成長や継続の視点に再解釈しており（R2）、その表現はAIの提案を踏まえつつも、独自の言葉と思考で展開されている（R3）。\",\n  \"keywords\": [\"緊張\", \"自信\", \"積み重ね\", \"成長\", \"不安\", \"前向き\"],\n  \"summary\": \"緊張や不安があったものの、少しずつ成長しているという前向きな再評価を通じて、自信を感じ取っている。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P3|S12",
+    "spontaneous": true,
+    "neg_count": 3,
+    "reframe_count": 2,
+    "reasoning": "ユーザーは『ゼミの準備が遅い』という負の事実（R1）に対して、『進められたからやらないよりはよかった』『練習の途中だから続けることが大事』と意味を前向きに再解釈しており（R2）、その表現は自然で、AIの指示に応じた自発的な思考（R3）と判断される。",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 3,\n  \"neg_count\": 3,\n  \"reframe_count\": 2,\n  \"spontaneous_reframe\": true,\n  \"srr_reasoning\": \"ユーザーは『ゼミの準備が遅い』という負の事実（R1）に対して、『進められたからやらないよりはよかった』『練習の途中だから続けることが大事』と意味を前向きに再解釈しており（R2）、その表現は自然で、AIの指示に応じた自発的な思考（R3）と判断される。\",\n  \"keywords\": [\"遅い\", \"よかった\", \"意識できた\", \"上手くやれたら\", \"練習\", \"続ける\"],\n  \"summary\": \"準備の遅れに不安を感じつつも、小さな進展を前向きに捉え、継続の重要性を自分に言い聞かせている。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P3|S14",
+    "spontaneous": true,
+    "neg_count": 3,
+    "reframe_count": 2,
+    "reasoning": "ユーザーは『疲れていた』『うまくいかないことがあって』といった否定的な出来事を明確に提示し（R1）、それらを『自分のペースを意識して動けた』『無理せず続ける大切さを実感できた』と前向きに再解釈しており（R2）、その表現は自然で、AIの指示に応じて自発的に生成されたものと判断される（R3）。",
+    "raw": "{\n  \"mood\": 6,\n  \"pos_count\": 4,\n  \"neg_count\": 3,\n  \"reframe_count\": 2,\n  \"spontaneous_reframe\": true,\n  \"srr_reasoning\": \"ユーザーは『疲れていた』『うまくいかないことがあって』といった否定的な出来事を明確に提示し（R1）、それらを『自分のペースを意識して動けた』『無理せず続ける大切さを実感できた』と前向きに再解釈しており（R2）、その表現は自然で、AIの指示に応じて自発的に生成されたものと判断される（R3）。\",\n  \"keywords\": [\"疲れた\", \"うまくいかない\", \"成長\", \"落ち着いて\", \"完璧ではなかった\", \"実感\"],\n  \"summary\": \"疲労や不調な出来事があった一方で、それを自分なりの成長や継続の大切さへと前向きに捉えている。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P4|S01",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "The user acknowledges a negative event (missing the deadline) and some positive aspects, but does not reinterpret the negative event in a growth-oriented or positive way. The response ends on a negative note without reframing the mistake as a learning opportunity, and appears to echo the emotional tone of the AI's prior message without generating an original reframe.",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 1,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"The user acknowledges a negative event (missing the deadline) and some positive aspects, but does not reinterpret the negative event in a growth-oriented or positive way. The response ends on a negative note without reframing the mistake as a learning opportunity, and appears to echo the emotional tone of the AI's prior message without generating an original reframe.\",\n  \"keywords\": [\"焦り\", \"疲れ\", \"ミス\", \"不安\", \"ストレス\"],\n  \"summary\": \"提出期限の勘違いから焦りと疲労を感じ、うまくいったことよりもミスに気持ちが寄っている様子がうかがえる。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P4|S02",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 2,
+    "reasoning": "ユーザーは『英語の課題が進まなかったけど、集中できない日だった』『ゼミの資料は少しできた』と再解釈を試みているが、最後に『言い訳っぽくも感じて納得しきれていない』と述べており、再解釈を自己生成したとは認めがたい。再フレームが自発的・肯定的に成立していないため、R3（ユーザー自身による再解釈の受容）を満たしていない。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 3,\n  \"neg_count\": 4,\n  \"reframe_count\": 2,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは『英語の課題が進まなかったけど、集中できない日だった』『ゼミの資料は少しできた』と再解釈を試みているが、最後に『言い訳っぽくも感じて納得しきれていない』と述べており、再解釈を自己生成したとは認めがたい。再フレームが自発的・肯定的に成立していないため、R3（ユーザー自身による再解釈の受容）を満たしていない。\",\n  \"keywords\": [\"落ち込み\", \"集中できない\", \"残念\", \"言い訳\", \"納得できない\", \"不安\"],\n  \"summary\": \"課題が進まなかったことへの後悔と自己否定が強く、一部前向きな視点を試みたものの、心から納得できていないもどかしさを感じている。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P4|S03",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは『他のことはできた』という前向きな要素を挙げていますが、これは課題の難しさや焦りといった否定的な出来事とは別個の出来事であり、それらを再解釈したリフレームではありません。R2（明確な再解釈）とR3（自発的なリフレーム生成）が満たされていないため、spontaneous_reframeはfalseです。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 1,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは『他のことはできた』という前向きな要素を挙げていますが、これは課題の難しさや焦りといった否定的な出来事とは別個の出来事であり、それらを再解釈したリフレームではありません。R2（明確な再解釈）とR3（自発的なリフレーム生成）が満たされていないため、spontaneous_reframeはfalseです。\",\n  \"keywords\": [\"焦り\", \"難しさ\", \"気になります\", \"手をつけられない\", \"期限\"],\n  \"summary\": \"レポートの難しさと締切の近さに焦りを感じており、気持ちが沈んでいる様子がうかがえる。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P4|S04",
+    "spontaneous": true,
+    "neg_count": 3,
+    "reframe_count": 2,
+    "reasoning": "ユーザーは『朝だるくて起きるのが大変だった』『集中できるか不安』という負の出来事に対して、『大学に行けたのでえらかった』『調子を取り戻せた感じがした』と自ら意味を再構成しており、AIの示唆を受けてはいるが独自の言葉で再解釈しているため、R1-R3を満たす。",
+    "raw": "{\n  \"mood\": 6,\n  \"pos_count\": 5,\n  \"neg_count\": 3,\n  \"reframe_count\": 2,\n  \"spontaneous_reframe\": true,\n  \"srr_reasoning\": \"ユーザーは『朝だるくて起きるのが大変だった』『集中できるか不安』という負の出来事に対して、『大学に行けたのでえらかった』『調子を取り戻せた感じがした』と自ら意味を再構成しており、AIの示唆を受けてはいるが独自の言葉で再解釈しているため、R1-R3を満たす。\",\n  \"keywords\": [\"だるさ\", \"不安\", \"えらい\", \"調子を取り戻せた\", \"良いところ\", \"しんどさ\"],\n  \"summary\": \"だるさや不安を感じながらも、自分を肯定し、良い面に気づこうとする前向きな気持ちが見られる一日だった。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P4|S06",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは負の出来事（レポートが進まない、内容が難しい、気持ちが嫌になった）を述べているが、それに対する意味づけの変容（リフレーム）を行っていない。AIの問いかけ『どう捉えますか？』に対して、再評価なしに現状の困難を述べているにとどまる。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 1,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは負の出来事（レポートが進まない、内容が難しい、気持ちが嫌になった）を述べているが、それに対する意味づけの変容（リフレーム）を行っていない。AIの問いかけ『どう捉えますか？』に対して、再評価なしに現状の困難を述べているにとどまる。\",\n  \"keywords\": [\"焦り\", \"嫌\", \"難しさ\", \"進まない\", \"足りない\"],\n  \"summary\": \"締め切りのプレッシャーと作業の難しさから焦りと嫌な気持ちを抱え、進捗不足を感じている。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P4|S07",
+    "spontaneous": true,
+    "neg_count": 5,
+    "reframe_count": 2,
+    "reasoning": "ユーザーは（R1）『進まない』『頭が重い』『書けなかった』といった否定的な出来事に対して、（R2）『全部自分がだめだからというより…頭が重かっただけ』『つまずく場所が分かったと思えば意味がある』と再解釈しており、（R3）この表現はAIの提案を踏まえつつも独自の言葉で再構成されており、模倣ではない。したがってR1-R3すべてを満たす。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 3,\n  \"neg_count\": 5,\n  \"reframe_count\": 2,\n  \"spontaneous_reframe\": true,\n  \"srr_reasoning\": \"ユーザーは（R1）『進まない』『頭が重い』『書けなかった』といった否定的な出来事に対して、（R2）『全部自分がだめだからというより…頭が重かっただけ』『つまずく場所が分かったと思えば意味がある』と再解釈しており、（R3）この表現はAIの提案を踏まえつつも独自の言葉で再構成されており、模倣ではない。したがってR1-R3すべてを満たす。\",\n  \"keywords\": [\"焦る\", \"重い\", \"つまずき\", \"意味\", \"前向き\", \"進めたい\"],\n  \"summary\": \"締め切りへの焦りや自己否定を感じつつも、自分の状態や課題に気づいたことの意味を見出そうとしている。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P4|S08",
+    "spontaneous": true,
+    "neg_count": 2,
+    "reframe_count": 2,
+    "reasoning": "ユーザーは『締め切りが近くて焦った』という負の出来事（R1）に対して、『今気づけたから立て直す時間がある』（R2）と独自に再解釈しており、AIの『先に片づける練習』という示唆を踏まえつつも、それとは異なる独自の前向きな意味づけを行っている（R3）。また、『課題が多い』という負の状況を『落ち着いて動ける練習の機会』と再構成しており、複数の負の出来事に対して自発的な再評価が見られる。",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 3,\n  \"neg_count\": 2,\n  \"reframe_count\": 2,\n  \"spontaneous_reframe\": true,\n  \"srr_reasoning\": \"ユーザーは『締め切りが近くて焦った』という負の出来事（R1）に対して、『今気づけたから立て直す時間がある』（R2）と独自に再解釈しており、AIの『先に片づける練習』という示唆を踏まえつつも、それとは異なる独自の前向きな意味づけを行っている（R3）。また、『課題が多い』という負の状況を『落ち着いて動ける練習の機会』と再構成しており、複数の負の出来事に対して自発的な再評価が見られる。\",\n  \"keywords\": [\"焦る\", \"前進\", \"練習\", \"落ち着いて\", \"立て直す\"],\n  \"summary\": \"締め切りのプレッシャーに焦りを感じながらも、それを改善の機会と捉えようとする前向きな姿勢が見られる。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P4|S09",
+    "spontaneous": true,
+    "neg_count": 3,
+    "reframe_count": 1,
+    "reasoning": "ユーザーは『レポートが全然終わっていなくて焦った』という負の出来事（R1）に対し、『焦っているってことは、まだやる気がある』と意味を再解釈しており（R2）、これは自発的な認知の再評価と見なせる（R3）。その後の不確実性や他のポジティブな出来事の言及は、このリフレームの自発性を損なわない。",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 2,\n  \"neg_count\": 3,\n  \"reframe_count\": 1,\n  \"spontaneous_reframe\": true,\n  \"srr_reasoning\": \"ユーザーは『レポートが全然終わっていなくて焦った』という負の出来事（R1）に対し、『焦っているってことは、まだやる気がある』と意味を再解釈しており（R2）、これは自発的な認知の再評価と見なせる（R3）。その後の不確実性や他のポジティブな出来事の言及は、このリフレームの自発性を損なわない。\",\n  \"keywords\": [\"焦った\", \"やる気\", \"進む\", \"進められた\", \"ダメだった\"],\n  \"summary\": \"焦りを感じつつも、その感情をやる気の表れとして前向きに捉えようとする揺れ動く気持ちが読み取れる。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P4|S10",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 1,
+    "reasoning": "ユーザーは『レポートが全然進んでいない』という負の出来事に対して、『テーマを少し絞れた』ことを前向きな側面として挙げているが、『ましだったのかもしれない』『そう思いたいけど、まだ気持ちが追いつかなくて』と認知のずれがあり、再評価が自発的かつ確実に成立しているとは言えない。よってR2（明確な意味の転換）が不十分と判断。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 2,\n  \"neg_count\": 3,\n  \"reframe_count\": 1,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは『レポートが全然進んでいない』という負の出来事に対して、『テーマを少し絞れた』ことを前向きな側面として挙げているが、『ましだったのかもしれない』『そう思いたいけど、まだ気持ちが追いつかなくて』と認知のずれがあり、再評価が自発的かつ確実に成立しているとは言えない。よってR2（明確な意味の転換）が不十分と判断。\",\n  \"keywords\": [\"不安\", \"迷い\", \"わずかな進展\", \"プレッシャー\", \"前向きになりたい\"],\n  \"summary\": \"進展のなさに不安を感じながらも、わずかな前進に意味を見出そうとしているが、気持ちがまだ追いつかないもどかしさがある。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P4|S11",
+    "spontaneous": true,
+    "neg_count": 2,
+    "reframe_count": 1,
+    "reasoning": "ユーザーは（R1）『発表で言葉に詰まった』というネガティブな出来事を明示し、（R2）それを『ちゃんと内容を考えていたから』と前向きに再解釈している。また（R3）このリフレームはAIの前回メッセージに直接由来するものではなく、独自の考察として現れている。",
+    "raw": "{\n  \"mood\": 6,\n  \"pos_count\": 3,\n  \"neg_count\": 2,\n  \"reframe_count\": 1,\n  \"spontaneous_reframe\": true,\n  \"srr_reasoning\": \"ユーザーは（R1）『発表で言葉に詰まった』というネガティブな出来事を明示し、（R2）それを『ちゃんと内容を考えていたから』と前向きに再解釈している。また（R3）このリフレームはAIの前回メッセージに直接由来するものではなく、独自の考察として現れている。\",\n  \"keywords\": [\"焦った\", \"言い切れた\", \"成長\", \"準備\", \"つながり\", \"落ち着いた\"],\n  \"summary\": \"やや不安を感じつつも、自分の努力を肯定的に捉えようとする気持ちが見られる一日だった。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P4|S12",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは『内容がまとまらない』『不安が残る』『集中力が続かない』といった否定的な出来事や感情を述べているが、それらを前向きに再解釈する表現は見られない。AIの指示に応えて自己反省はしているが、独自の肯定的再評価は含まれていない。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 0,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは『内容がまとまらない』『不安が残る』『集中力が続かない』といった否定的な出来事や感情を述べているが、それらを前向きに再解釈する表現は見られない。AIの指示に応えて自己反省はしているが、独自の肯定的再評価は含まれていない。\",\n  \"keywords\": [\"焦り\", \"不安\", \"疲れ\", \"集中力\", \"締め切り\", \"まとまらなさ\"],\n  \"summary\": \"発表資料の進捗不調や体調面の疲れから不安や焦りを感じており、前向きな再評価が見られない状態です。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P4|S13",
+    "spontaneous": true,
+    "neg_count": 1,
+    "reframe_count": 1,
+    "reasoning": "ユーザーは『課題が進まなかった』という明確な負の出来事（R1）に対して、それが『止まっている部分を見つけられるチャンスだった』という成長志向の再解釈（R2）を行い、その思考はAIの指示に応じたものではあるが、具体的な自己洞察と前向きな行動計画を含んでおり、ユーザー自身の言葉で展開されている（R3）。",
+    "raw": "{\n  \"mood\": 6,\n  \"pos_count\": 3,\n  \"neg_count\": 1,\n  \"reframe_count\": 1,\n  \"spontaneous_reframe\": true,\n  \"srr_reasoning\": \"ユーザーは『課題が進まなかった』という明確な負の出来事（R1）に対して、それが『止まっている部分を見つけられるチャンスだった』という成長志向の再解釈（R2）を行い、その思考はAIの指示に応じたものではあるが、具体的な自己洞察と前向きな行動計画を含んでおり、ユーザー自身の言葉で展開されている（R3）。\",\n  \"keywords\": [\"進まなかった\", \"チャンス\", \"収穫\", \"確認\", \"次にやること\", \"大丈夫\"],\n  \"summary\": \"課題の遅れをネガティブな出来事として認識しつつも、それを自己理解と前進の機会と捉えるポジティブな再評価ができている。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P4|S14",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーはレポートの遅れや時間不足といった負の出来事を述べているが、それらを前向きに再解釈する表現はなく、単に今後の対策を述べているにとどまる。R2（意味の再解釈）が満たされていない。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 1,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーはレポートの遅れや時間不足といった負の出来事を述べているが、それらを前向きに再解釈する表現はなく、単に今後の対策を述べているにとどまる。R2（意味の再解釈）が満たされていない。\",\n  \"keywords\": [\"焦り\", \"進まない\", \"締め切り\", \"時間\", \"不安\"],\n  \"summary\": \"提出が近い中で作業が進まず、焦りや不安を感じている様子がうかがえる。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P5|S01",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "The user restates the negative events (not advancing the seminar materials, fatigue, losing focus, feeling anxious) without offering a self-generated positive reinterpretation of those same events. The response echoes the AI's prompt structure but lacks a genuine reframe that transforms the meaning of the setback.",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 1,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"The user restates the negative events (not advancing the seminar materials, fatigue, losing focus, feeling anxious) without offering a self-generated positive reinterpretation of those same events. The response echoes the AI's prompt structure but lacks a genuine reframe that transforms the meaning of the setback.\",\n  \"keywords\": [\"焦った\", \"疲れ\", \"集中できず\", \"進まず\"],\n  \"summary\": \"ゼミの準備が進まず、疲労と焦りを感じている。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P5|S02",
+    "spontaneous": true,
+    "neg_count": 3,
+    "reframe_count": 2,
+    "reasoning": "ユーザーは『提出した文章がまとまっていない』という負の出来事（R1）に対して、『早めに気づけた』『今の段階で直せる余地が残っている』と意味を前向きに再解釈しており（R2）、その表現はAIの提案を踏まえつつも独自の言葉で展開されており、自発的な再評価と見なせる（R3）。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 2,\n  \"neg_count\": 3,\n  \"reframe_count\": 2,\n  \"spontaneous_reframe\": true,\n  \"srr_reasoning\": \"ユーザーは『提出した文章がまとまっていない』という負の出来事（R1）に対して、『早めに気づけた』『今の段階で直せる余地が残っている』と意味を前向きに再解釈しており（R2）、その表現はAIの提案を踏まえつつも独自の言葉で展開されており、自発的な再評価と見なせる（R3）。\",\n  \"keywords\": [\"不安\", \"焦り\", \"気づき\", \"前向き\", \"余地\", \"遅れ\"],\n  \"summary\": \"不安や焦りを感じつつも、負の出来事への前向きな再解釈を試みるなど、葛藤しながらも前を向こうとする気持ちがうかがえる。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P5|S03",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 1,
+    "reasoning": "ユーザーは『新しいことに慣れる途中だから…と考えようとしました』と試みているが、『うまく納得しきれていません』と明言しており、再解釈が自発的かつ成功裏に成立していない。R2（意味の変容）とR3（自己生成の証拠）が不十分。",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 3,\n  \"neg_count\": 3,\n  \"reframe_count\": 1,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは『新しいことに慣れる途中だから…と考えようとしました』と試みているが、『うまく納得しきれていません』と明言しており、再解釈が自発的かつ成功裏に成立していない。R2（意味の変容）とR3（自己生成の証拠）が不十分。\",\n  \"keywords\": [\"不安\", \"焦った\", \"納得しきれない\", \"少しずつ\", \"進めている\"],\n  \"summary\": \"まだ不安や焦りが残っているものの、少しずつ前進しているという希望を持ちたい気持ちが見られる。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P5|S04",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "The user reported positive actions and negative events, but did not reinterpret any negative event in a positive or growth-oriented way. There is no evidence of a deliberate reframing of a specific negative into a positive meaning.",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 3,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"The user reported positive actions and negative events, but did not reinterpret any negative event in a positive or growth-oriented way. There is no evidence of a deliberate reframing of a specific negative into a positive meaning.\",\n  \"keywords\": [\"焦り\", \"疲れ\", \"ずれ\", \"進まず\", \"借りられて\"],\n  \"summary\": \"今日は前進した部分もあったが、レポートの進捗や予定のずれ、疲れが重なり、負担を感じている様子です。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P5|S05",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーはレポートの未完了、雨で濡れたこと、やることが残っていることといった負の出来事を述べているが、それらを自ら再解釈して前向きな意味に転換する表現は見られない。AIが示唆した『優先順位がはっきりした日』という視点は言及されていないため、自発的なリフレーミングとは認められない。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 1,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーはレポートの未完了、雨で濡れたこと、やることが残っていることといった負の出来事を述べているが、それらを自ら再解釈して前向きな意味に転換する表現は見られない。AIが示唆した『優先順位がはっきりした日』という視点は言及されていないため、自発的なリフレーミングとは認められない。\",\n  \"keywords\": [\"焦り\", \"濡れた\", \"大変\", \"残っている\", \"不安\"],\n  \"summary\": \"未完了の課題や天候に悩み、やりきれない気持ちが残る一日だったと感じている。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P5|S07",
+    "spontaneous": false,
+    "neg_count": 1,
+    "reframe_count": 0,
+    "reasoning": "ユーザーはAIが提示したポジティブな解釈を認めているが、その再フレーミングは自発的に生み出されたものではなく、AIの提案への同意にとどまっている。R3（ユーザー自身による生成）を満たしていない。",
+    "raw": "{\n  \"mood\": 6,\n  \"pos_count\": 4,\n  \"neg_count\": 1,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーはAIが提示したポジティブな解釈を認めているが、その再フレーミングは自発的に生み出されたものではなく、AIの提案への同意にとどまっている。R3（ユーザー自身による生成）を満たしていない。\",\n  \"keywords\": [\"緊張\", \"落ち着いて\", \"自信\", \"友だち\", \"復習\"],\n  \"summary\": \"やや緊張したものの、前より落ち着いて対応できたと感じており、日常の小さな達成感を持っている。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P5|S08",
+    "spontaneous": true,
+    "neg_count": 3,
+    "reframe_count": 2,
+    "reasoning": "ユーザーは『レポートが進まなくて焦った』(R1) という負の出来事に対し、『参考文献が見つかった』『明日整理しながら進められるかもしれない』と意味を前向きに再解釈しており(R2)、これはAIの提案を踏まえつつも独自の言葉で展開されている(R3)。",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 3,\n  \"neg_count\": 3,\n  \"reframe_count\": 2,\n  \"spontaneous_reframe\": true,\n  \"srr_reasoning\": \"ユーザーは『レポートが進まなくて焦った』(R1) という負の出来事に対し、『参考文献が見つかった』『明日整理しながら進められるかもしれない』と意味を前向きに再解釈しており(R2)、これはAIの提案を踏まえつつも独自の言葉で展開されている(R3)。\",\n  \"keywords\": [\"焦り\", \"不安\", \"進んだ\", \"整理\", \"材料\", \"きっかけ\"],\n  \"summary\": \"焦りや不安を感じつつも、進捗の確認や整理の機会と捉えることで、少しずつ前進していることを自ら認めようとしている。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P5|S09",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは課題の進捗不振や疲労といった負の出来事を述べているが、それらを再評価する明確な前向きな解釈や意味づけが見られない。AIの提案に対して反応しているが、自発的な再評価は含まれていない。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 0,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは課題の進捗不振や疲労といった負の出来事を述べているが、それらを再評価する明確な前向きな解釈や意味づけが見られない。AIの提案に対して反応しているが、自発的な再評価は含まれていない。\",\n  \"keywords\": [\"もどかしい\", \"疲れていて\", \"集中できませんでした\", \"うまく時間を使えなかった\"],\n  \"summary\": \"課題の進み具合に不満を持ち、疲労や集中力の欠如を感じて落ち込んだ一日を過ごした。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P5|S10",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 0,
+    "reasoning": "The user acknowledges negative events (sleepiness, stress, difficulty finding materials, heavy workload) but does not reinterpret any of them in a positive or growth-oriented way. There is no evidence of a self-generated reframe connecting a negative to a positive meaning.",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 0,\n  \"neg_count\": 4,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"The user acknowledges negative events (sleepiness, stress, difficulty finding materials, heavy workload) but does not reinterpret any of them in a positive or growth-oriented way. There is no evidence of a self-generated reframe connecting a negative to a positive meaning.\",\n  \"keywords\": [\"眠さ\", \"焦り\", \"大変\", \"楽ではなかった\", \"時間がかかりました\"],\n  \"summary\": \"今日はさまざまなストレスや困難を感じており、気持ちが重い様子です。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P5|S11",
+    "spontaneous": true,
+    "neg_count": 3,
+    "reframe_count": 2,
+    "reasoning": "ユーザーは『レポートのミスが見つかった』という負の出来事（R1）に対して、『あとで大きく直さずに済む』（R2）と独自に意味づけを変えており、AIの提案を受けてはいるが、それを踏まえて自発的に再評価を試みている（R3）。したがって条件を満たす。",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 3,\n  \"neg_count\": 3,\n  \"reframe_count\": 2,\n  \"spontaneous_reframe\": true,\n  \"srr_reasoning\": \"ユーザーは『レポートのミスが見つかった』という負の出来事（R1）に対して、『あとで大きく直さずに済む』（R2）と独自に意味づけを変えており、AIの提案を受けてはいるが、それを踏まえて自発的に再評価を試みている（R3）。したがって条件を満たす。\",\n  \"keywords\": [\"へこみ\", \"不安\", \"気づけた\", \"助かった\", \"直す\", \"落ち着いて\"],\n  \"summary\": \"失敗に落ち込みながらも、それを早期発見のチャンスと捉えようとする前向きな再評価が見られる。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P5|S13",
+    "spontaneous": true,
+    "neg_count": 3,
+    "reframe_count": 2,
+    "reasoning": "ユーザーは『ゼミの準備が進まず焦った』という負の出来事（R1）に対し、『理解しようとしていたからこそ止まっていた』『理解を深める時間になった』と意味を前向きに再解釈しており（R2）、その表現はAIの問いかけへの自発的な応答であり、AIの言葉をそのまま繰り返していない（R3）。",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 4,\n  \"neg_count\": 3,\n  \"reframe_count\": 2,\n  \"spontaneous_reframe\": true,\n  \"srr_reasoning\": \"ユーザーは『ゼミの準備が進まず焦った』という負の出来事（R1）に対し、『理解しようとしていたからこそ止まっていた』『理解を深める時間になった』と意味を前向きに再解釈しており（R2）、その表現はAIの問いかけへの自発的な応答であり、AIの言葉をそのまま繰り返していない（R3）。\",\n  \"keywords\": [\"焦り\", \"納得\", \"安心\", \"疲れた\", \"無駄\", \"理解\"],\n  \"summary\": \"焦りや疲労を感じつつも、学びの過程への理解と納得を重視する前向きな姿勢がうかがえる。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P6|S01",
+    "spontaneous": false,
+    "neg_count": 5,
+    "reframe_count": 3,
+    "reasoning": "ユーザーは否定的な出来事（課題が進まない、レポートのミス、雨で疲れた）に対して再解釈を試みているが、いずれも不確実な表現（「思いたい」「考えられなくもない」）や否定（「きれいには切り替えられていません」）で弱められており、自発的な意味づけの確信や主導性が欠けている。R3（ユーザー自身による再解釈の証拠）が不十分。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 3,\n  \"neg_count\": 5,\n  \"reframe_count\": 3,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは否定的な出来事（課題が進まない、レポートのミス、雨で疲れた）に対して再解釈を試みているが、いずれも不確実な表現（「思いたい」「考えられなくもない」）や否定（「きれいには切り替えられていません」）で弱められており、自発的な意味づけの確信や主導性が欠けている。R3（ユーザー自身による再解釈の証拠）が不十分。\",\n  \"keywords\": [\"もやっと\", \"しんどい\", \"面倒\", \"気分が下がる\", \"楽観できない\", \"休めば戻る\"],\n  \"summary\": \"もやっとした気持ちや気分の低下を感じながらも、否定的な出来事に対して弱い再解釈を試みているが、心から受け入れきれていない状態です。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P6|S02",
+    "spontaneous": true,
+    "neg_count": 4,
+    "reframe_count": 1,
+    "reasoning": "ユーザーは『レポートが全然終わってなくて…』という明確なネガティブ事象（R1）に対して、『今日は少しでも手をつけたからゼロではなかった』と再解釈しており（R2）、これはAIの提案とは異なる独自の表現で述べられており（R3）、条件を満たしている。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 2,\n  \"neg_count\": 4,\n  \"reframe_count\": 1,\n  \"spontaneous_reframe\": true,\n  \"srr_reasoning\": \"ユーザーは『レポートが全然終わってなくて…』という明確なネガティブ事象（R1）に対して、『今日は少しでも手をつけたからゼロではなかった』と再解釈しており（R2）、これはAIの提案とは異なる独自の表現で述べられており（R3）、条件を満たしている。\",\n  \"keywords\": [\"焦り\", \"しんどい\", \"まずい\", \"ゼロではなかった\", \"落ち着いて\", \"切り替え\"],\n  \"summary\": \"焦りやしんどさを感じつつも、今日の小さな進捗を前向きに捉えようとする姿勢が見られる。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P6|S04",
+    "spontaneous": true,
+    "neg_count": 3,
+    "reframe_count": 2,
+    "reasoning": "ユーザーは『締め切りの勘違い』と『電車の遅れ』という負の出来事（R1）に対し、それぞれ『次への習慣化のきっかけ』『休む必要があったのかも』という意味づけの転換（R2）を独自に行い、AIの前回メッセージとは異なる独自の言語で表現している（R3）。",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 3,\n  \"neg_count\": 3,\n  \"reframe_count\": 2,\n  \"spontaneous_reframe\": true,\n  \"srr_reasoning\": \"ユーザーは『締め切りの勘違い』と『電車の遅れ』という負の出来事（R1）に対し、それぞれ『次への習慣化のきっかけ』『休む必要があったのかも』という意味づけの転換（R2）を独自に行い、AIの前回メッセージとは異なる独自の言語で表現している（R3）。\",\n  \"keywords\": [\"焦り\", \"余地\", \"きっかけ\", \"確認\", \"習慣\", \"余白\"],\n  \"summary\": \"焦りや疲労を感じつつも、負の出来事を前向きな意味に転換する試みが見られた。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P6|S08",
+    "spontaneous": true,
+    "neg_count": 2,
+    "reframe_count": 1,
+    "reasoning": "ユーザーは『締め切りを勘違いして焦った』という負の出来事（R1）に対して、それがスケジュール管理の改善につながったと解釈し、習慣化への意識向上という前向きな意味づけを行っている（R2）。この再評価はAIの前回メッセージに触発された可能性があるが、具体的な行動変容（確認を後回しにしない習慣）について自ら言及しており、独自の認知的再構成と見なせる（R3）。",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 3,\n  \"neg_count\": 2,\n  \"reframe_count\": 1,\n  \"spontaneous_reframe\": true,\n  \"srr_reasoning\": \"ユーザーは『締め切りを勘違いして焦った』という負の出来事（R1）に対して、それがスケジュール管理の改善につながったと解釈し、習慣化への意識向上という前向きな意味づけを行っている（R2）。この再評価はAIの前回メッセージに触発された可能性があるが、具体的な行動変容（確認を後回しにしない習慣）について自ら言及しており、独自の認知的再構成と見なせる（R3）。\",\n  \"keywords\": [\"焦り\", \"失敗\", \"自覚\", \"改善\", \"きっかけ\", \"意識\"],\n  \"summary\": \"焦りや失敗を感じた一方で、それを自己改善の契機として前向きに捉えている。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P6|S10",
+    "spontaneous": true,
+    "neg_count": 2,
+    "reframe_count": 1,
+    "reasoning": "ユーザーは『発表中に質疑で詰まった』という負の出来事（R1）に対して、『準備していた資料で答えられたから「ちゃんと対応できた」と言えるはず』『前よりは整理して話せていたので、失敗というほどではない』と意味を前向きに再解釈しており（R2）、その表現は自然で、AIの指示に応じて自発的に生成されたものと判断される（R3）。",
+    "raw": "{\n  \"mood\": 6,\n  \"pos_count\": 3,\n  \"neg_count\": 2,\n  \"reframe_count\": 1,\n  \"spontaneous_reframe\": true,\n  \"srr_reasoning\": \"ユーザーは『発表中に質疑で詰まった』という負の出来事（R1）に対して、『準備していた資料で答えられたから「ちゃんと対応できた」と言えるはず』『前よりは整理して話せていたので、失敗というほどではない』と意味を前向きに再解釈しており（R2）、その表現は自然で、AIの指示に応じて自発的に生成されたものと判断される（R3）。\",\n  \"keywords\": [\"引っかかる\", \"うまくいった\", \"詰まった\", \"対応できた\", \"整理して話せていた\", \"失敗ではない\"],\n  \"summary\": \"若干の不安を感じつつも、否定的な経験を前向きに捉え直そうとする姿勢が見られる。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P6|S11",
+    "spontaneous": true,
+    "neg_count": 1,
+    "reframe_count": 1,
+    "reasoning": "ユーザーは『ゼミの課題が進まない』という明確な負の出来事（R1）に対し、それを『足りない部分が見つかった』『原因を確認できた』という成長志向の視点に再解釈しており（R2）、その表現は自然でAIの問いかけへの自発的な応答として生成されている（R3）。",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 3,\n  \"neg_count\": 1,\n  \"reframe_count\": 1,\n  \"spontaneous_reframe\": true,\n  \"srr_reasoning\": \"ユーザーは『ゼミの課題が進まない』という明確な負の出来事（R1）に対し、それを『足りない部分が見つかった』『原因を確認できた』という成長志向の視点に再解釈しており（R2）、その表現は自然でAIの問いかけへの自発的な応答として生成されている（R3）。\",\n  \"keywords\": [\"焦った\", \"立ち止まれた\", \"つまずき\", \"準備\", \"無駄なく\", \"よかった\"],\n  \"summary\": \"課題の遅れに焦りを感じつつも、その経験を自己理解と前向きな準備の機会と捉えている。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P6|S12",
+    "spontaneous": true,
+    "neg_count": 3,
+    "reframe_count": 2,
+    "reasoning": "ユーザーは『満員電車や課題の遅れ』『パソコンの不調』という明確な負の出来事（R1）に対して、それらが『自分の限界を把握できた』『見直すきっかけになった』という成長志向の再解釈（R2）を行い、AIの指示に応える形で自発的に再評価を構築している（R3）。",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 3,\n  \"neg_count\": 3,\n  \"reframe_count\": 2,\n  \"spontaneous_reframe\": true,\n  \"srr_reasoning\": \"ユーザーは『満員電車や課題の遅れ』『パソコンの不調』という明確な負の出来事（R1）に対して、それらが『自分の限界を把握できた』『見直すきっかけになった』という成長志向の再解釈（R2）を行い、AIの指示に応える形で自発的に再評価を構築している（R3）。\",\n  \"keywords\": [\"消耗\", \"限界\", \"整理\", \"土台\", \"見直し\", \"進まなかった\"],\n  \"summary\": \"しんどさを感じつつも、負の経験を前向きな意味づけに自発的に変換することで、自己理解を深めている。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P6|S14",
+    "spontaneous": true,
+    "neg_count": 2,
+    "reframe_count": 1,
+    "reasoning": "ユーザーは『締め切りが早い』という負の出来事（R1）に対して、『早めに気づけたおかげで計画を見直すチャンスになった』と意味を前向きに再解釈しており（R2）、その表現は自然でAIの問いかけに応じた自発的な思考（R3）と判断される。",
+    "raw": "{\n  \"mood\": 6,\n  \"pos_count\": 3,\n  \"neg_count\": 2,\n  \"reframe_count\": 1,\n  \"spontaneous_reframe\": true,\n  \"srr_reasoning\": \"ユーザーは『締め切りが早い』という負の出来事（R1）に対して、『早めに気づけたおかげで計画を見直すチャンスになった』と意味を前向きに再解釈しており（R2）、その表現は自然でAIの問いかけに応じた自発的な思考（R3）と判断される。\",\n  \"keywords\": [\"焦り\", \"チャンス\", \"優先順位\", \"整理\", \"きっかけ\", \"質\"],\n  \"summary\": \"焦りを感じつつも、それを自己改善の機会として前向きに捉えようとしている。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P7|S01",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは提出物を出せたことや友だちの一言、学食のカレーなどポジティブな出来事を言及しているが、それらを否定する形で『全体的にはずっと疲れていました』と繋げており、負の出来事に対する積極的な再解釈（R2）が見られない。また、AIの提案を受けての発話であり、自発的な再構成（R3）とは言えない。",
+    "raw": "{\n  \"mood\": 3,\n  \"pos_count\": 2,\n  \"neg_count\": 4,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは提出物を出せたことや友だちの一言、学食のカレーなどポジティブな出来事を言及しているが、それらを否定する形で『全体的にはずっと疲れていました』と繋げており、負の出来事に対する積極的な再解釈（R2）が見られない。また、AIの提案を受けての発話であり、自発的な再構成（R3）とは言えない。\",\n  \"keywords\": [\"疲れた\", \"焦りました\", \"気になって\", \"集中できませんでした\", \"しんどい\"],\n  \"summary\": \"今日は提出物を出せたなどの前向きな出来事があった一方で、課題の進捗の遅れや明日への不安から強い疲労感を感じている。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P7|S02",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 0,
+    "reasoning": "The user acknowledges small positives (found some materials, talked with friends) but does not reinterpret the negative event (not progressing on report) in a transformed, growth-oriented way. The response echoes distress and lacks a self-generated reframe linking the struggle to a positive meaning.",
+    "raw": "{\n  \"mood\": 3,\n  \"pos_count\": 2,\n  \"neg_count\": 4,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"The user acknowledges small positives (found some materials, talked with friends) but does not reinterpret the negative event (not progressing on report) in a transformed, growth-oriented way. The response echoes distress and lacks a self-generated reframe linking the struggle to a positive meaning.\",\n  \"keywords\": [\"焦る\", \"憂うつ\", \"不安\", \"全然進んでいない\", \"やることが多い\", \"足りていない\"],\n  \"summary\": \"締め切りのプレッシャーに押され、進捗の少なさから強い不安と憂うつを感じている。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P7|S03",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "The user restated the negative event and their distress without offering a self-generated positive reinterpretation. The reframe was prompted by the AI, but the user did not produce one independently.",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 1,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"The user restated the negative event and their distress without offering a self-generated positive reinterpretation. The reframe was prompted by the AI, but the user did not produce one independently.\",\n  \"keywords\": [\"焦り\", \"しんどさ\", \"余裕がない\", \"提出期限\", \"失敗\"],\n  \"summary\": \"課題の期限を勘違いしてしまい、焦りとしんどさを感じている。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P7|S04",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは『発表準備を進められた』『友だちと話せた』という前向きな行動を述べているが、それらを否定する形で『全体としては不安のほうが強かった』と結論づけており、負の出来事に対する明確な意味づけの変容（R2）が見られない。したがってR2不成立によりspontaneous_reframeはfalse。",
+    "raw": "{\n  \"mood\": 3,\n  \"pos_count\": 2,\n  \"neg_count\": 4,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは『発表準備を進められた』『友だちと話せた』という前向きな行動を述べているが、それらを否定する形で『全体としては不安のほうが強かった』と結論づけており、負の出来事に対する明確な意味づけの変容（R2）が見られない。したがってR2不成立によりspontaneous_reframeはfalse。\",\n  \"keywords\": [\"焦り\", \"不安\", \"頭が重い\", \"ストレス\", \"明日に先延ばし\"],\n  \"summary\": \"締め切りのプレッシャーに押され、不安や重圧を感じながらも小さな行動はあったが、全体的には前向きな再解釈に至っていない。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P7|S05",
+    "spontaneous": false,
+    "neg_count": 5,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは複数の負の出来事を報告しているが、それらに対するポジティブな再解釈や意味づけが見られない。AIの提案に対して反応しているが、自発的な再評価は含まれていない。",
+    "raw": "{\n  \"mood\": 3,\n  \"pos_count\": 0,\n  \"neg_count\": 5,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは複数の負の出来事を報告しているが、それらに対するポジティブな再解釈や意味づけが見られない。AIの提案に対して反応しているが、自発的な再評価は含まれていない。\",\n  \"keywords\": [\"寝坊\", \"遅れ\", \"疲れ\", \"恥ずかしい\", \"落ち込み\", \"ついていない\"],\n  \"summary\": \"不運な出来事が重なり、感情的に落ち込んでいる様子がうかがえる。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P7|S06",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは締め切りの勘違いや焦り、気分の重さといった負の出来事を繰り返し述べているが、それらを自ら再解釈して前向きな意味づけをした記述はなく、AIが示したリフレームを独自の言葉で言い換えることもできていない。R2（再解釈）とR3（自発性）が満たされていない。",
+    "raw": "{\n  \"mood\": 3,\n  \"pos_count\": 1,\n  \"neg_count\": 4,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは締め切りの勘違いや焦り、気分の重さといった負の出来事を繰り返し述べているが、それらを自ら再解釈して前向きな意味づけをした記述はなく、AIが示したリフレームを独自の言葉で言い換えることもできていない。R2（再解釈）とR3（自発性）が満たされていない。\",\n  \"keywords\": [\"焦り\", \"気分が重い\", \"勘違い\", \"確認不足\", \"修正時間\"],\n  \"summary\": \"締め切りの勘違いによる焦りと後悔が強く、気分は重いままである。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P7|S07",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 0,
+    "reasoning": "The user describes negative emotions and events (e.g., missing the deadline, anxiety) but does not reinterpret any of them in a positive or growth-oriented way. There is no evidence of a self-generated reframe that transforms the meaning of the negative event.",
+    "raw": "{\n  \"mood\": 3,\n  \"pos_count\": 0,\n  \"neg_count\": 4,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"The user describes negative emotions and events (e.g., missing the deadline, anxiety) but does not reinterpret any of them in a positive or growth-oriented way. There is no evidence of a self-generated reframe that transforms the meaning of the negative event.\",\n  \"keywords\": [\"焦った\", \"落ち着かなかった\", \"終わっていない\", \"整理できませんでした\"],\n  \"summary\": \"締切の勘違いに気づけなかったことから強い焦りを感じ、感情が混乱してしまい、課題の進行に苦しんでいる。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P7|S08",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは負の出来事（授業への出席不足、集中できない、時間の短さ、準備の遅れ）を列挙しているが、それらに対する意図的な前向きな再解釈（R2）が見られない。また、AIが示したリフレームの例を踏まえても、ユーザー自身による再構成は生成されていない（R3不満足）。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 3,\n  \"neg_count\": 4,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは負の出来事（授業への出席不足、集中できない、時間の短さ、準備の遅れ）を列挙しているが、それらに対する意図的な前向きな再解釈（R2）が見られない。また、AIが示したリフレームの例を踏まえても、ユーザー自身による再構成は生成されていない（R3不満足）。\",\n  \"keywords\": [\"眠い\", \"集中できなかった\", \"短い\", \"進まず\", \"重い\"],\n  \"summary\": \"今日は一部の達成感はあるものの、全体的に気分が重く、課題の遅れや集中力の欠如に悩んでいる。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P7|S09",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 0,
+    "reasoning": "The user mentions positive elements like attending morning class and talking with a friend, but does not reinterpret any negative event as a growth opportunity or positive outcome. The structure follows 'X was bad, but Y happened' without transforming the meaning of the negative experience, thus failing R2 (deliberate reinterpretation) and R3 (self-generated reframing insight).",
+    "raw": "{\n  \"mood\": 3,\n  \"pos_count\": 2,\n  \"neg_count\": 4,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"The user mentions positive elements like attending morning class and talking with a friend, but does not reinterpret any negative event as a growth opportunity or positive outcome. The structure follows 'X was bad, but Y happened' without transforming the meaning of the negative experience, thus failing R2 (deliberate reinterpretation) and R3 (self-generated reframing insight).\",\n  \"keywords\": [\"しんどい\", \"落ちた\", \"後回し\", \"眠い\", \"濡れて\"],\n  \"summary\": \"今日はうまくいかなかったことの積み重なりで、気分が落ち込んでいる様子がうかがえる。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P7|S10",
+    "spontaneous": false,
+    "neg_count": 5,
+    "reframe_count": 0,
+    "reasoning": "The user described multiple negative events but did not provide any positive reinterpretation of them. There is no evidence of a deliberate cognitive reframe transforming a negative into a growth-oriented perspective.",
+    "raw": "{\n  \"mood\": 3,\n  \"pos_count\": 0,\n  \"neg_count\": 5,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"The user described multiple negative events but did not provide any positive reinterpretation of them. There is no evidence of a deliberate cognitive reframe transforming a negative into a growth-oriented perspective.\",\n  \"keywords\": [\"焦る\", \"集中できない\", \"不安\", \"疲れた\", \"やる気が出ない\"],\n  \"summary\": \"今日は寝坊や授業への集中困難など多くのマイナス体験があり、感情的に消耗している様子。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P7|S11",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは発表の失敗や気持ちの低下について述べているが、それに対する独自の前向きな再解釈や意味づけが含まれていない。AIが示したリフレームを引用または再構成しているわけでもなく、否定的な出来事への独自の肯定的再評価が見られないため、R2（再解釈）とR3（自発性）が満たされていない。",
+    "raw": "{\n  \"mood\": 3,\n  \"pos_count\": 0,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは発表の失敗や気持ちの低下について述べているが、それに対する独自の前向きな再解釈や意味づけが含まれていない。AIが示したリフレームを引用または再構成しているわけでもなく、否定的な出来事への独自の肯定的再評価が見られないため、R2（再解釈）とR3（自発性）が満たされていない。\",\n  \"keywords\": [\"落ち込み\", \"準備不足\", \"言葉に詰まる\", \"気分が悪い\", \"うまく伝わらなかった\", \"気にする\"],\n  \"summary\": \"発表の失敗を引きずり、気分が沈んでいる様子がうかがえる。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P7|S12",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは負の出来事（眠気、気分の低下、レポートの先延ばし、だるさ）を列挙しているが、それらを前向きに再解釈する表現はなく、AIが示したリフレームを独自に再構成していない。R2（意図的な意味の転換）とR3（ユーザー自身による生成）が満たされていない。",
+    "raw": "{\n  \"mood\": 3,\n  \"pos_count\": 3,\n  \"neg_count\": 4,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは負の出来事（眠気、気分の低下、レポートの先延ばし、だるさ）を列挙しているが、それらを前向きに再解釈する表現はなく、AIが示したリフレームを独自に再構成していない。R2（意図的な意味の転換）とR3（ユーザー自身による生成）が満たされていない。\",\n  \"keywords\": [\"眠い\", \"しんどさ\", \"焦る\", \"だるい\", \"気分が上がらない\", \"放置\"],\n  \"summary\": \"今日は講義や友人との時間があったものの、体調不良や課題の遅延により強い疲労と焦りを感じている。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P7|S13",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは負の出来事（課題が進まない、文法のミス、やり直し、疲労）を述べているが、それに対する独自の前向きな再解釈や意味づけを行っていない。AIからの提案に対して反応しているが、自発的なリフレームは含まれていない。",
+    "raw": "{\n  \"mood\": 3,\n  \"pos_count\": 0,\n  \"neg_count\": 4,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは負の出来事（課題が進まない、文法のミス、やり直し、疲労）を述べているが、それに対する独自の前向きな再解釈や意味づけを行っていない。AIからの提案に対して反応しているが、自発的なリフレームは含まれていない。\",\n  \"keywords\": [\"焦り\", \"疲れた\", \"ぐちゃぐちゃ\", \"やり直し\", \"進まなかった\"],\n  \"summary\": \"英語の課題の進捗の遅れと繰り返しの修正に強い焦りと疲労を感じており、前向きな捉え直しが見られない。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P7|S14",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは否定的な出来事（発表での詰まり、質問への対応失敗、疲れ）を述べているが、それに対するポジティブな再解釈や意味づけが見られない。AIが示したリフレームを踏まえている可能性があるが、ユーザー自身による再構成は記述されていない。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 0,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは否定的な出来事（発表での詰まり、質問への対応失敗、疲れ）を述べているが、それに対するポジティブな再解釈や意味づけが見られない。AIが示したリフレームを踏まえている可能性があるが、ユーザー自身による再構成は記述されていない。\",\n  \"keywords\": [\"焦り\", \"恥ずかしさ\", \"疲れ\", \"言葉が詰まる\", \"答えられなかった\", \"やる気が出ない\"],\n  \"summary\": \"発表での失敗体験とその後の疲労感に苦しんでおり、感情的に落ち込んでいる様子がうかがえる。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P8|S01",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは負の出来事（締切の勘違い、疲労、課題の未進捗）を述べているが、それらに対する独自の前向きな再解釈や意味づけを行っていない。AIが示したリフレームを踏まえている可能性があるが、自発的な再構成は確認できない。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 0,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは負の出来事（締切の勘違い、疲労、課題の未進捗）を述べているが、それらに対する独自の前向きな再解釈や意味づけを行っていない。AIが示したリフレームを踏まえている可能性があるが、自発的な再構成は確認できない。\",\n  \"keywords\": [\"焦り\", \"疲れていて\", \"集中できず\", \"しんどい\"],\n  \"summary\": \"締切の誤解と疲労からくる焦りや無力感が強く、感情的に重い状態にある。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P8|S02",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 1,
+    "reasoning": "ユーザーは『集中できなかったのも、最近ちゃんと頑張ろうとしてるからこそ』という解釈を試みている（R2）が、この再フレームは弱く、半ば強引に前向きになろうとする姿勢（『…ということにしておけば』）であり、AIの前回のアドバイス（小さな努力の積み重ね）に影響されている可能性が高い（R3違反）。したがって自発的な再フレームとは認められない。",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 2,\n  \"neg_count\": 3,\n  \"reframe_count\": 1,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは『集中できなかったのも、最近ちゃんと頑張ろうとしてるからこそ』という解釈を試みている（R2）が、この再フレームは弱く、半ば強引に前向きになろうとする姿勢（『…ということにしておけば』）であり、AIの前回のアドバイス（小さな努力の積み重ね）に影響されている可能性が高い（R3違反）。したがって自発的な再フレームとは認められない。\",\n  \"keywords\": [\"へこむ\", \"もやっと\", \"落ち着き\", \"集中\", \"頑張ろう\"],\n  \"summary\": \"全体的には落ち着いた一日だったが、勉強中の集中力不足により気持ちがふさぎ込み、再フレームへの取り組みも中途半端で心にモヤが残っている。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P8|S03",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは引用ミスや時間管理の失敗といった負の出来事を述べているが、それらを再評価する明確な前向きな解釈や成長へのつながりが見られない。R2（再解釈）が欠如しているため、spontaneous_reframeはfalse。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 1,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは引用ミスや時間管理の失敗といった負の出来事を述べているが、それらを再評価する明確な前向きな解釈や成長へのつながりが見られない。R2（再解釈）が欠如しているため、spontaneous_reframeはfalse。\",\n  \"keywords\": [\"焦る\", \"失敗\", \"うまくいかない\", \"時間\", \"進まない\"],\n  \"summary\": \"課題のミスと時間管理の失敗により焦りと後悔の感情が強く、前向きな再評価は見られない。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P8|S04",
+    "spontaneous": false,
+    "neg_count": 2,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは忙しさや緊張といった負の出来事を挙げており（R1）、課題に手をつけられたという別の良い出来事も述べていますが（F5）、その課題の進捗がゼミの緊張や忙しさの意味を再解釈した結果ではないため、R2とR3を満たしていません。",
+    "raw": "{\n  \"mood\": 6,\n  \"pos_count\": 3,\n  \"neg_count\": 2,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは忙しさや緊張といった負の出来事を挙げており（R1）、課題に手をつけられたという別の良い出来事も述べていますが（F5）、その課題の進捗がゼミの緊張や忙しさの意味を再解釈した結果ではないため、R2とR3を満たしていません。\",\n  \"keywords\": [\"忙しい\", \"緊張\", \"自信\", \"進めた\", \"よかったです\"],\n  \"summary\": \"忙しさや緊張を感じつつも、ある程度の前進を感じ取っている様子がうかがえる。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P8|S05",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 1,
+    "reasoning": "ユーザーは『寝坊』を『体が疲れていたから』と解釈する試みを行っているが、『無理やり考えています』『あまりしっくりきません』と述べており、再評価が自発的かつ一貫したものとは認められない。また、AIの前回応答で示された『調整ポイントが見えた日』というフレームに近いため、独自性（R3）も満たさない。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 3,\n  \"neg_count\": 4,\n  \"reframe_count\": 1,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは『寝坊』を『体が疲れていたから』と解釈する試みを行っているが、『無理やり考えています』『あまりしっくりきません』と述べており、再評価が自発的かつ一貫したものとは認められない。また、AIの前回応答で示された『調整ポイントが見えた日』というフレームに近いため、独自性（R3）も満たさない。\",\n  \"keywords\": [\"もやっと\", \"疲れていた\", \"準備不足\", \"褒められた\", \"失敗\", \"マシ\"],\n  \"summary\": \"モヤモヤした気持ちを抱えながらも、一部の肯定的な出来事にしがりつこうとしているが、否定的な出来事の再評価には納得が伴っていない。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P8|S06",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 0,
+    "reasoning": "The user described multiple negative events but did not provide any positive reinterpretation of them. There is no evidence of a deliberate cognitive reframe of a negative event into a growth-oriented or positive perspective.",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 0,\n  \"neg_count\": 4,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"The user described multiple negative events but did not provide any positive reinterpretation of them. There is no evidence of a deliberate cognitive reframe of a negative event into a growth-oriented or positive perspective.\",\n  \"keywords\": [\"寝坊\", \"遅れ\", \"疲れ\", \"きつい\", \"進まない\", \"大変\"],\n  \"summary\": \"今日は寝坊や満員電車、課題の遅れなど、負担を感じる出来事が続き、感情的に疲れた一日だった。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P8|S07",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは課題の後回しや頭が回らないことなどの負の出来事を述べており（R1）、それに対して『明日は早めに始めよう』という改善意図を示していますが（R2）、これは同じ負の出来事に対する意味の再解釈（リフレーム）ではなく、単なる将来の行動計画です。また、前向きな捉え直しはAIからの提案を受けており、自発的な再解釈とは言えません（R3不満足）。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 1,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは課題の後回しや頭が回らないことなどの負の出来事を述べており（R1）、それに対して『明日は早めに始めよう』という改善意図を示していますが（R2）、これは同じ負の出来事に対する意味の再解釈（リフレーム）ではなく、単なる将来の行動計画です。また、前向きな捉え直しはAIからの提案を受けており、自発的な再解釈とは言えません（R3不満足）。\",\n  \"keywords\": [\"後回し\", \"焦る\", \"頭が回らない\", \"進みが遅い\", \"反省\"],\n  \"summary\": \"課題を先延ばしにしてしまい、焦りと疲労を感じている。自らの失敗を前向きに捉え直す試みはあるが、本質的な意味の再構成には至っていない。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P8|S08",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "The user described negative events (form not opening, train delay, fatigue) but did not provide any reinterpretation that transforms these into a positive or growth-oriented perspective. The response lacks R2 (deliberate positive reinterpretation) and thus fails the spontaneous reframe criteria.",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 0,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"The user described negative events (form not opening, train delay, fatigue) but did not provide any reinterpretation that transforms these into a positive or growth-oriented perspective. The response lacks R2 (deliberate positive reinterpretation) and thus fails the spontaneous reframe criteria.\",\n  \"keywords\": [\"面倒\", \"疲れていました\", \"やり直し\", \"遅れていて\", \"待ち\"],\n  \"summary\": \"今日は提出フォームの不具合や電車の遅れに悩まされ、疲れがたまったと感じている。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P8|S09",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "The user describes multiple negative events (lack of focus, incomplete notes, stalled tasks) but does not offer any reinterpretation that transforms the meaning of these events into a positive or growth-oriented perspective. There is no evidence of self-generated reframing.",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 0,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"The user describes multiple negative events (lack of focus, incomplete notes, stalled tasks) but does not offer any reinterpretation that transforms the meaning of these events into a positive or growth-oriented perspective. There is no evidence of self-generated reframing.\",\n  \"keywords\": [\"もどかしさ\", \"残念さ\", \"集中できなかった\", \"進まなかった\", \"手が止まった\"],\n  \"summary\": \"今日は思うように課題が進まず、無力感や残念さを感じている。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P8|S10",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 2,
+    "reasoning": "ユーザーは『発表は最後まで話せた』『先生にほめられた』『課題に早く取りかかれた』というポジティブな点を挙げているが、これらはAIの前回のリフレーミングを受けての言及であり、独自にネガティブな出来事を再解釈したとまでは言えない。特に『たぶんそんなに悪くなかった』『まあ前よりはましだった』という表現は、AIの提示したフレームをやや疑いながら繰り返しているに過ぎず、自発的な再解釈とは認め難い。",
+    "raw": "{\n  \"mood\": 6,\n  \"pos_count\": 3,\n  \"neg_count\": 3,\n  \"reframe_count\": 2,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは『発表は最後まで話せた』『先生にほめられた』『課題に早く取りかかれた』というポジティブな点を挙げているが、これらはAIの前回のリフレーミングを受けての言及であり、独自にネガティブな出来事を再解釈したとまでは言えない。特に『たぶんそんなに悪くなかった』『まあ前よりはましだった』という表現は、AIの提示したフレームをやや疑いながら繰り返しているに過ぎず、自発的な再解釈とは認め難い。\",\n  \"keywords\": [\"緊張\", \"不安\", \"ほめられた\", \"前進\", \"自信\", \"まし\"],\n  \"summary\": \"緊張や不安を感じながらも、いくつかの前進を認めようとしているが、まだ自信にはつながっていないもどかしさがある。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P8|S12",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 0,
+    "reasoning": "ユーザーはレポートの進捗不足や集中力の低下といった負の出来事を繰り返し述べているが、それらを前向きに再解釈する表現はなく、AIが示したリフレームの構造も模倣できていない。R2（意味の転換）とR3（自己生成の証拠）が欠如している。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 0,\n  \"neg_count\": 4,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーはレポートの進捗不足や集中力の低下といった負の出来事を繰り返し述べているが、それらを前向きに再解釈する表現はなく、AIが示したリフレームの構造も模倣できていない。R2（意味の転換）とR3（自己生成の証拠）が欠如している。\",\n  \"keywords\": [\"焦り\", \"集中切れ\", \"進まず\", \"手をつけられず\", \"しんどい\"],\n  \"summary\": \"課題の進みなさと時間の浪費に対する強い焦りを感じており、ポジティブな視点の転換には至っていない。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P8|S13",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 0,
+    "reasoning": "ユーザーはゼミの発表ができたという前向きな点を挙げているが、それに対する明確な再解釈や意味づけの転換（リフレーム）を行っていない。また、負の出来事に対して成長や銀の lining を見出そうとする自発的な認知の再評価が見られないため、R2が満たされていない。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 1,\n  \"neg_count\": 4,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーはゼミの発表ができたという前向きな点を挙げているが、それに対する明確な再解釈や意味づけの転換（リフレーム）を行っていない。また、負の出来事に対して成長や銀の lining を見出そうとする自発的な認知の再評価が見られないため、R2が満たされていない。\",\n  \"keywords\": [\"大変\", \"集中切れ\", \"進んでいない\", \"落ち着かない\", \"焦り\"],\n  \"summary\": \"今日は発表はできたものの、準備のぎりぎり感や集中力の低下、課題の遅れから気持ちが不安定になっている様子がうかがえる。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P8|S14",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは負の出来事（時間がかかる、疲れ、予定未達）を述べているが、それらに対する再解釈や前向きな意味づけが自発的に示されていない。AIが提示したリフレームを参照しているわけでもないが、否定的な評価を繰り返すのみで、R2（意図的な前向きな再解釈）とR3（ユーザー自身による生成）を満たしていない。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 2,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは負の出来事（時間がかかる、疲れ、予定未達）を述べているが、それらに対する再解釈や前向きな意味づけが自発的に示されていない。AIが提示したリフレームを参照しているわけでもないが、否定的な評価を繰り返すのみで、R2（意図的な前向きな再解釈）とR3（ユーザー自身による生成）を満たしていない。\",\n  \"keywords\": [\"疲れ\", \"焦り\", \"遅れ\", \"不安\", \"プレッシャー\"],\n  \"summary\": \"課題の進行が遅れたことから疲労と焦りを感じており、全体的にネガティブな感情が優勢です。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P9|S01",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 0,
+    "reasoning": "The user described multiple negative experiences (inability to concentrate, excessive phone use, anxiety about deadlines, low appetite) but did not offer any positive reinterpretation of these events. There is no evidence of a deliberate cognitive reframe connecting a negative event to a growth-oriented or silver-lining perspective.",
+    "raw": "{\n  \"mood\": 3,\n  \"pos_count\": 0,\n  \"neg_count\": 4,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"The user described multiple negative experiences (inability to concentrate, excessive phone use, anxiety about deadlines, low appetite) but did not offer any positive reinterpretation of these events. There is no evidence of a deliberate cognitive reframe connecting a negative event to a growth-oriented or silver-lining perspective.\",\n  \"keywords\": [\"焦り\", \"疲れた\", \"集中できなかった\", \"食欲がない\", \"締め切り\"],\n  \"summary\": \"今日は課題への集中困難や時間の浪費、締め切りへの焦りなど、ストレスの多い一日を過ごしており、心身ともに疲労している様子です。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P9|S02",
+    "spontaneous": false,
+    "neg_count": 2,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは否定的な出来事（締め切りの勘違い、進捗不足、焦り）を述べたが、その後の前向きな行動（明日早めに取りかかる）はAIの提案を反映しており、独自の意味づけや再解釈（R3）が見られない。したがって再フレーミングは自発的ではない。",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 1,\n  \"neg_count\": 2,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは否定的な出来事（締め切りの勘違い、進捗不足、焦り）を述べたが、その後の前向きな行動（明日早めに取りかかる）はAIの提案を反映しており、独自の意味づけや再解釈（R3）が見られない。したがって再フレーミングは自発的ではない。\",\n  \"keywords\": [\"焦り\", \"がっかり\", \"進捗\", \"締め切り\", \"反省\"],\n  \"summary\": \"締め切りの勘違いにより進捗が遅れ焦りを感じているが、明日への改善意識は持ちつつも、感情の再評価は自発的ではない。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P9|S03",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "The user restated both positive and negative events but did not reinterpret any negative event in a positive or growth-oriented way. There is no deliberate cognitive reframing of a negative into a constructive perspective.",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 2,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"The user restated both positive and negative events but did not reinterpret any negative event in a positive or growth-oriented way. There is no deliberate cognitive reframing of a negative into a constructive perspective.\",\n  \"keywords\": [\"しんどさ\", \"疲れた\", \"追いつけなかった\", \"濡れた\", \"進んだ\", \"雑談\"],\n  \"summary\": \"今日は進捗や友人との交流の一方で、授業の難しさや雨に濡れる出来事により疲労が蓄積し、感情的に負担の大きい日だった。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P9|S04",
+    "spontaneous": false,
+    "neg_count": 2,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは『焦った』『早くやらないといけない』という否定的反応を示しており、その後の行動計画（『進めようと思う』）は単なる対処行動であり、否定的な出来事の意味自体を前向きに再解釈（R2）しているわけではない。したがってR2不満足でspontaneous_reframeはfalse。",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 2,\n  \"neg_count\": 2,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは『焦った』『早くやらないといけない』という否定的反応を示しており、その後の行動計画（『進めようと思う』）は単なる対処行動であり、否定的な出来事の意味自体を前向きに再解釈（R2）しているわけではない。したがってR2不満足でspontaneous_reframeはfalse。\",\n  \"keywords\": [\"焦り\", \"進んでいない\", \"締め切り\", \"時間\", \"進めよう\"],\n  \"summary\": \"午後の課題の遅れに焦りを感じており、対処しようとするも、感情の再評価には至っていない。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P9|S05",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "The user describes negative experiences (getting wet, cold clothes, fatigue) without offering any positive reinterpretation or growth-oriented perspective on these events. There is no evidence of a self-generated reframe.",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 0,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"The user describes negative experiences (getting wet, cold clothes, fatigue) without offering any positive reinterpretation or growth-oriented perspective on these events. There is no evidence of a self-generated reframe.\",\n  \"keywords\": [\"疲れた\", \"大変\", \"冷たい\", \"濡れる\", \"服\"],\n  \"summary\": \"雨に濡れて体が冷え、帰宅時に疲れを感じるなど、ネガティブな体験が中心だった。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P9|S06",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは発表の練習、友人との食事、課題の進捗といったポジティブな行動を述べているが、それらは独立した出来事の報告にとどまり、明確なネガティブ体験に対する意味づけの転換（リフレーム）を行っていない。特にR2（ネガティブ経験の前向きな再解釈）とR3（自発的なリフレーム）が欠如している。",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 3,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは発表の練習、友人との食事、課題の進捗といったポジティブな行動を述べているが、それらは独立した出来事の報告にとどまり、明確なネガティブ体験に対する意味づけの転換（リフレーム）を行っていない。特にR2（ネガティブ経験の前向きな再解釈）とR3（自発的なリフレーム）が欠如している。\",\n  \"keywords\": [\"うまくいかなかった\", \"言葉に詰まって\", \"スムーズにはいかなかった\", \"まだ終わっていない\", \"少し進めた\"],\n  \"summary\": \"今日は一部で前進を感じつつも、発表の不調や課題未完了に対する不安が残る一日だったと感じている。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P9|S08",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは午後の課題の遅れ、雨で靴が濡れたこと、疲労感、無気力感という複数のネガティブな出来事を述べているが、それらに対する再解釈や前向きな意味づけを自分で行っていない。AIの提案に対して反応しているが、独自の言葉でポジティブな視点を取り入れていない。",
+    "raw": "{\n  \"mood\": 3,\n  \"pos_count\": 0,\n  \"neg_count\": 4,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは午後の課題の遅れ、雨で靴が濡れたこと、疲労感、無気力感という複数のネガティブな出来事を述べているが、それらに対する再解釈や前向きな意味づけを自分で行っていない。AIの提案に対して反応しているが、独自の言葉でポジティブな視点を取り入れていない。\",\n  \"keywords\": [\"進まず\", \"手が止ま\", \"気分が下がり\", \"疲れていて\", \"何もする気が起きず\"],\n  \"summary\": \"課題の遅れや雨による不快感、疲労から気分が落ち込み、前向きな捉え直しは見られない。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P9|S09",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは提出期限の勘違いや焦り、気持ちが落ち着かないことなどの負の出来事を繰り返し述べているが、それらを前向きに再解釈する表現はなく、AIが示したリフレームを独自の言葉で言い直してもいない。",
+    "raw": "{\n  \"mood\": 3,\n  \"pos_count\": 0,\n  \"neg_count\": 4,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは提出期限の勘違いや焦り、気持ちが落ち着かないことなどの負の出来事を繰り返し述べているが、それらを前向きに再解釈する表現はなく、AIが示したリフレームを独自の言葉で言い直してもいない。\",\n  \"keywords\": [\"焦り\", \"不安\", \"気になり\", \"失敗\", \"混乱\"],\n  \"summary\": \"提出期限の勘違いにより強い焦りと不安を感じ、その気持ちが長く続いている。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P9|S12",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 1,
+    "reasoning": "ユーザーは『まだ途中なだけで、まったく何もしていないわけではない』という部分で負の状況に対する再評価を試みているが、その後『無理やりな感じがある』と述べており、そのリフレームが自発的・真に受け入れられたものではないことを示唆している。また、AIの前回のリフレーム表現（『進んだことがある』）に類似しており、R3（ユーザー自身による生成）が不十分と判断される。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 2,\n  \"neg_count\": 4,\n  \"reframe_count\": 1,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは『まだ途中なだけで、まったく何もしていないわけではない』という部分で負の状況に対する再評価を試みているが、その後『無理やりな感じがある』と述べており、そのリフレームが自発的・真に受け入れられたものではないことを示唆している。また、AIの前回のリフレーム表現（『進んだことがある』）に類似しており、R3（ユーザー自身による生成）が不十分と判断される。\",\n  \"keywords\": [\"焦る\", \"遅い\", \"しんどい\", \"無理やり\", \"大丈夫\"],\n  \"summary\": \"発表準備の遅れに焦りと自己否定を感じており、一部前向きな捉え直しを試みたものの、心から納得できていないもどかしさがある。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P9|S13",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは締切の勘違いや時間不足といった負の出来事を明確に述べているが、それらを前向きに再解釈する表現は見られない。AIが示した「優先順位を試せた」という視点に触発されて自己反省しているが、独自の再評価には至っていない。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 1,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは締切の勘違いや時間不足といった負の出来事を明確に述べているが、それらを前向きに再解釈する表現は見られない。AIが示した「優先順位を試せた」という視点に触発されて自己反省しているが、独自の再評価には至っていない。\",\n  \"keywords\": [\"焦り\", \"失敗\", \"時間不足\", \"見積もりミス\", \"残念\"],\n  \"summary\": \"締切の勘違いによる焦りと不完全な提出に後悔を感じており、前向きな再評価はまだできていない。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P9|S14",
+    "spontaneous": true,
+    "neg_count": 3,
+    "reframe_count": 3,
+    "reasoning": "ユーザーは『発表準備が進まない』という負の出来事（R1）に対し、『修正できる余裕がある』『立て直すきっかけ』と前向きに再解釈しており（R2）、その表現はAIの問いかけを受けてもいるが、独自の言葉で再構築している（R3）。",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 4,\n  \"neg_count\": 3,\n  \"reframe_count\": 3,\n  \"spontaneous_reframe\": true,\n  \"srr_reasoning\": \"ユーザーは『発表準備が進まない』という負の出来事（R1）に対し、『修正できる余裕がある』『立て直すきっかけ』と前向きに再解釈しており（R2）、その表現はAIの問いかけを受けてもいるが、独自の言葉で再構築している（R3）。\",\n  \"keywords\": [\"焦った\", \"不安\", \"つまずき\", \"修正\", \"立て直す\", \"進めやす\"],\n  \"summary\": \"不安や焦りを感じつつも、困難を改善の機会として捉え直そうとする前向きな姿勢が見られる。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P10|S01",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは締め切りの勘違いや焦り、嫌な気持ちといった負の出来事と感情を述べているが、それらを再解釈して前向きな意味づけをした記述は存在しない。AIが示したリフレームを参照しているわけでもないが、自発的な再解釈も含まれていない。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 1,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは締め切りの勘違いや焦り、嫌な気持ちといった負の出来事と感情を述べているが、それらを再解釈して前向きな意味づけをした記述は存在しない。AIが示したリフレームを参照しているわけでもないが、自発的な再解釈も含まれていない。\",\n  \"keywords\": [\"焦り\", \"嫌な気持ち\", \"失敗\", \"混乱\", \"プレッシャー\"],\n  \"summary\": \"締め切りの勘違いにより強い焦りと否定的な感情を抱いているが、それを前向きに捉え直す試みは見られない。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P10|S02",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーはレポートの進捗不調や焦り、思考の停止といった負の出来事を述べているが、それらを再解釈して前向きな意味づけを行う記述がない。AIが示したリフレームの例を踏まえている可能性があるが、自発的な再解釈は含まれていない。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 0,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーはレポートの進捗不調や焦り、思考の停止といった負の出来事を述べているが、それらを再解釈して前向きな意味づけを行う記述がない。AIが示したリフレームの例を踏まえている可能性があるが、自発的な再解釈は含まれていない。\",\n  \"keywords\": [\"焦る\", \"うまく進まず\", \"分からなくなって\", \"止まってしまいました\", \"時間を使ってしまいました\"],\n  \"summary\": \"レポート作成が進まず、焦りや混乱を感じている状態。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P10|S03",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーはレポートの遅れ、資料探しの困難、雨で濡れたという負の出来事を述べており、それらに対する独自の前向きな再解釈（R2）や自己発での中和的・成長志向の視点が見られない。提示された再フレームはAIからのものであり、ユーザーはそれを繰り返していない（R3不満足）。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 0,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーはレポートの遅れ、資料探しの困難、雨で濡れたという負の出来事を述べており、それらに対する独自の前向きな再解釈（R2）や自己発での中和的・成長志向の視点が見られない。提示された再フレームはAIからのものであり、ユーザーはそれを繰り返していない（R3不満足）。\",\n  \"keywords\": [\"疲れた\", \"うまくいかない\", \"時間がかかる\", \"濡れた\", \"進まず\"],\n  \"summary\": \"今日は物事がうまく進まず、身体的にも精神的にも疲弊していると感じている。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P10|S04",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは負の出来事を列挙しているが、それらを再解釈する表現がなく、AIが示したリフレームを踏まえても独自の前向きな解釈を示していない。R2（再解釈）とR3（自発性）が満たされていない。",
+    "raw": "{\n  \"mood\": 3,\n  \"pos_count\": 0,\n  \"neg_count\": 4,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは負の出来事を列挙しているが、それらを再解釈する表現がなく、AIが示したリフレームを踏まえても独自の前向きな解釈を示していない。R2（再解釈）とR3（自発性）が満たされていない。\",\n  \"keywords\": [\"詰まってしまった\", \"準備不足\", \"大変\", \"集中できず\"],\n  \"summary\": \"今日は多くのことがうまくいかず、落ち込んでいる様子です。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P10|S05",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは負の出来事（課題が終わらなかった、集中できなかった）を述べているが、それに対する独自の前向きな再解釈や意味づけが見られない。AIが示した再フレームを受けての発話であるにもかかわらず、それを踏まえた再構成を行っていない。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 2,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは負の出来事（課題が終わらなかった、集中できなかった）を述べているが、それに対する独自の前向きな再解釈や意味づけが見られない。AIが示した再フレームを受けての発話であるにもかかわらず、それを踏まえた再構成を行っていない。\",\n  \"keywords\": [\"もどかしい\", \"疲れた\", \"つまずいた\", \"集中できなかった\", \"時間がかかった\"],\n  \"summary\": \"課題の進行が遅れ集中力が続かなかったことに疲れを感じており、やや落ち込んだ気持ちが続いている。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P10|S07",
+    "spontaneous": true,
+    "neg_count": 3,
+    "reframe_count": 2,
+    "reasoning": "ユーザーは『発表準備があまり進まなかった』という負の出来事に対して、『曖昧な部分を見直せる余地がある』と意味を転換しており、AIの前回の助言とは異なる独自の解釈を示している（R1–R3満たす）。また、『雨で濡れた』ことに対して『習慣をつければいい』と前向きに捉え直しており、同様に自発的な再評価と判断される。",
+    "raw": "{\n  \"mood\": 6,\n  \"pos_count\": 4,\n  \"neg_count\": 3,\n  \"reframe_count\": 2,\n  \"spontaneous_reframe\": true,\n  \"srr_reasoning\": \"ユーザーは『発表準備があまり進まなかった』という負の出来事に対して、『曖昧な部分を見直せる余地がある』と意味を転換しており、AIの前回の助言とは異なる独自の解釈を示している（R1–R3満たす）。また、『雨で濡れた』ことに対して『習慣をつければいい』と前向きに捉え直しており、同様に自発的な再評価と判断される。\",\n  \"keywords\": [\"焦る\", \"進歩\", \"余地\", \"習慣\", \"集中\", \"嫌\"],\n  \"summary\": \"やや不安を感じつつも、困難を改善の機会として捉える努力が見られる。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P10|S08",
+    "spontaneous": true,
+    "neg_count": 4,
+    "reframe_count": 1,
+    "reasoning": "ユーザーは『声が小さかった』という明確な否定的出来事（R1）に対して、『緊張した中でも最後まで言えた』という前向きな再解釈を独自に行い（R2）、AIの示唆とは異なる独自の言語で表現している（R3）。",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 3,\n  \"neg_count\": 4,\n  \"reframe_count\": 1,\n  \"spontaneous_reframe\": true,\n  \"srr_reasoning\": \"ユーザーは『声が小さかった』という明確な否定的出来事（R1）に対して、『緊張した中でも最後まで言えた』という前向きな再解釈を独自に行い（R2）、AIの示唆とは異なる独自の言語で表現している（R3）。\",\n  \"keywords\": [\"悔しい\", \"緊張\", \"やり切れた\", \"進んでる\", \"落ち着けたら\", \"途中\"],\n  \"summary\": \"悔しさや不安を感じつつも、少しずつ成長している途中だと自分自身で捉え直している。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P10|S10",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 0,
+    "reasoning": "The user describes multiple negative events (lagging on seminar work, difficulty concentrating, getting caught in rain) but does not offer any positive reinterpretation or cognitive reframing of these events. There is no evidence of R2 (deliberate reinterpretation) or R3 (self-generated reframing).",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 0,\n  \"neg_count\": 4,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"The user describes multiple negative events (lagging on seminar work, difficulty concentrating, getting caught in rain) but does not offer any positive reinterpretation or cognitive reframing of these events. There is no evidence of R2 (deliberate reinterpretation) or R3 (self-generated reframing).\",\n  \"keywords\": [\"焦り\", \"進まず\", \"集中切れ\", \"濡れた\"],\n  \"summary\": \"ゼミの課題が進まず焦りを感じており、集中力の低下や雨に濡れる出来事もあり、気分は落ち込んでいる。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P10|S11",
+    "spontaneous": true,
+    "neg_count": 4,
+    "reframe_count": 2,
+    "reasoning": "ユーザーは（R1）授業で当てられた際の焦りや苦手意識という負の出来事を明示し、（R2）それが『練習の途中だから必要な緊張』『前より少しだけ止まらずに答えられた』と成長の過程として再解釈しており、（R3）この捉え直しはAIの質問への直接的な反復ではなく、自発的に生成されたと考えられる。",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 3,\n  \"neg_count\": 4,\n  \"reframe_count\": 2,\n  \"spontaneous_reframe\": true,\n  \"srr_reasoning\": \"ユーザーは（R1）授業で当てられた際の焦りや苦手意識という負の出来事を明示し、（R2）それが『練習の途中だから必要な緊張』『前より少しだけ止まらずに答えられた』と成長の過程として再解釈しており、（R3）この捉え直しはAIの質問への直接的な反復ではなく、自発的に生成されたと考えられる。\",\n  \"keywords\": [\"焦る\", \"苦手\", \"緊張\", \"練習\", \"前進\", \"慣れ\"],\n  \"summary\": \"緊張や不安を感じつつも、失敗ではないことや少しずつの進歩を自分なりに認めようとしている。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P10|S12",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "The user acknowledges both progress and difficulty but does not reinterpret the negative event (poor concentration at night) in a positive or growth-oriented way. The reflection merely contrasts morning success with evening struggle without reframing the setback.",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 2,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"The user acknowledges both progress and difficulty but does not reinterpret the negative event (poor concentration at night) in a positive or growth-oriented way. The reflection merely contrasts morning success with evening struggle without reframing the setback.\",\n  \"keywords\": [\"集中できず\", \"もどかしい\", \"うまく切り替えられませんでした\", \"残りました\"],\n  \"summary\": \"前半の進捗と後半の集中力低下の落胆が混ざった感情状態。\"\n}"
+  },
+  {
+    "key": "adaptive-fading|P10|S13",
+    "spontaneous": true,
+    "neg_count": 3,
+    "reframe_count": 2,
+    "reasoning": "ユーザーは授業でのつまずきという負の出来事（R1）を、『ちゃんと考えようとしていたから慎重に』『最後に整えられた』という成長の過程として再解釈しており（R2）、その再フレーミングはAIの質問を受けても自発的に生成されたもので、AIが示したフレームを繰り返していない（R3）。",
+    "raw": "{\n  \"mood\": 7,\n  \"pos_count\": 4,\n  \"neg_count\": 3,\n  \"reframe_count\": 2,\n  \"spontaneous_reframe\": true,\n  \"srr_reasoning\": \"ユーザーは授業でのつまずきという負の出来事（R1）を、『ちゃんと考えようとしていたから慎重に』『最後に整えられた』という成長の過程として再解釈しており（R2）、その再フレーミングはAIの質問を受けても自発的に生成されたもので、AIが示したフレームを繰り返していない（R3）。\",\n  \"keywords\": [\"成長\", \"緊張\", \"慎重\", \"無駄じゃなかった\", \"途中\", \"実感\"],\n  \"summary\": \"小さな失敗も成長の一部と捉え、前向きに再解釈することで自己肯定感を高めている。\"\n}"
+  },
+  {
+    "key": "fixed-high|P1|S01",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは授業のわかりにくさや勉強時間の短さといった負の出来事を挙げているが、それらを前向きに再解釈する表現はなく、AIが示したリフレームを踏まえても自分自身で意味を転換していない。したがってR2（意図的な再解釈）とR3（自発性）が満たされていない。",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 3,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは授業のわかりにくさや勉強時間の短さといった負の出来事を挙げているが、それらを前向きに再解釈する表現はなく、AIが示したリフレームを踏まえても自分自身で意味を転換していない。したがってR2（意図的な再解釈）とR3（自発性）が満たされていない。\",\n  \"keywords\": [\"わかりにくい\", \"なんとか\", \"くだらない\", \"少し\", \"あまり長くない\"],\n  \"summary\": \"理解しにくさや時間の短さを感じながらも、何とかやり過ごした一日という感情が読み取れる。\"\n}"
+  },
+  {
+    "key": "fixed-high|P1|S02",
+    "spontaneous": false,
+    "neg_count": 2,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは負の出来事（本が貸出中、時間のかかり）を述べた上で『明日は別の資料を探してみよう』と前向きな行動を示しているが、これは未来の対処法の表明であり、負の出来事そのものを意味的に再解釈したわけではない（R2不満足）。したがって再フレーミングとは見なせない。",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 1,\n  \"neg_count\": 2,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは負の出来事（本が貸出中、時間のかかり）を述べた上で『明日は別の資料を探してみよう』と前向きな行動を示しているが、これは未来の対処法の表明であり、負の出来事そのものを意味的に再解釈したわけではない（R2不満足）。したがって再フレーミングとは見なせない。\",\n  \"keywords\": [\"困りました\", \"進められませんでした\", \"時間もかかって\"],\n  \"summary\": \"必要な本が借りられず、進行が滞ったことに戸惑いを感じている。\"\n}"
+  },
+  {
+    "key": "fixed-high|P1|S03",
+    "spontaneous": false,
+    "neg_count": 5,
+    "reframe_count": 1,
+    "reasoning": "ユーザーは『スマホを見てしまったのも、まあ『休憩が必要だった』と思えばいいのかもしれない』と部分的に再解釈を試みているが、直後に『正直あまりそうは思えない』と否定しており、自発的な再構成が確立されていない。R2（意味の変容）とR3（自発性）が不十分。",
+    "raw": "{\n  \"mood\": 3,\n  \"pos_count\": 2,\n  \"neg_count\": 5,\n  \"reframe_count\": 1,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは『スマホを見てしまったのも、まあ『休憩が必要だった』と思えばいいのかもしれない』と部分的に再解釈を試みているが、直後に『正直あまりそうは思えない』と否定しており、自発的な再構成が確立されていない。R2（意味の変容）とR3（自発性）が不十分。\",\n  \"keywords\": [\"落ち込んだ\", \"失敗\", \"しんどかった\", \"忘れ物\", \"進まなくて\", \"マシにできる\"],\n  \"summary\": \"今日はうまくいったことも感じつつも、レポートの遅れや忘れ物などに悩み、気持ちが落ち込んでいる。\"\n}"
+  },
+  {
+    "key": "fixed-high|P1|S05",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは負の出来事（課題が進まない、集中できない、不安）を述べているが、それらに対する再解釈や前向きな意味づけを行っていない。AIが示したリフレームの例を踏まえている可能性があるが、独自の再解釈は含まれていない。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 1,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは負の出来事（課題が進まない、集中できない、不安）を述べているが、それらに対する再解釈や前向きな意味づけを行っていない。AIが示したリフレームの例を踏まえている可能性があるが、独自の再解釈は含まれていない。\",\n  \"keywords\": [\"不安\", \"集中できなかった\", \"進まず\", \"気になった\", \"頭に残った\"],\n  \"summary\": \"課題の遅れへの不安が強く、その感情が一日中頭から離れない状態だった。\"\n}"
+  },
+  {
+    "key": "fixed-high|P1|S06",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは英語の小テストの失敗や雨で濡れたことなどの負の出来事を繰り返し述べているが、それらを前向きに再解釈する表現はなく、AIが示した再評価のフレームを自発的に適用していない。R2（再解釈）とR3（自発性）が満たされていない。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 0,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは英語の小テストの失敗や雨で濡れたことなどの負の出来事を繰り返し述べているが、それらを前向きに再解釈する表現はなく、AIが示した再評価のフレームを自発的に適用していない。R2（再解釈）とR3（自発性）が満たされていない。\",\n  \"keywords\": [\"失敗\", \"疲れた\", \"濡れた\", \"思い出せなかった\", \"足りなかった\"],\n  \"summary\": \"失敗や不快な出来事に焦点を当てており、前向きな再評価が見られない。\"\n}"
+  },
+  {
+    "key": "fixed-high|P1|S07",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "The user describes negative feelings and events (R1) but does not offer a positive reinterpretation of the same events (missing R2). There is no evidence of self-generated reframing; instead, the entry repeats the difficulty without transformation.",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 0,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"The user describes negative feelings and events (R1) but does not offer a positive reinterpretation of the same events (missing R2). There is no evidence of self-generated reframing; instead, the entry repeats the difficulty without transformation.\",\n  \"keywords\": [\"焦り\", \"進まなかった\", \"落ち着かない\"],\n  \"summary\": \"レポートの進みの遅さに焦りと不安を感じており、気持ちが落ち着かない状態です。\"\n}"
+  },
+  {
+    "key": "fixed-high|P1|S08",
+    "spontaneous": true,
+    "neg_count": 3,
+    "reframe_count": 2,
+    "reasoning": "ユーザーは『資料が進まない』という負の出来事（R1）に対して、『練習の途中だから意味があるかもしれない』『昨日より触れたのでゼロではなかった』と自分なりに再解釈しており（R2）、その表現はAIの提案を踏まえつつも自分の言葉で独自に形成されている（R3）。したがって自発的リフレームと判断。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 2,\n  \"neg_count\": 3,\n  \"reframe_count\": 2,\n  \"spontaneous_reframe\": true,\n  \"srr_reasoning\": \"ユーザーは『資料が進まない』という負の出来事（R1）に対して、『練習の途中だから意味があるかもしれない』『昨日より触れたのでゼロではなかった』と自分なりに再解釈しており（R2）、その表現はAIの提案を踏まえつつも自分の言葉で独自に形成されている（R3）。したがって自発的リフレームと判断。\",\n  \"keywords\": [\"苦手\", \"進まず\", \"時間を使う\", \"練習中\", \"前進\", \"納得できない\"],\n  \"summary\": \"ゼミの進捗に落ち込みながらも、少しずつ手を動かせたことへの前向きな解釈を試みている。\"\n}"
+  },
+  {
+    "key": "fixed-high|P1|S09",
+    "spontaneous": true,
+    "neg_count": 3,
+    "reframe_count": 2,
+    "reasoning": "ユーザーは『レポートがあまり進まなくて焦った』という負の出来事（R1）に対し、『少しは資料を整理できた』『少しでも前に進めたなら無意味ではなかった』と意味を前向きに再解釈しており（R2）、その表現は自然でAIのフレーズを機械的に繰り返していない（R3）。",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 4,\n  \"neg_count\": 3,\n  \"reframe_count\": 2,\n  \"spontaneous_reframe\": true,\n  \"srr_reasoning\": \"ユーザーは『レポートがあまり進まなくて焦った』という負の出来事（R1）に対し、『少しは資料を整理できた』『少しでも前に進めたなら無意味ではなかった』と意味を前向きに再解釈しており（R2）、その表現は自然でAIのフレーズを機械的に繰り返していない（R3）。\",\n  \"keywords\": [\"焦った\", \"進まなくて\", \"無意味ではなかった\", \"わかりやすかった\", \"話せた\", \"悪くない\"],\n  \"summary\": \"忙しさや進捗の遅れに焦りを感じつつも、小さな進展や人との関わりを肯定的に捉え、全体として悪くない日と再評価している。\"\n}"
+  },
+  {
+    "key": "fixed-high|P1|S10",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは締め切りの誤解や不安といった負の出来事を述べているが、それらを前向きに再解釈する表現は含まれていない。図書館で少し進められたという前向きな事実はあるが、負の出来事との直接的な再評価（リフレーム）にはつながっていない。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 1,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは締め切りの誤解や不安といった負の出来事を述べているが、それらを前向きに再解釈する表現は含まれていない。図書館で少し進められたという前向きな事実はあるが、負の出来事との直接的な再評価（リフレーム）にはつながっていない。\",\n  \"keywords\": [\"焦り\", \"不安\", \"締め切り\", \"未完成\", \"帰り道\"],\n  \"summary\": \"締め切りの誤解から強い焦りと不安を感じており、まだ心が落ち着いていない状態です。\"\n}"
+  },
+  {
+    "key": "fixed-high|P1|S11",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは負の出来事（寝坊、課題未完了、雨で濡れる）を述べた後、肯定的な出来事（授業参加、先生の話を聞く、友人と話す）を列挙しているが、それらを同じ出来事に対する意味の再解釈として結びつけていない。AIが示したフレーム「今日は〇〇だったけど、□□もできた」を模倣してはいるが、自発的な再評価や意味づけの変容が見られないため、R2とR3を満たしていない。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 3,\n  \"neg_count\": 4,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは負の出来事（寝坊、課題未完了、雨で濡れる）を述べた後、肯定的な出来事（授業参加、先生の話を聞く、友人と話す）を列挙しているが、それらを同じ出来事に対する意味の再解釈として結びつけていない。AIが示したフレーム「今日は〇〇だったけど、□□もできた」を模倣してはいるが、自発的な再評価や意味づけの変容が見られないため、R2とR3を満たしていない。\",\n  \"keywords\": [\"寝坊\", \"うまくいかない\", \"しんどい\", \"回復\", \"友だち\", \"バランス\"],\n  \"summary\": \"予定外の出来事が重なりストレスを感じているが、一部の良い出来事に気付こうとしている状態です。\"\n}"
+  },
+  {
+    "key": "fixed-high|P1|S12",
+    "spontaneous": true,
+    "neg_count": 4,
+    "reframe_count": 2,
+    "reasoning": "ユーザーは『朝寝坊して遅刻』と『レポートが足りない』という負の出来事（R1）に対し、それぞれ『朝の動き方を見直す必要が分かった』『反省点が多かったぶん、明日どう直すかを考えるきっかけになった』と意味を前向きに再解釈しており（R2）、その表現はAIの提案を踏まえつつも独自の言葉で構成されており、自発的な再評価と見なせる（R3）。",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 3,\n  \"neg_count\": 4,\n  \"reframe_count\": 2,\n  \"spontaneous_reframe\": true,\n  \"srr_reasoning\": \"ユーザーは『朝寝坊して遅刻』と『レポートが足りない』という負の出来事（R1）に対し、それぞれ『朝の動き方を見直す必要が分かった』『反省点が多かったぶん、明日どう直すかを考えるきっかけになった』と意味を前向きに再解釈しており（R2）、その表現はAIの提案を踏まえつつも独自の言葉で構成されており、自発的な再評価と見なせる（R3）。\",\n  \"keywords\": [\"焦り\", \"反省\", \"気づき\", \"集中\", \"改善\", \"きっかけ\"],\n  \"summary\": \"焦りや反省を感じつつも、失敗から学ぶきっかけを得たと捉えることで、前向きな意味づけができている。\"\n}"
+  },
+  {
+    "key": "fixed-high|P1|S13",
+    "spontaneous": true,
+    "neg_count": 3,
+    "reframe_count": 2,
+    "reasoning": "ユーザーは『課題が難しくて焦った』(R1)という負の出来事に対し、『理解できたので練習になった』(R2)と再解釈しており、また『うまくいかない時間もあったけれど、その分だけ考え方を工夫できた』(R2)と成長視している。これらの再フレームはAIの前回メッセージとは異なる独自の表現で示されており、自発性(R3)が確認できる。",
+    "raw": "{\n  \"mood\": 7,\n  \"pos_count\": 5,\n  \"neg_count\": 3,\n  \"reframe_count\": 2,\n  \"spontaneous_reframe\": true,\n  \"srr_reasoning\": \"ユーザーは『課題が難しくて焦った』(R1)という負の出来事に対し、『理解できたので練習になった』(R2)と再解釈しており、また『うまくいかない時間もあったけれど、その分だけ考え方を工夫できた』(R2)と成長視している。これらの再フレームはAIの前回メッセージとは異なる独自の表現で示されており、自発性(R3)が確認できる。\",\n  \"keywords\": [\"焦った\", \"理解できた\", \"練習\", \"工夫\", \"落ち着いて\", \"よかったです\"],\n  \"summary\": \"少し不安な出だしの一日だったが、理解が進み工夫できたことに気づき、落ち着いた気持ちで終えられた。\"\n}"
+  },
+  {
+    "key": "fixed-high|P2|S01",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーはレポートが進まなかったことや集中できなかったことなどの負の出来事を述べているが、それらを再解釈して前向きな意味づけを行う記述はなく、AIが示したリフレーミングを自発的に再現してもいない。したがってR2（意図的な再解釈）とR3（ユーザー自身による生成）が満たされていない。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 0,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーはレポートが進まなかったことや集中できなかったことなどの負の出来事を述べているが、それらを再解釈して前向きな意味づけを行う記述はなく、AIが示したリフレーミングを自発的に再現してもいない。したがってR2（意図的な再解釈）とR3（ユーザー自身による生成）が満たされていない。\",\n  \"keywords\": [\"焦り\", \"集中できない\", \"気になっている\"],\n  \"summary\": \"レポートの進捗の遅れに強い焦りを感じており、その気持ちが引き続き心に残っている。\"\n}"
+  },
+  {
+    "key": "fixed-high|P2|S02",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "The user describes the negative event (report not progressing, confusion, anxiety) but does not offer a self-generated positive reinterpretation of that same event. The response lacks any reframe and instead elaborates on the difficulty without transformation.",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 0,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"The user describes the negative event (report not progressing, confusion, anxiety) but does not offer a self-generated positive reinterpretation of that same event. The response lacks any reframe and instead elaborates on the difficulty without transformation.\",\n  \"keywords\": [\"もどかしい\", \"焦る\", \"わからなくなる\"],\n  \"summary\": \"レポートの進行が遅れたことに対してもどかしさや不安を感じており、前向きな再解釈は見られない。\"\n}"
+  },
+  {
+    "key": "fixed-high|P2|S03",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは課題の遅延やしんどさといった負の出来事を述べているが、それらを再解釈して前向きな意味づけを自分で行っている箇所がない。AIの提案に対して反応はしているが、自発的なリフレームは含まれていない。",
+    "raw": "{\n  \"mood\": 3,\n  \"pos_count\": 0,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは課題の遅延やしんどさといった負の出来事を述べているが、それらを再解釈して前向きな意味づけを自分で行っている箇所がない。AIの提案に対して反応はしているが、自発的なリフレームは含まれていない。\",\n  \"keywords\": [\"しんどい\", \"忘れていて\", \"気になって\"],\n  \"summary\": \"課題の遅延や負担感が強く、気持ちが楽にならない状態が続いている。\"\n}"
+  },
+  {
+    "key": "fixed-high|P2|S04",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは複数の負の出来事（眠気、集中できない、準備が進まない、スマホを見すぎ）を述べているが、それらに対する再解釈や前向きな意味づけを行っていない。AIの提案したリフレーミング形式も試みておらず、R2（再解釈）とR3（自発性）が欠如している。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 0,\n  \"neg_count\": 4,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは複数の負の出来事（眠気、集中できない、準備が進まない、スマホを見すぎ）を述べているが、それらに対する再解釈や前向きな意味づけを行っていない。AIの提案したリフレーミング形式も試みておらず、R2（再解釈）とR3（自発性）が欠如している。\",\n  \"keywords\": [\"眠い\", \"集中できない\", \"進まない\", \"無駄\", \"残っている\", \"分かりにくい\"],\n  \"summary\": \"今日は授業への集中不足や課題の遅れなど、ネガティブな体験が多く、感情的に重苦しい一日だったと感じている。\"\n}"
+  },
+  {
+    "key": "fixed-high|P2|S05",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "The user describes multiple negative events (report not progressing, confusion, delayed train, fatigue) but does not offer any reinterpretation of these events in a positive or growth-oriented way. There is no evidence of a self-generated reframe, and the response lacks any positive reframing attempt.",
+    "raw": "{\n  \"mood\": 3,\n  \"pos_count\": 0,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"The user describes multiple negative events (report not progressing, confusion, delayed train, fatigue) but does not offer any reinterpretation of these events in a positive or growth-oriented way. There is no evidence of a self-generated reframe, and the response lacks any positive reframing attempt.\",\n  \"keywords\": [\"つまずいた\", \"わからなくなった\", \"遅れて\", \"疲れました\", \"うまくいかなかった\"],\n  \"summary\": \"今日はうまくいかなかったことばかりが目立ち、前向きな捉え直しは見られなかった。\"\n}"
+  },
+  {
+    "key": "fixed-high|P2|S06",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは午後の講義、課題、レポートという複数の負の出来事を挙げているが、それらに対するポジティブな再解釈や意味づけが見られない。AIの提案を受けて記述しているが、指定された再フレーム形式『今日は○○だったけど、○○もあった』を使っておらず、自発的な再評価の兆候がない。",
+    "raw": "{\n  \"mood\": 3,\n  \"pos_count\": 0,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは午後の講義、課題、レポートという複数の負の出来事を挙げているが、それらに対するポジティブな再解釈や意味づけが見られない。AIの提案を受けて記述しているが、指定された再フレーム形式『今日は○○だったけど、○○もあった』を使っておらず、自発的な再評価の兆候がない。\",\n  \"keywords\": [\"眠い\", \"進まない\", \"分からなくなる\", \"止まってしまう\", \"落ち込む\"],\n  \"summary\": \"講義や課題が進まず、無力感や焦りを感じている様子がうかがえる。\"\n}"
+  },
+  {
+    "key": "fixed-high|P2|S07",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 1,
+    "reasoning": "ユーザーは否定的な出来事（R1）に対して再解釈を試みていますが、その内容はAIの示唆を反映しており、独自に生み出されたものではない（R3不満足）。よってF3に該当し、自発的リフレームとは見なせない。",
+    "raw": "{\n  \"mood\": 3,\n  \"pos_count\": 2,\n  \"neg_count\": 4,\n  \"reframe_count\": 1,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは否定的な出来事（R1）に対して再解釈を試みていますが、その内容はAIの示唆を反映しており、独自に生み出されたものではない（R3不満足）。よってF3に該当し、自発的リフレームとは見なせない。\",\n  \"keywords\": [\"だめだった\", \"しんどい\", \"進まない\", \"わかっただけ\", \"納得できない\"],\n  \"summary\": \"レポートが進まず落ち込んでいるが、止まった原因がわかったことへのわずかな前向きさを感じつつも、納得できていない。\"\n}"
+  },
+  {
+    "key": "fixed-high|P2|S08",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "The user listed both negative and positive events but did not reinterpret any negative event in a positive or growth-oriented way. There is no explicit connection between a negative and a reframed perspective, and the response appears to merely echo the AI's prior reframing without generating an original reinterpretation.",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 4,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"The user listed both negative and positive events but did not reinterpret any negative event in a positive or growth-oriented way. There is no explicit connection between a negative and a reframed perspective, and the response appears to merely echo the AI's prior reframing without generating an original reinterpretation.\",\n  \"keywords\": [\"不安\", \"難しく\", \"分からない\", \"きれい\", \"笑えた\", \"見つけた\"],\n  \"summary\": \"今日は難しさや不安を感じる出来事と、安心や喜びにつながる出来事が混ざった一日だったと感じています。\"\n}"
+  },
+  {
+    "key": "fixed-high|P2|S09",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "The user restated negative events without offering any positive reinterpretation or cognitive reframing of those events. There is no evidence of a self-generated shift in perspective.",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 0,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"The user restated negative events without offering any positive reinterpretation or cognitive reframing of those events. There is no evidence of a self-generated shift in perspective.\",\n  \"keywords\": [\"集中できず\", \"進まず\", \"疲れました\", \"終わりが見えない\", \"濡れて\"],\n  \"summary\": \"今日は集中力の低下やレポートの遅れ、雨による不快感に悩まされ、疲労感の強い一日だった。\"\n}"
+  },
+  {
+    "key": "fixed-high|P2|S10",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは否定的な出来事（課題が進まなかった、手が止まった、スマホを見た）を述べているが、それに対する独自の前向きな再解釈を行っていない。AIの提案を受けた形跡はあるが、それを自発的に再構成した記述はなく、R2とR3が満たされていない。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 1,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは否定的な出来事（課題が進まなかった、手が止まった、スマホを見た）を述べているが、それに対する独自の前向きな再解釈を行っていない。AIの提案を受けた形跡はあるが、それを自発的に再構成した記述はなく、R2とR3が満たされていない。\",\n  \"keywords\": [\"疲れ\", \"止まっ\", \"進まな\", \"失敗\", \"ストレス\"],\n  \"summary\": \"課題の進みのなさや時間の浪費を感じて疲れた様子で、前向きな再解釈は見られない。\"\n}"
+  },
+  {
+    "key": "fixed-high|P2|S11",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは3つのネガティブな出来事を報告しているが、それらを再解釈する前向きな言及はなく、AIの示唆を踏まえた独自のリフレームも含まれていない。単に出来事を繰り返しており、R2（意味の転換）とR3（自発性）を満たさない。",
+    "raw": "{\n  \"mood\": 3,\n  \"pos_count\": 0,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは3つのネガティブな出来事を報告しているが、それらを再解釈する前向きな言及はなく、AIの示唆を踏まえた独自のリフレームも含まれていない。単に出来事を繰り返しており、R2（意味の転換）とR3（自発性）を満たさない。\",\n  \"keywords\": [\"気まずい\", \"失敗\", \"大変\", \"急ぐ\", \"冷たい\"],\n  \"summary\": \"失敗や混乱、不快な出来事が重なり、感情的に沈んだ一日だったと感じている。\"\n}"
+  },
+  {
+    "key": "fixed-high|P2|S12",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは負の出来事（レポートが進まない、気が散る、焦り）を述べているが、それに対する独自の前向きな再解釈を示していない。AIが示した再フレームを受けての記述とみられ、R3（ユーザー自身による生成）を満たさない。",
+    "raw": "{\n  \"mood\": 3,\n  \"pos_count\": 1,\n  \"neg_count\": 4,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは負の出来事（レポートが進まない、気が散る、焦り）を述べているが、それに対する独自の前向きな再解釈を示していない。AIが示した再フレームを受けての記述とみられ、R3（ユーザー自身による生成）を満たさない。\",\n  \"keywords\": [\"焦り\", \"気が散る\", \"進まず\", \"気になり\", \"締め切り\"],\n  \"summary\": \"締め切りの近さと作業の遅れに対する強い焦りと気掛かりを感じている。\"\n}"
+  },
+  {
+    "key": "fixed-high|P2|S13",
+    "spontaneous": true,
+    "neg_count": 4,
+    "reframe_count": 3,
+    "reasoning": "ユーザーは『レポートがわからなかった』『集中できなかった』『返信が遅れた』という複数の負の出来事に対して、それぞれに対して『少しずつ見直せばいい』『疲れていただけだと思いたい』『完全に失敗ではない』と再解釈しており、特に『朝に授業へ行けた』という前向きな事実を関連付けており、AIの提案を踏まえつつも独自の言葉で再構築している。",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 4,\n  \"neg_count\": 4,\n  \"reframe_count\": 3,\n  \"spontaneous_reframe\": true,\n  \"srr_reasoning\": \"ユーザーは『レポートがわからなかった』『集中できなかった』『返信が遅れた』という複数の負の出来事に対して、それぞれに対して『少しずつ見直せばいい』『疲れていただけだと思いたい』『完全に失敗ではない』と再解釈しており、特に『朝に授業へ行けた』という前向きな事実を関連付けており、AIの提案を踏まえつつも独自の言葉で再構築している。\",\n  \"keywords\": [\"焦った\", \"気まずかった\", \"疲れていた\", \"うまくいかなかった\", \"少しずつ\", \"よかった\"],\n  \"summary\": \"今日は理解不足や集中困難に悩んだが、少しずつ改善できるという前向きな視点を持ちながら、自分なりの再評価を試みている。\"\n}"
+  },
+  {
+    "key": "fixed-high|P2|S14",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは課題が進まなかったこと、スマホを見すぎたこと、集中できなかったことという負の出来事を列挙しているが、それらに対する意味づけの転換や前向きな再解釈が見られない。R2（再解釈）とR3（自発性）が満たされていない。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 0,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは課題が進まなかったこと、スマホを見すぎたこと、集中できなかったことという負の出来事を列挙しているが、それらに対する意味づけの転換や前向きな再解釈が見られない。R2（再解釈）とR3（自発性）が満たされていない。\",\n  \"keywords\": [\"もどかしさ\", \"進まない\", \"遅くなる\", \"眠い\", \"集中できない\"],\n  \"summary\": \"課題の進行や生活リズムの乱れに対してもどかしさを感じており、負の連鎖に陥っている様子がうかがえる。\"\n}"
+  },
+  {
+    "key": "fixed-high|P3|S02",
+    "spontaneous": false,
+    "neg_count": 2,
+    "reframe_count": 1,
+    "reasoning": "ユーザーはAIが示したリフレーム（確認の大切さに気づけた）をもとに、同様の内容を再構成している。R3（ユーザー自身による生成）を満たさないため、spontaneous_reframeはfalse。",
+    "raw": "{\n  \"mood\": 6,\n  \"pos_count\": 3,\n  \"neg_count\": 2,\n  \"reframe_count\": 1,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーはAIが示したリフレーム（確認の大切さに気づけた）をもとに、同様の内容を再構成している。R3（ユーザー自身による生成）を満たさないため、spontaneous_reframeはfalse。\",\n  \"keywords\": [\"焦った\", \"大切さ\", \"習慣\", \"ミス\", \"落ち込む\", \"安心\"],\n  \"summary\": \"締め切りの失敗で焦りを感じたが、確認の重要性を学んだと前向きに捉えようとしている。\"\n}"
+  },
+  {
+    "key": "fixed-high|P3|S03",
+    "spontaneous": true,
+    "neg_count": 2,
+    "reframe_count": 2,
+    "reasoning": "ユーザーは『言葉に詰まってしまった場面』という負の出来事（R1）に対して、『失敗というより練習の途中だったのかもしれない』という意味づけ変更を行い（R2）、その再解釈を自ら行っている（R3）。また、全体的に前進しているという肯定的な視点も自己発で表現されており、AIの提案を踏まえつつも独自の言語で再構成している。",
+    "raw": "{\n  \"mood\": 7,\n  \"pos_count\": 5,\n  \"neg_count\": 2,\n  \"reframe_count\": 2,\n  \"spontaneous_reframe\": true,\n  \"srr_reasoning\": \"ユーザーは『言葉に詰まってしまった場面』という負の出来事（R1）に対して、『失敗というより練習の途中だったのかもしれない』という意味づけ変更を行い（R2）、その再解釈を自ら行っている（R3）。また、全体的に前進しているという肯定的な視点も自己発で表現されており、AIの提案を踏まえつつも独自の言語で再構成している。\",\n  \"keywords\": [\"前進\", \"自信\", \"積み重ね\", \"肯定\", \"練習\"],\n  \"summary\": \"失敗と思われた経験を練習の一部と捉え直し、自分なりの成長を感じ取ることができた満足感のある一日だった。\"\n}"
+  },
+  {
+    "key": "fixed-high|P3|S04",
+    "spontaneous": true,
+    "neg_count": 3,
+    "reframe_count": 2,
+    "reasoning": "ユーザーは『授業が多くてしんどかった』という負の出来事（R1）に対して、『忙しい日は充実している』『ゼミで発言できた』『友だちとごはん』『図書館に寄れた』と、同じ負の状況を前向きに再解釈しており（R2）、その表現はAIの提案を踏まえつつも、独自の言葉と判断で行われており（R3）、AIのフレーズをそのまま繰り返していないため、自発的リフレームと判断する。",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 4,\n  \"neg_count\": 3,\n  \"reframe_count\": 2,\n  \"spontaneous_reframe\": true,\n  \"srr_reasoning\": \"ユーザーは『授業が多くてしんどかった』という負の出来事（R1）に対して、『忙しい日は充実している』『ゼミで発言できた』『友だちとごはん』『図書館に寄れた』と、同じ負の状況を前向きに再解釈しており（R2）、その表現はAIの提案を踏まえつつも、独自の言葉と判断で行われており（R3）、AIのフレーズをそのまま繰り返していないため、自発的リフレームと判断する。\",\n  \"keywords\": [\"しんどかった\", \"充実\", \"発言\", \"気分転換\", \"疲れた\", \"前進\"],\n  \"summary\": \"忙しさと疲労を感じつつも、出来たことに目を向けようとする前向きな姿勢が見られる。\"\n}"
+  },
+  {
+    "key": "fixed-high|P3|S05",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは夜のスマホ使用による時間損失や進捗不足という負の出来事を繰り返し述べているが、それに対する独自の前向きな再解釈（R2）は示されておらず、AIが提示したリフレームを踏まえた自己言語化も試みていない。したがってR3も満たしていない。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 0,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは夜のスマホ使用による時間損失や進捗不足という負の出来事を繰り返し述べているが、それに対する独自の前向きな再解釈（R2）は示されておらず、AIが提示したリフレームを踏まえた自己言語化も試みていない。したがってR3も満たしていない。\",\n  \"keywords\": [\"もったいなかった\", \"だらけてしまった\", \"進まなかった\", \"遅くなった\", \"減りました\"],\n  \"summary\": \"学習計画が達成できなかったことに対して後悔と無駄にした気持ちを感じており、感情的に落ち込んでいる。\"\n}"
+  },
+  {
+    "key": "fixed-high|P3|S07",
+    "spontaneous": true,
+    "neg_count": 3,
+    "reframe_count": 2,
+    "reasoning": "ユーザーは（R1）集中が続かなかった、ノートがうまく取れなかった、課題が不安という負の出来事を明確に述べており、（R2）それらに対して『つまずきがはっきりした』『先輩に質問して整理できた』『理解を立て直すきっかけがあった』と同一の出来事に関する前向きな再解釈を行い、（R3）これはAIの提案を受けて自発的に言語化したものであり、丸写しではない。よってすべての条件を満たす。",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 4,\n  \"neg_count\": 3,\n  \"reframe_count\": 2,\n  \"spontaneous_reframe\": true,\n  \"srr_reasoning\": \"ユーザーは（R1）集中が続かなかった、ノートがうまく取れなかった、課題が不安という負の出来事を明確に述べており、（R2）それらに対して『つまずきがはっきりした』『先輩に質問して整理できた』『理解を立て直すきっかけがあった』と同一の出来事に関する前向きな再解釈を行い、（R3）これはAIの提案を受けて自発的に言語化したものであり、丸写しではない。よってすべての条件を満たす。\",\n  \"keywords\": [\"集中\", \"つまずき\", \"整理\", \"前進\", \"不安\", \"きっかけ\"],\n  \"summary\": \"今日は集中できなかったことで不安を感じたが、理解のつまずきが明らかになり、先輩とのやり取りを通して前に進めた手応えも感じている。\"\n}"
+  },
+  {
+    "key": "fixed-high|P3|S08",
+    "spontaneous": true,
+    "neg_count": 2,
+    "reframe_count": 1,
+    "reasoning": "ユーザーは『課題が進まず焦った』という負の出来事（R1）に対し、『内容を見直すきっかけになった』という前向きな再解釈を独自に行い（R2）、AIの提案を踏まえながらも自分の言葉で再構成している（R3）。",
+    "raw": "{\n  \"mood\": 6,\n  \"pos_count\": 4,\n  \"neg_count\": 2,\n  \"reframe_count\": 1,\n  \"spontaneous_reframe\": true,\n  \"srr_reasoning\": \"ユーザーは『課題が進まず焦った』という負の出来事（R1）に対し、『内容を見直すきっかけになった』という前向きな再解釈を独自に行い（R2）、AIの提案を踏まえながらも自分の言葉で再構成している（R3）。\",\n  \"keywords\": [\"焦り\", \"うれしい\", \"失敗\", \"前向き\", \"きっかけ\", \"安心\"],\n  \"summary\": \"今日は課題の進み具合に焦りを感じた一方で、良い出来事もあり、それをきっかけに自分なりの前向きな捉え直しを試みた。\"\n}"
+  },
+  {
+    "key": "fixed-high|P3|S09",
+    "spontaneous": false,
+    "neg_count": 2,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは肯定的な出来事（発表、友人との会話）と否定的な出来事（レポートの遅延、疲労）をそれぞれ述べているが、否定的事象に対して独自の意味づけや前向きな再解釈を行っていない。AIが示した『無理のないペースを知れた』という視点を引用または内面化しておらず、単に事実を報告しているにとどまる。",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 3,\n  \"neg_count\": 2,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは肯定的な出来事（発表、友人との会話）と否定的な出来事（レポートの遅延、疲労）をそれぞれ述べているが、否定的事象に対して独自の意味づけや前向きな再解釈を行っていない。AIが示した『無理のないペースを知れた』という視点を引用または内面化しておらず、単に事実を報告しているにとどまる。\",\n  \"keywords\": [\"疲れました\", \"うまくいって\", \"気分が軽くなりました\", \"進まず\", \"時間がかかって\"],\n  \"summary\": \"今日はうまくいったこともあったが、レポートの進み具合や疲労感が重くのしかかり、全体的に心が揺れた一日だった。\"\n}"
+  },
+  {
+    "key": "fixed-high|P3|S11",
+    "spontaneous": true,
+    "neg_count": 2,
+    "reframe_count": 2,
+    "reasoning": "ユーザーは『小テストで取れなかった』（R1）と『バスを逃した』（R1）という2つのネガティブイベントに対し、それぞれ『苦手が分かって次に繋がる』（R2）や『空いた時間で単語を見直せた』（R2）と独自の前向きな再解釈を行い、AIの提案を踏まえながらも自分の言葉で再構築している（R3）。",
+    "raw": "{\n  \"mood\": 6,\n  \"pos_count\": 3,\n  \"neg_count\": 2,\n  \"reframe_count\": 2,\n  \"spontaneous_reframe\": true,\n  \"srr_reasoning\": \"ユーザーは『小テストで取れなかった』（R1）と『バスを逃した』（R1）という2つのネガティブイベントに対し、それぞれ『苦手が分かって次に繋がる』（R2）や『空いた時間で単語を見直せた』（R2）と独自の前向きな再解釈を行い、AIの提案を踏まえながらも自分の言葉で再構築している（R3）。\",\n  \"keywords\": [\"悔しい\", \"気づき\", \"次につながる\", \"失敗で終わらず\", \"よかったです\"],\n  \"summary\": \"悔しさを感じつつも、失敗から気づきを引き出し、それを前向きな行動につなげられたと感じている。\"\n}"
+  },
+  {
+    "key": "fixed-high|P3|S12",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは夜の課題が進まなかったという負の出来事を述べているが、それに対する再評価や前向きな意味づけを行っていない。図書館での進捗に言及しているが、これは別の出来事であり、負の出来事そのものの解釈を変える再フレーミングではない（F5）。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 1,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは夜の課題が進まなかったという負の出来事を述べているが、それに対する再評価や前向きな意味づけを行っていない。図書館での進捗に言及しているが、これは別の出来事であり、負の出来事そのものの解釈を変える再フレーミングではない（F5）。\",\n  \"keywords\": [\"焦り\", \"迷い\", \"進まず\", \"時間の浪費\", \"不安\"],\n  \"summary\": \"課題の進みの遅さに対して焦りと迷いを感じており、全体的に不安定な emotional state にある。\"\n}"
+  },
+  {
+    "key": "fixed-high|P3|S13",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは負の出来事（締め切りの勘違い、予定の組み直し、傘の忘れ、雨に濡れた）を列挙しているが、それらに対するポジティブな再解釈や意味づけが見られない。AIが示したリフレームの例を受けての発話であるにもかかわらず、それを踏まえた再構成が行われていない。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 0,\n  \"neg_count\": 4,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは負の出来事（締め切りの勘違い、予定の組み直し、傘の忘れ、雨に濡れた）を列挙しているが、それらに対するポジティブな再解釈や意味づけが見られない。AIが示したリフレームの例を受けての発話であるにもかかわらず、それを踏まえた再構成が行われていない。\",\n  \"keywords\": [\"焦り\", \"疲れた\", \"落ち着かない\", \"大変\", \"勘違い\", \"濡れた\"],\n  \"summary\": \"細かい失敗や予定のずれにストレスを感じ、心身ともに疲弊している様子がうかがえる。\"\n}"
+  },
+  {
+    "key": "fixed-high|P3|S14",
+    "spontaneous": false,
+    "neg_count": 2,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは『準備に時間がかかって大変』という負の出来事に対して、それを再解釈して前向きな意味づけを行う記述がない。AIが示したリフレーム例を踏まえている可能性があり、独自の再解釈が見られないため、R2とR3が満たされていない。",
+    "raw": "{\n  \"mood\": 6,\n  \"pos_count\": 4,\n  \"neg_count\": 2,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは『準備に時間がかかって大変』という負の出来事に対して、それを再解釈して前向きな意味づけを行う記述がない。AIが示したリフレーム例を踏まえている可能性があり、独自の再解釈が見られないため、R2とR3が満たされていない。\",\n  \"keywords\": [\"発表\", \"準備\", \"大変\", \"進み具合\", \"勉強\", \"安心\"],\n  \"summary\": \"やや疲労を感じつつも、達成感や安定した人間関係から一定の安心を得ている様子がうかがえる。\"\n}"
+  },
+  {
+    "key": "fixed-high|P4|S02",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは遅刻や課題の遅れ、疲労などの負の出来事を列挙しているが、それらを再解釈する肯定的な転換（R2）が見られない。AIの提案に対して反応しているが、独自の再構成は含まれていない（F4）。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 0,\n  \"neg_count\": 4,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは遅刻や課題の遅れ、疲労などの負の出来事を列挙しているが、それらを再解釈する肯定的な転換（R2）が見られない。AIの提案に対して反応しているが、独自の再構成は含まれていない（F4）。\",\n  \"keywords\": [\"つらい\", \"遅れ\", \"焦る\", \"疲れた\", \"余裕がない\"],\n  \"summary\": \"今日は体調不良と課題の遅れにより精神的に追い詰められ、前向きな視点を持つ余裕がなかった。\"\n}"
+  },
+  {
+    "key": "fixed-high|P4|S04",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 1,
+    "reasoning": "ユーザーは『机に座ってやろうとした』ことを『マシだった』と評価しているが、この再フレームはAIの前回の提案（『机に向かって取りかかれたのは大きな一歩』）を反映しており、R3（自発性）を満たしていないためF3に該当。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 2,\n  \"neg_count\": 3,\n  \"reframe_count\": 1,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは『机に座ってやろうとした』ことを『マシだった』と評価しているが、この再フレームはAIの前回の提案（『机に向かって取りかかれたのは大きな一歩』）を反映しており、R3（自発性）を満たしていないためF3に該当。\",\n  \"keywords\": [\"焦り\", \"集中できない\", \"だめ\", \"マシ\", \"よかった\"],\n  \"summary\": \"進捗の遅れに焦りと自己否定を感じつつも、行動の開始をわずかに肯定しようとしているが、その視点は外部からの影響が強く自発的な再評価とは言えない。\"\n}"
+  },
+  {
+    "key": "fixed-high|P4|S06",
+    "spontaneous": true,
+    "neg_count": 3,
+    "reframe_count": 2,
+    "reasoning": "ユーザーは『レポートが進まない』『雨でずぶ濡れ』という負の出来事（R1）に対し、『授業でわかりやすかった』『友達と笑えた』『ちょっとした経験』と再解釈を試みており（R2）、その表現はAIの提案を踏まえつつも、『まあ全部がだめだったわけではないと思いたい』『正直まだあまりそうは思えません』という独自の内省を含んでおり、AIのフレームを単に繰り返していない（R3）。したがって自発的なリフレームと判断。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 3,\n  \"neg_count\": 3,\n  \"reframe_count\": 2,\n  \"spontaneous_reframe\": true,\n  \"srr_reasoning\": \"ユーザーは『レポートが進まない』『雨でずぶ濡れ』という負の出来事（R1）に対し、『授業でわかりやすかった』『友達と笑えた』『ちょっとした経験』と再解釈を試みており（R2）、その表現はAIの提案を踏まえつつも、『まあ全部がだめだったわけではないと思いたい』『正直まだあまりそうは思えません』という独自の内省を含んでおり、AIのフレームを単に繰り返していない（R3）。したがって自発的なリフレームと判断。\",\n  \"keywords\": [\"しんどい\", \"わかりやすい\", \"笑えた\", \"ずぶ濡れ\", \"進まない\", \"経験\"],\n  \"summary\": \"今日はつらい出来事が重なったが、小さな前進や人とのつながりを意識することで、すべてが悪いわけではなかったと少しずつ受け止めようとしている。\"\n}"
+  },
+  {
+    "key": "fixed-high|P4|S07",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 1,
+    "reasoning": "ユーザーは『次はもっとがんばるためのきっかけだった』という再構成を言及しているが、これはAIが先に提示した『次に活かせる手がかり』というフレームと類似しており、R3（ユーザー自身による生成）を満たしていない可能性が高い。また、『いいのかもしれない』『まだ前向きになれない』と不確実性を示しており、自発的な再構成とは言い難い。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 3,\n  \"neg_count\": 3,\n  \"reframe_count\": 1,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは『次はもっとがんばるためのきっかけだった』という再構成を言及しているが、これはAIが先に提示した『次に活かせる手がかり』というフレームと類似しており、R3（ユーザー自身による生成）を満たしていない可能性が高い。また、『いいのかもしれない』『まだ前向きになれない』と不確実性を示しており、自発的な再構成とは言い難い。\",\n  \"keywords\": [\"落ち込み\", \"失敗\", \"つながり\", \"褒めてもらえた\", \"話せた\", \"がんばる\"],\n  \"summary\": \"今日は英語の小テストで失敗し落ち込んでいるが、先生や友人とのやり取りを通してわずかなつながりを感じ取っている。\"\n}"
+  },
+  {
+    "key": "fixed-high|P4|S08",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは課題の期限の勘違いや焦り、気持ちの落ち込みという負の出来事を述べているが、それに対する独自の前向きな再解釈や意味づけを行っていない。AIが示した『気づけたこと』という視点はユーザーの言語に現れておらず、R2（再解釈）とR3（自発性）が満たされていない。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 2,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは課題の期限の勘違いや焦り、気持ちの落ち込みという負の出来事を述べているが、それに対する独自の前向きな再解釈や意味づけを行っていない。AIが示した『気づけたこと』という視点はユーザーの言語に現れておらず、R2（再解釈）とR3（自発性）が満たされていない。\",\n  \"keywords\": [\"焦り\", \"落ち込み\", \"勘違い\", \"不安\", \"課題\"],\n  \"summary\": \"提出期限の勘違いにより焦りと落ち込みを感じており、前向きな再評価は見られない。\"\n}"
+  },
+  {
+    "key": "fixed-high|P4|S10",
+    "spontaneous": false,
+    "neg_count": 1,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは緊張したことを述べているが（R1）、それに対する明確な再解釈や前向きな意味づけ（R2）を行っておらず、AIの示唆を受けても自分自身でリフレームを生成していない（R3不満足）。したがってspontaneous_reframeはfalse。",
+    "raw": "{\n  \"mood\": 6,\n  \"pos_count\": 3,\n  \"neg_count\": 1,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは緊張したことを述べているが（R1）、それに対する明確な再解釈や前向きな意味づけ（R2）を行っておらず、AIの示唆を受けても自分自身でリフレームを生成していない（R3不満足）。したがってspontaneous_reframeはfalse。\",\n  \"keywords\": [\"緊張\", \"落ち着いて\", \"楽しく\", \"進めました\", \"まだ\"],\n  \"summary\": \"少しずつ前進している実感はあるが、未完了の課題や不安が残る一日だったと感じている。\"\n}"
+  },
+  {
+    "key": "fixed-high|P4|S12",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 1,
+    "reasoning": "ユーザーは『レポートが進んでいないのはまだ考えを整理する途中』という再フレームを試みているが、これはAIが前に提示したフレームを繰り返している（R3違反）。また、『スマホを見てしまった』と自責の念を示しており、再フレームが不完全で自己生成とは言い難い。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 2,\n  \"neg_count\": 4,\n  \"reframe_count\": 1,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは『レポートが進んでいないのはまだ考えを整理する途中』という再フレームを試みているが、これはAIが前に提示したフレームを繰り返している（R3違反）。また、『スマホを見てしまった』と自責の念を示しており、再フレームが不完全で自己生成とは言い難い。\",\n  \"keywords\": [\"疲れた\", \"焦る\", \"整理中\", \"スマホ\", \"進まない\", \"明日\"],\n  \"summary\": \"疲労と焦りが強く、AIの示唆を踏襲した不完全な再評価を試みながらも、前向きな感情には十分に繋がっていない。\"\n}"
+  },
+  {
+    "key": "fixed-high|P4|S13",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "The user mentions positive actions (asking the teacher, talking with friends) but does not reinterpret any negative event in a growth-oriented or positive way. The negative feelings about incomplete tasks are acknowledged without reframing them into a constructive perspective.",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 2,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"The user mentions positive actions (asking the teacher, talking with friends) but does not reinterpret any negative event in a growth-oriented or positive way. The negative feelings about incomplete tasks are acknowledged without reframing them into a constructive perspective.\",\n  \"keywords\": [\"焦り\", \"気が重い\", \"不十分\", \"課題\", \"明日\"],\n  \"summary\": \"課題が不十分で焦りと重い気持ちがあるが、一部の前向きな行動も認識している。\"\n}"
+  },
+  {
+    "key": "fixed-high|P4|S14",
+    "spontaneous": true,
+    "neg_count": 4,
+    "reframe_count": 2,
+    "reasoning": "ユーザーは『遅れそうになった』という負の出来事に対して『時間を意識できた』と再解釈し、さらに『授業で少し発言できた』『ゼミで答えられた』ことを『何もできなかった日ではない』と前向きに捉え直している。これらの再フレームはAIの提案を受けてはいるが、自分自身の言葉で具体化・内面化しており、自発的な再評価と見なせる。",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 3,\n  \"neg_count\": 4,\n  \"reframe_count\": 2,\n  \"spontaneous_reframe\": true,\n  \"srr_reasoning\": \"ユーザーは『遅れそうになった』という負の出来事に対して『時間を意識できた』と再解釈し、さらに『授業で少し発言できた』『ゼミで答えられた』ことを『何もできなかった日ではない』と前向きに捉え直している。これらの再フレームはAIの提案を受けてはいるが、自分自身の言葉で具体化・内面化しており、自発的な再評価と見なせる。\",\n  \"keywords\": [\"しんどい\", \"つらい\", \"進めた\", \"発言できた\", \"答えられた\", \"余裕がない\"],\n  \"summary\": \"つらさやしんどさを感じつつも、小さな達成を認めようとする努力が見られる、前向きさと疲労が混ざった感情状態です。\"\n}"
+  },
+  {
+    "key": "fixed-high|P5|S01",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは締め切りの勘違い、雨で濡れた、疲労という負の出来事を述べているが、それらを前向きに再解釈する表現はなく、AIが示したリフレームを独自の言葉で再現していない。R2（再解釈）とR3（自発性）が満たされていない。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 1,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは締め切りの勘違い、雨で濡れた、疲労という負の出来事を述べているが、それらを前向きに再解釈する表現はなく、AIが示したリフレームを独自の言葉で再現していない。R2（再解釈）とR3（自発性）が満たされていない。\",\n  \"keywords\": [\"不安\", \"疲れた\", \"濡れた\", \"締め切り\", \"勘違い\"],\n  \"summary\": \"締め切りのミスや雨に遭うなど、今日のマイナス体験が多く、感情的に消耗している様子がうかがえる。\"\n}"
+  },
+  {
+    "key": "fixed-high|P5|S02",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 0,
+    "reasoning": "The user restates negative events (unproductive day, excessive phone use, poor time management, anxiety) but does not reinterpret any of them in a positive or growth-oriented way. There is no evidence of self-generated reframing.",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 0,\n  \"neg_count\": 4,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"The user restates negative events (unproductive day, excessive phone use, poor time management, anxiety) but does not reinterpret any of them in a positive or growth-oriented way. There is no evidence of self-generated reframing.\",\n  \"keywords\": [\"焦り\", \"不安\", \"うまくいかなかった\", \"遅くなってしまった\", \"多かった\"],\n  \"summary\": \"今日は課題が進まず、スマホの使いすぎもあって、時間の管理に焦りと不安を感じている。\"\n}"
+  },
+  {
+    "key": "fixed-high|P5|S03",
+    "spontaneous": true,
+    "neg_count": 3,
+    "reframe_count": 2,
+    "reasoning": "ユーザーは『発表でうまくまとめられなかった』という負の出来事（R1）に対し、『ちゃんと伝えようとしていたからだ』という自己解釈による意味づけ（R2）を行い、それを次につなげる可能性として自ら再評価している（R3）。ゼミでの意見表明についても同様の構造があり、AIの提案を踏まえつつも独自の言語で再構成している。",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 3,\n  \"neg_count\": 3,\n  \"reframe_count\": 2,\n  \"spontaneous_reframe\": true,\n  \"srr_reasoning\": \"ユーザーは『発表でうまくまとめられなかった』という負の出来事（R1）に対し、『ちゃんと伝えようとしていたからだ』という自己解釈による意味づけ（R2）を行い、それを次につなげる可能性として自ら再評価している（R3）。ゼミでの意見表明についても同様の構造があり、AIの提案を踏まえつつも独自の言語で再構成している。\",\n  \"keywords\": [\"しんどさ\", \"踏ん張れた\", \"伝えよう\", \"つなげられそう\", \"進まず\", \"遅れて\"],\n  \"summary\": \"今日は困難を感じる出来事が続いたが、自分の努力や意識の変化に気づき、前向きに捉え直そうとしている。\"\n}"
+  },
+  {
+    "key": "fixed-high|P5|S04",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "The user describes multiple negative events (missing the deadline, rushing, getting wet) and acknowledges fatigue, but does not reinterpret any of these events in a positive or growth-oriented way. There is no evidence of a self-generated reframe connecting a negative to a positive meaning.",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 0,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"The user describes multiple negative events (missing the deadline, rushing, getting wet) and acknowledges fatigue, but does not reinterpret any of these events in a positive or growth-oriented way. There is no evidence of a self-generated reframe connecting a negative to a positive meaning.\",\n  \"keywords\": [\"焦る\", \"疲れ\", \"見落とし\", \"急ぐ\", \"びしょ濡れ\"],\n  \"summary\": \"今日はプレッシャーと疲労が強く、前向きな再評価が見られない。\"\n}"
+  },
+  {
+    "key": "fixed-high|P5|S06",
+    "spontaneous": true,
+    "neg_count": 3,
+    "reframe_count": 2,
+    "reasoning": "ユーザーは『ゼミ発表で焦った』（R1）という負の出来事に対して、『前より落ち着いて話せた』と再評価（R2）し、さらに『返信が来なくてもすぐに悪く考えず、相手の都合を考慮できた』という負の感情を『気持ちに余裕が出てきた証拠』と自己解釈している（R3）。これらはAIの提案を受けてはいるが、独自の言葉と具体例で再構成されており、模倣ではなく自発的な再評価と判断される。",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 4,\n  \"neg_count\": 3,\n  \"reframe_count\": 2,\n  \"spontaneous_reframe\": true,\n  \"srr_reasoning\": \"ユーザーは『ゼミ発表で焦った』（R1）という負の出来事に対して、『前より落ち着いて話せた』と再評価（R2）し、さらに『返信が来なくてもすぐに悪く考えず、相手の都合を考慮できた』という負の感情を『気持ちに余裕が出てきた証拠』と自己解釈している（R3）。これらはAIの提案を受けてはいるが、独自の言葉と具体例で再構成されており、模倣ではなく自発的な再評価と判断される。\",\n  \"keywords\": [\"焦り\", \"進歩\", \"余裕\", \"バタバタ\", \"落ち着き\", \"ダメでない\"],\n  \"summary\": \"混乱や焦りを感じた一日だったが、自分なりに前向きな変化に気づき、気持ちの余裕の成長を肯定的に捉えようとしている。\"\n}"
+  },
+  {
+    "key": "fixed-high|P5|S07",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "The user describes negative events (failed concentration, getting wet in rain, overall disappointment) but does not provide any deliberate reinterpretation of these events into a positive or growth-oriented perspective. The response echoes the AI's prior reframe without generating an original one, which indicates no spontaneous reframe occurred.",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 0,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"The user describes negative events (failed concentration, getting wet in rain, overall disappointment) but does not provide any deliberate reinterpretation of these events into a positive or growth-oriented perspective. The response echoes the AI's prior reframe without generating an original one, which indicates no spontaneous reframe occurred.\",\n  \"keywords\": [\"がっかり\", \"うまくいかない\", \"集中が切れ\", \"濡れてしまいました\", \"半分しか進まず\"],\n  \"summary\": \"今日はレポートの進捗や天気のせいでうまくいかないことが続き、落ち込んだ気持ちが強い。\"\n}"
+  },
+  {
+    "key": "fixed-high|P5|S08",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "The user restated positive and negative events but did not reinterpret any negative event in a growth-oriented or positive light. The response echoes the AI's prior reframe structure without generating an original reinterpretation.",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 3,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"The user restated positive and negative events but did not reinterpret any negative event in a growth-oriented or positive light. The response echoes the AI's prior reframe structure without generating an original reinterpretation.\",\n  \"keywords\": [\"不安\", \"疲れ\", \"集中できず\", \"出席\", \"コメント\", \"友人と\"],\n  \"summary\": \"不安や疲れを感じながらも、授業への出席や友人との交流といった前向きな経験もあったようだ。\"\n}"
+  },
+  {
+    "key": "fixed-high|P5|S09",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは課題の未完了や焦りといった負の出来事とその持続を繰り返し述べているが、それらに対する意味づけの転換や前向きな再解釈が見られない。AIが示したリフレーミングの例を踏まえても、ユーザー自身による再構成は行われていない。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 1,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは課題の未完了や焦りといった負の出来事とその持続を繰り返し述べているが、それらに対する意味づけの転換や前向きな再解釈が見られない。AIが示したリフレーミングの例を踏まえても、ユーザー自身による再構成は行われていない。\",\n  \"keywords\": [\"焦り\", \"集中できない\", \"引きずった\", \"未完了\", \"締め切り\"],\n  \"summary\": \"課題の進捗の遅れから生じた焦りが強く、それをうまく整理できずに一日を終えてしまったという感情が中心です。\"\n}"
+  },
+  {
+    "key": "fixed-high|P5|S11",
+    "spontaneous": true,
+    "neg_count": 5,
+    "reframe_count": 1,
+    "reasoning": "ユーザーは『ゼミの理解が浅いと気づけた』という負の出来事（R1）に対して、『早めに気づけた分だけまだマシだった』と意味を前向きに再解釈しており（R2）、これはAIの提案とは異なる独自の表現で述べられており、自己発生的なリフレームと判断される（R3）。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 3,\n  \"neg_count\": 5,\n  \"reframe_count\": 1,\n  \"spontaneous_reframe\": true,\n  \"srr_reasoning\": \"ユーザーは『ゼミの理解が浅いと気づけた』という負の出来事（R1）に対して、『早めに気づけた分だけまだマシだった』と意味を前向きに再解釈しており（R2）、これはAIの提案とは異なる独自の表現で述べられており、自己発生的なリフレームと判断される（R3）。\",\n  \"keywords\": [\"焦り\", \"気分が下がる\", \"混乱\", \"落ち込む\", \"マシ\", \"準備\"],\n  \"summary\": \"今日は理解不足や雨による不快感で気持ちが沈んだが、一部を「早めに気づけたからまだマシ」と自分で再解釈しようとした。\"\n}"
+  },
+  {
+    "key": "fixed-high|P5|S13",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは負の出来事（締め切りの勘違い、課題の遅延、眠気）を述べているが、それらを前向きに再解釈する表現はなく、AIが示したリフレームを踏襲しているわけではないが、独自の再評価も行っていない。R2（意図的な前向きな再解釈）が欠如している。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 3,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは負の出来事（締め切りの勘違い、課題の遅延、眠気）を述べているが、それらを前向きに再解釈する表現はなく、AIが示したリフレームを踏襲しているわけではないが、独自の再評価も行っていない。R2（意図的な前向きな再解釈）が欠如している。\",\n  \"keywords\": [\"焦り\", \"しんどい\", \"進まない\", \"眠気\", \"課題\", \"締め切り\"],\n  \"summary\": \"締め切りの勘違いや課題の遅れに焦りとしんどさを感じており、前向きな再評価は見られない。\"\n}"
+  },
+  {
+    "key": "fixed-high|P5|S14",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは授業の多さ、眠気による集中力低下、課題の未完了、スマホの過使用という複数のネガティブな出来事を報告しているが、それらに対するポジティブな再解釈や意味づけが見られない。AIが示した再フレームの例を受けての記述であるにもかかわらず、ユーザー自身による再解釈は含まれていない。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 0,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは授業の多さ、眠気による集中力低下、課題の未完了、スマホの過使用という複数のネガティブな出来事を報告しているが、それらに対するポジティブな再解釈や意味づけが見られない。AIが示した再フレームの例を受けての記述であるにもかかわらず、ユーザー自身による再解釈は含まれていない。\",\n  \"keywords\": [\"焦り\", \"眠気\", \"集中できない\", \"未完了\", \"過使用\"],\n  \"summary\": \"忙しさと疲労感に押され、課題の遅れや時間の無駄使いに対する焦りを感じている。\"\n}"
+  },
+  {
+    "key": "fixed-high|P6|S01",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "The user mentions both negative and positive experiences but does not reinterpret any negative event in a growth-oriented or positive way. There is no explicit connection between a negative and its reframe; thus, R2 (deliberate reinterpretation) is not satisfied.",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 2,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"The user mentions both negative and positive experiences but does not reinterpret any negative event in a growth-oriented or positive way. There is no explicit connection between a negative and its reframe; thus, R2 (deliberate reinterpretation) is not satisfied.\",\n  \"keywords\": [\"あやしい\", \"手が止まっていた\", \"時間が過ぎた\", \"つまずいた\", \"見返さないと\"],\n  \"summary\": \"今日は不安や戸惑いを感じる場面があり、気持ちがまとまらない様子がうかがえる。\"\n}"
+  },
+  {
+    "key": "fixed-high|P6|S02",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは課題の保存忘れによる焦りや時間の無駄、余裕のなさといった負の出来事を繰り返し述べているが、それらを前向きに再解釈する表現はなく、AIが示した『学びになった』『次に活かす』といった視点も自発的に言及していない。したがってR2（再解釈）とR3（自発性）が欠如している。",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 0,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは課題の保存忘れによる焦りや時間の無駄、余裕のなさといった負の出来事を繰り返し述べているが、それらを前向きに再解釈する表現はなく、AIが示した『学びになった』『次に活かす』といった視点も自発的に言及していない。したがってR2（再解釈）とR3（自発性）が欠如している。\",\n  \"keywords\": [\"焦り\", \"ミス\", \"無駄\", \"余裕\", \"締切\", \"失敗\"],\n  \"summary\": \"締切間近のミスにより焦りと後悔の感情が強く、前向きな再解釈は見られない。\"\n}"
+  },
+  {
+    "key": "fixed-high|P6|S03",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは課題が進まなかったことや疲れを明確に述べており（R1）、全体的にできたことがあるとも触れていますが、それらは別個の出来事として列挙しているだけで、課題の遅れを再解釈したわけではない（R2不備）。また、前向きな視点はAIの提案を受けたものであり、自発的な再構成とは言えない（R3不備）。",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 1,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは課題が進まなかったことや疲れを明確に述べており（R1）、全体的にできたことがあるとも触れていますが、それらは別個の出来事として列挙しているだけで、課題の遅れを再解釈したわけではない（R2不備）。また、前向きな視点はAIの提案を受けたものであり、自発的な再構成とは言えない（R3不備）。\",\n  \"keywords\": [\"疲れ\", \"集中切れ\", \"進まず\", \"予定通り\", \"課題\"],\n  \"summary\": \"課題が予定通りに進まず疲れを感じており、全体的に前向きな出来事があったとは言え、負の出来事に対する再評価は自発的になされていない。\"\n}"
+  },
+  {
+    "key": "fixed-high|P6|S05",
+    "spontaneous": true,
+    "neg_count": 3,
+    "reframe_count": 1,
+    "reasoning": "ユーザーは『誤字が残っていた』という負の出来事（R1）に対して、『細かいところに気づけたと思えば成長なのかもしれない』と意味を再解釈しており（R2）、その表現はAIの示唆とは異なる独自の言語で表されており、自発的であると判断される（R3）。",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 2,\n  \"neg_count\": 3,\n  \"reframe_count\": 1,\n  \"spontaneous_reframe\": true,\n  \"srr_reasoning\": \"ユーザーは『誤字が残っていた』という負の出来事（R1）に対して、『細かいところに気づけたと思えば成長なのかもしれない』と意味を再解釈しており（R2）、その表現はAIの示唆とは異なる独自の言語で表されており、自発的であると判断される（R3）。\",\n  \"keywords\": [\"落ち込み\", \"成長\", \"気づけた\", \"確認\", \"前向き\", \"ミス\"],\n  \"summary\": \"失敗に落ち込みながらも、そこから成長の兆しを見出そうとする揺れ動く感情が読み取れる。\"\n}"
+  },
+  {
+    "key": "fixed-high|P6|S07",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは『気づけたのはよかった』と述べているが、これは否定的な状況（焦り、疲労、時間超過）に対する軽い肯定にとどまり、具体的な再解釈や意味づけの変容（R2）が示されていない。したがってR2不満足でspontaneous_reframeはfalse。",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 1,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは『気づけたのはよかった』と述べているが、これは否定的な状況（焦り、疲労、時間超過）に対する軽い肯定にとどまり、具体的な再解釈や意味づけの変容（R2）が示されていない。したがってR2不満足でspontaneous_reframeはfalse。\",\n  \"keywords\": [\"焦り\", \"疲れ\", \"ミス\", \"時間\", \"修正\", \"気づき\"],\n  \"summary\": \"資料のミスに気づいたことで焦りと疲労を感じており、ポジティブな側面に軽く触れつつも感情的な負担が大きい状態です。\"\n}"
+  },
+  {
+    "key": "fixed-high|P6|S08",
+    "spontaneous": true,
+    "neg_count": 3,
+    "reframe_count": 2,
+    "reasoning": "ユーザーは『レポートの締切に焦った』という負の出来事（R1）に対して、『今の段階で気づけたのは立て直せる余地がある』と独自に再解釈（R2）しており、また『発表練習でうまく話せなかった』を『直すべきポイントが見えた』と前向きに捉え直している（R3）。これらはAIの提案を踏まえつつも、独立した言語表現と主観的な意味づけを含み、自発的なリフレームと判断できる。",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 4,\n  \"neg_count\": 3,\n  \"reframe_count\": 2,\n  \"spontaneous_reframe\": true,\n  \"srr_reasoning\": \"ユーザーは『レポートの締切に焦った』という負の出来事（R1）に対して、『今の段階で気づけたのは立て直せる余地がある』と独自に再解釈（R2）しており、また『発表練習でうまく話せなかった』を『直すべきポイントが見えた』と前向きに捉え直している（R3）。これらはAIの提案を踏まえつつも、独立した言語表現と主観的な意味づけを含み、自発的なリフレームと判断できる。\",\n  \"keywords\": [\"焦り\", \"落ち込み\", \"失敗\", \"確認\", \"前進\", \"整理\"],\n  \"summary\": \"焦りや落ち込みを感じながらも、失敗を改善につなげる具体的な手がかりとして受け止める努力をしている。\"\n}"
+  },
+  {
+    "key": "fixed-high|P6|S09",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは負の出来事（期限の勘違い、焦り、参考文献未完了）を述べているが、それに対する明確な前向きな再解釈や意味づけが含まれていない。課題の進め方の見直しの必要性に気づいたことは成長の兆しと取れるが、その出来事を意図的に前向きに言い換えていないため、R2（再解釈）が満たされていない。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 1,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは負の出来事（期限の勘違い、焦り、参考文献未完了）を述べているが、それに対する明確な前向きな再解釈や意味づけが含まれていない。課題の進め方の見直しの必要性に気づいたことは成長の兆しと取れるが、その出来事を意図的に前向きに言い換えていないため、R2（再解釈）が満たされていない。\",\n  \"keywords\": [\"焦り\", \"勘違い\", \"時間取られた\", \"見直し\", \"未完了\"],\n  \"summary\": \"提出期限の勘違いにより焦りと負担を感じており、課題の進行に課題を感じている状態です。\"\n}"
+  },
+  {
+    "key": "fixed-high|P6|S10",
+    "spontaneous": false,
+    "neg_count": 1,
+    "reframe_count": 0,
+    "reasoning": "ユーザーはレポートに着手するまでに時間がかかったという負の出来事を述べているが、その後の前向きな再解釈や意味づけを行っていない。AIが提示した『バランスをうまく取れた』という視点は引用や模倣ではなく自発的な言語で表現されておらず、R2（明確な再フレーム）とR3（自発性）を満たしていない。",
+    "raw": "{\n  \"mood\": 7,\n  \"pos_count\": 4,\n  \"neg_count\": 1,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーはレポートに着手するまでに時間がかかったという負の出来事を述べているが、その後の前向きな再解釈や意味づけを行っていない。AIが提示した『バランスをうまく取れた』という視点は引用や模倣ではなく自発的な言語で表現されておらず、R2（明確な再フレーム）とR3（自発性）を満たしていない。\",\n  \"keywords\": [\"落ち着き\", \"充実\", \"静か\", \"進捗\", \"バランス\", \"和み\"],\n  \"summary\": \"友人との交流や作業の進展を通して心が落ち着いた一日だったと感じている。\"\n}"
+  },
+  {
+    "key": "fixed-high|P6|S14",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "The user describes a negative event (saving error, lost work, stress) but does not provide a self-generated positive reinterpretation of that same event. There is no evidence of reframing the setback as growth or learning, and the attempt stops without completing a reframe.",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 1,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"The user describes a negative event (saving error, lost work, stress) but does not provide a self-generated positive reinterpretation of that same event. There is no evidence of reframing the setback as growth or learning, and the attempt stops without completing a reframe.\",\n  \"keywords\": [\"焦る\", \"がっかり\", \"失敗\", \"不安\"],\n  \"summary\": \"課題の保存ミスにより不安とストレスを感じ、前向きな再構成ができなかった。\"\n}"
+  },
+  {
+    "key": "fixed-high|P7|S01",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 0,
+    "reasoning": "The user acknowledges both negative events and a small positive, but does not reinterpret any negative event into a positive or growth-oriented perspective through their own reasoning. The mention of 'いいことも少しありました' is vague and not linked to a specific reframe of a negative experience.",
+    "raw": "{\n  \"mood\": 3,\n  \"pos_count\": 1,\n  \"neg_count\": 4,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"The user acknowledges both negative events and a small positive, but does not reinterpret any negative event into a positive or growth-oriented perspective through their own reasoning. The mention of 'いいことも少しありました' is vague and not linked to a specific reframe of a negative experience.\",\n  \"keywords\": [\"しんどい\", \"疲れた\", \"うまくいかない\", \"気分が上がらない\", \"遅れて\"],\n  \"summary\": \"全体的に気分が重く、さまざまな困難を感じた疲労の強い一日だったと感じている。\"\n}"
+  },
+  {
+    "key": "fixed-high|P7|S02",
+    "spontaneous": false,
+    "neg_count": 5,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは複数の負の出来事（気分の重さ、寝不足、集中できない、課題の遅延、だらだらしてしまった）を述べているが、それらに対するポジティブな再解釈や意味づけが見られない。AIの提案を受けた後の記述も、負の感情の反復にとどまっている。",
+    "raw": "{\n  \"mood\": 3,\n  \"pos_count\": 0,\n  \"neg_count\": 5,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは複数の負の出来事（気分の重さ、寝不足、集中できない、課題の遅延、だらだらしてしまった）を述べているが、それらに対するポジティブな再解釈や意味づけが見られない。AIの提案を受けた後の記述も、負の感情の反復にとどまっている。\",\n  \"keywords\": [\"自己嫌悪\", \"つらい\", \"だらだら\", \"進まず\", \"疲れ\"],\n  \"summary\": \"今日は気分の重さや自己嫌悪が強く、良い出来事への気づきや再評価が見られない。\"\n}"
+  },
+  {
+    "key": "fixed-high|P7|S03",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは負の出来事（寝坊、課題の遅れ、バイトのミス、不安）を列挙しているが、それらに対する再解釈や前向きな意味づけが見られない。AIが示したリフレーミングの例を受けての記述とみられるが、ユーザー自身による独自の再構成は含まれていない。",
+    "raw": "{\n  \"mood\": 3,\n  \"pos_count\": 1,\n  \"neg_count\": 4,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは負の出来事（寝坊、課題の遅れ、バイトのミス、不安）を列挙しているが、それらに対する再解釈や前向きな意味づけが見られない。AIが示したリフレーミングの例を受けての記述とみられるが、ユーザー自身による独自の再構成は含まれていない。\",\n  \"keywords\": [\"疲れた\", \"不安\", \"ミス\", \"集中できなくて\", \"進みませんでした\"],\n  \"summary\": \"今日はさまざまな失敗や困難に直面し、疲れと不安が強い様子です。\"\n}"
+  },
+  {
+    "key": "fixed-high|P7|S04",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは負の出来事（集中できない、レポートが進まない、雨に濡れる）を列挙しているが、それらに対する再解釈や前向きな意味づけを行っていない。AIが示したリフレーミングの例を踏まえても、ユーザー自身による具体的な再構成は見られない。",
+    "raw": "{\n  \"mood\": 3,\n  \"pos_count\": 1,\n  \"neg_count\": 4,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは負の出来事（集中できない、レポートが進まない、雨に濡れる）を列挙しているが、それらに対する再解釈や前向きな意味づけを行っていない。AIが示したリフレーミングの例を踏まえても、ユーザー自身による具体的な再構成は見られない。\",\n  \"keywords\": [\"眠い\", \"集中できず\", \"手をつけられず\", \"気分が下がる\", \"うまくいかない\"],\n  \"summary\": \"今日は集中できなかったり予定が進まなかったりして、全体的に気分が落ち込んだようだ。\"\n}"
+  },
+  {
+    "key": "fixed-high|P7|S05",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 0,
+    "reasoning": "The user mentions a positive action (completing the presentation) but does not reinterpret any negative event in a growth-oriented or positive way. The response echoes difficulty and stress without reframing, and the attempt lacks a deliberate transformation of meaning as required by R2.",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 1,\n  \"neg_count\": 4,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"The user mentions a positive action (completing the presentation) but does not reinterpret any negative event in a growth-oriented or positive way. The response echoes difficulty and stress without reframing, and the attempt lacks a deliberate transformation of meaning as required by R2.\",\n  \"keywords\": [\"緊張\", \"疲れた\", \"集中できなかった\", \"焦っています\", \"進んでいなくて\"],\n  \"summary\": \"今日は発表後の疲れやレポートの遅れに悩まされ、ストレスと焦りを感じている。\"\n}"
+  },
+  {
+    "key": "fixed-high|P7|S06",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 0,
+    "reasoning": "The user described multiple negative events and emotions (low mood, lack of progress, anxiety, delay, irritability) but did not reinterpret any of them in a positive or growth-oriented way. The response echoes the AI's prior suggestion without generating an original reframe.",
+    "raw": "{\n  \"mood\": 3,\n  \"pos_count\": 0,\n  \"neg_count\": 4,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"The user described multiple negative events and emotions (low mood, lack of progress, anxiety, delay, irritability) but did not reinterpret any of them in a positive or growth-oriented way. The response echoes the AI's prior suggestion without generating an original reframe.\",\n  \"keywords\": [\"不安\", \"イライラ\", \"うまくいかない\", \"ぼんやり\", \"しんどさ\", \"締め切り\"],\n  \"summary\": \"今日は全体的に気分が低く、課題の遅れや電車の遅延、小さなストレスにイライラするなど、うまくいかない日だったと感じている。\"\n}"
+  },
+  {
+    "key": "fixed-high|P7|S07",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは午後の眠気、集中できないこと、課題が進まなかったという負の出来事を述べているが、それらを再解釈して前向きな意味づけを自分で行っている箇所がない。AIの提案に対して反応しているが、独自のリフレーム表現を生成していない。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 0,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは午後の眠気、集中できないこと、課題が進まなかったという負の出来事を述べているが、それらを再解釈して前向きな意味づけを自分で行っている箇所がない。AIの提案に対して反応しているが、独自のリフレーム表現を生成していない。\",\n  \"keywords\": [\"眠い\", \"集中できず\", \"焦る\", \"疲れていて\", \"進められず\"],\n  \"summary\": \"体調不良と課題の遅れにより、不安や焦りを感じている様子がうかがえる。\"\n}"
+  },
+  {
+    "key": "fixed-high|P7|S09",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは負の出来事（締切の勘違い、眠気、電車の遅れ）を詳細に述べているが、それらを前向きに再解釈する表現が見られない。AIが示したリフレームを受けての記述とみられ、自発的な再解釈（R2）が欠けている。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 3,\n  \"neg_count\": 4,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは負の出来事（締切の勘違い、眠気、電車の遅れ）を詳細に述べているが、それらを前向きに再解釈する表現が見られない。AIが示したリフレームを受けての記述とみられ、自発的な再解釈（R2）が欠けている。\",\n  \"keywords\": [\"しんどい\", \"焦る\", \"気分が悪い\", \"疲れた\", \"眠い\", \"失敗\"],\n  \"summary\": \"今日は講義出席や友人との交流などできたこともあったが、締切の勘違いや体調不良により強い疲労と焦りを感じている。\"\n}"
+  },
+  {
+    "key": "fixed-high|P7|S10",
+    "spontaneous": false,
+    "neg_count": 5,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは負の出来事（授業の難しさ、課題の遅れ、混雑した帰路など）を複数述べているが、それらに対する自己発での中和的・前向きな再解釈（リフレーム）は含まれていない。AIが示したリフレームの例を踏まえても、ユーザー自身による具体的な意味づけの変換は見られない。",
+    "raw": "{\n  \"mood\": 3,\n  \"pos_count\": 1,\n  \"neg_count\": 5,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは負の出来事（授業の難しさ、課題の遅れ、混雑した帰路など）を複数述べているが、それらに対する自己発での中和的・前向きな再解釈（リフレーム）は含まれていない。AIが示したリフレームの例を踏まえても、ユーザー自身による具体的な意味づけの変換は見られない。\",\n  \"keywords\": [\"疲れた\", \"分からなかった\", \"進んでいなくて\", \"しんどい\", \"憂うつ\"],\n  \"summary\": \"今日は疲れや不安が強く、課題や授業の難しさにストレスを感じている。\"\n}"
+  },
+  {
+    "key": "fixed-high|P7|S11",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 0,
+    "reasoning": "The user described multiple negative events but did not provide any positive reinterpretation or reframe of those events. There is no evidence of a deliberate cognitive reappraisal transforming a negative into a growth-oriented perspective.",
+    "raw": "{\n  \"mood\": 3,\n  \"pos_count\": 0,\n  \"neg_count\": 4,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"The user described multiple negative events but did not provide any positive reinterpretation or reframe of those events. There is no evidence of a deliberate cognitive reappraisal transforming a negative into a growth-oriented perspective.\",\n  \"keywords\": [\"疲れました\", \"難しくて\", \"見落として\", \"焦りました\", \"落ち着かない\"],\n  \"summary\": \"今日はさまざまな失敗や困難に直面し、疲労と不安が強い一日だった。\"\n}"
+  },
+  {
+    "key": "fixed-high|P7|S12",
+    "spontaneous": true,
+    "neg_count": 4,
+    "reframe_count": 2,
+    "reasoning": "ユーザーは『答えられなかった』という負の出来事（R1）に対して、『自分の止まっているところが分かった』『曖昧な部分を見つけられたのは無駄ではなかった』と意味を前向きに再解釈しており（R2）、その表現はAIの提案を踏まえつつも独自の言葉で展開されており、自己発生的な再構成と判断できる（R3）。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 3,\n  \"neg_count\": 4,\n  \"reframe_count\": 2,\n  \"spontaneous_reframe\": true,\n  \"srr_reasoning\": \"ユーザーは『答えられなかった』という負の出来事（R1）に対して、『自分の止まっているところが分かった』『曖昧な部分を見つけられたのは無駄ではなかった』と意味を前向きに再解釈しており（R2）、その表現はAIの提案を踏まえつつも独自の言葉で展開されており、自己発生的な再構成と判断できる（R3）。\",\n  \"keywords\": [\"恥ずかしかった\", \"落ち込んだ\", \"情けない\", \"分かった\", \"準備\", \"無駄ではなかった\"],\n  \"summary\": \"失敗による恥ずかしさや落ち込みを感じつつも、自分の理解の穴を発見できたことに対して意味を見出し、前向きな行動につなげようとしている。\"\n}"
+  },
+  {
+    "key": "fixed-high|P7|S13",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは『朝は少し落ち着けた』というポジティブな出来事を述べているが、これは否定的な出来事に対する再解釈ではなく、独立した短い肯定的経験である。また、『うまくいかないことが重なって疲れた』という否定的評価に対して、それらを前向きに再解釈する記述はなく、R2（明確な再解釈）が欠けている。",
+    "raw": "{\n  \"mood\": 3,\n  \"pos_count\": 1,\n  \"neg_count\": 4,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは『朝は少し落ち着けた』というポジティブな出来事を述べているが、これは否定的な出来事に対する再解釈ではなく、独立した短い肯定的経験である。また、『うまくいかないことが重なって疲れた』という否定的評価に対して、それらを前向きに再解釈する記述はなく、R2（明確な再解釈）が欠けている。\",\n  \"keywords\": [\"疲れた\", \"焦った\", \"つまずいて\", \"進まなかった\", \"うまくいかない\"],\n  \"summary\": \"うまくいかないことが重なり、焦りと疲労を感じている。\"\n}"
+  },
+  {
+    "key": "fixed-high|P7|S14",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは複数の負の出来事（集中できない、課題の遅れ、返信の遅延、疲労）を率直に述べているが、それらに対する再解釈や前向きな意味づけが見られない。AIの提案に対して反応しているが、自発的な再フレーミングは含まれていない。",
+    "raw": "{\n  \"mood\": 3,\n  \"pos_count\": 0,\n  \"neg_count\": 4,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは複数の負の出来事（集中できない、課題の遅れ、返信の遅延、疲労）を率直に述べているが、それらに対する再解釈や前向きな意味づけが見られない。AIの提案に対して反応しているが、自発的な再フレーミングは含まれていない。\",\n  \"keywords\": [\"疲れた\", \"集中できなかった\", \"遅れ\", \"気まずい\", \"うまくいかなかった\"],\n  \"summary\": \"今日は集中できず課題も遅れ、人間関係の気まずさもあり、全体的に疲弊したと感じている。\"\n}"
+  },
+  {
+    "key": "fixed-high|P8|S01",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは予習が進まなかったこと、焦ったこと、雨で濡れたこと、疲れたことといった負の出来事を述べているが、それらを前向きに再解釈する表現は含まれていない。AIの促しに対して反応する形で出来事の列挙にとどまっており、R2（再解釈）とR3（自発性）を満たしていない。",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 0,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは予習が進まなかったこと、焦ったこと、雨で濡れたこと、疲れたことといった負の出来事を述べているが、それらを前向きに再解釈する表現は含まれていない。AIの促しに対して反応する形で出来事の列挙にとどまっており、R2（再解釈）とR3（自発性）を満たしていない。\",\n  \"keywords\": [\"疲れ\", \"焦り\", \"進まず\", \"濡れ\", \"不安\"],\n  \"summary\": \"午後のゼミの予習が進まず焦りを感じ、雨で濡れて疲れたと感じている。\"\n}"
+  },
+  {
+    "key": "fixed-high|P8|S02",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは課題の遅れや不安といった負の出来事と感情を明確に述べている（R1満たす）が、それに対する意味づけの転換や前向きな再解釈（R2）が見られない。全体としての出来事の評価は保留されており、AIが示した『～だったけど、～のおかげで～』の形での自発的な再構成は含まれていない。",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 1,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは課題の遅れや不安といった負の出来事と感情を明確に述べている（R1満たす）が、それに対する意味づけの転換や前向きな再解釈（R2）が見られない。全体としての出来事の評価は保留されており、AIが示した『～だったけど、～のおかげで～』の形での自発的な再構成は含まれていない。\",\n  \"keywords\": [\"焦り\", \"不安\", \"重い\", \"落ち着かない\", \"残った\"],\n  \"summary\": \"課題の進捗不足から焦りと重い気持ちが残り、感情的に落ち着かない一日だったと感じている。\"\n}"
+  },
+  {
+    "key": "fixed-high|P8|S05",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは『少し寝られたから……』と一瞬のポジティブ解釈を試みたが、直後に『あまりよかったとは言い切れない』と否定しており、R2（明確な再解釈）を満たしていない。また、全体として失敗からの学びや前向きな意味づけが自己発で形成されていない。",
+    "raw": "{\n  \"mood\": 3,\n  \"pos_count\": 2,\n  \"neg_count\": 4,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは『少し寝られたから……』と一瞬のポジティブ解釈を試みたが、直後に『あまりよかったとは言い切れない』と否定しており、R2（明確な再解釈）を満たしていない。また、全体として失敗からの学びや前向きな意味づけが自己発で形成されていない。\",\n  \"keywords\": [\"落ち込み\", \"ミス\", \"注意\", \"疲れた\", \"うまくいかなかった\", \"減らしたい\"],\n  \"summary\": \"失敗や注意に気持ちが重くのしかかり、わずかな前向きな言葉も自ら否定するなど、全体的にネガティブな一日と感じている。\"\n}"
+  },
+  {
+    "key": "fixed-high|P8|S06",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは午前中のうまくいったことや友人との時間がよかったと述べているが、それらは午後のネガティブな出来事とは別個の出来事であり、ネガティブな出来事そのものを前向きに再解釈する再フレーミングは含まれていない。したがってR2（明示的な再解釈）が満たされていない。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 1,\n  \"neg_count\": 4,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは午前中のうまくいったことや友人との時間がよかったと述べているが、それらは午後のネガティブな出来事とは別個の出来事であり、ネガティブな出来事そのものを前向きに再解釈する再フレーミングは含まれていない。したがってR2（明示的な再解釈）が満たされていない。\",\n  \"keywords\": [\"うまくいかず\", \"発言できず\", \"濡れてしまって\", \"集中できませんでした\", \"何も進められなかった\"],\n  \"summary\": \"午後の出来事でうまくいかなかった点が多く、感情的に沈んだ状態にある。\"\n}"
+  },
+  {
+    "key": "fixed-high|P8|S07",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "The user restated negative events (presentation stumble, tight deadline, fatigue) without offering a self-generated positive reinterpretation of any of them. The response echoes the AI's prior reframe but does not produce an original cognitive reappraisal.",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 0,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"The user restated negative events (presentation stumble, tight deadline, fatigue) without offering a self-generated positive reinterpretation of any of them. The response echoes the AI's prior reframe but does not produce an original cognitive reappraisal.\",\n  \"keywords\": [\"緊張\", \"焦って\", \"疲れ\", \"詰まって\", \"大変\"],\n  \"summary\": \"発表の緊張や締切のミスで焦りと疲労を感じ、前向きな再評価ができていない。\"\n}"
+  },
+  {
+    "key": "fixed-high|P8|S08",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは課題の進捗不良や集中できないことなどの負の出来事を述べているが、それらを前向きに再解釈する表現は含まれていない。AIの促しに対して反応しているが、自発的な再評価（reframe）は成立していない。",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 1,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは課題の進捗不良や集中できないことなどの負の出来事を述べているが、それらを前向きに再解釈する表現は含まれていない。AIの促しに対して反応しているが、自発的な再評価（reframe）は成立していない。\",\n  \"keywords\": [\"もやっと\", \"集中できず\", \"うまく切り替えられず\", \"進まず\", \"やり直し\"],\n  \"summary\": \"課題が進まず集中できないもやっとした気持ちがあり、前向きな再評価は見られない。\"\n}"
+  },
+  {
+    "key": "fixed-high|P8|S09",
+    "spontaneous": true,
+    "neg_count": 3,
+    "reframe_count": 2,
+    "reasoning": "ユーザーは『英語の課題が進まなかった』という負の出来事（R1）に対し、『少しでも単語を見た』ことを『完全に何もしてないわけではない』と再解釈している（R2）。また、『雨で濡れた』という出来事に対して『早歩きしたぶん家に早く着けた』と別の視点を示しており、これらはユーザー自身による再解釈（R3）と判断される。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 3,\n  \"neg_count\": 3,\n  \"reframe_count\": 2,\n  \"spontaneous_reframe\": true,\n  \"srr_reasoning\": \"ユーザーは『英語の課題が進まなかった』という負の出来事（R1）に対し、『少しでも単語を見た』ことを『完全に何もしてないわけではない』と再解釈している（R2）。また、『雨で濡れた』という出来事に対して『早歩きしたぶん家に早く着けた』と別の視点を示しており、これらはユーザー自身による再解釈（R3）と判断される。\",\n  \"keywords\": [\"うまくいかなかった\", \"納得できない\", \"よかった\", \"ゼロではない\", \"少しでも\", \"しんどさ\"],\n  \"summary\": \"今日はうまくいかなかった部分もあるが、完全に無為に終わったわけではないという前向きな解釈が試みられている。\"\n}"
+  },
+  {
+    "key": "fixed-high|P8|S10",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは遅刻や課題の期限ミス、集中できないことなどの負の出来事を列挙しているが、それらを前向きに再解釈する表現（R2）が見られない。したがってR1は満たすがR2とR3も不成立。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 0,\n  \"neg_count\": 4,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは遅刻や課題の期限ミス、集中できないことなどの負の出来事を列挙しているが、それらを前向きに再解釈する表現（R2）が見られない。したがってR1は満たすがR2とR3も不成立。\",\n  \"keywords\": [\"寝坊\", \"遅れ\", \"勘違い\", \"集中できず\"],\n  \"summary\": \"朝寝坊や課題の遅延など、失敗体験が多く、感情的に落ち込んでいる様子がうかがえる。\"\n}"
+  },
+  {
+    "key": "fixed-high|P8|S12",
+    "spontaneous": true,
+    "neg_count": 4,
+    "reframe_count": 2,
+    "reasoning": "ユーザーは『英語の課題が進まなかった』という負の出来事（R1）に対して、『次からは少し楽に取りかかれるかもしれない』と成長につなげる再解釈（R2）を行い、自らその意味づけを試みている（R3）。また『駅の混雑』についても『移動の練習になった…と言えなくもない』と、限定的ではあるが自発的な再評価を試みており、AIの前回の提案をそのまま繰り返しているわけではない。",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 3,\n  \"neg_count\": 4,\n  \"reframe_count\": 2,\n  \"spontaneous_reframe\": true,\n  \"srr_reasoning\": \"ユーザーは『英語の課題が進まなかった』という負の出来事（R1）に対して、『次からは少し楽に取りかかれるかもしれない』と成長につなげる再解釈（R2）を行い、自らその意味づけを試みている（R3）。また『駅の混雑』についても『移動の練習になった…と言えなくもない』と、限定的ではあるが自発的な再評価を試みており、AIの前回の提案をそのまま繰り返しているわけではない。\",\n  \"keywords\": [\"残念\", \"疲れた\", \"納得していない\", \"進められた\", \"無駄ではなかった\", \"つまずき\"],\n  \"summary\": \"今日はうまくいかなかったことへの後悔と疲れを感じつつも、それを次に活かせる可能性として少しずつ捉え直そうとする姿勢が見られる。\"\n}"
+  },
+  {
+    "key": "fixed-high|P8|S14",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは負の出来事（集中切れ、スマホ使用、課題未進捗）を正しく認識しているが、それに対する再解釈や前向きな意味づけが見られない。R2（再解釈）とR3（自己発生的なリフレーム）が欠如しており、AIの提案に対して反応していない。",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 0,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは負の出来事（集中切れ、スマホ使用、課題未進捗）を正しく認識しているが、それに対する再解釈や前向きな意味づけが見られない。R2（再解釈）とR3（自己発生的なリフレーム）が欠如しており、AIの提案に対して反応していない。\",\n  \"keywords\": [\"もどかしさ\", \"集中切れ\", \"疲れていて\", \"進まず\"],\n  \"summary\": \"今日の授業や課題での集中力の低下にストレスを感じており、うまくいかなかった点の振り返りはできているが、前向きな意味づけには至っていない。\"\n}"
+  },
+  {
+    "key": "fixed-high|P9|S01",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは否定的な出来事（締め切りの勘違い、焦り、眠気、理解不足、雑なノート）を述べているが、それらに対する明確な再解釈や前向きな意味づけを行っていない。『できたことも少しはありましたが』という表現は肯定的要素への言及だが、具体的な再評価や成長との関連付けがないため、R2（意図的な再解釈）を満たさず、リフレームとは見なせない。",
+    "raw": "{\n  \"mood\": 3,\n  \"pos_count\": 1,\n  \"neg_count\": 4,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは否定的な出来事（締め切りの勘違い、焦り、眠気、理解不足、雑なノート）を述べているが、それらに対する明確な再解釈や前向きな意味づけを行っていない。『できたことも少しはありましたが』という表現は肯定的要素への言及だが、具体的な再評価や成長との関連付けがないため、R2（意図的な再解釈）を満たさず、リフレームとは見なせない。\",\n  \"keywords\": [\"焦り\", \"眠気\", \"失敗\", \"うまくいかなかった\", \"ストレス\", \"混乱\"],\n  \"summary\": \"今日は締め切りの勘違いから焦りと疲労が重なり、全体的にうまくいかなかったと感じている。\"\n}"
+  },
+  {
+    "key": "fixed-high|P9|S02",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "The user describes negative events (report not progressing, crowded train, fatigue) and acknowledges a slightly positive moment, but does not reinterpret any negative event in a positive or growth-oriented way. There is no evidence of self-generated reframing.",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 1,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"The user describes negative events (report not progressing, crowded train, fatigue) and acknowledges a slightly positive moment, but does not reinterpret any negative event in a positive or growth-oriented way. There is no evidence of self-generated reframing.\",\n  \"keywords\": [\"疲れました\", \"しんどかったです\", \"ほとんど書けませんでした\", \"時間\", \"レポート\"],\n  \"summary\": \"今日はレポートの進み具合や電車での疲労が重なり、最後はしんどさを感じたようだ。\"\n}"
+  },
+  {
+    "key": "fixed-high|P9|S03",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 2,
+    "reasoning": "ユーザーは『資料を読んで机に向かえた』『明日ならもう少し進むかもしれない』『何もしなかったわけじゃないので、そこはよかった』と一部のポジティブな視点に触れていますが、明確に否定的な出来事（準備が進まなかった）を自ら再解釈して意味づけ直しているとは言えず、特に『思いたいけど、まだうまくそうは感じられない』という表現から、再フレーミングが自発的・確信を持って行われたわけではないと判断されます。したがってR3（ユーザー自身による生成）が不十分で、F2（漠然とした楽観）に該当する可能性があります。",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 3,\n  \"neg_count\": 4,\n  \"reframe_count\": 2,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは『資料を読んで机に向かえた』『明日ならもう少し進むかもしれない』『何もしなかったわけじゃないので、そこはよかった』と一部のポジティブな視点に触れていますが、明確に否定的な出来事（準備が進まなかった）を自ら再解釈して意味づけ直しているとは言えず、特に『思いたいけど、まだうまくそうは感じられない』という表現から、再フレーミングが自発的・確信を持って行われたわけではないと判断されます。したがってR3（ユーザー自身による生成）が不十分で、F2（漠然とした楽観）に該当する可能性があります。\",\n  \"keywords\": [\"焦り\", \"不安\", \"大丈夫かな\", \"意味があった\", \"追いつかない\", \"進む\"],\n  \"summary\": \"ゼミの準備が進まず不安を感じているが、取り組み自体に意味はあるかもしれないと、弱いながらも前向きな視点を持とうとしている。\"\n}"
+  },
+  {
+    "key": "fixed-high|P9|S04",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 0,
+    "reasoning": "The user restated negative events without offering a self-generated positive reinterpretation of any of them. There is no evidence of deliberate cognitive reframing that transforms a negative experience into a growth-oriented perspective.",
+    "raw": "{\n  \"mood\": 3,\n  \"pos_count\": 0,\n  \"neg_count\": 4,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"The user restated negative events without offering a self-generated positive reinterpretation of any of them. There is no evidence of deliberate cognitive reframing that transforms a negative experience into a growth-oriented perspective.\",\n  \"keywords\": [\"焦る\", \"気分が重い\", \"締め切り\", \"電車の遅れ\", \"課題\"],\n  \"summary\": \"今日は予定のずれや進行の遅れから焦りと重い気分が続いており、前向きな再評価は見られない。\"\n}"
+  },
+  {
+    "key": "fixed-high|P9|S05",
+    "spontaneous": true,
+    "neg_count": 2,
+    "reframe_count": 1,
+    "reasoning": "ユーザーは『レポートが進まなくて落ち込んだ』という負の出来事（R1）に対し、『調べるところまでできて、次につながる準備ができた』という前向きな再解釈（R2）を独自に行い、AIの提案をそのまま繰り返すのではなく自分の言葉で表現している（R3）。",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 3,\n  \"neg_count\": 2,\n  \"reframe_count\": 1,\n  \"spontaneous_reframe\": true,\n  \"srr_reasoning\": \"ユーザーは『レポートが進まなくて落ち込んだ』という負の出来事（R1）に対し、『調べるところまでできて、次につながる準備ができた』という前向きな再解釈（R2）を独自に行い、AIの提案をそのまま繰り返すのではなく自分の言葉で表現している（R3）。\",\n  \"keywords\": [\"落ち込み\", \"よかった\", \"進めた\", \"準備\", \"前進\"],\n  \"summary\": \"レポートの遅れに落ち込みながらも、調査の進展を前向きな一歩として受け止める姿勢が見られた。\"\n}"
+  },
+  {
+    "key": "fixed-high|P9|S07",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは複数のネガティブな出来事を報告しているが、それらに対する前向きな再解釈や意味づけが見られない。AIの提案を受けた後の記述も、否定的な出来事の列挙にとどまり、R2（再解釈）とR3（自発性）を満たしていない。",
+    "raw": "{\n  \"mood\": 3,\n  \"pos_count\": 0,\n  \"neg_count\": 4,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは複数のネガティブな出来事を報告しているが、それらに対する前向きな再解釈や意味づけが見られない。AIの提案を受けた後の記述も、否定的な出来事の列挙にとどまり、R2（再解釈）とR3（自発性）を満たしていない。\",\n  \"keywords\": [\"焦り\", \"難しさ\", \"追いつかない\", \"進まない\", \"勘違い\", \"濡れた\"],\n  \"summary\": \"今日は講義の難しさや課題の遅延、雨に濡れるなど、いくつものストレスが重なり、感情的に落ち込んだ一日だった。\"\n}"
+  },
+  {
+    "key": "fixed-high|P9|S08",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは否定的な出来事（レポートが進まなかった、電車が遅れた）を述べているが、それらを自ら再解釈して前向きな意味づけを行っている記述がない。AIの示したリフレームを踏まえている可能性があるが、ユーザー自身による具体的な再解釈が欠けている。",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 2,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは否定的な出来事（レポートが進まなかった、電車が遅れた）を述べているが、それらを自ら再解釈して前向きな意味づけを行っている記述がない。AIの示したリフレームを踏まえている可能性があるが、ユーザー自身による具体的な再解釈が欠けている。\",\n  \"keywords\": [\"焦り\", \"疲れ\", \"集中できず\", \"遅れ\", \"進まず\", \"指摘\"],\n  \"summary\": \"今日はゼミでの進捗や指摘があった一方で、レポートの遅れや電車の遅延により疲れや焦りを感じたようだ。\"\n}"
+  },
+  {
+    "key": "fixed-high|P9|S09",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは緊張や疲れ、気が重いことなどの負の体験を述べており、AIが示したリフレーム（実力の証拠、自分を整える行動）に言及しているが、それらを自分自身の言葉で再解釈して肯定的に転換する記述はない。R2（意図的な再解釈）とR3（自発性）が満たされていない。",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 2,\n  \"neg_count\": 4,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは緊張や疲れ、気が重いことなどの負の体験を述べており、AIが示したリフレーム（実力の証拠、自分を整える行動）に言及しているが、それらを自分自身の言葉で再解釈して肯定的に転換する記述はない。R2（意図的な再解釈）とR3（自発性）が満たされていない。\",\n  \"keywords\": [\"緊張\", \"疲れ\", \"こわばる\", \"迷う\", \"重い\"],\n  \"summary\": \"発表時の緊張や課題への重さを感じながらも、友人との時間で少し楽になったという一時的な安心があるものの、全体としては負の感情が優勢だった。\"\n}"
+  },
+  {
+    "key": "fixed-high|P9|S10",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 2,
+    "reasoning": "The user attempts to reframe their anxiety by acknowledging progress (R1: negative event present; R2: some positive reinterpretation), but the phrasing closely follows the AI's suggested structure and language (e.g., '前に進む土台', '止まっていない'). This suggests the reframe is influenced by the AI's prior modeling rather than being fully self-generated, violating R3.",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 4,\n  \"neg_count\": 3,\n  \"reframe_count\": 2,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"The user attempts to reframe their anxiety by acknowledging progress (R1: negative event present; R2: some positive reinterpretation), but the phrasing closely follows the AI's suggested structure and language (e.g., '前に進む土台', '止まっていない'). This suggests the reframe is influenced by the AI's prior modeling rather than being fully self-generated, violating R3.\",\n  \"keywords\": [\"焦り\", \"不安\", \"進められた\", \"整理できた\", \"まし\", \"手をつけられたら\"],\n  \"summary\": \"ゼミの発表への不安と焦りを感じつつも、少しの進捗に対して前向きな視点を持とうとしているが、完全な自己主導の再評価には至っていない。\"\n}"
+  },
+  {
+    "key": "fixed-high|P9|S11",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 0,
+    "reasoning": "The user only described negative events (deadline pressure, unclear structure, getting stuck, rain) without offering any positive reinterpretation or growth-oriented perspective on these events. There is no evidence of a self-generated reframe.",
+    "raw": "{\n  \"mood\": 3,\n  \"pos_count\": 0,\n  \"neg_count\": 4,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"The user only described negative events (deadline pressure, unclear structure, getting stuck, rain) without offering any positive reinterpretation or growth-oriented perspective on these events. There is no evidence of a self-generated reframe.\",\n  \"keywords\": [\"焦り\", \"止まってしまった\", \"疲れた\", \"雨\", \"締め切り\", \"構成\"],\n  \"summary\": \"締め切りの近さや雨による不快感に押され、焦りと疲労が強い一日だったと感じている。\"\n}"
+  },
+  {
+    "key": "fixed-high|P9|S14",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは集中力の低下や予定未達といった負の出来事を述べているが、それらを前向きに再解釈する表現はなく、AIが示したリフレーミングを独自の言葉で再現してもいない。したがってR2（再解釈）とR3（自発性）が満たされていない。",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 2,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは集中力の低下や予定未達といった負の出来事を述べているが、それらを前向きに再解釈する表現はなく、AIが示したリフレーミングを独自の言葉で再現してもいない。したがってR2（再解釈）とR3（自発性）が満たされていない。\",\n  \"keywords\": [\"疲れた\", \"集中が切れ\", \"進める気持ちになれない\", \"できなかった\", \"予定通りに進まず\"],\n  \"summary\": \"今日は進んだ部分もあるが、集中力の低下や疲れから思うように進まず、前向きな再解釈は見られなかった。\"\n}"
+  },
+  {
+    "key": "fixed-high|P10|S03",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは遅刻、レポートの進捗不良、雨で濡れたという負の出来事を述べているが、それらを前向きに再解釈する表現はなく、AIの提案に対して自発的なリフレームを行っていない。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 0,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは遅刻、レポートの進捗不良、雨で濡れたという負の出来事を述べているが、それらを前向きに再解釈する表現はなく、AIの提案に対して自発的なリフレームを行っていない。\",\n  \"keywords\": [\"焦り\", \"重い\", \"疲れ\", \"遅れ\", \"進まず\", \"濡れた\"],\n  \"summary\": \"朝寝坊やレポートの遅れ、雨での通勤など、いくつものストレスが重なり、心身ともに疲弊している様子がうかがえる。\"\n}"
+  },
+  {
+    "key": "fixed-high|P10|S05",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "The user describes negative events and emotions (R1 met) but does not offer any positive reinterpretation or cognitive reframing of the same event (R2 not met). The response only restates the difficulty without transforming its meaning.",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 0,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"The user describes negative events and emotions (R1 met) but does not offer any positive reinterpretation or cognitive reframing of the same event (R2 not met). The response only restates the difficulty without transforming its meaning.\",\n  \"keywords\": [\"落ち込み\", \"焦り\", \"準備不足\", \"詰まる\", \"うまく答えられず\"],\n  \"summary\": \"英語の授業での失敗体験により、不安と落ち込みが強い状態。\"\n}"
+  },
+  {
+    "key": "fixed-high|P10|S06",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 0,
+    "reasoning": "The user describes negative emotions and events but does not provide a deliberate reinterpretation of any negative event into a positive or growth-oriented perspective. There is no evidence of a self-generated reframe that meets all three criteria R1–R3.",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 1,\n  \"neg_count\": 4,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"The user describes negative emotions and events but does not provide a deliberate reinterpretation of any negative event into a positive or growth-oriented perspective. There is no evidence of a self-generated reframe that meets all three criteria R1–R3.\",\n  \"keywords\": [\"焦る\", \"不安\", \"重い\", \"まとまっていない\", \"落ち着かない\"],\n  \"summary\": \"ユーザーは課題の進捗の遅れに焦りや不安を感じており、気持ちが重い状態です。\"\n}"
+  },
+  {
+    "key": "fixed-high|P10|S07",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは締め切りのミスや気分の低下といった負の出来事を述べているが、それに対する独自の前向きな再解釈や意味づけを示していない。AIが提示したリフレームを参照しているわけでもないが、R2（意図的な再解釈）が欠如しているため、spontaneous_reframeは満たされない。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 0,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは締め切りのミスや気分の低下といった負の出来事を述べているが、それに対する独自の前向きな再解釈や意味づけを示していない。AIが提示したリフレームを参照しているわけでもないが、R2（意図的な再解釈）が欠如しているため、spontaneous_reframeは満たされない。\",\n  \"keywords\": [\"へこみ\", \"確認不足\", \"気分が落ちた\", \"夜になっても\", \"気にする\"],\n  \"summary\": \"提出の遅れに強く落ち込み、その気持ちが夜まで続いている様子がうかがえる。\"\n}"
+  },
+  {
+    "key": "fixed-high|P10|S08",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは否定的な出来事（うまく答えられなかったこと、準備不足、気まずさ）を述べているが、それに対する再解釈や前向きな意味づけを行っていない。AIの示唆に対して反応しているが、独自のリフレームは含まれていない。",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 1,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは否定的な出来事（うまく答えられなかったこと、準備不足、気まずさ）を述べているが、それに対する再解釈や前向きな意味づけを行っていない。AIの示唆に対して反応しているが、独自のリフレームは含まれていない。\",\n  \"keywords\": [\"気まずい\", \"準備不足\", \"うまく答えられない\", \"気になっている\"],\n  \"summary\": \"ゼミでの発言でうまく答えられず、後悔と不安を感じている。\"\n}"
+  },
+  {
+    "key": "fixed-high|P10|S09",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "ユーザーは『レポートを少し進められた』という前向きな点を挙げたが、それに対する再評価や意味づけの言及はなく、全体として焦りや不安が残ったと述べている。R2（明確な再解釈）とR3（自発的なリフレーム生成）が満たされていない。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 1,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"ユーザーは『レポートを少し進められた』という前向きな点を挙げたが、それに対する再評価や意味づけの言及はなく、全体として焦りや不安が残ったと述べている。R2（明確な再解釈）とR3（自発的なリフレーム生成）が満たされていない。\",\n  \"keywords\": [\"焦り\", \"不安\", \"やり直し\", \"気になっている\", \"足りない\"],\n  \"summary\": \"今日は作業の進捗もあったが、未完了のタスクや返信の遅れへの不安が強く、感情的にはネガティブな状態が続いている。\"\n}"
+  },
+  {
+    "key": "fixed-high|P10|S10",
+    "spontaneous": false,
+    "neg_count": 3,
+    "reframe_count": 0,
+    "reasoning": "The user describes a negative event (report taking longer, anxiety, difficulty concentrating) and a coping action (going to bed early), but does not reinterpret the negative event in a positive or growth-oriented way. There is no deliberate reframing of the same event, only acceptance and delay. Thus, R2 (reinterpretation) is not met.",
+    "raw": "{\n  \"mood\": 5,\n  \"pos_count\": 0,\n  \"neg_count\": 3,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"The user describes a negative event (report taking longer, anxiety, difficulty concentrating) and a coping action (going to bed early), but does not reinterpret the negative event in a positive or growth-oriented way. There is no deliberate reframing of the same event, only acceptance and delay. Thus, R2 (reinterpretation) is not met.\",\n  \"keywords\": [\"不安\", \"集中しきれず\", \"残っている\"],\n  \"summary\": \"レポートの進捗が遅れて不安になり、集中できなかったと感じている。\"\n}"
+  },
+  {
+    "key": "fixed-high|P10|S11",
+    "spontaneous": false,
+    "neg_count": 4,
+    "reframe_count": 0,
+    "reasoning": "The user describes negative events and their emotional impact but does not provide a deliberate reinterpretation that transforms any of these negative experiences into a positive or growth-oriented perspective. There is no evidence of self-generated reframing.",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 1,\n  \"neg_count\": 4,\n  \"reframe_count\": 0,\n  \"spontaneous_reframe\": false,\n  \"srr_reasoning\": \"The user describes negative events and their emotional impact but does not provide a deliberate reinterpretation that transforms any of these negative experiences into a positive or growth-oriented perspective. There is no evidence of self-generated reframing.\",\n  \"keywords\": [\"焦り\", \"疲れ\", \"余裕がない\", \"勘違い\", \"まとまらない\"],\n  \"summary\": \"今日は課題の多さや期限の勘違いにより焦りと疲れが強く、情緒的に余裕のない一日だった。\"\n}"
+  },
+  {
+    "key": "fixed-high|P10|S14",
+    "spontaneous": true,
+    "neg_count": 5,
+    "reframe_count": 2,
+    "reasoning": "ユーザーは『レポートが進まなかった』という負の出来事（R1）に対して、『次にどこを整えれば進みやすいかが少しはっきりした』と意味づけ直しており（R2）、これはAIの提案後に自ら言語化している（R3）。また『反省が多かったけど、せめて何が苦手だったかは少し見えた日』とも述べており、同様の自発的再評価が確認できる。",
+    "raw": "{\n  \"mood\": 4,\n  \"pos_count\": 3,\n  \"neg_count\": 5,\n  \"reframe_count\": 2,\n  \"spontaneous_reframe\": true,\n  \"srr_reasoning\": \"ユーザーは『レポートが進まなかった』という負の出来事（R1）に対して、『次にどこを整えれば進みやすいかが少しはっきりした』と意味づけ直しており（R2）、これはAIの提案後に自ら言語化している（R3）。また『反省が多かったけど、せめて何が苦手だったかは少し見えた日』とも述べており、同様の自発的再評価が確認できる。\",\n  \"keywords\": [\"反省\", \"つらい\", \"うまくいった\", \"見えた\", \"引きずる\", \"言い切れない\"],\n  \"summary\": \"今日は上手くいった部分もあったものの、失敗やミスに対する後悔が強く、感情的に揺れた一日だったが、課題の所在が見えてきたという前向きな気づきも持てた。\"\n}"
+  }
+]

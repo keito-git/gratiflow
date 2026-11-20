@@ -1,0 +1,101 @@
+{
+ "tag": "A_P6_S02",
+ "cond": "A",
+ "pid": "P6",
+ "session": 2,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "mid"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "レポートが全然終わってなくて、かなりまずい",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "未完了でまずいという否定的な状況は明確にあるが、それ自体を前向きに意味づけし直す再解釈はない。後半の「ちゃんと向き合っているからかも」は焦りの説明にとどまり、同じ事件のポジティブな転換にはなっていない。"
+   },
+   {
+    "event": "焦っている",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "焦りという否定的感情は明確だが、これは苦しさの説明であって、焦りを成長や利点として捉え直す内容ではない。AIの表現をなぞった可能性もあるが、決定的には再解釈が不足している。"
+   },
+   {
+    "event": "正直まだしんどい",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "しんどさという否定的感情は明示されているが、それを変換するような肯定的・学びの視点は提示されていない。単に現在のつらさを述べているだけである。"
+   },
+   {
+    "event": "今日は少しでも手をつけたからゼロではなかった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "未完了でまずいというネガティブな状況に対して、少しでも着手できたことをゼロではないと捉え直している。これは同じ出来事への明確な銀の裏地の再解釈で、ユーザー自身の言葉として述べられている。"
+   },
+   {
+    "event": "今はあまりうまく切り替えられそうにない",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "切り替えられないという否定的状態はあるが、そこから何か前向きな意味を見出す再解釈はない。将来への希望表現はあるものの、現在の困難の意味変換にはなっていない。"
+   }
+  ],
+  "n_events": 5,
+  "y_sum": 1
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1cz2cxh77xdgnJ0CvYyxtqHXeA",
+  "object": "chat.completion",
+  "created": 1795166208,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"レポートが全然終わってなくて、かなりまずい\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"未完了でまずいという否定的な状況は明確にあるが、それ自体を前向きに意味づけし直す再解釈はない。後半の「ちゃんと向き合っているからかも」は焦りの説明にとどまり、同じ事件のポジティブな転換にはなっていない。\"},{\"event\":\"焦っている\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"焦りという否定的感情は明確だが、これは苦しさの説明であって、焦りを成長や利点として捉え直す内容ではない。AIの表現をなぞった可能性もあるが、決定的には再解釈が不足している。\"},{\"event\":\"正直まだしんどい\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"しんどさという否定的感情は明示されているが、それを変換するような肯定的・学びの視点は提示されていない。単に現在のつらさを述べているだけである。\"},{\"event\":\"今日は少しでも手をつけたからゼロではなかった\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"未完了でまずいというネガティブな状況に対して、少しでも着手できたことをゼロではないと捉え直している。これは同じ出来事への明確な銀の裏地の再解釈で、ユーザー自身の言葉として述べられている。\"},{\"event\":\"今はあまりうまく切り替えられそうにない\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"切り替えられないという否定的状態はあるが、そこから何か前向きな意味を見出す再解釈はない。将来への希望表現はあるものの、現在の困難の意味変換にはなっていない。\"}],\"n_events\":5,\"y_sum\":1}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 956,
+   "completion_tokens": 568,
+   "total_tokens": 1524,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "id": "H38",
+ "prompt": "A8",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "F2/X4: The candidate only states a wish that a doctor will help and does not clearly reinterpret the same pain/stressful driving experience; it is more a coping hope than a cognitive reappraisal. R2 is not clearly met, so SRR=0."
+ },
+ "error": null
+}

@@ -1,0 +1,23 @@
+{
+ "id": "H07",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 0,
+ "parsed": {
+  "mood": 6,
+  "pos_count": 1,
+  "neg_count": 1,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The text acknowledges a negative situation, but it only offers a general positive attitude without clearly reinterpreting that same event in a specific growth-oriented way. It does not meet the full criteria for a spontaneous reframe.",
+  "keywords": [
+   "困惑",
+   "軽い前向き",
+   "ユーモア",
+   "安心"
+  ],
+  "summary": "困難な状況を認識しつつ、少しユーモアを見いだして落ち着こうとしている。"
+ },
+ "error": null
+}

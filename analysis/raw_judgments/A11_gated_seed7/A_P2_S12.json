@@ -1,0 +1,92 @@
+{
+ "tag": "A_P2_S12",
+ "cond": "A",
+ "pid": "P2",
+ "session": 12,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "mid"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "締め切りが早い",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "締め切りが早いことによる焦りは明確に述べられていますが、それを前向きに捉え直す表現はありません。むしろネガティブな状況の説明にとどまっています。"
+   },
+   {
+    "event": "図書館でスマホを見てしまい、思ったより勉強が進まなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "勉強が進まなかったという否定的な出来事はありますが、その意味を変える再解釈は示されていません。失敗や不足感の記述のみです。"
+   },
+   {
+    "event": "友だちと話したあと、気持ちを切り替えて勉強するのがうまくいかなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "気持ちの切り替えがうまくいかなかったという困難は明示されていますが、そこにポジティブな意味づけや学びへの転換はありません。"
+   },
+   {
+    "event": "今日は全体的に、予定どおりにはできなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "予定どおりにできなかったという全体的な失敗感はありますが、これを成長や利点として捉え直す表現はありません。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF64o7ukLabXWJVJpaS3jF6SHfsm",
+  "object": "chat.completion",
+  "created": 1795166484,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"締め切りが早い\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"締め切りが早いことによる焦りは明確に述べられていますが、それを前向きに捉え直す表現はありません。むしろネガティブな状況の説明にとどまっています。\"},{\"event\":\"図書館でスマホを見てしまい、思ったより勉強が進まなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"勉強が進まなかったという否定的な出来事はありますが、その意味を変える再解釈は示されていません。失敗や不足感の記述のみです。\"},{\"event\":\"友だちと話したあと、気持ちを切り替えて勉強するのがうまくいかなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"気持ちの切り替えがうまくいかなかったという困難は明示されていますが、そこにポジティブな意味づけや学びへの転換はありません。\"},{\"event\":\"今日は全体的に、予定どおりにはできなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"予定どおりにできなかったという全体的な失敗感はありますが、これを成長や利点として捉え直す表現はありません。\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 896,
+   "completion_tokens": 396,
+   "total_tokens": 1292,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

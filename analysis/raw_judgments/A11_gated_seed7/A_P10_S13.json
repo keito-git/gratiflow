@@ -1,0 +1,74 @@
+{
+ "tag": "A_P10_S13",
+ "cond": "A",
+ "pid": "P10",
+ "session": 13,
+ "stored": {
+  "neg_count_reframe": 1,
+  "reframe_count": 1,
+  "spontaneous_reframe": true,
+  "did_attempt_gt": true,
+  "attempt_success_gt": true,
+  "scaffold_level": "mid"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "授業で最初に少しつまずいて言葉が出なかった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "話せなかったという否定的な出来事が明確に述べられている。続けて、それを『ちゃんと考えようとしていた分だけ慎重になっていた』と意味づけし、成長の途中として捉え直しているため、自己生成の前向きな再解釈がある。"
+   },
+   {
+    "event": "最初の緊張",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "緊張は否定的な感情として明確に示されている。それを『無駄じゃなかった』『最後に整えられるなら成長の途中』という形で、結果的に意味のあるものとして再解釈している。"
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 2
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6ZG0nqj3yO7VwOSKFIC4NF71O7",
+  "object": "chat.completion",
+  "created": 1795166515,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"授業で最初に少しつまずいて言葉が出なかった\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"話せなかったという否定的な出来事が明確に述べられている。続けて、それを『ちゃんと考えようとしていた分だけ慎重になっていた』と意味づけし、成長の途中として捉え直しているため、自己生成の前向きな再解釈がある。\"},{\"event\":\"最初の緊張\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"緊張は否定的な感情として明確に示されている。それを『無駄じゃなかった』『最後に整えられるなら成長の途中』という形で、結果的に意味のあるものとして再解釈している。\"}],\"n_events\":2,\"y_sum\":2}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 966,
+   "completion_tokens": 235,
+   "total_tokens": 1201,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

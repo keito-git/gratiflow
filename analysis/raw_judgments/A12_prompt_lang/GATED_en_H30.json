@@ -1,0 +1,23 @@
+{
+ "id": "H30",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "university shut, work shut, and Mother's Day gig cancelled, leaving no income",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "The user clearly describes multiple negative events and emotions (loss of income, terrifying uncertainty), but the candidate text does not reinterpret these specific losses in a positive or growth-oriented way. It shifts to general public-health advice instead."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

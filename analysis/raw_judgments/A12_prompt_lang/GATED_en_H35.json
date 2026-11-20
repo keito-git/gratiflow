@@ -1,0 +1,41 @@
+{
+ "id": "H35",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 1,
+ "parsed": {
+  "events": [
+   {
+    "event": "having a really hard time dealing with customer service",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "The text clearly describes a negative experience with customer service, and it reframes it by expressing gratitude that the issue was sorted. The added thought that they were probably having a hard day is a self-generated, benign reinterpretation of the interaction."
+   },
+   {
+    "event": "customer service being rude/condescending/obnoxious and not listening",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "This negative characterization is explicitly present in the situation and is softened by the user’s reinterpretation that the staff were likely having a hard day. That shifts the meaning from personal mistreatment toward a more charitable explanation."
+   },
+   {
+    "event": "having to top up again because gas and electric were not both added correctly",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "The incorrect top-up is a negative event, and the user reframes it positively by noting that it eventually got sorted and they were able to get their gas and electric. This is a deliberate silver-lining on the same issue."
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 3
+ },
+ "error": null
+}

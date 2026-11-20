@@ -1,0 +1,23 @@
+{
+ "id": "H66",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "not being able to get the operation / surgery right away",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "The user refers to a negative medical situation: needing surgery and struggling to get it. However, the candidate text only states a hope that prayer will make the surgery happen; it does not clearly reframe the hardship into a new positive or growth-oriented meaning, and it appears as a coping/hope statement rather than a self-generated reinterpretation of the event."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

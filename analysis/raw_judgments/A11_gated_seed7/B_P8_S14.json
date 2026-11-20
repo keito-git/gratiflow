@@ -1,0 +1,83 @@
+{
+ "tag": "B_P8_S14",
+ "cond": "B",
+ "pid": "P8",
+ "session": 14,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "午後の授業で途中から集中が切れてスマホを見てしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "Negative experience is clearly stated, but the text only describes what went poorly and does not reinterpret it in a positive or growth-oriented way. It also does not add a self-generated reframe."
+   },
+   {
+    "event": "ノートもあまり取れなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "This is a distinct negative outcome, but no silver-lining or transformed meaning is provided. It remains a straightforward account of difficulty."
+   },
+   {
+    "event": "帰ってからやる予定だった課題が疲れていてあまり進まなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "The user explicitly mentions fatigue and lack of progress, which are negative, but there is no deliberate reframing of that event. The statement stays at the level of complaint or description."
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF720x1RYBrxmJlDckVEs91OMgnf",
+  "object": "chat.completion",
+  "created": 1795166544,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"午後の授業で途中から集中が切れてスマホを見てしまった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"Negative experience is clearly stated, but the text only describes what went poorly and does not reinterpret it in a positive or growth-oriented way. It also does not add a self-generated reframe.\"},{\"event\":\"ノートもあまり取れなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"This is a distinct negative outcome, but no silver-lining or transformed meaning is provided. It remains a straightforward account of difficulty.\"},{\"event\":\"帰ってからやる予定だった課題が疲れていてあまり進まなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"The user explicitly mentions fatigue and lack of progress, which are negative, but there is no deliberate reframing of that event. The statement stays at the level of complaint or description.\"}],\"n_events\":3,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 967,
+   "completion_tokens": 257,
+   "total_tokens": 1224,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

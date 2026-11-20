@@ -1,0 +1,92 @@
+{
+ "tag": "A_P10_S04",
+ "cond": "A",
+ "pid": "P10",
+ "session": 4,
+ "stored": {
+  "neg_count_reframe": 5,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "午後のゼミの発表で、準備が足りなくて詰まったこと",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "Negative experience is clearly stated, but there is no positive or growth-oriented reinterpretation of it. The text only describes the difficulty."
+   },
+   {
+    "event": "質問にもあまりうまく答えられなかったこと",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "A negative performance outcome is present, but it is not reframed in any way. It remains a straightforward account of failure."
+   },
+   {
+    "event": "帰り道に雨が降ってきたのに傘を持っていなかったこと",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "This is a clearly negative situation, but the user does not reinterpret it positively or find a silver lining. No reframing is offered."
+   },
+   {
+    "event": "家に帰ってから課題を進めようとしたけれど、集中できずほとんど進まなかったこと",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "The user describes a negative emotional or productivity setback, but there is no deliberate reframe of this event. It is only reported as difficult."
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1pD6Yn8u3x2lpWZSkMjsmfdWBA",
+  "object": "chat.completion",
+  "created": 1795166221,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"午後のゼミの発表で、準備が足りなくて詰まったこと\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"Negative experience is clearly stated, but there is no positive or growth-oriented reinterpretation of it. The text only describes the difficulty.\"},{\"event\":\"質問にもあまりうまく答えられなかったこと\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"A negative performance outcome is present, but it is not reframed in any way. It remains a straightforward account of failure.\"},{\"event\":\"帰り道に雨が降ってきたのに傘を持っていなかったこと\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"This is a clearly negative situation, but the user does not reinterpret it positively or find a silver lining. No reframing is offered.\"},{\"event\":\"家に帰ってから課題を進めようとしたけれど、集中できずほとんど進まなかったこと\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"The user describes a negative emotional or productivity setback, but there is no deliberate reframe of this event. It is only reported as difficult.\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 980,
+   "completion_tokens": 333,
+   "total_tokens": 1313,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "H05",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "wishing to escape to the mountains forever and not have a care in the world",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "The text expresses an implicit negative feeling of wanting to escape, but it does not reinterpret any specific negative event into a positive or growth-oriented meaning. It is more of a fantasy than a reframing."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

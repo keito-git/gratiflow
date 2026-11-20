@@ -1,0 +1,83 @@
+{
+ "tag": "A_P9_S03",
+ "cond": "A",
+ "pid": "P9",
+ "session": 3,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "午前にゼミの資料を少し進められたけれど、まだ全部は終わっていません",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "未完了であることは否定的ですが、これを前向きに捉え直す明確な再解釈はありません。進んだ事実はあるものの、肯定的な意味づけとしては書かれていません。"
+   },
+   {
+    "event": "午後の授業は思ったより難しくて、途中から理解が追いつきませんでした",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "授業が難しく理解が追いつかなかったという否定的出来事はありますが、それを成長や学びとして捉え直す記述がありません。"
+   },
+   {
+    "event": "雨が降ってきたのに傘を持っていなくて、かなり濡れてしまって疲れました",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "雨に濡れて疲れたという否定的出来事は明確ですが、そこに対する銀の裏地的な再解釈は示されていません。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1lAOz6abv5l8qjemRTpufcHRny",
+  "object": "chat.completion",
+  "created": 1795166217,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"午前にゼミの資料を少し進められたけれど、まだ全部は終わっていません\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"未完了であることは否定的ですが、これを前向きに捉え直す明確な再解釈はありません。進んだ事実はあるものの、肯定的な意味づけとしては書かれていません。\"},{\"event\":\"午後の授業は思ったより難しくて、途中から理解が追いつきませんでした\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"授業が難しく理解が追いつかなかったという否定的出来事はありますが、それを成長や学びとして捉え直す記述がありません。\"},{\"event\":\"雨が降ってきたのに傘を持っていなくて、かなり濡れてしまって疲れました\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"雨に濡れて疲れたという否定的出来事は明確ですが、そこに対する銀の裏地的な再解釈は示されていません。\"}],\"n_events\":3,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1028,
+   "completion_tokens": 322,
+   "total_tokens": 1350,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

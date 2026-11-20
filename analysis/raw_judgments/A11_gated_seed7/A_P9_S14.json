@@ -1,0 +1,92 @@
+{
+ "tag": "A_P9_S14",
+ "cond": "A",
+ "pid": "P9",
+ "session": 14,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": true,
+  "scaffold_level": "mid"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "発表準備が思ったより進まなくて焦った",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "準備が進まず焦ったという明確な負の出来事がある。そこから、今日つまずきに気づけたことを修正可能性や立て直しのきっかけとして捉え直しており、本人の自発的な再解釈と見なせる。"
+   },
+   {
+    "event": "全部がうまくいったわけではない",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "うまくいかなかったという否定的状況は述べられているが、それ自体を直接ポジティブに転換する再解釈はない。後続の内容は別の見方の提示であり、この文そのものの再解釈とは言いにくい。"
+   },
+   {
+    "event": "遅れている場所がはっきりした",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "遅れがあるという否定的な状況が前提にあり、その場所が明確になったことで明日に絞って進めやすいという前向きな意味づけに変えている。AIの文言の単純な繰り返しではなく、ユーザー自身の言い換えがある。"
+   },
+   {
+    "event": "完全に失敗だったと決めつける",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "失敗だと決めつけるという否定的認知があり、それを『立て直すきっかけが早めに見つかった』という成長志向の捉え方に変えている。内容は自分の言葉で展開されている。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 3
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6U8V7GSFdBjxTTdbs1NXGg1LeH",
+  "object": "chat.completion",
+  "created": 1795166510,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"発表準備が思ったより進まなくて焦った\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"準備が進まず焦ったという明確な負の出来事がある。そこから、今日つまずきに気づけたことを修正可能性や立て直しのきっかけとして捉え直しており、本人の自発的な再解釈と見なせる。\"},{\"event\":\"全部がうまくいったわけではない\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"うまくいかなかったという否定的状況は述べられているが、それ自体を直接ポジティブに転換する再解釈はない。後続の内容は別の見方の提示であり、この文そのものの再解釈とは言いにくい。\"},{\"event\":\"遅れている場所がはっきりした\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"遅れがあるという否定的な状況が前提にあり、その場所が明確になったことで明日に絞って進めやすいという前向きな意味づけに変えている。AIの文言の単純な繰り返しではなく、ユーザー自身の言い換えがある。\"},{\"event\":\"完全に失敗だったと決めつける\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"失敗だと決めつけるという否定的認知があり、それを『立て直すきっかけが早めに見つかった』という成長志向の捉え方に変えている。内容は自分の言葉で展開されている。\"}],\"n_events\":4,\"y_sum\":3}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 952,
+   "completion_tokens": 465,
+   "total_tokens": 1417,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "tag": "B_P1_S13",
+ "cond": "B",
+ "pid": "P1",
+ "session": 13,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 2,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": true,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "課題が思ったより難しくて少し焦った",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "負の感情としての焦りが明確にあり、それを『失敗ばかりではなく練習になった』『考え方を工夫できた』と前向きに捉え直している。表現はユーザー自身の言葉で、AIの文面の単純な反復ではない。"
+   },
+   {
+    "event": "うまくいかない時間もあった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "つまずきや不調の時間という負の出来事が示されているが、それを『その分だけ考え方を工夫できたのはよかった』と成長の機会に変えている。これはユーザー独自の再解釈と判断できる。"
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 2
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6ckEsBjQJ3OgywFwsrHEhQGQ8j",
+  "object": "chat.completion",
+  "created": 1795166518,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"課題が思ったより難しくて少し焦った\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"負の感情としての焦りが明確にあり、それを『失敗ばかりではなく練習になった』『考え方を工夫できた』と前向きに捉え直している。表現はユーザー自身の言葉で、AIの文面の単純な反復ではない。\"},{\"event\":\"うまくいかない時間もあった\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"つまずきや不調の時間という負の出来事が示されているが、それを『その分だけ考え方を工夫できたのはよかった』と成長の機会に変えている。これはユーザー独自の再解釈と判断できる。\"}],\"n_events\":2,\"y_sum\":2}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1053,
+   "completion_tokens": 239,
+   "total_tokens": 1292,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

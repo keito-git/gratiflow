@@ -1,0 +1,101 @@
+{
+ "tag": "A_P8_S12",
+ "cond": "A",
+ "pid": "P8",
+ "session": 12,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "レポートが今日もあまり進まず",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "進まなかったという負の出来事や焦りは明確ですが、そこから意味を転換する前向きな再解釈はありません。AIの例に沿った否定的な状況の説明にとどまっています。"
+   },
+   {
+    "event": "途中で集中が切れてそのまま時間が過ぎてしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "集中が切れたという負の状態は述べられていますが、それを成長や別の価値に結びつける再解釈は示されていません。単なる出来事の描写です。"
+   },
+   {
+    "event": "やろうと思っていたのに手をつけきれなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "やるべきことに着手できなかったという負の事実はありますが、ポジティブな意味づけは含まれていません。再フレーミングは見られません。"
+   },
+   {
+    "event": "かなり焦りました",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "焦りという負の感情は明示されていますが、その感情を捉え直す表現はありません。負の感情の記述のみです。"
+   },
+   {
+    "event": "やることがあるのに思ったほど進められなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "進捗不足という負の出来事は述べられていますが、そこからの前向きな再解釈や学びは示されていません。"
+   }
+  ],
+  "n_events": 5,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1mhehqW2knNiSWWSK0ktXVVSgU",
+  "object": "chat.completion",
+  "created": 1795166218,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"レポートが今日もあまり進まず\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"進まなかったという負の出来事や焦りは明確ですが、そこから意味を転換する前向きな再解釈はありません。AIの例に沿った否定的な状況の説明にとどまっています。\"},{\"event\":\"途中で集中が切れてそのまま時間が過ぎてしまった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"集中が切れたという負の状態は述べられていますが、それを成長や別の価値に結びつける再解釈は示されていません。単なる出来事の描写です。\"},{\"event\":\"やろうと思っていたのに手をつけきれなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"やるべきことに着手できなかったという負の事実はありますが、ポジティブな意味づけは含まれていません。再フレーミングは見られません。\"},{\"event\":\"かなり焦りました\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"焦りという負の感情は明示されていますが、その感情を捉え直す表現はありません。負の感情の記述のみです。\"},{\"event\":\"やることがあるのに思ったほど進められなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"進捗不足という負の出来事は述べられていますが、そこからの前向きな再解釈や学びは示されていません。\"}],\"n_events\":5,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 960,
+   "completion_tokens": 462,
+   "total_tokens": 1422,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "tag": "B_P1_S10",
+ "cond": "B",
+ "pid": "P1",
+ "session": 10,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "ゼミの課題の締め切りを勘違いしていて、明日が提出だと分かって焦った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "締め切りを勘違いして焦ったという明確なネガティブ出来事はあるが、それを前向きに捉え直す表現はない。内容は出来事の説明と感情の描写にとどまっている。"
+   },
+   {
+    "event": "まだ全部終わっていない",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "未完了であることはネガティブな状況として明示されているが、そこへの再解釈や銀の裏面の見方は示されていない。"
+   },
+   {
+    "event": "帰り道もそのことばかり考えてしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "不安や反芻を示すネガティブな状態だが、意味の転換や前向きな再解釈はない。"
+   },
+   {
+    "event": "今日は図書館で少し進められたけれど、まだ不安が残っている",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "『まだ不安が残っている』というネガティブ感情はあるが、図書館で進められたことは単なる進捗の報告であり、この不安自体を肯定的に再解釈していない。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6bEdIETzvi2jCnRkS9Ug4fyW5f",
+  "object": "chat.completion",
+  "created": 1795166517,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"ゼミの課題の締め切りを勘違いしていて、明日が提出だと分かって焦った\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"締め切りを勘違いして焦ったという明確なネガティブ出来事はあるが、それを前向きに捉え直す表現はない。内容は出来事の説明と感情の描写にとどまっている。\"},{\"event\":\"まだ全部終わっていない\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"未完了であることはネガティブな状況として明示されているが、そこへの再解釈や銀の裏面の見方は示されていない。\"},{\"event\":\"帰り道もそのことばかり考えてしまった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"不安や反芻を示すネガティブな状態だが、意味の転換や前向きな再解釈はない。\"},{\"event\":\"今日は図書館で少し進められたけれど、まだ不安が残っている\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"『まだ不安が残っている』というネガティブ感情はあるが、図書館で進められたことは単なる進捗の報告であり、この不安自体を肯定的に再解釈していない。\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 959,
+   "completion_tokens": 410,
+   "total_tokens": 1369,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

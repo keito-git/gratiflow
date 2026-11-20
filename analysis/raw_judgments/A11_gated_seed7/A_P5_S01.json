@@ -1,0 +1,83 @@
+{
+ "tag": "A_P5_S01",
+ "cond": "A",
+ "pid": "P5",
+ "session": 1,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "午後のゼミの資料がまだあまり進められなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "Negative event is clearly stated, but there is no positive reinterpretation of it. The sentence only describes the setback."
+   },
+   {
+    "event": "家に帰ってからやろうと思っていたが、疲れて集中できなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "This is an explicit negative experience, but the user does not reframe it into a positive or growth-oriented meaning."
+   },
+   {
+    "event": "少し焦った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "A negative emotion is present, but no reinterpretation follows. It is simply reported."
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6Ef1NpRnhqCvb5f5otH4gagz9T",
+  "object": "chat.completion",
+  "created": 1795166494,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"午後のゼミの資料がまだあまり進められなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"Negative event is clearly stated, but there is no positive reinterpretation of it. The sentence only describes the setback.\"},{\"event\":\"家に帰ってからやろうと思っていたが、疲れて集中できなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"This is an explicit negative experience, but the user does not reframe it into a positive or growth-oriented meaning.\"},{\"event\":\"少し焦った\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"A negative emotion is present, but no reinterpretation follows. It is simply reported.\"}],\"n_events\":3,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 954,
+   "completion_tokens": 213,
+   "total_tokens": 1167,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

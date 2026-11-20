@@ -1,0 +1,23 @@
+{
+ "id": "H05",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 7,
+  "pos_count": 2,
+  "neg_count": 0,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The text expresses a pleasant fantasy and desire for escape, but it does not identify a specific negative event or emotion and then reinterpret that same event. Because there is no clear source-reframe structure, spontaneous_reframe is false.",
+  "keywords": [
+   "憧れ",
+   "開放感",
+   "逃避",
+   "希望"
+  ],
+  "summary": "現実から離れて自然の中で自由に過ごしたいという、穏やかで前向きな憧れが表れています。"
+ },
+ "error": null
+}

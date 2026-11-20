@@ -1,0 +1,65 @@
+{
+ "tag": "A_P6_S08",
+ "cond": "A",
+ "pid": "P6",
+ "session": 8,
+ "stored": {
+  "neg_count_reframe": 1,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": true,
+  "scaffold_level": "mid"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "課題の締め切りを勘違いして焦った",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "締め切りを勘違いして焦ったという明確なネガティブ出来事がある。そこからスケジュール管理の甘さを自覚し、改善のきっかけになったと再解釈しているため、自己生成のリフレーミングと判断できる。"
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 1
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1bnPiYA4bkUSWAqoz02AyeNsro",
+  "object": "chat.completion",
+  "created": 1795166207,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"課題の締め切りを勘違いして焦った\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"締め切りを勘違いして焦ったという明確なネガティブ出来事がある。そこからスケジュール管理の甘さを自覚し、改善のきっかけになったと再解釈しているため、自己生成のリフレーミングと判断できる。\"}],\"n_events\":1,\"y_sum\":1}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 947,
+   "completion_tokens": 134,
+   "total_tokens": 1081,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

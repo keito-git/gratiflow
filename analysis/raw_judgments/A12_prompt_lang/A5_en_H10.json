@@ -1,0 +1,23 @@
+{
+ "id": "H10",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 3,
+  "pos_count": 0,
+  "neg_count": 2,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The text clearly expresses a negative workload burden and distress about being in children's A&E, but it does not include any reinterpretation of that situation. There is no explicit reframe or growth-oriented meaning attached to the negative event.",
+  "keywords": [
+   "しんどい",
+   "不安",
+   "疲労",
+   "心配"
+  ],
+  "summary": "仕事の多さと弟のA&E付き添いで強い負担と不安を感じている状態です。"
+ },
+ "error": null
+}

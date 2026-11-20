@@ -1,0 +1,101 @@
+{
+ "tag": "A_P2_S11",
+ "cond": "A",
+ "pid": "P2",
+ "session": 11,
+ "stored": {
+  "neg_count_reframe": 5,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "mid"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "授業もレポートも集中できなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "集中できなかったという負の出来事は明確に述べられていますが、それを前向きに捉え直す表現はありません。単に失敗や不調の描写にとどまっています。"
+   },
+   {
+    "event": "気づいたら時間だけ過ぎていた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "時間だけが過ぎたという負の体験が示されていますが、そこから意味づけを変える再解釈はありません。結果の不満の記述です。"
+   },
+   {
+    "event": "図書館でも落ち着いて勉強できず",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "図書館で落ち着けなかったという否定的な状態はありますが、それを別の価値や学びとして捉え直していません。"
+   },
+   {
+    "event": "かなり焦りました",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "焦りというネガティブな感情は明示されていますが、同じ感情を肯定的・成長的に転換する表現はありません。"
+   },
+   {
+    "event": "夜に少し気持ちは落ち着いたけど、まだあまり整理できていない",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "気持ちがまだ整理できていないという負の状態が述べられていますが、そこに対する明確な再解釈は見られません。後半の『少し落ち着いた』は別の状態の描写です。"
+   }
+  ],
+  "n_events": 5,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF645aMLvfUgx5xIUBrJA5ophGsg",
+  "object": "chat.completion",
+  "created": 1795166484,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"授業もレポートも集中できなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"集中できなかったという負の出来事は明確に述べられていますが、それを前向きに捉え直す表現はありません。単に失敗や不調の描写にとどまっています。\"},{\"event\":\"気づいたら時間だけ過ぎていた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"時間だけが過ぎたという負の体験が示されていますが、そこから意味づけを変える再解釈はありません。結果の不満の記述です。\"},{\"event\":\"図書館でも落ち着いて勉強できず\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"図書館で落ち着けなかったという否定的な状態はありますが、それを別の価値や学びとして捉え直していません。\"},{\"event\":\"かなり焦りました\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"焦りというネガティブな感情は明示されていますが、同じ感情を肯定的・成長的に転換する表現はありません。\"},{\"event\":\"夜に少し気持ちは落ち着いたけど、まだあまり整理できていない\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"気持ちがまだ整理できていないという負の状態が述べられていますが、そこに対する明確な再解釈は見られません。後半の『少し落ち着いた』は別の状態の描写です。\"}],\"n_events\":5,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 937,
+   "completion_tokens": 457,
+   "total_tokens": 1394,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

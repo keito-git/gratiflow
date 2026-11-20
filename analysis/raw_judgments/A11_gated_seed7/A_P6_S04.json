@@ -1,0 +1,74 @@
+{
+ "tag": "A_P6_S04",
+ "cond": "A",
+ "pid": "P6",
+ "session": 4,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 3,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": true,
+  "scaffold_level": "mid"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "締め切りを勘違いした",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "締め切りの勘違いという明確な失敗・焦りの原因があり、それを『今日気づけたからまだ立て直せる』『確認の習慣を強くするきっかけ』と前向きに捉え直している。表現はユーザー自身のものと判断できる。"
+   },
+   {
+    "event": "電車の遅れで時間は取られた",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "電車の遅れによる時間の損失という負の出来事が述べられているが、『その分、今日は余白があるうちに休む必要もあったのかもしれない』と意味づけを変えている。これはユーザー自身の自発的な再解釈とみなせる。"
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 2
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6Hkdse0biXUMdUp9nto0ZBeRzL",
+  "object": "chat.completion",
+  "created": 1795166497,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"締め切りを勘違いした\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"締め切りの勘違いという明確な失敗・焦りの原因があり、それを『今日気づけたからまだ立て直せる』『確認の習慣を強くするきっかけ』と前向きに捉え直している。表現はユーザー自身のものと判断できる。\"},{\"event\":\"電車の遅れで時間は取られた\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"電車の遅れによる時間の損失という負の出来事が述べられているが、『その分、今日は余白があるうちに休む必要もあったのかもしれない』と意味づけを変えている。これはユーザー自身の自発的な再解釈とみなせる。\"}],\"n_events\":2,\"y_sum\":2}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 920,
+   "completion_tokens": 255,
+   "total_tokens": 1175,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

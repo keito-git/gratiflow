@@ -1,0 +1,92 @@
+{
+ "tag": "B_P3_S13",
+ "cond": "B",
+ "pid": "P3",
+ "session": 13,
+ "stored": {
+  "neg_count_reframe": 5,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "課題の締め切りを勘違いして、思っていたより早く出さないといけないと分かってかなり焦った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "締め切りの勘違いと強い焦りという負の出来事は明確です。ただし、その出来事を前向きに捉え直す表現はなく、単に状況を説明しています。"
+   },
+   {
+    "event": "予定を組み直すのも大変で、気持ちが落ち着かなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "予定調整の大変さと落ち着かなさという負の感情が述べられていますが、そこに意味づけを変えるような再解釈はありません。"
+   },
+   {
+    "event": "雨が降っていたのに傘を持っていなくて、駅まで少し濡れてしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "雨で濡れたという不快な出来事が述べられていますが、ポジティブな見方への転換は示されていません。"
+   },
+   {
+    "event": "細かいことで疲れやすい一日だった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "疲れやすい一日という負の状態は明確ですが、それを成長や前向きな意味に言い換える要素はありません。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF23yVIfdDTzqWToaWZGit8uCB10",
+  "object": "chat.completion",
+  "created": 1795166235,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"課題の締め切りを勘違いして、思っていたより早く出さないといけないと分かってかなり焦った\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"締め切りの勘違いと強い焦りという負の出来事は明確です。ただし、その出来事を前向きに捉え直す表現はなく、単に状況を説明しています。\"},{\"event\":\"予定を組み直すのも大変で、気持ちが落ち着かなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"予定調整の大変さと落ち着かなさという負の感情が述べられていますが、そこに意味づけを変えるような再解釈はありません。\"},{\"event\":\"雨が降っていたのに傘を持っていなくて、駅まで少し濡れてしまった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"雨で濡れたという不快な出来事が述べられていますが、ポジティブな見方への転換は示されていません。\"},{\"event\":\"細かいことで疲れやすい一日だった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"疲れやすい一日という負の状態は明確ですが、それを成長や前向きな意味に言い換える要素はありません。\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1027,
+   "completion_tokens": 401,
+   "total_tokens": 1428,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

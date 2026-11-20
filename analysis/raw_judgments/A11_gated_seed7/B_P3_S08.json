@@ -1,0 +1,92 @@
+{
+ "tag": "B_P3_S08",
+ "cond": "B",
+ "pid": "P3",
+ "session": 8,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": true,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "ゼミの課題が思ったより進まず少し焦った",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "課題が進まず焦ったという否定的な出来事・感情が明確に述べられている。完璧主義が原因かもしれない、見直すきっかけになったという形で同じ出来事の意味を前向きに捉え直している。"
+   },
+   {
+    "event": "最初から完璧にしようとしすぎていたのかもしれない",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "自分の完璧主義への気づきという負の側面が含まれているが、それを時間がかかった分見直しの機会になったと再解釈している。これはユーザー自身の言葉で述べられている。"
+   },
+   {
+    "event": "授業や昼休みでもうれしいことがあった",
+    "R1": false,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F1",
+    "reason": "これは肯定的な出来事の記述であり、否定的な出来事や感情の再解釈ではない。"
+   },
+   {
+    "event": "今日はそこまで悪い一日ではなかった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "一日全体を『悪い』と見なす可能性に対して、そこまで悪くないと捉え直している。前向きな再評価であり、ユーザー自身の表現として示されている。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 3
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6jAZMzR3BLjXtCQBg33ZzXf59p",
+  "object": "chat.completion",
+  "created": 1795166525,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"ゼミの課題が思ったより進まず少し焦った\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"課題が進まず焦ったという否定的な出来事・感情が明確に述べられている。完璧主義が原因かもしれない、見直すきっかけになったという形で同じ出来事の意味を前向きに捉え直している。\"},{\"event\":\"最初から完璧にしようとしすぎていたのかもしれない\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"自分の完璧主義への気づきという負の側面が含まれているが、それを時間がかかった分見直しの機会になったと再解釈している。これはユーザー自身の言葉で述べられている。\"},{\"event\":\"授業や昼休みでもうれしいことがあった\",\"R1\":false,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F1\",\"reason\":\"これは肯定的な出来事の記述であり、否定的な出来事や感情の再解釈ではない。\"},{\"event\":\"今日はそこまで悪い一日ではなかった\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"一日全体を『悪い』と見なす可能性に対して、そこまで悪くないと捉え直している。前向きな再評価であり、ユーザー自身の表現として示されている。\"}],\"n_events\":4,\"y_sum\":3}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1042,
+   "completion_tokens": 410,
+   "total_tokens": 1452,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

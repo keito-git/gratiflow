@@ -1,0 +1,12 @@
+{
+ "id": "H10",
+ "prompt": "A8",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "F5/X3: the text only describes the stressful situation of having many tasks and sitting in pediatric ER with a sibling, with no positive reinterpretation, acceptance, distancing, gratitude, or self-affirmation. R2 is not met."
+ },
+ "error": null
+}

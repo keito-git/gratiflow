@@ -1,0 +1,23 @@
+{
+ "id": "H30",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 0,
+ "parsed": {
+  "mood": 3,
+  "pos_count": 1,
+  "neg_count": 0,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The candidate text contains a mild hopeful statement, but it does not explicitly refer to the user’s own negative situation or reinterpret that same event in a personal way. It is a general coping message rather than a user-generated reframe of a specific negative experience, so it does not meet the rubric for spontaneous reframe.",
+  "keywords": [
+   "不安",
+   "希望",
+   "健康",
+   "困難"
+  ],
+  "summary": "不安な状況に対して、一般的な希望と健康への意識を示している状態です。"
+ },
+ "error": null
+}

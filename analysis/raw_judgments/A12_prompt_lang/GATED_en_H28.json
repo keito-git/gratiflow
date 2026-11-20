@@ -1,0 +1,23 @@
+{
+ "id": "H28",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "feeling worried immensely / throat feels like a necktie tightening",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "The user clearly expresses a negative emotion and physical distress. However, the candidate text only states an intention to calm down instead of worrying; it does not reframe the meaning of the worry itself into a positive or growth-oriented perspective."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

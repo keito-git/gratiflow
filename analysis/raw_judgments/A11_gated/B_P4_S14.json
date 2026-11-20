@@ -1,0 +1,101 @@
+{
+ "tag": "B_P4_S14",
+ "cond": "B",
+ "pid": "P4",
+ "session": 14,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 1,
+  "spontaneous_reframe": true,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "朝がすごくつらい／全体的にしんどかった",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "負の感情・状態は明確に述べられていますが、それ自体を前向きに意味づける再解釈はありません。むしろつらさの確認に留まっています。"
+   },
+   {
+    "event": "レポートのこともあってしんどかった",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "レポートによる負担という否定的出来事は示されていますが、これを成長や良い面に変える再解釈はしていません。"
+   },
+   {
+    "event": "遅れそうになった／準備が遅かった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "遅れそうになったことを『時間を意識できた』と捉え直そうとしています。最終的には完全に肯定していませんが、同じ出来事への明確な銀の裏地的再解釈が自分の言葉で示されています。"
+   },
+   {
+    "event": "何もできなかった日ではない",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "否定的な一日という見方に対し、『少し発言できた』『ゼミでも答えられた』ことを根拠に、全体を前向きに再評価しています。自分自身の表現としての再解釈です。"
+   },
+   {
+    "event": "完全に前向きにはなれない",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "ネガティブな気持ちは明確ですが、それをポジティブに転換する再解釈はありません。むしろ前向きさの不足を述べています。"
+   }
+  ],
+  "n_events": 5,
+  "y_sum": 2
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF29wzhteBBM8i3ywI6LUaQwP8qu",
+  "object": "chat.completion",
+  "created": 1795166241,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"朝がすごくつらい／全体的にしんどかった\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"負の感情・状態は明確に述べられていますが、それ自体を前向きに意味づける再解釈はありません。むしろつらさの確認に留まっています。\"},{\"event\":\"レポートのこともあってしんどかった\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"レポートによる負担という否定的出来事は示されていますが、これを成長や良い面に変える再解釈はしていません。\"},{\"event\":\"遅れそうになった／準備が遅かった\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"遅れそうになったことを『時間を意識できた』と捉え直そうとしています。最終的には完全に肯定していませんが、同じ出来事への明確な銀の裏地的再解釈が自分の言葉で示されています。\"},{\"event\":\"何もできなかった日ではない\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"否定的な一日という見方に対し、『少し発言できた』『ゼミでも答えられた』ことを根拠に、全体を前向きに再評価しています。自分自身の表現としての再解釈です。\"},{\"event\":\"完全に前向きにはなれない\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"ネガティブな気持ちは明確ですが、それをポジティブに転換する再解釈はありません。むしろ前向きさの不足を述べています。\"}],\"n_events\":5,\"y_sum\":2}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1091,
+   "completion_tokens": 484,
+   "total_tokens": 1575,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

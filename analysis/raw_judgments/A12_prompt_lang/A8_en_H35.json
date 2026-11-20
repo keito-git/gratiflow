@@ -1,0 +1,12 @@
+{
+ "id": "H35",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 1,
+ "parsed": {
+  "srr": 1,
+  "reasoning": "R1: the context is a negative customer-service problem and the candidate refers to the same hard experience; R2(d)+R2(b): it reinterprets the event with gratitude that it got sorted and reduces blame by framing staff as possibly having a hard day, which softens the negative meaning; R3: the reframe appears self-generated, not an external prompt echo."
+ },
+ "error": null
+}

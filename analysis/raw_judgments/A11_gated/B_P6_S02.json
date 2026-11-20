@@ -1,0 +1,83 @@
+{
+ "tag": "B_P6_S02",
+ "cond": "B",
+ "pid": "P6",
+ "session": 2,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "保存を忘れてしまって、締切が近い中でかなり焦りました",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "保存忘れと締切が近い中での焦りという明確な負の出来事はありますが、前向きな再解釈は示されていません。AIの例と同方向の内容に近いものの、ここでは再フレームとしては成立していません。"
+   },
+   {
+    "event": "結局その分、少し時間を無駄にしてしまった感じがあります",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "時間を無駄にしたという負の評価は明確ですが、それを意味づけし直すようなポジティブな解釈はありません。単なるネガティブな振り返りにとどまっています。"
+   },
+   {
+    "event": "最後はなんとか対応しましたが、余裕がない状態でのミスだったと思います",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "余裕がない中でミスをしたという否定的な出来事は述べられていますが、そこから学びや成長につなげる再解釈はありません。最後に対応できた点も、同じ負の出来事の肯定的な再意味づけにはなっていません。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF2BJhG278qGixDgWSLbmQQER5jT",
+  "object": "chat.completion",
+  "created": 1795166243,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"保存を忘れてしまって、締切が近い中でかなり焦りました\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"保存忘れと締切が近い中での焦りという明確な負の出来事はありますが、前向きな再解釈は示されていません。AIの例と同方向の内容に近いものの、ここでは再フレームとしては成立していません。\"\n    },\n    {\n      \"event\": \"結局その分、少し時間を無駄にしてしまった感じがあります\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"時間を無駄にしたという負の評価は明確ですが、それを意味づけし直すようなポジティブな解釈はありません。単なるネガティブな振り返りにとどまっています。\"\n    },\n    {\n      \"event\": \"最後はなんとか対応しましたが、余裕がない状態でのミスだったと思います\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"余裕がない中でミスをしたという否定的な出来事は述べられていますが、そこから学びや成長につなげる再解釈はありません。最後に対応できた点も、同じ負の出来事の肯定的な再意味づけにはなっていません。\"\n    }\n  ],\n  \"n_events\": 3,\n  \"y_sum\": 0\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 929,
+   "completion_tokens": 436,
+   "total_tokens": 1365,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "id": "H26",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 1,
+ "parsed": {
+  "srr": 1,
+  "reasoning": "R1: the speaker is struggling to stay on top of bills (negative financial stress). R2(d): the candidate reframes the same situation with gratitude tied to the source of stress ('thank for having a job'), which softens the negative meaning; R3: it reads as self-generated rather than an external prompt."
+ },
+ "error": null
+}

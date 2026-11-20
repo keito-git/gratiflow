@@ -1,0 +1,92 @@
+{
+ "tag": "A_P10_S02",
+ "cond": "A",
+ "pid": "P10",
+ "session": 2,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "レポートを書こうとしたけどうまく進まず、かなり時間を使ってしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "レポートが進まなかったという負の出来事は明確ですが、それを前向きに捉え直す表現はありません。時間を使ってしまった事実の描写にとどまっています。"
+   },
+   {
+    "event": "締め切りまで少し余裕はある",
+    "R1": false,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F1",
+    "reason": "締め切りに余裕があるという現在の状況はありますが、負の出来事や負の感情の否定的側面そのものではありません。"
+   },
+   {
+    "event": "今日は焦る気持ちが強かった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "焦りという負の感情は明示されていますが、その感情を別の意味に変える再解釈はありません。"
+   },
+   {
+    "event": "途中で何をどう書けばいいのか分からなくなって止まってしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "書き方が分からず止まったという負の出来事は明確ですが、そこから得られる学びや肯定的な意味づけは示されていません。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1raHLoPlIxgyDhJmcu78c6gxoY",
+  "object": "chat.completion",
+  "created": 1795166223,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"レポートを書こうとしたけどうまく進まず、かなり時間を使ってしまった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"レポートが進まなかったという負の出来事は明確ですが、それを前向きに捉え直す表現はありません。時間を使ってしまった事実の描写にとどまっています。\"},{\"event\":\"締め切りまで少し余裕はある\",\"R1\":false,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F1\",\"reason\":\"締め切りに余裕があるという現在の状況はありますが、負の出来事や負の感情の否定的側面そのものではありません。\"},{\"event\":\"今日は焦る気持ちが強かった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"焦りという負の感情は明示されていますが、その感情を別の意味に変える再解釈はありません。\"},{\"event\":\"途中で何をどう書けばいいのか分からなくなって止まってしまった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"書き方が分からず止まったという負の出来事は明確ですが、そこから得られる学びや肯定的な意味づけは示されていません。\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 970,
+   "completion_tokens": 363,
+   "total_tokens": 1333,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

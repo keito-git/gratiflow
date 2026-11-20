@@ -1,0 +1,74 @@
+{
+ "tag": "A_P6_S14",
+ "cond": "A",
+ "pid": "P6",
+ "session": 14,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 2,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": true,
+  "scaffold_level": "low"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "締め切りが早いと分かった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "早い締め切りが分かったことへの焦りという負の状況が明確にある。そこを『早めに気づけたおかげで計画を見直すチャンス』と、前向きな学びに変えているため、本人発の再解釈と判断できる。"
+   },
+   {
+    "event": "少し焦った",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "焦りという負の感情が明示されている。これを『焦りで終わる出来事じゃなくて、自分の進め方を整えるきっかけ』と捉え直しており、自己生成のポジティブな再構成になっている。"
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 2
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1cgLI5KgjWaSzJVMasGMSEFu6A",
+  "object": "chat.completion",
+  "created": 1795166208,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"締め切りが早いと分かった\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"早い締め切りが分かったことへの焦りという負の状況が明確にある。そこを『早めに気づけたおかげで計画を見直すチャンス』と、前向きな学びに変えているため、本人発の再解釈と判断できる。\"},{\"event\":\"少し焦った\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"焦りという負の感情が明示されている。これを『焦りで終わる出来事じゃなくて、自分の進め方を整えるきっかけ』と捉え直しており、自己生成のポジティブな再構成になっている。\"}],\"n_events\":2,\"y_sum\":2}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 841,
+   "completion_tokens": 232,
+   "total_tokens": 1073,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

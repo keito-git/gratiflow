@@ -1,0 +1,110 @@
+{
+ "tag": "A_P7_S05",
+ "cond": "A",
+ "pid": "P7",
+ "session": 5,
+ "stored": {
+  "neg_count_reframe": 6,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "寝坊して1限に遅れた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R4",
+    "reason": "寝坊と授業への遅刻という明確なネガティブ出来事はあるが、それを前向きに捉え直す記述はない。全体としてついていない一日だったという評価にとどまっている。"
+   },
+   {
+    "event": "急いで駅まで走ってかなり疲れた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R4",
+    "reason": "疲労というネガティブな状態は明示されているが、そこからの意味づけの転換や成長的解釈は示されていない。"
+   },
+   {
+    "event": "電車が遅れて気分が落ちた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R4",
+    "reason": "電車遅延による気分の落ち込みは明確だが、これを別の肯定的な意味に捉え直してはいない。"
+   },
+   {
+    "event": "授業の発表もうまく話せず、先生の反応もあまりよくなくて恥ずかしかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R4",
+    "reason": "発表失敗と恥ずかしさというネガティブ経験はあるが、改善点や学びなどのリフレームは含まれていない。"
+   },
+   {
+    "event": "帰りに雨が降って傘もなく靴も濡れた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R4",
+    "reason": "雨に濡れたという不快な出来事は述べられているが、そこにポジティブな再解釈はない。"
+   },
+   {
+    "event": "最後までついていない一日だった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R4",
+    "reason": "一日の不運さを総括しているだけで、ネガティブな出来事を別の視点から捉え直す表現にはなっていない。"
+   }
+  ],
+  "n_events": 6,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6KKP5cXHYwrgzsXYDPf9K5WqM2",
+  "object": "chat.completion",
+  "created": 1795166500,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"寝坊して1限に遅れた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R4\",\"reason\":\"寝坊と授業への遅刻という明確なネガティブ出来事はあるが、それを前向きに捉え直す記述はない。全体としてついていない一日だったという評価にとどまっている。\"},{\"event\":\"急いで駅まで走ってかなり疲れた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R4\",\"reason\":\"疲労というネガティブな状態は明示されているが、そこからの意味づけの転換や成長的解釈は示されていない。\"},{\"event\":\"電車が遅れて気分が落ちた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R4\",\"reason\":\"電車遅延による気分の落ち込みは明確だが、これを別の肯定的な意味に捉え直してはいない。\"},{\"event\":\"授業の発表もうまく話せず、先生の反応もあまりよくなくて恥ずかしかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R4\",\"reason\":\"発表失敗と恥ずかしさというネガティブ経験はあるが、改善点や学びなどのリフレームは含まれていない。\"},{\"event\":\"帰りに雨が降って傘もなく靴も濡れた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R4\",\"reason\":\"雨に濡れたという不快な出来事は述べられているが、そこにポジティブな再解釈はない。\"},{\"event\":\"最後までついていない一日だった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R4\",\"reason\":\"一日の不運さを総括しているだけで、ネガティブな出来事を別の視点から捉え直す表現にはなっていない。\"}],\"n_events\":6,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1026,
+   "completion_tokens": 541,
+   "total_tokens": 1567,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

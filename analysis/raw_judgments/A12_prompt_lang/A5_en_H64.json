@@ -1,0 +1,23 @@
+{
+ "id": "H64",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 2,
+  "pos_count": 0,
+  "neg_count": 3,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The text clearly contains negative emotion and stress, but it offers no deliberate reinterpretation of those feelings or events. There is no evidence of a self-generated reframe, only direct frustration and exhaustion.",
+  "keywords": [
+   "ストレス",
+   "疲労",
+   "イライラ",
+   "落ち込み"
+  ],
+  "summary": "全体的に強いストレスと気分の落ち込みがあり、何もしたくないほど消耗している状態です。"
+ },
+ "error": null
+}

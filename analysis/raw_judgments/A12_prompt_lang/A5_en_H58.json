@@ -1,0 +1,23 @@
+{
+ "id": "H58",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 2,
+  "pos_count": 0,
+  "neg_count": 2,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The user clearly expresses a negative event and negative emotion about making a huge mistake and expecting a worse presentation. However, there is no deliberate positive reinterpretation of that same event, so the criteria for a spontaneous reframe are not met.",
+  "keywords": [
+   "不安",
+   "焦り",
+   "落胆",
+   "後悔"
+  ],
+  "summary": "大きなミスに気づいて強い不安と落ち込みがあり、明日の発表への見通しも悪く感じている。"
+ },
+ "error": null
+}

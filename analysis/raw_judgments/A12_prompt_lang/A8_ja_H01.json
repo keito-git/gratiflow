@@ -1,0 +1,12 @@
+{
+ "id": "H01",
+ "prompt": "A8",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 1,
+ "parsed": {
+  "srr": 1,
+  "reasoning": "R1: age-related regret/bittersweet loss of youth is present in the context and echoed in the candidate; R2(b): \"それが人生のよくある事実だよ\" reframes the feeling as a normal, manageable part of life, reducing its negativity; R3: the reframe is self-generated and not an external prompt echo."
+ },
+ "error": null
+}

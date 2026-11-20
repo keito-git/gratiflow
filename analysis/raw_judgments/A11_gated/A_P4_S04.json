@@ -1,0 +1,83 @@
+{
+ "tag": "A_P4_S04",
+ "cond": "A",
+ "pid": "P4",
+ "session": 4,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 2,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": true,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "朝少しだるくて起きるのが大変だった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "起床のつらさという負の状態が明示されている。『それだけでも自分はえらかった』『しんどさだけの日じゃなくて、ちゃんと良いところもあった』と、つらさを乗り越えて行動できたことに意味づけし直している。AIの文をそのまま繰り返すのではなく、自分の言葉で表現している。"
+   },
+   {
+    "event": "授業も最初は集中できるか不安でした",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "集中できるか不安という負の感情が述べられている。『先生の話が前よりわかって、少しずつ調子を取り戻せた』と、不安を回復や成長のサインとして捉え直している。表現はユーザー自身の言い回しで、AIの模倣ではない。"
+   },
+   {
+    "event": "しんどさだけの日じゃなくて",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "一日のしんどさという否定的な側面が明示されている。『ちゃんと良いところもあった一日だった』と、否定的な一面を全否定せずに肯定的な側面を見いだす再解釈になっている。ユーザー自身の総括として書かれている。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 3
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1RKoYPcvxzYgxLWXTqP4MfhAp9",
+  "object": "chat.completion",
+  "created": 1795166197,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"朝少しだるくて起きるのが大変だった\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"起床のつらさという負の状態が明示されている。『それだけでも自分はえらかった』『しんどさだけの日じゃなくて、ちゃんと良いところもあった』と、つらさを乗り越えて行動できたことに意味づけし直している。AIの文をそのまま繰り返すのではなく、自分の言葉で表現している。\"},{\"event\":\"授業も最初は集中できるか不安でした\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"集中できるか不安という負の感情が述べられている。『先生の話が前よりわかって、少しずつ調子を取り戻せた』と、不安を回復や成長のサインとして捉え直している。表現はユーザー自身の言い回しで、AIの模倣ではない。\"},{\"event\":\"しんどさだけの日じゃなくて\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"一日のしんどさという否定的な側面が明示されている。『ちゃんと良いところもあった一日だった』と、否定的な一面を全否定せずに肯定的な側面を見いだす再解釈になっている。ユーザー自身の総括として書かれている。\"}],\"n_events\":3,\"y_sum\":3}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1026,
+   "completion_tokens": 403,
+   "total_tokens": 1429,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

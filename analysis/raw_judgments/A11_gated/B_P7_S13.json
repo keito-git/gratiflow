@@ -1,0 +1,92 @@
+{
+ "tag": "B_P7_S13",
+ "cond": "B",
+ "pid": "P7",
+ "session": 13,
+ "stored": {
+  "neg_count_reframe": 6,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "授業でつまずいた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "授業でつまずいたという否定的出来事は明確にありますが、それを前向きに捉え直す表現はありません。AIの例示と同様の要素はあるものの、ユーザー自身の再解釈としては成立していません。"
+   },
+   {
+    "event": "課題の締め切りを勘違いしていてかなり焦った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "締め切りを勘違いして焦ったというネガティブな出来事・感情は明示されていますが、そこから意味を変えるようなポジティブな再解釈は述べられていません。"
+   },
+   {
+    "event": "夜にレポートをやろうとしていたのにスマホを見てしまい、あまり進まなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "レポートが進まなかったという否定的な状況はありますが、これを成長や学びとして捉え直す記述はありません。"
+   },
+   {
+    "event": "うまくいかないことが重なって疲れた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "疲れたという否定的な感情は明確ですが、その疲れを別の意味に変える再解釈は示されていません。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF2HbPdm6ebna2za5k0saITK2hMx",
+  "object": "chat.completion",
+  "created": 1795166249,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"授業でつまずいた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"授業でつまずいたという否定的出来事は明確にありますが、それを前向きに捉え直す表現はありません。AIの例示と同様の要素はあるものの、ユーザー自身の再解釈としては成立していません。\"},{\"event\":\"課題の締め切りを勘違いしていてかなり焦った\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"締め切りを勘違いして焦ったというネガティブな出来事・感情は明示されていますが、そこから意味を変えるようなポジティブな再解釈は述べられていません。\"},{\"event\":\"夜にレポートをやろうとしていたのにスマホを見てしまい、あまり進まなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"レポートが進まなかったという否定的な状況はありますが、これを成長や学びとして捉え直す記述はありません。\"},{\"event\":\"うまくいかないことが重なって疲れた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"疲れたという否定的な感情は明確ですが、その疲れを別の意味に変える再解釈は示されていません。\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1089,
+   "completion_tokens": 397,
+   "total_tokens": 1486,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

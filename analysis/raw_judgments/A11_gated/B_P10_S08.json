@@ -1,0 +1,83 @@
+{
+ "tag": "B_P10_S08",
+ "cond": "B",
+ "pid": "P10",
+ "session": 8,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "ゼミの課題でうまく答えられない場面があって気まずかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "負の出来事と感情は明確ですが、それを前向きに捉え直す表現はありません。失敗を成長のヒントにするような再解釈がなく、単なる出来事の描写です。"
+   },
+   {
+    "event": "準備が足りていなかったと感じた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "準備不足という否定的な自己評価はありますが、そこから意味を変える再フレーミングは見られません。"
+   },
+   {
+    "event": "その場でうまく返せなかったことが気になっている",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "気になっているという否定的な感情は述べられていますが、肯定的・成長志向の解釈へ転換していません。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF2QKQStlQshQIpEzQmMzZPfwKuE",
+  "object": "chat.completion",
+  "created": 1795166258,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"ゼミの課題でうまく答えられない場面があって気まずかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"負の出来事と感情は明確ですが、それを前向きに捉え直す表現はありません。失敗を成長のヒントにするような再解釈がなく、単なる出来事の描写です。\"},{\"event\":\"準備が足りていなかったと感じた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"準備不足という否定的な自己評価はありますが、そこから意味を変える再フレーミングは見られません。\"},{\"event\":\"その場でうまく返せなかったことが気になっている\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"気になっているという否定的な感情は述べられていますが、肯定的・成長志向の解釈へ転換していません。\"}],\"n_events\":3,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 933,
+   "completion_tokens": 286,
+   "total_tokens": 1219,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

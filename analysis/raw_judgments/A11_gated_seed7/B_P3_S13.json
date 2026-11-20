@@ -1,0 +1,92 @@
+{
+ "tag": "B_P3_S13",
+ "cond": "B",
+ "pid": "P3",
+ "session": 13,
+ "stored": {
+  "neg_count_reframe": 5,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "課題の締め切りを勘違いして、思っていたより早く出さないといけないと分かって焦ったこと",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "負の出来事と感情は明確ですが、これを前向き・成長志向に捉え直す表現はありません。むしろ焦りや大変さの説明にとどまっています。"
+   },
+   {
+    "event": "予定を組み直すのが大変で、気持ちが落ち着かなかったこと",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "困難さと落ち着かなさは述べられていますが、その出来事の意味を肯定的に再解釈する部分がありません。単なる状況説明です。"
+   },
+   {
+    "event": "雨が降っていたのに傘を持っておらず、駅まで少し濡れてしまったこと",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "濡れたという負の出来事はありますが、そこから何か良い面や学びを見出す言い換えはありません。"
+   },
+   {
+    "event": "全体的に、細かいことで疲れやすい一日だったこと",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "疲れやすい一日だったという否定的な評価はありますが、同じ出来事を前向きに捉え直す要素は見当たりません。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6k7bhybNczGXK29rzK6OrDMSKR",
+  "object": "chat.completion",
+  "created": 1795166526,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"課題の締め切りを勘違いして、思っていたより早く出さないといけないと分かって焦ったこと\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"負の出来事と感情は明確ですが、これを前向き・成長志向に捉え直す表現はありません。むしろ焦りや大変さの説明にとどまっています。\"},{\"event\":\"予定を組み直すのが大変で、気持ちが落ち着かなかったこと\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"困難さと落ち着かなさは述べられていますが、その出来事の意味を肯定的に再解釈する部分がありません。単なる状況説明です。\"},{\"event\":\"雨が降っていたのに傘を持っておらず、駅まで少し濡れてしまったこと\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"濡れたという負の出来事はありますが、そこから何か良い面や学びを見出す言い換えはありません。\"},{\"event\":\"全体的に、細かいことで疲れやすい一日だったこと\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"疲れやすい一日だったという否定的な評価はありますが、同じ出来事を前向きに捉え直す要素は見当たりません。\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1027,
+   "completion_tokens": 408,
+   "total_tokens": 1435,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

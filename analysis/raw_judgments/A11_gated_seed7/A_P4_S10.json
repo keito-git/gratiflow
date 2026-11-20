@@ -1,0 +1,74 @@
+{
+ "tag": "A_P4_S10",
+ "cond": "A",
+ "pid": "P4",
+ "session": 10,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "low"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "レポートが全然進んでいない",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "進んでいないという否定的な状況が明確に述べられている。続けて、テーマを少し絞れたことを『何もないよりはまし』、『ゼロではなかった』と捉え直しており、同じ出来事を前向きに再解釈している。"
+   },
+   {
+    "event": "まだ気持ちが追いつかなくて、ちゃんと前向きになれた感じはしない",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "気持ちが追いつかない、前向きになれないという否定的な感情はあるが、それ自体を肯定的に変換する再解釈はない。むしろ再フレーム未完了の自己観察にとどまっている。"
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 1
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6Cggm4RkBTrVbWDrkwsklx6osz",
+  "object": "chat.completion",
+  "created": 1795166492,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"レポートが全然進んでいない\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"進んでいないという否定的な状況が明確に述べられている。続けて、テーマを少し絞れたことを『何もないよりはまし』、『ゼロではなかった』と捉え直しており、同じ出来事を前向きに再解釈している。\"},{\"event\":\"まだ気持ちが追いつかなくて、ちゃんと前向きになれた感じはしない\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"気持ちが追いつかない、前向きになれないという否定的な感情はあるが、それ自体を肯定的に変換する再解釈はない。むしろ再フレーム未完了の自己観察にとどまっている。\"}],\"n_events\":2,\"y_sum\":1}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 836,
+   "completion_tokens": 254,
+   "total_tokens": 1090,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

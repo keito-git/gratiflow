@@ -1,0 +1,12 @@
+{
+ "id": "H46",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 1,
+ "parsed": {
+  "srr": 1,
+  "reasoning": "R1: the context is an overwhelming reading load and exhaustion; R2(e): the candidate reframes the same task through self-affirmation ('I am a fast reader' and 'I will read them all'), implying capability and manageability; R3: it is self-generated and not an external prompt echo."
+ },
+ "error": null
+}

@@ -1,0 +1,83 @@
+{
+ "tag": "A_P1_S07",
+ "cond": "A",
+ "pid": "P1",
+ "session": 7,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "帰りの電車がかなり遅れてしまって疲れた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "電車の遅延と疲労という負の出来事は明確に述べられていますが、それを前向きに捉え直す表現はありません。単に出来事とその結果を説明しているだけです。"
+   },
+   {
+    "event": "予定よりだいぶ時間がかかって、帰るのが遅くなった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "帰宅が遅れたという負の出来事はありますが、そこから意味を変えるような再解釈は示されていません。AIの例文のような銀の裏地的な見方にもなっていません。"
+   },
+   {
+    "event": "家に着いたときは少しぐったりしていた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "疲れてぐったりしているという負の感情は述べられていますが、肯定的・成長志向の捉え直しはありません。感想の記述にとどまっています。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF11HfZXoMn0KgGREFhC0GjgFmvp",
+  "object": "chat.completion",
+  "created": 1795166171,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"帰りの電車がかなり遅れてしまって疲れた\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"電車の遅延と疲労という負の出来事は明確に述べられていますが、それを前向きに捉え直す表現はありません。単に出来事とその結果を説明しているだけです。\"\n    },\n    {\n      \"event\": \"予定よりだいぶ時間がかかって、帰るのが遅くなった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"帰宅が遅れたという負の出来事はありますが、そこから意味を変えるような再解釈は示されていません。AIの例文のような銀の裏地的な見方にもなっていません。\"\n    },\n    {\n      \"event\": \"家に着いたときは少しぐったりしていた\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"疲れてぐったりしているという負の感情は述べられていますが、肯定的・成長志向の捉え直しはありません。感想の記述にとどまっています。\"\n    }\n  ],\n  \"n_events\": 3,\n  \"y_sum\": 0\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 968,
+   "completion_tokens": 396,
+   "total_tokens": 1364,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

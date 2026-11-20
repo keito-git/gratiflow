@@ -1,0 +1,83 @@
+{
+ "tag": "B_P6_S08",
+ "cond": "B",
+ "pid": "P6",
+ "session": 8,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 2,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": true,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "レポートの締切が近くて焦った",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "締切が近いことへの焦りという負の出来事が明示されている。その一方で、今気づけたことで立て直せる余地があると意味づけし直しているため、同じ出来事の再解釈になっている。"
+   },
+   {
+    "event": "発表練習でうまく話せなかった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "発表練習でうまく話せなかったという負の出来事がある。これを、曖昧な点がはっきりして次に直すポイントが見えたという前向きな捉え方に変えている。"
+   },
+   {
+    "event": "少し落ち込んだ",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "落ち込みという負の感情が明確に述べられている。後半で、失敗した日ではなく整理すべきことを確認できた日として捉え直しており、自己生成の再フレーミングと判断できる。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 3
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF2C6GS0eI7F97Fy1AsrY0JvJySU",
+  "object": "chat.completion",
+  "created": 1795166244,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"レポートの締切が近くて焦った\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"締切が近いことへの焦りという負の出来事が明示されている。その一方で、今気づけたことで立て直せる余地があると意味づけし直しているため、同じ出来事の再解釈になっている。\"},{\"event\":\"発表練習でうまく話せなかった\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"発表練習でうまく話せなかったという負の出来事がある。これを、曖昧な点がはっきりして次に直すポイントが見えたという前向きな捉え方に変えている。\"},{\"event\":\"少し落ち込んだ\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"落ち込みという負の感情が明確に述べられている。後半で、失敗した日ではなく整理すべきことを確認できた日として捉え直しており、自己生成の再フレーミングと判断できる。\"}],\"n_events\":3,\"y_sum\":3}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1014,
+   "completion_tokens": 323,
+   "total_tokens": 1337,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "tag": "B_P1_S01",
+ "cond": "B",
+ "pid": "P1",
+ "session": 1,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "授業の内容が少しわかりにくいところもあった",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "授業内容がわかりにくかったという負の出来事は述べられていますが、それを前向きに捉え直す明確な再解釈はありません。後半は対処行動の説明であり、この負の出来事そのものの意味変換ではありません。"
+   },
+   {
+    "event": "勉強の時間はあまり長くなかった",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "勉強時間が短かったという負の側面はありますが、それを価値あるものに変えるような再解釈は示されていません。単に事実を述べているだけです。"
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1s2Rw6fkI5KdHjeScb4IykYzcp",
+  "object": "chat.completion",
+  "created": 1795166224,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"授業の内容が少しわかりにくいところもあった\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"授業内容がわかりにくかったという負の出来事は述べられていますが、それを前向きに捉え直す明確な再解釈はありません。後半は対処行動の説明であり、この負の出来事そのものの意味変換ではありません。\"},{\"event\":\"勉強の時間はあまり長くなかった\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"勉強時間が短かったという負の側面はありますが、それを価値あるものに変えるような再解釈は示されていません。単に事実を述べているだけです。\"}],\"n_events\":2,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 961,
+   "completion_tokens": 226,
+   "total_tokens": 1187,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

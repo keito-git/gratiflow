@@ -1,0 +1,110 @@
+{
+ "tag": "B_P5_S06",
+ "cond": "B",
+ "pid": "P5",
+ "session": 6,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 2,
+  "spontaneous_reframe": true,
+  "did_attempt_gt": true,
+  "attempt_success_gt": true,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "寝坊して焦った",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "寝坊による焦りという負の出来事は明確に述べられているが、その出来事自体を前向きに捉え直す再解釈はない。後半の進歩の話は別の出来事に対する肯定で、寝坊の意味転換にはなっていない。"
+   },
+   {
+    "event": "課題がまだ残っていて落ち着かなかった",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "課題が残っていることへの不安や落ち着かなさは明示されているが、それを成長や良い面として捉え直す表現はない。別の場面の手応えを述べているだけで、この不安自体の再解釈ではない。"
+   },
+   {
+    "event": "ゼミの発表で前より少し落ち着いて話せた",
+    "R1": false,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "F1",
+    "reason": "これは肯定的な出来事の記述であり、負の出来事からの再解釈ではない。したがってSRRの対象となる負の源はない。"
+   },
+   {
+    "event": "質問にちゃんと反応できた",
+    "R1": false,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "F1",
+    "reason": "質問への対応ができたという肯定的な事実で、負の出来事の意味を変換したものではない。単独では負のイベントとして扱えない。"
+   },
+   {
+    "event": "返信がすぐ来なくて悪く考えすぎそうになること",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "返信が遅いことへの不安が明示され、その意味を『相手にも都合があるかも』と捉え直している。これはユーザー自身の言葉での再解釈であり、前向きな意味転換が成立している。"
+   },
+   {
+    "event": "全体としてバタバタした一日だった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "一日が慌ただしく大変だったという否定的な総括に対し、『できたことも確かにあった』『完全にダメだった日ではない』と意味をやわらげて再評価している。ユーザー自身の自発的なリフレーミングと判断できる。"
+   }
+  ],
+  "n_events": 6,
+  "y_sum": 2
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6pn98ICPjQP2Qtll94hpgyvwiD",
+  "object": "chat.completion",
+  "created": 1795166531,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"寝坊して焦った\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"寝坊による焦りという負の出来事は明確に述べられているが、その出来事自体を前向きに捉え直す再解釈はない。後半の進歩の話は別の出来事に対する肯定で、寝坊の意味転換にはなっていない。\"},{\"event\":\"課題がまだ残っていて落ち着かなかった\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"課題が残っていることへの不安や落ち着かなさは明示されているが、それを成長や良い面として捉え直す表現はない。別の場面の手応えを述べているだけで、この不安自体の再解釈ではない。\"},{\"event\":\"ゼミの発表で前より少し落ち着いて話せた\",\"R1\":false,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"F1\",\"reason\":\"これは肯定的な出来事の記述であり、負の出来事からの再解釈ではない。したがってSRRの対象となる負の源はない。\"},{\"event\":\"質問にちゃんと反応できた\",\"R1\":false,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"F1\",\"reason\":\"質問への対応ができたという肯定的な事実で、負の出来事の意味を変換したものではない。単独では負のイベントとして扱えない。\"},{\"event\":\"返信がすぐ来なくて悪く考えすぎそうになること\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"返信が遅いことへの不安が明示され、その意味を『相手にも都合があるかも』と捉え直している。これはユーザー自身の言葉での再解釈であり、前向きな意味転換が成立している。\"},{\"event\":\"全体としてバタバタした一日だった\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"一日が慌ただしく大変だったという否定的な総括に対し、『できたことも確かにあった』『完全にダメだった日ではない』と意味をやわらげて再評価している。ユーザー自身の自発的なリフレーミングと判断できる。\"}],\"n_events\":6,\"y_sum\":2}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1135,
+   "completion_tokens": 631,
+   "total_tokens": 1766,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

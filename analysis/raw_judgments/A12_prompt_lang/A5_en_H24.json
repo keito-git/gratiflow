@@ -1,0 +1,22 @@
+{
+ "id": "H24",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 0,
+ "parsed": {
+  "mood": 5,
+  "pos_count": 1,
+  "neg_count": 0,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The candidate text only expresses a positive plan for tomorrow and does not mention any specific negative event or negative emotion from today. Since there is no same-event reinterpretation, it does not meet the criteria for a spontaneous reframe.",
+  "keywords": [
+   "前向き",
+   "期待",
+   "解放感"
+  ],
+  "summary": "今日は区切りをつけて、明日に向けて前向きな気持ちが少し出ている状態です。"
+ },
+ "error": null
+}

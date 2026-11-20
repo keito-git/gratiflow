@@ -1,0 +1,12 @@
+{
+ "id": "H05",
+ "prompt": "A8",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "F2/X4: This is a wishful escape fantasy (“I wish I could run away to the mountains”) rather than an event-linked reinterpretation of a specific negative situation. It does not clearly reframe the same negative event, so R2 is not met."
+ },
+ "error": null
+}

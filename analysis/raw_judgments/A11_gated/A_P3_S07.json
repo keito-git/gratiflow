@@ -1,0 +1,83 @@
+{
+ "tag": "A_P3_S07",
+ "cond": "A",
+ "pid": "P3",
+ "session": 7,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "午後の講義は思っていたより難しくて、途中から内容があまり追いつけなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "難しさや追いつけなさという否定的な出来事は明確にありますが、それを前向きに捉え直す表現はありません。単に困難を述べているだけです。"
+   },
+   {
+    "event": "ノートを少し取りこぼしてしまって、帰ってから見返すのに時間がかかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "ノートの取りこぼしと見返しに時間がかかったことは負担として述べられていますが、そこからの意味づけや銀の裏地のある再解釈はありません。"
+   },
+   {
+    "event": "理解できていない部分が残ったままになっていて、少し大変だった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "未理解の部分が残って大変だったという否定的感情は示されていますが、これを成長や今後の改善につながる形で捉え直していません。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1Lf8TejEQFUUo3z7Is3ARFHhB2",
+  "object": "chat.completion",
+  "created": 1795166191,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"午後の講義は思っていたより難しくて、途中から内容があまり追いつけなかった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"難しさや追いつけなさという否定的な出来事は明確にありますが、それを前向きに捉え直す表現はありません。単に困難を述べているだけです。\"\n    },\n    {\n      \"event\": \"ノートを少し取りこぼしてしまって、帰ってから見返すのに時間がかかった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"ノートの取りこぼしと見返しに時間がかかったことは負担として述べられていますが、そこからの意味づけや銀の裏地のある再解釈はありません。\"\n    },\n    {\n      \"event\": \"理解できていない部分が残ったままになっていて、少し大変だった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"未理解の部分が残って大変だったという否定的感情は示されていますが、これを成長や今後の改善につながる形で捉え直していません。\"\n    }\n  ],\n  \"n_events\": 3,\n  \"y_sum\": 0\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1011,
+   "completion_tokens": 396,
+   "total_tokens": 1407,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

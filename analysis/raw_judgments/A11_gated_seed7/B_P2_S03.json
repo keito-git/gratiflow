@@ -1,0 +1,83 @@
+{
+ "tag": "B_P2_S03",
+ "cond": "B",
+ "pid": "P2",
+ "session": 3,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "課題の提出をまたぎりぎりまで忘れていて、結局あまり丁寧にできませんでした",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "提出を忘れたことや丁寧にできなかったことという否定的事実はあるが、それを前向きに捉え直す表現はない。AIの例を繰り返すのでもなく、自分独自の再解釈も見られないため、R2とR3を満たさない。"
+   },
+   {
+    "event": "やることがたまっている感じがして、少ししんどいです",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "やることが多くてしんどいというネガティブな感情は明確だが、そこから意味を転換する再解釈は示されていない。単に現在のつらさを述べているだけで、リフレーミングにはなっていない。"
+   },
+   {
+    "event": "今日はそこが一番気になって、あまり気持ちが楽にはなりませんでした",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "気持ちが楽ではなかったという否定的な内面状態はあるが、ポジティブな意味づけや銀の裏地の見方はない。前向きな再解釈がないため、リフレーミングとしては成立しない。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6d9yVK7huGSIKNvjM30yj1MJ4f",
+  "object": "chat.completion",
+  "created": 1795166519,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"課題の提出をまたぎりぎりまで忘れていて、結局あまり丁寧にできませんでした\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"提出を忘れたことや丁寧にできなかったことという否定的事実はあるが、それを前向きに捉え直す表現はない。AIの例を繰り返すのでもなく、自分独自の再解釈も見られないため、R2とR3を満たさない。\"},{\"event\":\"やることがたまっている感じがして、少ししんどいです\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"やることが多くてしんどいというネガティブな感情は明確だが、そこから意味を転換する再解釈は示されていない。単に現在のつらさを述べているだけで、リフレーミングにはなっていない。\"},{\"event\":\"今日はそこが一番気になって、あまり気持ちが楽にはなりませんでした\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"気持ちが楽ではなかったという否定的な内面状態はあるが、ポジティブな意味づけや銀の裏地の見方はない。前向きな再解釈がないため、リフレーミングとしては成立しない。\"}],\"n_events\":3,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 991,
+   "completion_tokens": 389,
+   "total_tokens": 1380,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

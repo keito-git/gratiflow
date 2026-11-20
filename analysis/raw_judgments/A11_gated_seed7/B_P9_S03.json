@@ -1,0 +1,83 @@
+{
+ "tag": "B_P9_S03",
+ "cond": "B",
+ "pid": "P9",
+ "session": 3,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 1,
+  "spontaneous_reframe": true,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "ゼミの準備が思ったより進まなかった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "準備が進まないという否定的な出来事が明確に述べられている。そこに対して「資料を読んで机に向かえたのは意味があった」「何もしなかったわけじゃないのでよかった」という形で、取り組めたことや価値を見出す再解釈が入っている。"
+   },
+   {
+    "event": "正直かなり焦った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "焦りという負の感情は明確だが、それ自体を別の意味に変える再解釈は示されていない。後続の文は準備の進捗に関する別の話であり、この感情への再フレーミングではない。"
+   },
+   {
+    "event": "理解が追いつかなかった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "理解不足という否定的な状態が述べられている。これに対して『内容が難しかったから』と原因を捉え直し、『明日ならもう少し進むかもしれない』と将来の見通しにつなげており、再解釈になっている。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 2
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF73pU4Gv95JTmTZXMVHd08IAhRz",
+  "object": "chat.completion",
+  "created": 1795166545,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"ゼミの準備が思ったより進まなかった\",\n      \"R1\": true,\n      \"R2\": true,\n      \"R3\": true,\n      \"y\": 1,\n      \"failed_code\": \"none\",\n      \"reason\": \"準備が進まないという否定的な出来事が明確に述べられている。そこに対して「資料を読んで机に向かえたのは意味があった」「何もしなかったわけじゃないのでよかった」という形で、取り組めたことや価値を見出す再解釈が入っている。\"\n    },\n    {\n      \"event\": \"正直かなり焦った\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"焦りという負の感情は明確だが、それ自体を別の意味に変える再解釈は示されていない。後続の文は準備の進捗に関する別の話であり、この感情への再フレーミングではない。\"\n    },\n    {\n      \"event\": \"理解が追いつかなかった\",\n      \"R1\": true,\n      \"R2\": true,\n      \"R3\": true,\n      \"y\": 1,\n      \"failed_code\": \"none\",\n      \"reason\": \"理解不足という否定的な状態が述べられている。これに対して『内容が難しかったから』と原因を捉え直し、『明日ならもう少し進むかもしれない』と将来の見通しにつなげており、再解釈になっている。\"\n    }\n  ],\n  \"n_events\": 3,\n  \"y_sum\": 2\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1018,
+   "completion_tokens": 434,
+   "total_tokens": 1452,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

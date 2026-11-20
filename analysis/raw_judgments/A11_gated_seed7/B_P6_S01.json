@@ -1,0 +1,92 @@
+{
+ "tag": "B_P6_S01",
+ "cond": "B",
+ "pid": "P6",
+ "session": 1,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "授業で一度つまずいた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "つまずいたという明確な否定的出来事はあるが、それを前向きに捉え直す表現はありません。単なる出来事の記述であり、自己生成のリフレームも見られません。"
+   },
+   {
+    "event": "後で見返さないと少しあやしかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "理解があやしかったという否定的状態は述べられていますが、そこから意味を変える再解釈は示されていません。AIの前回の表現をなぞったリフレームでもありません。"
+   },
+   {
+    "event": "時間が思ったより早く過ぎた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "友だちとの会話で時間が早く過ぎたことは事実として述べられていますが、これを肯定的に再解釈する言い方はありません。負の出来事としての明確な変換もありません。"
+   },
+   {
+    "event": "課題を進めようとしたが、最初は少し手が止まっていた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "手が止まっていたという負の状態はありますが、それを成長や前向きな意味に変える再フレームは含まれていません。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6rXNn7Fd6887sMS11IzaQifCi9",
+  "object": "chat.completion",
+  "created": 1795166533,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"授業で一度つまずいた\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"つまずいたという明確な否定的出来事はあるが、それを前向きに捉え直す表現はありません。単なる出来事の記述であり、自己生成のリフレームも見られません。\"\n    },\n    {\n      \"event\": \"後で見返さないと少しあやしかった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"理解があやしかったという否定的状態は述べられていますが、そこから意味を変える再解釈は示されていません。AIの前回の表現をなぞったリフレームでもありません。\"\n    },\n    {\n      \"event\": \"時間が思ったより早く過ぎた\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"友だちとの会話で時間が早く過ぎたことは事実として述べられていますが、これを肯定的に再解釈する言い方はありません。負の出来事としての明確な変換もありません。\"\n    },\n    {\n      \"event\": \"課題を進めようとしたが、最初は少し手が止まっていた\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"手が止まっていたという負の状態はありますが、それを成長や前向きな意味に変える再フレームは含まれていません。\"\n    }\n  ],\n  \"n_events\": 4,\n  \"y_sum\": 0\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 951,
+   "completion_tokens": 494,
+   "total_tokens": 1445,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

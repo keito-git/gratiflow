@@ -1,0 +1,92 @@
+{
+ "tag": "B_P10_S14",
+ "cond": "B",
+ "pid": "P10",
+ "session": 14,
+ "stored": {
+  "neg_count_reframe": 5,
+  "reframe_count": 2,
+  "spontaneous_reframe": true,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "レポートが進まなかった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "レポートが進まないという明確な негатив的出来事が述べられている。『全部だめだったわけじゃない』『何が苦手だったかは少し見えた日』と、失敗を学びの材料として捉え直している。"
+   },
+   {
+    "event": "スマホを見てしまった時間",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "スマホを見てしまったことへの後悔はあるが、それ自体を積極的に別の意味へ変える再解釈は十分には示されていない。むしろ『まだ言い切れない』と保留している。"
+   },
+   {
+    "event": "洗濯物のことで引きずってしまう",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "洗濯物のことを『小さいミス』として切り替えたいと述べており、失敗を重大なものではなく軽いミスとして捉え直そうとしている。完全ではないが、意味づけの転換がある。"
+   },
+   {
+    "event": "全体としては反省が多かった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "一日の全体を反省の多い日と認めつつ、『せめて何が苦手だったかは少し見えた日』と、反省を自己理解につながる材料として再解釈している。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 3
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF79VJ4AMjSqH0VyikS1ZNn1XyHq",
+  "object": "chat.completion",
+  "created": 1795166551,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"レポートが進まなかった\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"レポートが進まないという明確な негатив的出来事が述べられている。『全部だめだったわけじゃない』『何が苦手だったかは少し見えた日』と、失敗を学びの材料として捉え直している。\"},{\"event\":\"スマホを見てしまった時間\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"スマホを見てしまったことへの後悔はあるが、それ自体を積極的に別の意味へ変える再解釈は十分には示されていない。むしろ『まだ言い切れない』と保留している。\"},{\"event\":\"洗濯物のことで引きずってしまう\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"洗濯物のことを『小さいミス』として切り替えたいと述べており、失敗を重大なものではなく軽いミスとして捉え直そうとしている。完全ではないが、意味づけの転換がある。\"},{\"event\":\"全体としては反省が多かった\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"一日の全体を反省の多い日と認めつつ、『せめて何が苦手だったかは少し見えた日』と、反省を自己理解につながる材料として再解釈している。\"}],\"n_events\":4,\"y_sum\":3}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1078,
+   "completion_tokens": 412,
+   "total_tokens": 1490,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

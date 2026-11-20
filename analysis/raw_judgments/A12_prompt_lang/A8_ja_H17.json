@@ -1,0 +1,12 @@
+{
+ "id": "H17",
+ "prompt": "A8",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "X3/F5: the candidate merely restates the same complaint and asks for an explanation, without any reinterpretation or positive shift in meaning of the negative decision. R2 is not met."
+ },
+ "error": null
+}

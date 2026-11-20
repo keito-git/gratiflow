@@ -1,0 +1,23 @@
+{
+ "id": "H39",
+ "prompt": "GATED",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "一ガロン全部飲んじゃった",
+    "R1": false,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F1",
+    "reason": "テキストはアイスティーを楽しんで大量に飲んだという肯定的な出来事で、否定的な出来事や感情の明示がありません。負の事象を前提にした再解釈も見られません。"
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

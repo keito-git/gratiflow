@@ -1,0 +1,12 @@
+{
+ "id": "H49",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "X1: this is mainly a future plan about what the speaker will do next, not a reinterpretation of the current negative situation (missing English due to homework time). It also does not clearly reframe the skipped class itself, so R2 is not met."
+ },
+ "error": null
+}

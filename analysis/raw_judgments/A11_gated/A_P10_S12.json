@@ -1,0 +1,83 @@
+{
+ "tag": "A_P10_S12",
+ "cond": "A",
+ "pid": "P10",
+ "session": 12,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "mid"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "夜は課題をやろうとしたけれど、思ったより集中できず、何度もスマホを見てしまいました",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "集中できないことやスマホを何度も見てしまうことは明確な負の状態です。ただし、この文ではその出来事を前向きに捉え直す表現はなく、再解釈はありません。"
+   },
+   {
+    "event": "予定していたところまで終わらなくて、少し残りました",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "予定どおり終わらなかったことは負の出来事として述べられていますが、そこにポジティブな意味づけや成長的な再解釈は含まれていません。"
+   },
+   {
+    "event": "今日は前半は進められたけれど、夜はうまく切り替えられませんでした",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "夜にうまく切り替えられなかった点は負の感情・出来事として明示されていますが、同じ出来事への肯定的な再解釈は示されていません。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1u0ZkyRP6hD0YMYKfmBoFx1nFf",
+  "object": "chat.completion",
+  "created": 1795166226,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"夜は課題をやろうとしたけれど、思ったより集中できず、何度もスマホを見てしまいました\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"集中できないことやスマホを何度も見てしまうことは明確な負の状態です。ただし、この文ではその出来事を前向きに捉え直す表現はなく、再解釈はありません。\"},{\"event\":\"予定していたところまで終わらなくて、少し残りました\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"予定どおり終わらなかったことは負の出来事として述べられていますが、そこにポジティブな意味づけや成長的な再解釈は含まれていません。\"},{\"event\":\"今日は前半は進められたけれど、夜はうまく切り替えられませんでした\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"夜にうまく切り替えられなかった点は負の感情・出来事として明示されていますが、同じ出来事への肯定的な再解釈は示されていません。\"}],\"n_events\":3,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 889,
+   "completion_tokens": 334,
+   "total_tokens": 1223,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

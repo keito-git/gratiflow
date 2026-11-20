@@ -1,0 +1,23 @@
+{
+ "id": "H63",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "being tired with the madness of my job after only 5 days back at work since Christmas",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "The text clearly states a negative situation and emotion: being tired of the job's madness after returning to work. However, the candidate text does not truly reinterpret that same hardship; it only adds a general gratitude statement about the job."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

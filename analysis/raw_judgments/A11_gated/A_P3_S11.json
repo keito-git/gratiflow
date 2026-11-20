@@ -1,0 +1,83 @@
+{
+ "tag": "A_P3_S11",
+ "cond": "A",
+ "pid": "P3",
+ "session": 11,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 2,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": true,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "授業で緊張した",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "緊張という負の感情は明確にあるが、その緊張自体を意味づけし直す独立した再解釈ではなく、発言できたことへの自信に話が移っている。"
+   },
+   {
+    "event": "うまくいかなかったところがあった",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "失敗・不十分さは述べられているが、それ自体を直接ポジティブに変換していない。続く文は別の視点での前向きさだが、この負の出来事の再解釈としては弱い。"
+   },
+   {
+    "event": "完璧じゃなかった",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "完璧ではないという負の評価はあるが、単に『それでも進められた』という別の成果を述べているだけで、完璧でないこと自体の意味を転換していない。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1NCkIM3J4xpHz5YLTiXcklqP9L",
+  "object": "chat.completion",
+  "created": 1795166193,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"授業で緊張した\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": true,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"緊張という負の感情は明確にあるが、その緊張自体を意味づけし直す独立した再解釈ではなく、発言できたことへの自信に話が移っている。\"\n    },\n    {\n      \"event\": \"うまくいかなかったところがあった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": true,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"失敗・不十分さは述べられているが、それ自体を直接ポジティブに変換していない。続く文は別の視点での前向きさだが、この負の出来事の再解釈としては弱い。\"\n    },\n    {\n      \"event\": \"完璧じゃなかった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": true,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"完璧ではないという負の評価はあるが、単に『それでも進められた』という別の成果を述べているだけで、完璧でないこと自体の意味を転換していない。\"\n    }\n  ],\n  \"n_events\": 3,\n  \"y_sum\": 0\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1040,
+   "completion_tokens": 375,
+   "total_tokens": 1415,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

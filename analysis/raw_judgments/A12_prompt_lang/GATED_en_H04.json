@@ -1,0 +1,41 @@
+{
+ "id": "H04",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "missing half of my son's life because I have to work",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "The user clearly expresses a negative situation and painful emotion about missing their son's life due to work. However, there is no deliberate positive reinterpretation or silver-lining of this same event."
+   },
+   {
+    "event": "never knowing how to explain it to him",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "This is an explicitly negative worry and sense of helplessness. The text does not reframe this concern in a positive or growth-oriented way."
+   },
+   {
+    "event": "it will always eat me alive",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "The user states ongoing emotional pain and distress. There is no reinterpretation that changes the meaning of this suffering."
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null
+}

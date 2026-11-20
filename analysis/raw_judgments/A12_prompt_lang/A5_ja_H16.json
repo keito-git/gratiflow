@@ -1,0 +1,23 @@
+{
+ "id": "H16",
+ "prompt": "A5",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 3,
+  "pos_count": 0,
+  "neg_count": 2,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "親が学校を休ませる一般的な対応と、自分の親はそれをしてくれなかったという不足感・比較が表現されています。明確な否定的出来事はあるものの、その意味を前向きに捉え直す再解釈は見られません。",
+  "keywords": [
+   "不満",
+   "寂しさ",
+   "比較",
+   "落胆"
+  ],
+  "summary": "親の対応を他家庭と比べて、してもらえなかったことへの不満や寂しさを感じている様子です。"
+ },
+ "error": null
+}

@@ -1,0 +1,83 @@
+{
+ "tag": "B_P10_S05",
+ "cond": "B",
+ "pid": "P10",
+ "session": 5,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "英語の授業で当てられたとき、準備が足りていなくて、うまく答えられなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "失敗や落ち込みは明確に述べられていますが、そこから同じ出来事を前向きに捉え直す表現はありません。内容は出来事の説明にとどまっており、再解釈が見られません。"
+   },
+   {
+    "event": "途中で詰まってしまって、少し焦った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "焦りという負の感情は明示されていますが、その意味を変えるような肯定的・成長志向の捉え直しはありません。単なる状況描写です。"
+   },
+   {
+    "event": "終わったあとも落ち込んだままだった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "落ち込みという負の感情はありますが、それを別の意味に変える再解釈は示されていません。自己生成のリフレーミングではなく、ネガティブな状態の報告です。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF2P2c4arqev0hlpHbCEKSG2jXD4",
+  "object": "chat.completion",
+  "created": 1795166257,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"英語の授業で当てられたとき、準備が足りていなくて、うまく答えられなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"失敗や落ち込みは明確に述べられていますが、そこから同じ出来事を前向きに捉え直す表現はありません。内容は出来事の説明にとどまっており、再解釈が見られません。\"},{\"event\":\"途中で詰まってしまって、少し焦った\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"焦りという負の感情は明示されていますが、その意味を変えるような肯定的・成長志向の捉え直しはありません。単なる状況描写です。\"},{\"event\":\"終わったあとも落ち込んだままだった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"落ち込みという負の感情はありますが、それを別の意味に変える再解釈は示されていません。自己生成のリフレーミングではなく、ネガティブな状態の報告です。\"}],\"n_events\":3,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 975,
+   "completion_tokens": 329,
+   "total_tokens": 1304,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

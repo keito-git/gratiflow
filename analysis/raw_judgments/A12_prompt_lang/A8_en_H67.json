@@ -1,0 +1,12 @@
+{
+ "id": "H67",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "X3/F5: the candidate simply restates the situation as positive excitement without showing a deliberate reinterpretation of the same hard decision. It does not address the negative emotion in a reframing way, so R2 is not met."
+ },
+ "error": null
+}

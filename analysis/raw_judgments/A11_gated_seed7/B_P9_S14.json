@@ -1,0 +1,83 @@
+{
+ "tag": "B_P9_S14",
+ "cond": "B",
+ "pid": "P9",
+ "session": 14,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "夕方は図書館で勉強したが、途中から集中が切れて予定していたところまで終わらなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "集中が切れて計画通りに進まなかったという負の出来事は明確です。ただし、ここではその出来事を前向きに捉え直す表現がなく、AIの例文を自分の言葉で再解釈したとも言えません。"
+   },
+   {
+    "event": "少し疲れて、そのあともあまり進める気持ちになれなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "疲れたことと意欲が出なかったことは明確なネガティブ状態です。しかし、それを意味づけし直すような再解釈は含まれていません。"
+   },
+   {
+    "event": "今日は最後まで思ったようにはできなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "思ったようにできなかったという失敗感は述べられていますが、それを成長や前向きな見方に変える文はありません。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF76RY7hnGjVXdifOoW5U8Cjs752",
+  "object": "chat.completion",
+  "created": 1795166548,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"夕方は図書館で勉強したが、途中から集中が切れて予定していたところまで終わらなかった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"集中が切れて計画通りに進まなかったという負の出来事は明確です。ただし、ここではその出来事を前向きに捉え直す表現がなく、AIの例文を自分の言葉で再解釈したとも言えません。\"\n    },\n    {\n      \"event\": \"少し疲れて、そのあともあまり進める気持ちになれなかった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"疲れたことと意欲が出なかったことは明確なネガティブ状態です。しかし、それを意味づけし直すような再解釈は含まれていません。\"\n    },\n    {\n      \"event\": \"今日は最後まで思ったようにはできなかった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"思ったようにできなかったという失敗感は述べられていますが、それを成長や前向きな見方に変える文はありません。\"\n    }\n  ],\n  \"n_events\": 3,\n  \"y_sum\": 0\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1013,
+   "completion_tokens": 391,
+   "total_tokens": 1404,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

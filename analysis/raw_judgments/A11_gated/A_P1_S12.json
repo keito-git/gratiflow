@@ -1,0 +1,83 @@
+{
+ "tag": "A_P1_S12",
+ "cond": "A",
+ "pid": "P1",
+ "session": 12,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "low"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "寝坊した",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "寝坊という明確なネガティブ出来事があり、それを「朝に少し余裕を持って動く練習になった」と意味づけ直しています。本人が自分で考えた表現であり、AIの文をそのまま繰り返したものではありません。"
+   },
+   {
+    "event": "ゼミの資料に少ししか手をつけられなかった/前よりは少し進められた",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "作業が十分に進まなかったというネガティブな状況が示されていますが、それを「前よりは少し手をつけられた」「全然ダメな一日だけではなかった」と肯定的に捉え直しています。本人の内省として書かれており、AIの言い回しの引用ではありません。"
+   },
+   {
+    "event": "スマホを見すぎた",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "スマホを見すぎたことへの反省はありますが、この出来事そのものを積極的に肯定的へ再解釈してはいません。後半の「落ち着いていた時間もあった」は別の側面への言及で、同じ負の出来事の意味変換とは言いにくいです。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 2
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF16OUNUnSlyFujC2kyzadECkQvS",
+  "object": "chat.completion",
+  "created": 1795166176,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"寝坊した\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"寝坊という明確なネガティブ出来事があり、それを「朝に少し余裕を持って動く練習になった」と意味づけ直しています。本人が自分で考えた表現であり、AIの文をそのまま繰り返したものではありません。\"},{\"event\":\"ゼミの資料に少ししか手をつけられなかった/前よりは少し進められた\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"作業が十分に進まなかったというネガティブな状況が示されていますが、それを「前よりは少し手をつけられた」「全然ダメな一日だけではなかった」と肯定的に捉え直しています。本人の内省として書かれており、AIの言い回しの引用ではありません。\"},{\"event\":\"スマホを見すぎた\",\"R1\":true,\"R2\":false,\"R3\":true,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"スマホを見すぎたことへの反省はありますが、この出来事そのものを積極的に肯定的へ再解釈してはいません。後半の「落ち着いていた時間もあった」は別の側面への言及で、同じ負の出来事の意味変換とは言いにくいです。\"}],\"n_events\":3,\"y_sum\":2}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 857,
+   "completion_tokens": 373,
+   "total_tokens": 1230,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

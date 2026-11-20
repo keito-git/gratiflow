@@ -1,0 +1,12 @@
+{
+ "id": "H62",
+ "prompt": "A8",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "X1/X4: The text mainly states a future departure for vacation and a pragmatic comment about a long to-do list; it does not clearly reframe a specific negative event from the context, and any optimism is generic rather than an event-linked reinterpretation. R2 is not clearly met."
+ },
+ "error": null
+}

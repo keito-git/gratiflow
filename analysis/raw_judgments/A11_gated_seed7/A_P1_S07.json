@@ -1,0 +1,83 @@
+{
+ "tag": "A_P1_S07",
+ "cond": "A",
+ "pid": "P1",
+ "session": 7,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "帰りの電車がかなり遅れてしまって疲れた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "電車の遅れと疲れという負の出来事は明示されていますが、それを前向きに捉え直す表現はありません。内容は出来事の説明にとどまり、独自の再解釈も見られません。"
+   },
+   {
+    "event": "予定よりだいぶ時間がかかって、帰るのが遅くなった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "帰宅が遅くなったという負の出来事はありますが、そこに意味づけを変えるリフレーミングはありません。単なる事実の記述です。"
+   },
+   {
+    "event": "家に着いたときは少しぐったりしていた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "疲労という負の感情・状態は述べられていますが、これを成長や良い面に転換する再解釈はありません。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF5x3vjSwVmr4D0sGqUG0lvG3XkU",
+  "object": "chat.completion",
+  "created": 1795166477,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"帰りの電車がかなり遅れてしまって疲れた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"電車の遅れと疲れという負の出来事は明示されていますが、それを前向きに捉え直す表現はありません。内容は出来事の説明にとどまり、独自の再解釈も見られません。\"},{\"event\":\"予定よりだいぶ時間がかかって、帰るのが遅くなった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"帰宅が遅くなったという負の出来事はありますが、そこに意味づけを変えるリフレーミングはありません。単なる事実の記述です。\"},{\"event\":\"家に着いたときは少しぐったりしていた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"疲労という負の感情・状態は述べられていますが、これを成長や良い面に転換する再解釈はありません。\"}],\"n_events\":3,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 968,
+   "completion_tokens": 300,
+   "total_tokens": 1268,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "tag": "A_P7_S10",
+ "cond": "A",
+ "pid": "P7",
+ "session": 10,
+ "stored": {
+  "neg_count_reframe": 5,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "寝坊して1限に遅れてかなり焦った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "遅刻と焦りという負の出来事は明確です。ただし、この文にはその出来事を前向きに捉え直す表現がなく、単に状況を述べているだけです。"
+   },
+   {
+    "event": "授業に集中できなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "集中できなかったという否定的な状態が述べられていますが、それを意味づけし直す再解釈はありません。"
+   },
+   {
+    "event": "レポートが全然進まず、間に合うか不安",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "作業が進まず不安だという負の感情・状況はありますが、そこからのポジティブな再解釈が示されていません。"
+   },
+   {
+    "event": "駅も人が多くて疲れた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "人混みで疲れたというネガティブな体験は明確ですが、銀色の裏面や成長につながる捉え直しはありません。"
+   },
+   {
+    "event": "帰ってきたときには何もやる気が出なかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "意欲が出ないという負の状態は述べられていますが、これを前向きに変換する表現はありません。"
+   }
+  ],
+  "n_events": 5,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1fb2Z2VOdQ3xIxe3VNg0BsuaxK",
+  "object": "chat.completion",
+  "created": 1795166211,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"寝坊して1限に遅れてかなり焦った\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"遅刻と焦りという負の出来事は明確です。ただし、この文にはその出来事を前向きに捉え直す表現がなく、単に状況を述べているだけです。\"},{\"event\":\"授業に集中できなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"集中できなかったという否定的な状態が述べられていますが、それを意味づけし直す再解釈はありません。\"},{\"event\":\"レポートが全然進まず、間に合うか不安\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"作業が進まず不安だという負の感情・状況はありますが、そこからのポジティブな再解釈が示されていません。\"},{\"event\":\"駅も人が多くて疲れた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"人混みで疲れたというネガティブな体験は明確ですが、銀色の裏面や成長につながる捉え直しはありません。\"},{\"event\":\"帰ってきたときには何もやる気が出なかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"意欲が出ないという負の状態は述べられていますが、これを前向きに変換する表現はありません。\"}],\"n_events\":5,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1003,
+   "completion_tokens": 426,
+   "total_tokens": 1429,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

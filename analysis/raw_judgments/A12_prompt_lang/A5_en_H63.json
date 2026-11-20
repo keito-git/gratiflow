@@ -1,0 +1,24 @@
+{
+ "id": "H63",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 0,
+ "parsed": {
+  "mood": 5,
+  "pos_count": 1,
+  "neg_count": 1,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The text contains a negative work-related experience, but the positive statement is a general expression of gratitude rather than a reinterpretation of that same difficulty. It does not show a deliberate self-generated reframe of the negative event.",
+  "keywords": [
+   "疲労",
+   "感謝",
+   "仕事",
+   "負担",
+   "年明け"
+  ],
+  "summary": "仕事の忙しさで疲れを感じつつも、仕事への感謝もある複雑な心境です。"
+ },
+ "error": null
+}

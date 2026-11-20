@@ -1,0 +1,83 @@
+{
+ "tag": "B_P9_S03",
+ "cond": "B",
+ "pid": "P9",
+ "session": 3,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 1,
+  "spontaneous_reframe": true,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "ゼミの準備が思ったより進まなかった",
+    "R1": true,
+    "R2": true,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R3",
+    "reason": "進まなかったことへのネガティブな出来事は明確にある。意味があったかもしれない、明日は進むかもしれない、何もしなかったわけではないという再解釈はあるが、内容が前のAIの例示とかなり一致しているため自己生成とは言い切れない。"
+   },
+   {
+    "event": "かなり焦った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "焦りという負の感情は明確だが、その感情を前向きに転換する再解釈は述べられていない。"
+   },
+   {
+    "event": "理解が追いつかなかった",
+    "R1": true,
+    "R2": true,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R3",
+    "reason": "理解不足というネガティブな状態に対して、内容が難しかったからだし明日なら進むかもしれない、という捉え直しがある。ただしこれはAIの前の提案とほぼ同じ方向の表現で、ユーザー独自の再フレーミングとは判断しにくい。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF2MKzTzbJEml2A39f5zP6cvJbXN",
+  "object": "chat.completion",
+  "created": 1795166254,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"ゼミの準備が思ったより進まなかった\",\"R1\":true,\"R2\":true,\"R3\":false,\"y\":0,\"failed_code\":\"R3\",\"reason\":\"進まなかったことへのネガティブな出来事は明確にある。意味があったかもしれない、明日は進むかもしれない、何もしなかったわけではないという再解釈はあるが、内容が前のAIの例示とかなり一致しているため自己生成とは言い切れない。\"},{\"event\":\"かなり焦った\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"焦りという負の感情は明確だが、その感情を前向きに転換する再解釈は述べられていない。\"},{\"event\":\"理解が追いつかなかった\",\"R1\":true,\"R2\":true,\"R3\":false,\"y\":0,\"failed_code\":\"R3\",\"reason\":\"理解不足というネガティブな状態に対して、内容が難しかったからだし明日なら進むかもしれない、という捉え直しがある。ただしこれはAIの前の提案とほぼ同じ方向の表現で、ユーザー独自の再フレーミングとは判断しにくい。\"}],\"n_events\":3,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1018,
+   "completion_tokens": 324,
+   "total_tokens": 1342,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

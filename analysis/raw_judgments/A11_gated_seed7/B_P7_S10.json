@@ -1,0 +1,92 @@
+{
+ "tag": "B_P7_S10",
+ "cond": "B",
+ "pid": "P7",
+ "session": 10,
+ "stored": {
+  "neg_count_reframe": 5,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "1限の内容が難しくて、ノートを見返してもあまり分からなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "難しさと理解できなさという負の出来事は明確に述べられていますが、それを前向きに捉え直す表現はありません。単なる困難の描写にとどまっています."
+   },
+   {
+    "event": "課題も締め切りが近いのに進んでいなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "締め切りが迫っているのに進んでいないという負の状況はありますが、そこからの再解釈や成長的な意味づけは示されていません。"
+   },
+   {
+    "event": "帰りの駅も混んでいてしんどかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "混雑によるつらさは明示されていますが、これを何か前向きな意味に変える記述はありません。"
+   },
+   {
+    "event": "明日も授業があるので、少し憂うつ",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "明日への憂うつという負の感情は述べられていますが、ポジティブな再解釈は伴っていません。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6yJaMYTDMhqZZ6DPJKWfKU0FT4",
+  "object": "chat.completion",
+  "created": 1795166540,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"1限の内容が難しくて、ノートを見返してもあまり分からなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"難しさと理解できなさという負の出来事は明確に述べられていますが、それを前向きに捉え直す表現はありません。単なる困難の描写にとどまっています.\"},{\"event\":\"課題も締め切りが近いのに進んでいなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"締め切りが迫っているのに進んでいないという負の状況はありますが、そこからの再解釈や成長的な意味づけは示されていません。\"},{\"event\":\"帰りの駅も混んでいてしんどかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"混雑によるつらさは明示されていますが、これを何か前向きな意味に変える記述はありません。\"},{\"event\":\"明日も授業があるので、少し憂うつ\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"明日への憂うつという負の感情は述べられていますが、ポジティブな再解釈は伴っていません。\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 987,
+   "completion_tokens": 373,
+   "total_tokens": 1360,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

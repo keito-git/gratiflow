@@ -1,0 +1,12 @@
+{
+ "id": "H34",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "X1/F2: the candidate mainly states a coping decision about the future ('I'm not going to stress') without clearly reinterpreting the current negative event of being left without admissions news. It reduces stress, but does not explicitly transform the meaning of the same situation in a strong R2 way."
+ },
+ "error": null
+}

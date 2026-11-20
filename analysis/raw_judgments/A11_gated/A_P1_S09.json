@@ -1,0 +1,92 @@
+{
+ "tag": "A_P1_S09",
+ "cond": "A",
+ "pid": "P1",
+ "session": 9,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "レポートはまだあまり進んでいない",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "レポートが進んでいないという負の出来事は明確です。ただし、それを前向きに捉え直す表現はなく、単なる事実の述べ直しにとどまっています。"
+   },
+   {
+    "event": "締切も近いので焦っている",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "締切が近く焦っているという負の感情が明示されています。しかし、その焦りを意味づけし直す再解釈は示されていません。"
+   },
+   {
+    "event": "疲れていてすぐには始められなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "疲労で行動を開始できなかったことは明確な負の状態です。これに対するポジティブな再解釈はなく、否定的な状況の描写のみです。"
+   },
+   {
+    "event": "レポートのことが気になって落ち着かなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "レポートへの心配で落ち着かないという負の感情が述べられています。ただし、その不安を成長や前向きな意味に変える表現はありません。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF13Wg5bkGOI4id6qQUrPsNTVIMa",
+  "object": "chat.completion",
+  "created": 1795166173,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"レポートはまだあまり進んでいない\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"レポートが進んでいないという負の出来事は明確です。ただし、それを前向きに捉え直す表現はなく、単なる事実の述べ直しにとどまっています。\"},{\"event\":\"締切も近いので焦っている\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"締切が近く焦っているという負の感情が明示されています。しかし、その焦りを意味づけし直す再解釈は示されていません。\"},{\"event\":\"疲れていてすぐには始められなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"疲労で行動を開始できなかったことは明確な負の状態です。これに対するポジティブな再解釈はなく、否定的な状況の描写のみです。\"},{\"event\":\"レポートのことが気になって落ち着かなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"レポートへの心配で落ち着かないという負の感情が述べられています。ただし、その不安を成長や前向きな意味に変える表現はありません。\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1054,
+   "completion_tokens": 373,
+   "total_tokens": 1427,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

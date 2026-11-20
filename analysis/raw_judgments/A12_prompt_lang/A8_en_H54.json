@@ -1,0 +1,12 @@
+{
+ "id": "H54",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "F5: the candidate only describes ongoing distress ('mental breakdown') and the negative situation, with no positive reinterpretation or meaning change. R1 is present implicitly, but R2 and R3 are not met."
+ },
+ "error": null
+}

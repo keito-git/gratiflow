@@ -1,0 +1,12 @@
+{
+ "id": "H67",
+ "prompt": "A8",
+ "lang": "ja",
+ "gold": 1,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "R1 is weakly present via the 2K tweet dilemma in the context, but R2 is not met: the candidate text only expresses anticipation/enjoyment and does not reinterpret the difficult choice itself. This is F1/X2-like separate positive content rather than a self-generated reappraisal of the negative event."
+ },
+ "error": null
+}

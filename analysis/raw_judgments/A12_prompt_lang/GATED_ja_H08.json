@@ -1,0 +1,23 @@
+{
+ "id": "H08",
+ "prompt": "GATED",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "たくさんのことがあって嬉しい",
+    "R1": false,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F1",
+    "reason": "判定対象の文は全体としてポジティブな感情を述べているだけで、明確な否定的出来事や否定的感情は示されていません。したがって再解釈の対象となる負の出来事がありません。"
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

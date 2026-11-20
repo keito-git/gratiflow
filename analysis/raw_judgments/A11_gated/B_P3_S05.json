@@ -1,0 +1,101 @@
+{
+ "tag": "B_P3_S05",
+ "cond": "B",
+ "pid": "P3",
+ "session": 5,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "夜にスマホを見てしまって勉強時間がかなり減った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "Negative event is clearly stated: smartphone use reduced study time. However, the user does not reinterpret this as having any positive or growth-oriented meaning."
+   },
+   {
+    "event": "予定よりだいぶ遅くなってしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "The delay is a negative event, but there is no deliberate positive reframing of that delay in the user's text."
+   },
+   {
+    "event": "あまり進められなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "The user explicitly describes poor progress, but does not transform that outcome into a constructive or silver-lining perspective."
+   },
+   {
+    "event": "最後のほうはだらけてしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "This is a clear negative emotion/behavior description, yet it is not reframed into anything positive or learning-oriented."
+   },
+   {
+    "event": "少しもったいなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "The text expresses regret, but contains no reinterpretation that changes the meaning of the regret into a positive or growth-based view."
+   }
+  ],
+  "n_events": 5,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF23HdMZQvRE3lzsu5Zc2rzaXvyG",
+  "object": "chat.completion",
+  "created": 1795166235,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"夜にスマホを見てしまって勉強時間がかなり減った\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"Negative event is clearly stated: smartphone use reduced study time. However, the user does not reinterpret this as having any positive or growth-oriented meaning.\"},{\"event\":\"予定よりだいぶ遅くなってしまった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"The delay is a negative event, but there is no deliberate positive reframing of that delay in the user's text.\"},{\"event\":\"あまり進められなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"The user explicitly describes poor progress, but does not transform that outcome into a constructive or silver-lining perspective.\"},{\"event\":\"最後のほうはだらけてしまった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"This is a clear negative emotion/behavior description, yet it is not reframed into anything positive or learning-oriented.\"},{\"event\":\"少しもったいなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"The text expresses regret, but contains no reinterpretation that changes the meaning of the regret into a positive or growth-based view.\"}],\"n_events\":5,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1007,
+   "completion_tokens": 351,
+   "total_tokens": 1358,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

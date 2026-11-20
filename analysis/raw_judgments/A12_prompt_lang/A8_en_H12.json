@@ -1,0 +1,12 @@
+{
+ "id": "H12",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "X1/F2: the candidate mainly describes a future plan to keep thinking until a solution appears, but it does not clearly reframe the current stress about asking the boss. There is no explicit reinterpretation of the same negative event, so R2 is not met."
+ },
+ "error": null
+}

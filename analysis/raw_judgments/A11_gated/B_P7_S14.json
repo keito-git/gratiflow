@@ -1,0 +1,92 @@
+{
+ "tag": "B_P7_S14",
+ "cond": "B",
+ "pid": "P7",
+ "session": 14,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "午前中からあまり集中できなくて、課題の途中で何度も手が止まってしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "集中できない、手が止まるという否定的な出来事は明確です。ただし、その出来事を前向きに捉え直す表現はなく、単なる事実の述べ直しです。"
+   },
+   {
+    "event": "予定していたところまで終わらず、結局また遅れてしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "予定どおり進まず遅れたという否定的な出来事が述べられています。しかし、そこに対する成長的・肯定的な再解釈は見られません。"
+   },
+   {
+    "event": "友達からの連絡にすぐ返せず、あとで見たときに少し気まずく感じた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "返事が遅れて気まずく感じたという否定的感情が示されていますが、意味づけの転換や前向きな捉え直しはありません。"
+   },
+   {
+    "event": "全体的に疲れていて、あまりうまくいった感じはしない",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "疲れとうまくいかなかった感覚は明確ですが、それを別の価値や学びに変える記述はありません。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF2HNS9ZH6WZkLHtml84w5EO68fK",
+  "object": "chat.completion",
+  "created": 1795166249,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"午前中からあまり集中できなくて、課題の途中で何度も手が止まってしまった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"集中できない、手が止まるという否定的な出来事は明確です。ただし、その出来事を前向きに捉え直す表現はなく、単なる事実の述べ直しです。\"},{\"event\":\"予定していたところまで終わらず、結局また遅れてしまった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"予定どおり進まず遅れたという否定的な出来事が述べられています。しかし、そこに対する成長的・肯定的な再解釈は見られません。\"},{\"event\":\"友達からの連絡にすぐ返せず、あとで見たときに少し気まずく感じた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"返事が遅れて気まずく感じたという否定的感情が示されていますが、意味づけの転換や前向きな捉え直しはありません。\"},{\"event\":\"全体的に疲れていて、あまりうまくいった感じはしない\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"疲れとうまくいかなかった感覚は明確ですが、それを別の価値や学びに変える記述はありません。\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1036,
+   "completion_tokens": 402,
+   "total_tokens": 1438,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

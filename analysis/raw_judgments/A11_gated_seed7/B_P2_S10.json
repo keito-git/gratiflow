@@ -1,0 +1,101 @@
+{
+ "tag": "B_P2_S10",
+ "cond": "B",
+ "pid": "P2",
+ "session": 10,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "ゼミの課題があまり進まなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "Negative event is clearly stated, but there is no positive reinterpretation of that same event. The user only reports difficulty and fatigue."
+   },
+   {
+    "event": "途中で手が止まってしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "The user explicitly describes getting stuck, but does not reframe it into a constructive or growth-oriented meaning."
+   },
+   {
+    "event": "夜もスマホを見てしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "This is a negative behavior/event, and it is only stated as such without any reinterpreting perspective."
+   },
+   {
+    "event": "やるはずだったことができなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "The missed task is a negative outcome, but the text offers no silver lining or new interpretation of that outcome."
+   },
+   {
+    "event": "少し疲れている",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "Fatigue is a negative emotion, and the user does not reframe it in any positive or growth-oriented way."
+   }
+  ],
+  "n_events": 5,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6frJRtwy79WvpTWqzXsqNK4Knr",
+  "object": "chat.completion",
+  "created": 1795166521,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"ゼミの課題があまり進まなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"Negative event is clearly stated, but there is no positive reinterpretation of that same event. The user only reports difficulty and fatigue.\"},{\"event\":\"途中で手が止まってしまった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"The user explicitly describes getting stuck, but does not reframe it into a constructive or growth-oriented meaning.\"},{\"event\":\"夜もスマホを見てしまった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"This is a negative behavior/event, and it is only stated as such without any reinterpreting perspective.\"},{\"event\":\"やるはずだったことができなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"The missed task is a negative outcome, but the text offers no silver lining or new interpretation of that outcome.\"},{\"event\":\"少し疲れている\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"Fatigue is a negative emotion, and the user does not reframe it in any positive or growth-oriented way.\"}],\"n_events\":5,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 928,
+   "completion_tokens": 331,
+   "total_tokens": 1259,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

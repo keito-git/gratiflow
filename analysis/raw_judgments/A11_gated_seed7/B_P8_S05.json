@@ -1,0 +1,83 @@
+{
+ "tag": "B_P8_S05",
+ "cond": "B",
+ "pid": "P8",
+ "session": 5,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "遅刻した",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "遅刻という否定的な出来事は明確に述べられていますが、それを前向きに意味づけし直す明確な再解釈はありません。『少し寝られた』は試みとして触れられていますが、結局よかったとは言い切れないと否定しているため、リフレーミング成立とは見なしません。"
+   },
+   {
+    "event": "バイトでミスして注意された",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "ミスして注意されたという否定的な出来事はありますが、意味を変えるような積極的な再解釈は示されていません。全体として『うまくいかなかった一日』とまとめており、銀の裏面の提示にはなっていません。"
+   },
+   {
+    "event": "かなり落ち込みました",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "落ち込みという負の感情は明示されていますが、それ自体を別の捉え方に変える内容はありません。感情の描写にとどまり、リフレーミングはありません。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF70sE1TdjYjG5qCJzw7tyHYm692",
+  "object": "chat.completion",
+  "created": 1795166542,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"遅刻した\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"遅刻という否定的な出来事は明確に述べられていますが、それを前向きに意味づけし直す明確な再解釈はありません。『少し寝られた』は試みとして触れられていますが、結局よかったとは言い切れないと否定しているため、リフレーミング成立とは見なしません。\"},{\"event\":\"バイトでミスして注意された\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"ミスして注意されたという否定的な出来事はありますが、意味を変えるような積極的な再解釈は示されていません。全体として『うまくいかなかった一日』とまとめており、銀の裏面の提示にはなっていません。\"},{\"event\":\"かなり落ち込みました\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"落ち込みという負の感情は明示されていますが、それ自体を別の捉え方に変える内容はありません。感情の描写にとどまり、リフレーミングはありません。\"}],\"n_events\":3,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1041,
+   "completion_tokens": 336,
+   "total_tokens": 1377,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

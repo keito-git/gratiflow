@@ -1,0 +1,12 @@
+{
+ "id": "H50",
+ "prompt": "A8",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "F5/X3: the text mainly states a negative situation about Instagram forcing something on the speaker and does not clearly reframe that same event into a positive, accepting, distancing, or self-affirming interpretation. No explicit R2-type reinterpretation is present."
+ },
+ "error": null
+}

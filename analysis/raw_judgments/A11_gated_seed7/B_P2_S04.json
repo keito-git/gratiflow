@@ -1,0 +1,92 @@
+{
+ "tag": "B_P2_S04",
+ "cond": "B",
+ "pid": "P2",
+ "session": 4,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "1限がとても眠くて、授業にあまり集中できなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "眠くて集中できなかったという否定的な出来事は明確にありますが、そこから意味を変える前向きな解釈はありません。単なる出来事の列挙で、リフレーミングは見られません。"
+   },
+   {
+    "event": "ノートも途中で止まってしまい、あとで見返しても分かりにくかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "ノートが途中で止まり分かりにくかったという負の内容はありますが、それを成長や前向きな学びに捉え直す表現はありません。"
+   },
+   {
+    "event": "ゼミの準備が思ったより進まず、まだ提出しないといけないものが残っている",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "準備が進まず課題が残っているというネガティブな状況は述べられていますが、そこに対する肯定的な再解釈はありません。"
+   },
+   {
+    "event": "帰ってからスマホを長く見すぎて、時間を無駄にした感じがした",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "スマホを見すぎて時間を無駄にしたという否定的な感覚はありますが、それを別の意味に変えるリフレーミングは含まれていません。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6dzgtLdDDIf9ea2i5EnQD9R8KW",
+  "object": "chat.completion",
+  "created": 1795166519,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"1限がとても眠くて、授業にあまり集中できなかった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"眠くて集中できなかったという否定的な出来事は明確にありますが、そこから意味を変える前向きな解釈はありません。単なる出来事の列挙で、リフレーミングは見られません。\"\n    },\n    {\n      \"event\": \"ノートも途中で止まってしまい、あとで見返しても分かりにくかった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"ノートが途中で止まり分かりにくかったという負の内容はありますが、それを成長や前向きな学びに捉え直す表現はありません。\"\n    },\n    {\n      \"event\": \"ゼミの準備が思ったより進まず、まだ提出しないといけないものが残っている\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"準備が進まず課題が残っているというネガティブな状況は述べられていますが、そこに対する肯定的な再解釈はありません。\"\n    },\n    {\n      \"event\": \"帰ってからスマホを長く見すぎて、時間を無駄にした感じがした\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"スマホを見すぎて時間を無駄にしたという否定的な感覚はありますが、それを別の意味に変えるリフレーミングは含まれていません。\"\n    }\n  ],\n  \"n_events\": 4,\n  \"y_sum\": 0\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1086,
+   "completion_tokens": 517,
+   "total_tokens": 1603,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

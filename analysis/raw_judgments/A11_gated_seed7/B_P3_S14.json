@@ -1,0 +1,74 @@
+{
+ "tag": "B_P3_S14",
+ "cond": "B",
+ "pid": "P3",
+ "session": 14,
+ "stored": {
+  "neg_count_reframe": 1,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "準備にはやっぱり時間がかかって少し大変でした",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "準備が大変だったという負の出来事は明示されていますが、これを前向きな意味に変える再解釈はありません。発表がうまくいったという記述はありますが、この大変さへのリフレーミングではありません。"
+   },
+   {
+    "event": "夜は少し勉強を進めて、今日はここまでやったという感じでした",
+    "R1": false,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F1",
+    "reason": "これは勉強を進めたという中立〜やや肯定的な出来事の記述で、明確な負の出来事や負の感情は含まれていません。"
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6k2b1jsImRSBioxyPWT8L2XjQf",
+  "object": "chat.completion",
+  "created": 1795166526,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"準備にはやっぱり時間がかかって少し大変でした\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"R2\",\"reason\":\"準備が大変だったという負の出来事は明示されていますが、これを前向きな意味に変える再解釈はありません。発表がうまくいったという記述はありますが、この大変さへのリフレーミングではありません。\"},{\"event\":\"夜は少し勉強を進めて、今日はここまでやったという感じでした\",\"R1\":false,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F1\",\"reason\":\"これは勉強を進めたという中立〜やや肯定的な出来事の記述で、明確な負の出来事や負の感情は含まれていません。\"}],\"n_events\":2,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 996,
+   "completion_tokens": 222,
+   "total_tokens": 1218,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

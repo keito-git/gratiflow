@@ -1,0 +1,24 @@
+{
+ "id": "H70",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 4,
+  "pos_count": 1,
+  "neg_count": 1,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The text acknowledges a negative state of needing support in hard times, but it does not explicitly reframe that same situation into a new positive or growth-oriented meaning. It is a general normalization statement rather than a spontaneous cognitive reappraisal of the specific negative feeling.",
+  "keywords": [
+   "不安",
+   "寂しさ",
+   "安心",
+   "孤独",
+   "受容"
+  ],
+  "summary": "つらい時に誰かに頼りたい気持ちを抱えつつ、それは自然なことだと受け止めている状態です。"
+ },
+ "error": null
+}

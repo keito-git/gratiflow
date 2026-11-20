@@ -1,0 +1,23 @@
+{
+ "id": "H11",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 0,
+ "parsed": {
+  "mood": 7,
+  "pos_count": 2,
+  "neg_count": 0,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "候補文には明確な否定的出来事や否定感情がなく、単に自分の長所や感謝を述べています。与えられた文脈のネガティブ状況を、自分の言葉で再解釈した形でもありません。",
+  "keywords": [
+   "感謝",
+   "忍耐",
+   "思いやり",
+   "穏やかさ"
+  ],
+  "summary": "自分の性格や人への聞き役としてのあり方に感謝しており、落ち着いた前向きな気分がうかがえる。"
+ },
+ "error": null
+}

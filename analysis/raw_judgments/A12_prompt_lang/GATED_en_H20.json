@@ -1,0 +1,23 @@
+{
+ "id": "H20",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "feeling exhausted",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "The user explicitly states exhaustion, which is a negative emotion. However, there is no clear reinterpretation of that exhaustion into a positive or growth-oriented meaning."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

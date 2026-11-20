@@ -1,0 +1,83 @@
+{
+ "tag": "B_P9_S05",
+ "cond": "B",
+ "pid": "P9",
+ "session": 5,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": true,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "レポートは思ったより進まなくて、正直かなり落ち込んだ",
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "レポートが進まず落ち込んだという否定的な出来事・感情は明確です。ただし、この文自体ではその出来事の意味を積極的に言い換える再解釈はまだ示されていません。"
+   },
+   {
+    "event": "レポートが完成しなかった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "完成しなかったという否定的な結果を、調べるところまでできた、書き始められた、次につながる準備ができたという前向きな意味に捉え直しています。表現もユーザー自身の言葉で、前のAI文の単純な反復ではありません。"
+   },
+   {
+    "event": "自分では遅いと感じた",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "遅いと感じたという否定的な自己評価に対し、少なくとも前に進もうとしていた一日だったと意味づけを変えています。これは同じ出来事への明確な再解釈で、ユーザー自身の言い回しです。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 2
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF2PtR9emZo25IW7iSe24HMtXsel",
+  "object": "chat.completion",
+  "created": 1795166257,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"レポートは思ったより進まなくて、正直かなり落ち込んだ\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": true,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"レポートが進まず落ち込んだという否定的な出来事・感情は明確です。ただし、この文自体ではその出来事の意味を積極的に言い換える再解釈はまだ示されていません。\"\n    },\n    {\n      \"event\": \"レポートが完成しなかった\",\n      \"R1\": true,\n      \"R2\": true,\n      \"R3\": true,\n      \"y\": 1,\n      \"failed_code\": \"none\",\n      \"reason\": \"完成しなかったという否定的な結果を、調べるところまでできた、書き始められた、次につながる準備ができたという前向きな意味に捉え直しています。表現もユーザー自身の言葉で、前のAI文の単純な反復ではありません。\"\n    },\n    {\n      \"event\": \"自分では遅いと感じた\",\n      \"R1\": true,\n      \"R2\": true,\n      \"R3\": true,\n      \"y\": 1,\n      \"failed_code\": \"none\",\n      \"reason\": \"遅いと感じたという否定的な自己評価に対し、少なくとも前に進もうとしていた一日だったと意味づけを変えています。これは同じ出来事への明確な再解釈で、ユーザー自身の言い回しです。\"\n    }\n  ],\n  \"n_events\": 3,\n  \"y_sum\": 2\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1000,
+   "completion_tokens": 418,
+   "total_tokens": 1418,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

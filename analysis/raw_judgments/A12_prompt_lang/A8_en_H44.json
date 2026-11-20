@@ -1,0 +1,12 @@
+{
+ "id": "H44",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 1,
+ "parsed": {
+  "srr": 1,
+  "reasoning": "R1: the speaker is sick on an overloaded day (negative situation); R2(e) and R2(b): 'I know I can get through today' is self-affirmation, and 'get some well-deserved rest when it's over' reinterprets the day as manageable and ending; R3: self-generated coping statement, not an external echo."
+ },
+ "error": null
+}

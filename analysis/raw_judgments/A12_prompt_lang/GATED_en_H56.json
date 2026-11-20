@@ -1,0 +1,23 @@
+{
+ "id": "H56",
+ "prompt": "GATED",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "not knowing what the right thing to do is / difficulty making decisions",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "The text clearly expresses uncertainty and difficulty with decisions. However, it does not include any positive reinterpretation or silver-lining of that situation."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

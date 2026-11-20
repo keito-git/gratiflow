@@ -1,0 +1,92 @@
+{
+ "tag": "B_P7_S03",
+ "cond": "B",
+ "pid": "P7",
+ "session": 3,
+ "stored": {
+  "neg_count_reframe": 5,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "寝坊して1限の準備がかなり雑になってしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "寝坊と準備の雑さという負の出来事は明確に述べられていますが、それを前向きに捉え直す表現はありません。AIの例をそのまま言い換えたというより、単なる状況説明です。"
+   },
+   {
+    "event": "課題も集中できず全然進まなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "課題が進まないという負の出来事はありますが、そこに対する再解釈や銀の裏地は示されていません。単にうまくいかなかった事実の記述です。"
+   },
+   {
+    "event": "バイトでも小さくミスをしてしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "バイトでのミスという負の出来事は明確ですが、その意味を変えるような前向きな捉え直しはありません。気になっているという感情の追加にとどまっています。"
+   },
+   {
+    "event": "疲れたし、明日もちゃんと起きられるか不安",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "疲労と不安という負の感情は明示されていますが、これを成長や意味づけに変える再解釈はありません。未来への不安を述べているだけです。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6vOSvW0UTLEznfs2HNjlhqsh0e",
+  "object": "chat.completion",
+  "created": 1795166537,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"寝坊して1限の準備がかなり雑になってしまった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"寝坊と準備の雑さという負の出来事は明確に述べられていますが、それを前向きに捉え直す表現はありません。AIの例をそのまま言い換えたというより、単なる状況説明です。\"},{\"event\":\"課題も集中できず全然進まなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"課題が進まないという負の出来事はありますが、そこに対する再解釈や銀の裏地は示されていません。単にうまくいかなかった事実の記述です。\"},{\"event\":\"バイトでも小さくミスをしてしまった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"バイトでのミスという負の出来事は明確ですが、その意味を変えるような前向きな捉え直しはありません。気になっているという感情の追加にとどまっています。\"},{\"event\":\"疲れたし、明日もちゃんと起きられるか不安\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"疲労と不安という負の感情は明示されていますが、これを成長や意味づけに変える再解釈はありません。未来への不安を述べているだけです。\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 992,
+   "completion_tokens": 406,
+   "total_tokens": 1398,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "tag": "A_P10_S11",
+ "cond": "A",
+ "pid": "P10",
+ "session": 11,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "mid"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "当てられたとき一瞬すごく焦ってしまった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "焦りという明確なネガティブ反応が述べられている。続けて、それを失敗ではなく練習途中の必要な緊張として捉え直しており、ユーザー自身の言葉で再解釈している。"
+   },
+   {
+    "event": "まだ自分はこういう場面が苦手だと思った",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "苦手意識というネガティブな自己評価がある。これに対して、前より少し止まらずに答えられたことや少しずつ慣れていけばよいという形で、意味を前進や成長として捉え直している。"
+   },
+   {
+    "event": "完全にダメだったわけではない",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "失敗感・自己否定が暗に含まれているが、それを「完全にダメではない」と肯定的に修正している。AIの表現をそのまま繰り返すというより、ユーザー自身が自分の体験に即して再解釈している。"
+   },
+   {
+    "event": "まだ納得しきれていない",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "未納得というネガティブな感情が明示されている。直後に、少しずつ慣れていけばよいという成長志向の見方へつなげており、自己生成の再フレーミングがある。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 4
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1toi4V0GezjliGzOLivIKo5z9b",
+  "object": "chat.completion",
+  "created": 1795166225,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"当てられたとき一瞬すごく焦ってしまった\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"焦りという明確なネガティブ反応が述べられている。続けて、それを失敗ではなく練習途中の必要な緊張として捉え直しており、ユーザー自身の言葉で再解釈している。\"},{\"event\":\"まだ自分はこういう場面が苦手だと思った\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"苦手意識というネガティブな自己評価がある。これに対して、前より少し止まらずに答えられたことや少しずつ慣れていけばよいという形で、意味を前進や成長として捉え直している。\"},{\"event\":\"完全にダメだったわけではない\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"失敗感・自己否定が暗に含まれているが、それを「完全にダメではない」と肯定的に修正している。AIの表現をそのまま繰り返すというより、ユーザー自身が自分の体験に即して再解釈している。\"},{\"event\":\"まだ納得しきれていない\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"未納得というネガティブな感情が明示されている。直後に、少しずつ慣れていけばよいという成長志向の見方へつなげており、自己生成の再フレーミングがある。\"}],\"n_events\":4,\"y_sum\":4}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 972,
+   "completion_tokens": 442,
+   "total_tokens": 1414,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

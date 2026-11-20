@@ -1,0 +1,74 @@
+{
+ "tag": "A_P10_S07",
+ "cond": "A",
+ "pid": "P10",
+ "session": 7,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 1,
+  "spontaneous_reframe": true,
+  "did_attempt_gt": true,
+  "attempt_success_gt": true,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "発表準備があまり進まなかった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "発表準備が進まず焦るという負の出来事が明示されている。『まだ曖昧な部分を見直せる余地がある』と、その出来事を改善の機会として捉え直しているため、自己生成の再解釈と判断できる。"
+   },
+   {
+    "event": "雨で濡れた",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "雨で濡れたという不快な出来事が明示されている。『天気を確認して傘を持つ習慣をつければいい』と、今後の行動改善につなげる前向きな意味づけがされており、ユーザー自身の再フレーミングといえる。"
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 2
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1qfSGPG9AlJYuPtz51RLM2mw3f",
+  "object": "chat.completion",
+  "created": 1795166222,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"発表準備があまり進まなかった\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"発表準備が進まず焦るという負の出来事が明示されている。『まだ曖昧な部分を見直せる余地がある』と、その出来事を改善の機会として捉え直しているため、自己生成の再解釈と判断できる。\"},{\"event\":\"雨で濡れた\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"雨で濡れたという不快な出来事が明示されている。『天気を確認して傘を持つ習慣をつければいい』と、今後の行動改善につなげる前向きな意味づけがされており、ユーザー自身の再フレーミングといえる。\"}],\"n_events\":2,\"y_sum\":2}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1056,
+   "completion_tokens": 242,
+   "total_tokens": 1298,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

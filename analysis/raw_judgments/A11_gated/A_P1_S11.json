@@ -1,0 +1,74 @@
+{
+ "tag": "A_P1_S11",
+ "cond": "A",
+ "pid": "P1",
+ "session": 11,
+ "stored": {
+  "neg_count_reframe": 3,
+  "reframe_count": 1,
+  "spontaneous_reframe": true,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "low"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "ゼミの発表準備が遅れている",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "準備が遅れているという負の状況が明確に述べられている。自分が考えすぎているからで、急いで適当にまとめるよりはいいかもしれないという意味づけで、同じ出来事を前向きに捉え直している。"
+   },
+   {
+    "event": "まだ不安のほうが大きい",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "不安という負の感情は明確だが、それ自体への再解釈は示されていない。後半の「少しでも進めようとしたことは無駄じゃなかった」は別の行動への前向きな評価であり、この不安の意味転換ではない。"
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 1
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF14odDikm7NDi4QyurX9dTVpjNS",
+  "object": "chat.completion",
+  "created": 1795166174,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"ゼミの発表準備が遅れている\",\n      \"R1\": true,\n      \"R2\": true,\n      \"R3\": true,\n      \"y\": 1,\n      \"failed_code\": \"none\",\n      \"reason\": \"準備が遅れているという負の状況が明確に述べられている。自分が考えすぎているからで、急いで適当にまとめるよりはいいかもしれないという意味づけで、同じ出来事を前向きに捉え直している。\"\n    },\n    {\n      \"event\": \"まだ不安のほうが大きい\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"不安という負の感情は明確だが、それ自体への再解釈は示されていない。後半の「少しでも進めようとしたことは無駄じゃなかった」は別の行動への前向きな評価であり、この不安の意味転換ではない。\"\n    }\n  ],\n  \"n_events\": 2,\n  \"y_sum\": 1\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 838,
+   "completion_tokens": 301,
+   "total_tokens": 1139,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

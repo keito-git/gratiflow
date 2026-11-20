@@ -1,0 +1,22 @@
+{
+ "id": "H67",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 0,
+ "parsed": {
+  "mood": 7,
+  "pos_count": 1,
+  "neg_count": 0,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The candidate text only expresses a positive feeling about the tweet and does not include a negative event or any reinterpretation of a negative situation. Because there is no same-event reframe, the rubric is not met.",
+  "keywords": [
+   "興奮",
+   "期待",
+   "喜び"
+  ],
+  "summary": "2kツイートに対して前向きでわくわくした気持ちが強い状態です。"
+ },
+ "error": null
+}

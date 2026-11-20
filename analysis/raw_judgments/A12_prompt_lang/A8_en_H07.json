@@ -1,0 +1,12 @@
+{
+ "id": "H07",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 1,
+ "parsed": {
+  "srr": 1,
+  "reasoning": "R1: the context implies a stressful/negative situation with freaking out; R2(c): \"I can see the funny side\" is psychological distancing via humor that changes the meaning of the same event; R3: the candidate is a self-generated reframe, not an external prompt echo."
+ },
+ "error": null
+}

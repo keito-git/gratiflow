@@ -1,0 +1,101 @@
+{
+ "tag": "B_P2_S14",
+ "cond": "B",
+ "pid": "P2",
+ "session": 14,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "課題をほとんど進められなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "課題が進まなかったという明確な負の出来事はあるが、それを前向きに捉え直す表現はない。AIの例示をそのまま反映した可能性があり、自己生成の再解釈とも言えない。"
+   },
+   {
+    "event": "やることが多いまま時間が過ぎた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "タスクが片付かないまま時間だけ過ぎたという負の状況は述べられているが、そこからの意味づけの転換がない。前向きな再解釈がないためSRR対象にはならない。"
+   },
+   {
+    "event": "夜はスマホを見すぎてしまった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "スマホを見すぎたという自己評価上の問題は明示されているが、これを成長や学びとして再解釈していない。単なる事実の列挙にとどまっている。"
+   },
+   {
+    "event": "寝るのが遅くなった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "就寝が遅れたというネガティブな結果はあるが、そこにポジティブな意味づけや教訓化はない。再フレームは示されていない。"
+   },
+   {
+    "event": "授業中も少し眠くて、集中できない時間があった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "眠気と集中困難という負の状態が述べられているが、これを別の価値に変える表現はない。改善のヒントとして捉えるような自己生成の再解釈も見られない。"
+   }
+  ],
+  "n_events": 5,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6hZYaP3uvrNrSIodTHn7RrXkJL",
+  "object": "chat.completion",
+  "created": 1795166523,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"課題をほとんど進められなかった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"課題が進まなかったという明確な負の出来事はあるが、それを前向きに捉え直す表現はない。AIの例示をそのまま反映した可能性があり、自己生成の再解釈とも言えない。\"\n    },\n    {\n      \"event\": \"やることが多いまま時間が過ぎた\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"タスクが片付かないまま時間だけ過ぎたという負の状況は述べられているが、そこからの意味づけの転換がない。前向きな再解釈がないためSRR対象にはならない。\"\n    },\n    {\n      \"event\": \"夜はスマホを見すぎてしまった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"スマホを見すぎたという自己評価上の問題は明示されているが、これを成長や学びとして再解釈していない。単なる事実の列挙にとどまっている。\"\n    },\n    {\n      \"event\": \"寝るのが遅くなった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"就寝が遅れたというネガティブな結果はあるが、そこにポジティブな意味づけや教訓化はない。再フレームは示されていない。\"\n    },\n    {\n      \"event\": \"授業中も少し眠くて、集中できない時間があった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"眠気と集中困難という負の状態が述べられているが、これを別の価値に変える表現はない。改善のヒントとして捉えるような自己生成の再解釈も見られない。\"\n    }\n  ],\n  \"n_events\": 5,\n  \"y_sum\": 0\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 987,
+   "completion_tokens": 629,
+   "total_tokens": 1616,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

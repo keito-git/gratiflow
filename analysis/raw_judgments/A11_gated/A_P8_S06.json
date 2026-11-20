@@ -1,0 +1,83 @@
+{
+ "tag": "A_P8_S06",
+ "cond": "A",
+ "pid": "P8",
+ "session": 6,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "朝に寝坊して1限に少し遅れた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "寝坊と遅刻という負の出来事は明確に述べられていますが、それを前向きに捉え直す表現はありません。単なる出来事の列挙です。"
+   },
+   {
+    "event": "満員電車がかなりきつく、立ちっぱなしで疲れた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "つらさや疲れという負の感情・状況はありますが、そこから意味づけを変える再解釈は示されていません。"
+   },
+   {
+    "event": "課題が思ったより時間がかかって、あまり進まなかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "課題が進まなかったという負の出来事が明示されていますが、これを成長や良い面に結びつける再フレームはありません。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1jEEMPrZxuBTooZmH2E7rPUlGh",
+  "object": "chat.completion",
+  "created": 1795166215,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"朝に寝坊して1限に少し遅れた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"寝坊と遅刻という負の出来事は明確に述べられていますが、それを前向きに捉え直す表現はありません。単なる出来事の列挙です。\"},{\"event\":\"満員電車がかなりきつく、立ちっぱなしで疲れた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"つらさや疲れという負の感情・状況はありますが、そこから意味づけを変える再解釈は示されていません。\"},{\"event\":\"課題が思ったより時間がかかって、あまり進まなかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"課題が進まなかったという負の出来事が明示されていますが、これを成長や良い面に結びつける再フレームはありません。\"}],\"n_events\":3,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 998,
+   "completion_tokens": 285,
+   "total_tokens": 1283,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

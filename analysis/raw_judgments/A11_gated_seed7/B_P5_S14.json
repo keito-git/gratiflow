@@ -1,0 +1,83 @@
+{
+ "tag": "B_P5_S14",
+ "cond": "B",
+ "pid": "P5",
+ "session": 14,
+ "stored": {
+  "neg_count_reframe": 4,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "午後は眠くてあまり集中できませんでした",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "眠くて集中できなかったという負の状態は述べられていますが、それを前向きに捉え直す表現はありません。AIの例示をそのまま言い換えた可能性はあるものの、少なくとも独自の再解釈は示されていません。"
+   },
+   {
+    "event": "課題もまだ終わっていなくて、締め切りが近いので少し焦っています",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "課題が未完で締め切りが近いことへの焦りという否定的内容はありますが、そこから意味を変えるリフレーミングがありません。"
+   },
+   {
+    "event": "家に帰ってからスマホを見すぎてしまって、予定していた勉強はあまり進みませんでした",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "スマホを見すぎて勉強が進まなかったという負の出来事は明確ですが、肯定的な再解釈や学びへの転換は示されていません。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF6rOXPSsIlKJ9g09PpZAEiSXuxg",
+  "object": "chat.completion",
+  "created": 1795166533,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"午後は眠くてあまり集中できませんでした\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"眠くて集中できなかったという負の状態は述べられていますが、それを前向きに捉え直す表現はありません。AIの例示をそのまま言い換えた可能性はあるものの、少なくとも独自の再解釈は示されていません。\"},{\"event\":\"課題もまだ終わっていなくて、締め切りが近いので少し焦っています\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"課題が未完で締め切りが近いことへの焦りという否定的内容はありますが、そこから意味を変えるリフレーミングがありません。\"},{\"event\":\"家に帰ってからスマホを見すぎてしまって、予定していた勉強はあまり進みませんでした\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"スマホを見すぎて勉強が進まなかったという負の出来事は明確ですが、肯定的な再解釈や学びへの転換は示されていません。\"}],\"n_events\":3,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 969,
+   "completion_tokens": 331,
+   "total_tokens": 1300,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

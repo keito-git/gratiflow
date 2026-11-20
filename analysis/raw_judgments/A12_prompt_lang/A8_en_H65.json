@@ -1,0 +1,12 @@
+{
+ "id": "H65",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 1,
+ "parsed": {
+  "srr": 1,
+  "reasoning": "R1: the context and candidate both concern inability to sleep before an exam, a negative stressful event; R2(c): \"it's only one night\" provides a clear psychological distancing/reframing that reduces the event's significance; R3: the reframe is self-generated and not an AI echo."
+ },
+ "error": null
+}

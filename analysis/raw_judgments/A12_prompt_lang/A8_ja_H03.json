@@ -1,0 +1,12 @@
+{
+ "id": "H03",
+ "prompt": "A8",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "X3/X4: The candidate merely restates the difficulty of getting the package from the UK and expresses a wish it were easier; it does not clearly reframe the same negative event into a new meaning. No explicit positive reappraisal, acceptance, distancing, gratitude, or self-affirmation is present, so R2 is not met."
+ },
+ "error": null
+}

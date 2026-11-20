@@ -1,0 +1,83 @@
+{
+ "tag": "A_P3_S01",
+ "cond": "A",
+ "pid": "P3",
+ "session": 1,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "発表のときにかなり緊張して、途中で少し言葉が詰まった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "緊張や言葉が詰まったという負の出来事は明確にありますが、それを前向きに言い換える再解釈はありません。後半も別の出来事を並べているだけで、この出来事自体の意味づけは変わっていません。"
+   },
+   {
+    "event": "終わったあとも、まだうまく話せなかったところが気になった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "うまく話せなかったことを気にしている、という否定的な感情が明示されています。ただし、それを成長や前向きな意味に変える再解釈は見られません。"
+   },
+   {
+    "event": "全体としてはまだ落ち着かない一日だった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R2",
+    "reason": "落ち着かないという否定的な状態が述べられていますが、そこからポジティブな意味づけへの転換はありません。単なる状態説明にとどまっています。"
+   }
+  ],
+  "n_events": 3,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1HlVf2BubKzHV0LttU3aWNcQph",
+  "object": "chat.completion",
+  "created": 1795166187,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"発表のときにかなり緊張して、途中で少し言葉が詰まった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"緊張や言葉が詰まったという負の出来事は明確にありますが、それを前向きに言い換える再解釈はありません。後半も別の出来事を並べているだけで、この出来事自体の意味づけは変わっていません。\"\n    },\n    {\n      \"event\": \"終わったあとも、まだうまく話せなかったところが気になった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"うまく話せなかったことを気にしている、という否定的な感情が明示されています。ただし、それを成長や前向きな意味に変える再解釈は見られません。\"\n    },\n    {\n      \"event\": \"全体としてはまだ落ち着かない一日だった\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"R2\",\n      \"reason\": \"落ち着かないという否定的な状態が述べられていますが、そこからポジティブな意味づけへの転換はありません。単なる状態説明にとどまっています。\"\n    }\n  ],\n  \"n_events\": 3,\n  \"y_sum\": 0\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1042,
+   "completion_tokens": 407,
+   "total_tokens": 1449,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "H55",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 4,
+  "pos_count": 1,
+  "neg_count": 2,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The text contains a mild negative state implied by needing a better frame of mind and not being able to watch Doctor Who now, but it does not clearly reinterpret that same difficulty into a new positive meaning. It is a hopeful future-oriented statement rather than a specific spontaneous reframe of the negative situation.",
+  "keywords": [
+   "疲労",
+   "希望",
+   "不調",
+   "先延ばし"
+  ],
+  "summary": "疲れと集中力の低下で今は物足りなさがあるが、明日には見られるという希望がある状態です。"
+ },
+ "error": null
+}

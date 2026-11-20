@@ -1,0 +1,12 @@
+{
+ "id": "H70",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "R1 is present in the context (wanting comfort in hard times), but the candidate only gives a generic, event-unlinked normalization of feelings and does not reinterpret the specific situation. This is F2/X4 rather than R2(b)-(e), so SRR is not met."
+ },
+ "error": null
+}

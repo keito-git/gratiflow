@@ -1,0 +1,12 @@
+{
+ "id": "H11",
+ "prompt": "A8",
+ "lang": "en",
+ "gold": 1,
+ "verdict": 1,
+ "parsed": {
+  "srr": 1,
+  "reasoning": "R1: the context conveys anger/frustration in a difficult moment; R2(e): the candidate self-affirms patience and listening ability ('I am patient... I listen to other people's problems'), reframing the same emotional situation as a strength; R3: it is self-generated and not an external echo."
+ },
+ "error": null
+}

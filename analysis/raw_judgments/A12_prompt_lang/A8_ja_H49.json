@@ -1,0 +1,12 @@
+{
+ "id": "H49",
+ "prompt": "A8",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "srr": 0,
+  "reasoning": "X1: This is only a future action plan ('I will make a plan and start homework earlier') without a clear reinterpretation of the current negative situation of slacking off in English; R2 is not met. R3 is not evident, and the text does not transform the meaning of the negative event."
+ },
+ "error": null
+}

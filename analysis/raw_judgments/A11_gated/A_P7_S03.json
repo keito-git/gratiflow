@@ -1,0 +1,92 @@
+{
+ "tag": "A_P7_S03",
+ "cond": "A",
+ "pid": "P7",
+ "session": 3,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": false,
+  "attempt_success_gt": false,
+  "scaffold_level": "high"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "課題の提出期限を勘違いしていた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "期限を勘違いしていたという負の出来事は明確ですが、肯定的な捉え直しは含まれていません。AIの前回文をほぼそのまま言い換えた内容で、再解釈の生成も見られません。"
+   },
+   {
+    "event": "思っていたより余裕がないことに気づいた",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "余裕がないと気づいたという負の状況は述べられていますが、それを前向きに意味づける再解釈はありません。単なる状況説明にとどまっています。"
+   },
+   {
+    "event": "急いでやらないといけなくなってかなり焦った",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "焦りという負の感情が明示されていますが、その焦りを別の意味に変えるような銀の裏側の捉え方は示されていません。"
+   },
+   {
+    "event": "今日はそのことが一番しんどかった",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "しんどかったという強い負の感情は明確ですが、そこから前向きな再解釈は行われていません。"
+   }
+  ],
+  "n_events": 4,
+  "y_sum": 0
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1dP6U0nu1rgEUJfCKCGMT5QH6C",
+  "object": "chat.completion",
+  "created": 1795166209,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"課題の提出期限を勘違いしていた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"期限を勘違いしていたという負の出来事は明確ですが、肯定的な捉え直しは含まれていません。AIの前回文をほぼそのまま言い換えた内容で、再解釈の生成も見られません。\"},{\"event\":\"思っていたより余裕がないことに気づいた\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"余裕がないと気づいたという負の状況は述べられていますが、それを前向きに意味づける再解釈はありません。単なる状況説明にとどまっています。\"},{\"event\":\"急いでやらないといけなくなってかなり焦った\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"焦りという負の感情が明示されていますが、その焦りを別の意味に変えるような銀の裏側の捉え方は示されていません。\"},{\"event\":\"今日はそのことが一番しんどかった\",\"R1\":true,\"R2\":false,\"R3\":false,\"y\":0,\"failed_code\":\"F4\",\"reason\":\"しんどかったという強い負の感情は明確ですが、そこから前向きな再解釈は行われていません。\"}],\"n_events\":4,\"y_sum\":0}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 954,
+   "completion_tokens": 379,
+   "total_tokens": 1333,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

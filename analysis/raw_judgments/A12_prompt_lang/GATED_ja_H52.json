@@ -1,0 +1,23 @@
+{
+ "id": "H52",
+ "prompt": "GATED",
+ "lang": "ja",
+ "gold": 1,
+ "verdict": 0,
+ "parsed": {
+  "events": [
+   {
+    "event": "何時間も書いているけど、書くたびに目標に近づいている",
+    "R1": true,
+    "R2": true,
+    "R3": false,
+    "y": 0,
+    "failed_code": "R3",
+    "reason": "書くのに何時間もかかっているという否定的な状況が含まれている一方で、それを目標に近づいていると捉え直している。However, this positive reinterpretation appears to restate the provided framing rather than clearly show a self-generated reframe."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 0
+ },
+ "error": null
+}

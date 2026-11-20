@@ -1,0 +1,23 @@
+{
+ "id": "H53",
+ "prompt": "A5",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 7,
+  "pos_count": 1,
+  "neg_count": 0,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "判定対象の文には、兄の結婚を嬉しく思うという肯定的な感情しかなく、明確な否定的出来事や感情の記述がありません。したがって、同じ否定的出来事を再解釈する形のリフレーミングも確認できません。",
+  "keywords": [
+   "嬉しい",
+   "安心",
+   "期待",
+   "家族愛"
+  ],
+  "summary": "兄のリゾートウェディングを純粋に嬉しく思っている、穏やかで前向きな気持ちが表れている。"
+ },
+ "error": null
+}

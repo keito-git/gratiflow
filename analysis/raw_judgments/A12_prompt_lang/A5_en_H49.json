@@ -1,0 +1,23 @@
+{
+ "id": "H49",
+ "prompt": "A5",
+ "lang": "en",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 6,
+  "pos_count": 2,
+  "neg_count": 1,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "The candidate text shows a positive plan and determination, but it does not explicitly reinterpret the same negative event into a new meaning. It is more of a future-oriented resolution than a spontaneous cognitive reframe of the skipped English issue.",
+  "keywords": [
+   "決意",
+   "前向き",
+   "焦り",
+   "自己管理"
+  ],
+  "summary": "英語をまた休んだことへの焦りはあるが、今後は早めに課題へ取り組もうという前向きな意志が見られる。"
+ },
+ "error": null
+}

@@ -1,0 +1,23 @@
+{
+ "id": "H23",
+ "prompt": "A5",
+ "lang": "ja",
+ "gold": 0,
+ "verdict": 0,
+ "parsed": {
+  "mood": 2,
+  "pos_count": 0,
+  "neg_count": 1,
+  "reframe_count": 0,
+  "spontaneous_reframe": false,
+  "srr_reasoning": "期末試験への強い不安と失敗予測が述べられているだけで、その失敗を別の意味に捉え直す表現はありません。前向きな再解釈や成長的な意味づけも見当たらないため、条件を満たしません。",
+  "keywords": [
+   "不安",
+   "焦り",
+   "自己否定",
+   "失敗予測"
+  ],
+  "summary": "期末試験に対する強い不安と、失敗を避けられないように感じる気持ちが強い状態です。"
+ },
+ "error": null
+}

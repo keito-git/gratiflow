@@ -1,0 +1,74 @@
+{
+ "tag": "A_P2_S13",
+ "cond": "A",
+ "pid": "P2",
+ "session": 13,
+ "stored": {
+  "neg_count_reframe": 2,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "mid"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "レポートがまだまとまっていない",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "レポートがまとまっていないという負の状況が明示されている。『途中だから』『これから少しずつ直せるはず』と、未完成を改善可能な段階として捉え直しており、本人の発言として自然に出ている。"
+   },
+   {
+    "event": "見返すとやっぱり全然できてない感じがする",
+    "R1": true,
+    "R2": false,
+    "R3": false,
+    "y": 0,
+    "failed_code": "F4",
+    "reason": "できていないという負の感情はあるが、それ自体を前向きに変換する再解釈は示されていない。後半の『1か所だけでも直せたらいい』は別の目標設定であり、この感覚の再解釈ではない。"
+   }
+  ],
+  "n_events": 2,
+  "y_sum": 1
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1Gxcf1pmrU4gl6u4n0oJJRgjts",
+  "object": "chat.completion",
+  "created": 1795166186,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"events\": [\n    {\n      \"event\": \"レポートがまだまとまっていない\",\n      \"R1\": true,\n      \"R2\": true,\n      \"R3\": true,\n      \"y\": 1,\n      \"failed_code\": \"none\",\n      \"reason\": \"レポートがまとまっていないという負の状況が明示されている。『途中だから』『これから少しずつ直せるはず』と、未完成を改善可能な段階として捉え直しており、本人の発言として自然に出ている。\"\n    },\n    {\n      \"event\": \"見返すとやっぱり全然できてない感じがする\",\n      \"R1\": true,\n      \"R2\": false,\n      \"R3\": false,\n      \"y\": 0,\n      \"failed_code\": \"F4\",\n      \"reason\": \"できていないという負の感情はあるが、それ自体を前向きに変換する再解釈は示されていない。後半の『1か所だけでも直せたらいい』は別の目標設定であり、この感覚の再解釈ではない。\"\n    }\n  ],\n  \"n_events\": 2,\n  \"y_sum\": 1\n}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 940,
+   "completion_tokens": 299,
+   "total_tokens": 1239,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}

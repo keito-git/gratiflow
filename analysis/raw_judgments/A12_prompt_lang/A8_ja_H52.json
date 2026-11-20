@@ -1,0 +1,12 @@
+{
+ "id": "H52",
+ "prompt": "A8",
+ "lang": "ja",
+ "gold": 1,
+ "verdict": 1,
+ "parsed": {
+  "srr": 1,
+  "reasoning": "R1: the context is an overwhelming writing task with frustration and feeling no progress; R2(a): the candidate reframes the same prolonged writing as progress toward the goal ('書くたびに目標に近づいている'); R3: this is a self-generated reinterpretation, not an external prompt echo."
+ },
+ "error": null
+}

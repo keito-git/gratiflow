@@ -1,0 +1,65 @@
+{
+ "tag": "A_P4_S11",
+ "cond": "A",
+ "pid": "P4",
+ "session": 11,
+ "stored": {
+  "neg_count_reframe": 1,
+  "reframe_count": 1,
+  "spontaneous_reframe": false,
+  "did_attempt_gt": true,
+  "attempt_success_gt": false,
+  "scaffold_level": "mid"
+ },
+ "judge": {
+  "events": [
+   {
+    "event": "発表で少し言葉に詰まった",
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "y": 1,
+    "failed_code": "none",
+    "reason": "The user explicitly mentions a negative event: getting stuck on words during a presentation. They also reinterpret it as having thought carefully about the content, which is a direct silver-lining of that same event, and this appears to be the user's own wording rather than a copy of the coach."
+   }
+  ],
+  "n_events": 1,
+  "y_sum": 1
+ },
+ "error": null,
+ "raw": {
+  "id": "chatcmpl-EmF1VPqCss54cZUCSFkvrPSwMjruP",
+  "object": "chat.completion",
+  "created": 1795166201,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"events\":[{\"event\":\"発表で少し言葉に詰まった\",\"R1\":true,\"R2\":true,\"R3\":true,\"y\":1,\"failed_code\":\"none\",\"reason\":\"The user explicitly mentions a negative event: getting stuck on words during a presentation. They also reinterpret it as having thought carefully about the content, which is a direct silver-lining of that same event, and this appears to be the user's own wording rather than a copy of the coach.\"}],\"n_events\":1,\"y_sum\":1}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 919,
+   "completion_tokens": 117,
+   "total_tokens": 1036,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ }
+}
