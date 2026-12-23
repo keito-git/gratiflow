@@ -63,6 +63,24 @@ The frozen records behind the numbers reported in the article:
 | `analysis/results/A14_sessions.csv` | Scaffold level, negative-description count, attempt flag and session SRR for all 280 sessions |
 | `data/processed/srr_human_validation/` | First annotator's labels on the 70 validation items |
 | `data/annotator2_package/` | Second annotator's instructions, blank sheet, calibration items and returned labels |
+| `data/processed/replication_round3/A18_published_pipeline_5runs.tar.gz` | Five replicate runs of the published pipeline at the submitted run's seed (10 personas x 14 sessions x 2 conditions each) |
+| `data/processed/replication_round3/A21_stabilised_signal_5runs.tar.gz` | Five replicate runs with the in-loop verdict replaced by a majority of three gated calls |
+| `data/processed/replication_round3/A25_replication.json` | Per-run and per-persona summary computed from both sets of replicates |
+
+The replication study of Section 5.4 is reproduced with the scripts below. `A18` and `A21`
+each take one replicate and one condition per invocation, `A25` collects whatever is
+complete and writes the summary, and `A28` draws Figure 6.
+
+```bash
+python analysis/A18_replicated_pipeline.py --rep 1 --condition adaptive-fading
+python analysis/A21_stabilised_pipeline.py --rep 1 --condition adaptive-fading
+python analysis/A25_replication_analysis.py
+python analysis/A28_replication_figure.py
+```
+
+Both sets of replicates reached the same model through OpenRouter rather than the vendor's
+own endpoint; `analysis/A22_robust_call.py` holds that route and the retry wrapper. The
+model identifier is unchanged from the submitted run.
 
 None of these files contains personal data. The scripts under `analysis/` expect
 `OPENAI_API_KEY` in the environment and resolve their data paths relative to the

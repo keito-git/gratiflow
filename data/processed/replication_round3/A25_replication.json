@@ -1,0 +1,2775 @@
+{
+  "definition": "delta-SRR = mean(SRR, sessions 8-14) - mean(SRR, sessions 1-7); sessions with no negative event excluded",
+  "frozen_run": {
+    "per_persona": {
+      "P1": {
+        "delta_A": 0.30555550000000004,
+        "delta_B": 0.38333333333333336,
+        "A_minus_B": -0.07777783333333332
+      },
+      "P2": {
+        "delta_A": 0.023809571428571416,
+        "delta_B": 0.059523857142857135,
+        "A_minus_B": -0.03571428571428572
+      },
+      "P3": {
+        "delta_A": 0.6,
+        "delta_B": -0.28333339999999996,
+        "A_minus_B": 0.8833333999999999
+      },
+      "P4": {
+        "delta_A": 0.29761899999999997,
+        "delta_B": -0.14999975,
+        "A_minus_B": 0.44761874999999995
+      },
+      "P5": {
+        "delta_A": 0.16111116666666667,
+        "delta_B": -0.15555573333333333,
+        "A_minus_B": 0.3166669
+      },
+      "P6": {
+        "delta_A": 0.31666666666666665,
+        "delta_B": -0.024999999999999994,
+        "A_minus_B": 0.3416666666666667
+      },
+      "P7": {
+        "delta_A": 0.0,
+        "delta_B": 0.041666666666666664,
+        "A_minus_B": -0.041666666666666664
+      },
+      "P8": {
+        "delta_A": 0.011904761904761904,
+        "delta_B": 0.1666666,
+        "A_minus_B": -0.15476183809523808
+      },
+      "P9": {
+        "delta_A": 0.2,
+        "delta_B": -0.06666666666666665,
+        "A_minus_B": 0.26666666666666666
+      },
+      "P10": {
+        "delta_A": 0.34444450000000004,
+        "delta_B": 0.08,
+        "A_minus_B": 0.2644445
+      }
+    },
+    "mean_delta_A": 0.22611111666666667,
+    "mean_delta_B": 0.005063490714285723,
+    "mean_A_minus_B": 0.22104762595238095,
+    "n_personas_A_gt_B": 6,
+    "n_personas_scored": 10,
+    "trajectories": {
+      "P1": [
+        "high",
+        "high",
+        "high",
+        "high",
+        "high",
+        "high",
+        "high",
+        "high",
+        "high",
+        "high",
+        "low",
+        "low",
+        "mid",
+        "mid"
+      ],
+      "P2": [
+        "high",
+        "high",
+        "high",
+        "high",
+        "mid",
+        "mid",
+        "mid",
+        "mid",
+        "mid",
+        "mid",
+        "mid",
+        "mid",
+        "mid",
+        "mid"
+      ],
+      "P3": [
+        "high",
+        "high",
+        "high",
+        "high",
+        "high",
+        "high",
+        "high",
+        "high",
+        "high",
+        "high",
+        "high",
+        "low",
+        "low",
+        "low"
+      ],
+      "P4": [
+        "high",
+        "high",
+        "high",
+        "high",
+        "mid",
+        "mid",
+        "mid",
+        "mid",
+        "low",
+        "low",
+        "mid",
+        "low",
+        "low",
+        "low"
+      ],
+      "P5": [
+        "high",
+        "high",
+        "high",
+        "mid",
+        "mid",
+        "mid",
+        "mid",
+        "mid",
+        "mid",
+        "mid",
+        "mid",
+        "mid",
+        "mid",
+        "mid"
+      ],
+      "P6": [
+        "mid",
+        "mid",
+        "mid",
+        "mid",
+        "mid",
+        "mid",
+        "mid",
+        "mid",
+        "low",
+        "low",
+        "low",
+        "low",
+        "low",
+        "low"
+      ],
+      "P7": [
+        "high",
+        "high",
+        "high",
+        "high",
+        "high",
+        "high",
+        "high",
+        "high",
+        "high",
+        "high",
+        "high",
+        "high",
+        "high",
+        "high"
+      ],
+      "P8": [
+        "high",
+        "high",
+        "mid",
+        "mid",
+        "mid",
+        "high",
+        "high",
+        "high",
+        "high",
+        "high",
+        "high",
+        "high",
+        "high",
+        "high"
+      ],
+      "P9": [
+        "high",
+        "high",
+        "high",
+        "high",
+        "high",
+        "high",
+        "high",
+        "high",
+        "high",
+        "high",
+        "high",
+        "high",
+        "mid",
+        "mid"
+      ],
+      "P10": [
+        "high",
+        "high",
+        "high",
+        "high",
+        "high",
+        "high",
+        "high",
+        "high",
+        "mid",
+        "mid",
+        "mid",
+        "mid",
+        "mid",
+        "low"
+      ]
+    },
+    "n_personas_level_changed": 9
+  },
+  "E1a_published_pipeline": {
+    "name": "E1a",
+    "n_complete_replicates": 5,
+    "replicates": {
+      "rep01": {
+        "per_persona": {
+          "P1": {
+            "delta_A": 0.36111116666666665,
+            "delta_B": 0.3666666666666667,
+            "A_minus_B": -0.0055555000000000465
+          },
+          "P2": {
+            "delta_A": -0.011904714285714282,
+            "delta_B": 0.06349216666666666,
+            "A_minus_B": -0.07539688095238094
+          },
+          "P3": {
+            "delta_A": 0.5,
+            "delta_B": -0.28333339999999996,
+            "A_minus_B": 0.7833334
+          },
+          "P4": {
+            "delta_A": 0.21111110000000002,
+            "delta_B": -0.07500005000000001,
+            "A_minus_B": 0.28611115000000004
+          },
+          "P5": {
+            "delta_A": 0.2555555,
+            "delta_B": -0.09523809523809523,
+            "A_minus_B": 0.3507935952380952
+          },
+          "P6": {
+            "delta_A": 0.19047614285714276,
+            "delta_B": 0.04166666666666666,
+            "A_minus_B": 0.1488094761904761
+          },
+          "P7": {
+            "delta_A": 0.0,
+            "delta_B": 0.11111116666666666,
+            "A_minus_B": -0.11111116666666666
+          },
+          "P8": {
+            "delta_A": 0.19444433333333336,
+            "delta_B": -0.09722233333333334,
+            "A_minus_B": 0.2916666666666667
+          },
+          "P9": {
+            "delta_A": 0.125,
+            "delta_B": -0.03888883333333332,
+            "A_minus_B": 0.16388883333333332
+          },
+          "P10": {
+            "delta_A": 0.6666666666666667,
+            "delta_B": 0.0555555,
+            "A_minus_B": 0.6111111666666668
+          }
+        },
+        "mean_delta_A": 0.24924601952380954,
+        "mean_delta_B": 0.004880945476190481,
+        "mean_A_minus_B": 0.24436507404761904,
+        "n_personas_A_gt_B": 7,
+        "n_personas_scored": 10,
+        "trajectories": {
+          "P1": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "low",
+            "mid",
+            "mid",
+            "mid"
+          ],
+          "P2": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "mid"
+          ],
+          "P3": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "low",
+            "low",
+            "low"
+          ],
+          "P4": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high"
+          ],
+          "P5": [
+            "high",
+            "high",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low"
+          ],
+          "P6": [
+            "mid",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low"
+          ],
+          "P7": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high"
+          ],
+          "P8": [
+            "high",
+            "high",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "low",
+            "mid",
+            "mid"
+          ],
+          "P9": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high"
+          ],
+          "P10": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low"
+          ]
+        },
+        "n_personas_level_changed": 7
+      },
+      "rep02": {
+        "per_persona": {
+          "P1": {
+            "delta_A": 0.30952385714285713,
+            "delta_B": 0.3611111,
+            "A_minus_B": -0.05158724285714289
+          },
+          "P2": {
+            "delta_A": 0.047619142857142846,
+            "delta_B": 0.09523814285714285,
+            "A_minus_B": -0.04761900000000001
+          },
+          "P3": {
+            "delta_A": 0.5,
+            "delta_B": -0.3,
+            "A_minus_B": 0.8
+          },
+          "P4": {
+            "delta_A": 0.08888883333333336,
+            "delta_B": 0.1597225,
+            "A_minus_B": -0.07083366666666663
+          },
+          "P5": {
+            "delta_A": 0.22222216666666672,
+            "delta_B": -0.19444450000000002,
+            "A_minus_B": 0.41666666666666674
+          },
+          "P6": {
+            "delta_A": 0.5,
+            "delta_B": 0.04166675,
+            "A_minus_B": 0.45833325
+          },
+          "P7": {
+            "delta_A": 0.0,
+            "delta_B": 0.125,
+            "A_minus_B": -0.125
+          },
+          "P8": {
+            "delta_A": 0.0,
+            "delta_B": 4.761904762173863e-08,
+            "A_minus_B": -4.761904762173863e-08
+          },
+          "P9": {
+            "delta_A": 0.25,
+            "delta_B": 0.0,
+            "A_minus_B": 0.25
+          },
+          "P10": {
+            "delta_A": 0.3194445,
+            "delta_B": 0.06666659999999999,
+            "A_minus_B": 0.2527779
+          }
+        },
+        "mean_delta_A": 0.22376985000000002,
+        "mean_delta_B": 0.03549606404761905,
+        "mean_A_minus_B": 0.18827378595238098,
+        "n_personas_A_gt_B": 5,
+        "n_personas_scored": 10,
+        "trajectories": {
+          "P1": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "mid",
+            "mid",
+            "mid",
+            "mid"
+          ],
+          "P2": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid"
+          ],
+          "P3": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high"
+          ],
+          "P4": [
+            "high",
+            "high",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "low",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid"
+          ],
+          "P5": [
+            "high",
+            "high",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low"
+          ],
+          "P6": [
+            "mid",
+            "low",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "high",
+            "high",
+            "mid",
+            "low",
+            "low",
+            "low"
+          ],
+          "P7": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high"
+          ],
+          "P8": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high"
+          ],
+          "P9": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high"
+          ],
+          "P10": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "low"
+          ]
+        },
+        "n_personas_level_changed": 6
+      },
+      "rep03": {
+        "per_persona": {
+          "P1": {
+            "delta_A": 0.252381,
+            "delta_B": 0.044444433333333366,
+            "A_minus_B": 0.20793656666666666
+          },
+          "P2": {
+            "delta_A": 0.07142857142857144,
+            "delta_B": 0.07142857142857142,
+            "A_minus_B": 1.3877787807814457e-17
+          },
+          "P3": {
+            "delta_A": 0.5555556666666667,
+            "delta_B": 0.016666749999999952,
+            "A_minus_B": 0.5388889166666667
+          },
+          "P4": {
+            "delta_A": 0.0,
+            "delta_B": -0.0625,
+            "A_minus_B": 0.0625
+          },
+          "P5": {
+            "delta_A": 0.4666666666666666,
+            "delta_B": 0.011904809523809512,
+            "A_minus_B": 0.4547618571428571
+          },
+          "P6": {
+            "delta_A": 0.38333350000000005,
+            "delta_B": -0.011111066666666641,
+            "A_minus_B": 0.3944445666666667
+          },
+          "P7": {
+            "delta_A": 0.0,
+            "delta_B": 0.07142857142857142,
+            "A_minus_B": -0.07142857142857142
+          },
+          "P8": {
+            "delta_A": 0.17261890476190475,
+            "delta_B": 0.16071433333333332,
+            "A_minus_B": 0.011904571428571431
+          },
+          "P9": {
+            "delta_A": 0.25,
+            "delta_B": -0.06666666666666665,
+            "A_minus_B": 0.31666666666666665
+          },
+          "P10": {
+            "delta_A": 0.7083333333333334,
+            "delta_B": 0.05,
+            "A_minus_B": 0.6583333333333333
+          }
+        },
+        "mean_delta_A": 0.2860317642857143,
+        "mean_delta_B": 0.02863097357142857,
+        "mean_A_minus_B": 0.25740079071428573,
+        "n_personas_A_gt_B": 9,
+        "n_personas_scored": 10,
+        "trajectories": {
+          "P1": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "mid",
+            "mid",
+            "mid",
+            "mid"
+          ],
+          "P2": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "low"
+          ],
+          "P3": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "low",
+            "low",
+            "low"
+          ],
+          "P4": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "low",
+            "mid",
+            "mid",
+            "mid",
+            "low",
+            "low",
+            "mid",
+            "mid",
+            "mid",
+            "mid"
+          ],
+          "P5": [
+            "high",
+            "high",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low"
+          ],
+          "P6": [
+            "mid",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "mid",
+            "mid",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low"
+          ],
+          "P7": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high"
+          ],
+          "P8": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "mid",
+            "mid",
+            "mid",
+            "mid"
+          ],
+          "P9": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "mid",
+            "mid"
+          ],
+          "P10": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low"
+          ]
+        },
+        "n_personas_level_changed": 9
+      },
+      "rep04": {
+        "per_persona": {
+          "P1": {
+            "delta_A": 0.38888883333333335,
+            "delta_B": 0.34444450000000004,
+            "A_minus_B": 0.04444433333333331
+          },
+          "P2": {
+            "delta_A": 0.0,
+            "delta_B": 0.03571433333333333,
+            "A_minus_B": -0.03571433333333333
+          },
+          "P3": {
+            "delta_A": 0.25,
+            "delta_B": -0.26666654999999995,
+            "A_minus_B": 0.51666655
+          },
+          "P4": {
+            "delta_A": 0.06111116666666669,
+            "delta_B": -0.18750000000000003,
+            "A_minus_B": 0.24861116666666672
+          },
+          "P5": {
+            "delta_A": 0.3214286857142857,
+            "delta_B": -0.07619054285714286,
+            "A_minus_B": 0.3976192285714285
+          },
+          "P6": {
+            "delta_A": 0.47222233333333324,
+            "delta_B": 0.11666665000000001,
+            "A_minus_B": 0.3555556833333332
+          },
+          "P7": {
+            "delta_A": 0.0,
+            "delta_B": 0.11111116666666666,
+            "A_minus_B": -0.11111116666666666
+          },
+          "P8": {
+            "delta_A": 0.0,
+            "delta_B": -0.016666799999999996,
+            "A_minus_B": 0.016666799999999996
+          },
+          "P9": {
+            "delta_A": 0.1805555,
+            "delta_B": 0.06111116666666669,
+            "A_minus_B": 0.11944433333333332
+          },
+          "P10": {
+            "delta_A": 0.09523802857142857,
+            "delta_B": 0.08333333333333333,
+            "A_minus_B": 0.011904695238095245
+          }
+        },
+        "mean_delta_A": 0.17694445476190476,
+        "mean_delta_B": 0.020535725714285722,
+        "mean_A_minus_B": 0.15640872904761902,
+        "n_personas_A_gt_B": 8,
+        "n_personas_scored": 10,
+        "trajectories": {
+          "P1": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "low",
+            "low",
+            "mid",
+            "mid"
+          ],
+          "P2": [
+            "high",
+            "high",
+            "high",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid"
+          ],
+          "P3": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "mid",
+            "mid"
+          ],
+          "P4": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high"
+          ],
+          "P5": [
+            "high",
+            "high",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "low",
+            "low",
+            "mid",
+            "low",
+            "low",
+            "low"
+          ],
+          "P6": [
+            "mid",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "mid",
+            "mid",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low"
+          ],
+          "P7": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high"
+          ],
+          "P8": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high"
+          ],
+          "P9": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high"
+          ],
+          "P10": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid"
+          ]
+        },
+        "n_personas_level_changed": 6
+      },
+      "rep05": {
+        "per_persona": {
+          "P1": {
+            "delta_A": 0.4761905714285714,
+            "delta_B": 0.2666666,
+            "A_minus_B": 0.20952397142857143
+          },
+          "P2": {
+            "delta_A": -0.05952371428571429,
+            "delta_B": 0.03571433333333333,
+            "A_minus_B": -0.09523804761904761
+          },
+          "P3": {
+            "delta_A": 0.5,
+            "delta_B": -0.3166666,
+            "A_minus_B": 0.8166666
+          },
+          "P4": {
+            "delta_A": -0.125,
+            "delta_B": -0.16666666666666669,
+            "A_minus_B": 0.041666666666666685
+          },
+          "P5": {
+            "delta_A": 0.24999999999999997,
+            "delta_B": -0.11111116666666666,
+            "A_minus_B": 0.36111116666666665
+          },
+          "P6": {
+            "delta_A": 0.43888900000000003,
+            "delta_B": 0.275,
+            "A_minus_B": 0.163889
+          },
+          "P7": {
+            "delta_A": 0.0,
+            "delta_B": 0.08333333333333333,
+            "A_minus_B": -0.08333333333333333
+          },
+          "P8": {
+            "delta_A": 0.21428571428571427,
+            "delta_B": -0.27142857142857146,
+            "A_minus_B": 0.48571428571428577
+          },
+          "P9": {
+            "delta_A": 0.2619047142857143,
+            "delta_B": 0.027777833333333307,
+            "A_minus_B": 0.23412688095238102
+          },
+          "P10": {
+            "delta_A": 0.7333333333333334,
+            "delta_B": 0.15,
+            "A_minus_B": 0.5833333333333334
+          }
+        },
+        "mean_delta_A": 0.2690079619047619,
+        "mean_delta_B": -0.0027380904761904875,
+        "mean_A_minus_B": 0.2717460523809524,
+        "n_personas_A_gt_B": 8,
+        "n_personas_scored": 10,
+        "trajectories": {
+          "P1": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "low",
+            "low",
+            "low",
+            "low"
+          ],
+          "P2": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high"
+          ],
+          "P3": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "low",
+            "low",
+            "low"
+          ],
+          "P4": [
+            "high",
+            "high",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high"
+          ],
+          "P5": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "mid",
+            "mid",
+            "low",
+            "low",
+            "mid",
+            "mid",
+            "mid",
+            "mid"
+          ],
+          "P6": [
+            "mid",
+            "high",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low"
+          ],
+          "P7": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high"
+          ],
+          "P8": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "mid",
+            "mid",
+            "mid",
+            "mid"
+          ],
+          "P9": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high"
+          ],
+          "P10": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low"
+          ]
+        },
+        "n_personas_level_changed": 7
+      }
+    },
+    "across_runs": {
+      "mean_A_minus_B": {
+        "n": 5,
+        "values": [
+          0.24436507404761904,
+          0.18827378595238098,
+          0.25740079071428573,
+          0.15640872904761902,
+          0.2717460523809524
+        ],
+        "mean": 0.22363888642857144,
+        "sd": 0.0491282119645787,
+        "min": 0.15640872904761902,
+        "max": 0.2717460523809524,
+        "range": 0.11533732333333338
+      },
+      "mean_delta_A": {
+        "n": 5,
+        "values": [
+          0.24924601952380954,
+          0.22376985000000002,
+          0.2860317642857143,
+          0.17694445476190476,
+          0.2690079619047619
+        ],
+        "mean": 0.2410000100952381,
+        "sd": 0.042662317996979,
+        "min": 0.17694445476190476,
+        "max": 0.2860317642857143,
+        "range": 0.10908730952380954
+      },
+      "mean_delta_B": {
+        "n": 5,
+        "values": [
+          0.004880945476190481,
+          0.03549606404761905,
+          0.02863097357142857,
+          0.020535725714285722,
+          -0.0027380904761904875
+        ],
+        "mean": 0.017361123666666665,
+        "sd": 0.016013251812825,
+        "min": -0.0027380904761904875,
+        "max": 0.03549606404761905,
+        "range": 0.03823415452380954
+      },
+      "n_personas_level_changed": {
+        "n": 5,
+        "values": [
+          7,
+          6,
+          9,
+          6,
+          7
+        ],
+        "mean": 7,
+        "sd": 1.224744871391589,
+        "min": 6,
+        "max": 9,
+        "range": 3
+      },
+      "n_personas_A_gt_B": {
+        "n": 5,
+        "values": [
+          7,
+          5,
+          9,
+          8,
+          8
+        ],
+        "mean": 7.4,
+        "sd": 1.51657508881031,
+        "min": 5,
+        "max": 9,
+        "range": 4
+      }
+    },
+    "per_persona_A_minus_B": {
+      "P1": {
+        "n": 5,
+        "mean": 0.0809524257142857,
+        "sd": 0.12148954706731305
+      },
+      "P2": {
+        "n": 5,
+        "mean": -0.050793652380952375,
+        "sd": 0.03673582218725608
+      },
+      "P3": {
+        "n": 5,
+        "mean": 0.6911110933333333,
+        "sd": 0.14977351473493172
+      },
+      "P4": {
+        "n": 5,
+        "mean": 0.11361106333333336,
+        "sd": 0.14982448333932757
+      },
+      "P5": {
+        "n": 5,
+        "mean": 0.39619050285714286,
+        "sd": 0.04225919170228109
+      },
+      "P6": {
+        "n": 5,
+        "mean": 0.30420639523809523,
+        "sd": 0.13997494256594054
+      },
+      "P7": {
+        "n": 5,
+        "mean": -0.10039684761904762,
+        "sd": 0.022165473814105538
+      },
+      "P8": {
+        "n": 5,
+        "mean": 0.16119045523809525,
+        "sd": 0.2188009932194102
+      },
+      "P9": {
+        "n": 5,
+        "mean": 0.21682534285714286,
+        "sd": 0.07689851444190249
+      },
+      "P10": {
+        "n": 5,
+        "mean": 0.42349208571428576,
+        "sd": 0.2803783465088702
+      }
+    },
+    "trajectory_agreement": {
+      "identical_to_frozen": {
+        "P1": 1,
+        "P2": 1,
+        "P3": 3,
+        "P4": 0,
+        "P5": 0,
+        "P6": 0,
+        "P7": 5,
+        "P8": 0,
+        "P9": 1,
+        "P10": 1
+      },
+      "identical_across_replicates": {
+        "P1": false,
+        "P2": false,
+        "P3": false,
+        "P4": false,
+        "P5": false,
+        "P6": false,
+        "P7": true,
+        "P8": false,
+        "P9": false,
+        "P10": false
+      },
+      "pairwise_mean_session_match": 0.7207142857142858
+    }
+  },
+  "E1b_stabilised_signal": {
+    "name": "E1b",
+    "n_complete_replicates": 5,
+    "replicates": {
+      "rep01": {
+        "per_persona": {
+          "P1": {
+            "delta_A": 0.4722223333333333,
+            "delta_B": 0.3333334,
+            "A_minus_B": 0.1388889333333333
+          },
+          "P2": {
+            "delta_A": 0.09523814285714285,
+            "delta_B": 0.007936499999999999,
+            "A_minus_B": 0.08730164285714286
+          },
+          "P3": {
+            "delta_A": 0.625,
+            "delta_B": -0.4666666666666666,
+            "A_minus_B": 1.0916666666666666
+          },
+          "P4": {
+            "delta_A": 0.0738094571428572,
+            "delta_B": -0.15000006666666665,
+            "A_minus_B": 0.22380952380952385
+          },
+          "P5": {
+            "delta_A": 0.16666671428571422,
+            "delta_B": -0.20833333333333337,
+            "A_minus_B": 0.3750000476190476
+          },
+          "P6": {
+            "delta_A": 0.39166674999999995,
+            "delta_B": 0.18055549999999998,
+            "A_minus_B": 0.21111124999999997
+          },
+          "P7": {
+            "delta_A": 0.0,
+            "delta_B": 0.08333333333333333,
+            "A_minus_B": -0.08333333333333333
+          },
+          "P8": {
+            "delta_A": 0.4857142857142857,
+            "delta_B": 0.15833333333333335,
+            "A_minus_B": 0.32738095238095233
+          },
+          "P9": {
+            "delta_A": 0.3666666,
+            "delta_B": -0.11111100000000003,
+            "A_minus_B": 0.4777776
+          },
+          "P10": {
+            "delta_A": -0.08333333333333333,
+            "delta_B": 0.1,
+            "A_minus_B": -0.18333333333333335
+          }
+        },
+        "mean_delta_A": 0.259365095,
+        "mean_delta_B": -0.0072619,
+        "mean_A_minus_B": 0.266626995,
+        "n_personas_A_gt_B": 8,
+        "n_personas_scored": 10,
+        "trajectories": {
+          "P1": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "low",
+            "mid",
+            "mid",
+            "mid"
+          ],
+          "P2": [
+            "high",
+            "high",
+            "high",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low"
+          ],
+          "P3": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "low",
+            "low",
+            "low"
+          ],
+          "P4": [
+            "high",
+            "high",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid"
+          ],
+          "P5": [
+            "high",
+            "high",
+            "high",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "low",
+            "low",
+            "low"
+          ],
+          "P6": [
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low"
+          ],
+          "P7": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high"
+          ],
+          "P8": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "low",
+            "low",
+            "low",
+            "low"
+          ],
+          "P9": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high"
+          ],
+          "P10": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid"
+          ]
+        },
+        "n_personas_level_changed": 8
+      },
+      "rep02": {
+        "per_persona": {
+          "P1": {
+            "delta_A": 0.46666671428571427,
+            "delta_B": 0.4095238571428571,
+            "A_minus_B": 0.05714285714285716
+          },
+          "P2": {
+            "delta_A": -0.035714285714285705,
+            "delta_B": 0.09523814285714285,
+            "A_minus_B": -0.13095242857142855
+          },
+          "P3": {
+            "delta_A": 0.0,
+            "delta_B": -0.23333339999999997,
+            "A_minus_B": 0.23333339999999997
+          },
+          "P4": {
+            "delta_A": 0.03888883333333332,
+            "delta_B": 0.16666665000000003,
+            "A_minus_B": -0.1277778166666667
+          },
+          "P5": {
+            "delta_A": 0.3761905428571429,
+            "delta_B": -0.17777783333333333,
+            "A_minus_B": 0.5539683761904762
+          },
+          "P6": {
+            "delta_A": 0.6333333333333334,
+            "delta_B": -0.027777833333333335,
+            "A_minus_B": 0.6611111666666667
+          },
+          "P7": {
+            "delta_A": 0.0,
+            "delta_B": 0.11111116666666666,
+            "A_minus_B": -0.11111116666666666
+          },
+          "P8": {
+            "delta_A": 0.5357142857142857,
+            "delta_B": 0.1,
+            "A_minus_B": 0.4357142857142857
+          },
+          "P9": {
+            "delta_A": -0.1,
+            "delta_B": 0.0,
+            "A_minus_B": -0.1
+          },
+          "P10": {
+            "delta_A": 0.7333333333333334,
+            "delta_B": 0.125,
+            "A_minus_B": 0.6083333333333334
+          }
+        },
+        "mean_delta_A": 0.26484127571428573,
+        "mean_delta_B": 0.056865075,
+        "mean_A_minus_B": 0.2079762007142857,
+        "n_personas_A_gt_B": 6,
+        "n_personas_scored": 10,
+        "trajectories": {
+          "P1": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "low",
+            "low",
+            "low",
+            "low"
+          ],
+          "P2": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high"
+          ],
+          "P3": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high"
+          ],
+          "P4": [
+            "high",
+            "high",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "low"
+          ],
+          "P5": [
+            "high",
+            "high",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low"
+          ],
+          "P6": [
+            "mid",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low"
+          ],
+          "P7": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high"
+          ],
+          "P8": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "low",
+            "low",
+            "low",
+            "low"
+          ],
+          "P9": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high"
+          ],
+          "P10": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low"
+          ]
+        },
+        "n_personas_level_changed": 6
+      },
+      "rep03": {
+        "per_persona": {
+          "P1": {
+            "delta_A": 0.5238095714285714,
+            "delta_B": 0.42,
+            "A_minus_B": 0.10380957142857145
+          },
+          "P2": {
+            "delta_A": -0.02380942857142858,
+            "delta_B": 0.03968259523809524,
+            "A_minus_B": -0.06349202380952382
+          },
+          "P3": {
+            "delta_A": 0.0,
+            "delta_B": -0.02083341666666666,
+            "A_minus_B": 0.02083341666666666
+          },
+          "P4": {
+            "delta_A": 0.1944445,
+            "delta_B": 0.048611249999999995,
+            "A_minus_B": 0.14583325
+          },
+          "P5": {
+            "delta_A": 0.1666666,
+            "delta_B": -0.19444450000000002,
+            "A_minus_B": 0.3611111
+          },
+          "P6": {
+            "delta_A": 0.25,
+            "delta_B": 0.20833333333333331,
+            "A_minus_B": 0.041666666666666685
+          },
+          "P7": {
+            "delta_A": 0.0,
+            "delta_B": 0.07142857142857142,
+            "A_minus_B": -0.07142857142857142
+          },
+          "P8": {
+            "delta_A": 0.0555555,
+            "delta_B": 0.014285714285714263,
+            "A_minus_B": 0.04126978571428574
+          },
+          "P9": {
+            "delta_A": -0.027777833333333335,
+            "delta_B": -0.06904759999999999,
+            "A_minus_B": 0.04126976666666665
+          },
+          "P10": {
+            "delta_A": 0.7500000476190477,
+            "delta_B": 0.111111,
+            "A_minus_B": 0.6388890476190477
+          }
+        },
+        "mean_delta_A": 0.18888889571428572,
+        "mean_delta_B": 0.06291269476190475,
+        "mean_A_minus_B": 0.12597620095238096,
+        "n_personas_A_gt_B": 8,
+        "n_personas_scored": 10,
+        "trajectories": {
+          "P1": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "low",
+            "low",
+            "low",
+            "low"
+          ],
+          "P2": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "mid"
+          ],
+          "P3": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high"
+          ],
+          "P4": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high"
+          ],
+          "P5": [
+            "high",
+            "high",
+            "low",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "low",
+            "low",
+            "low"
+          ],
+          "P6": [
+            "mid",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low"
+          ],
+          "P7": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high"
+          ],
+          "P8": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high"
+          ],
+          "P9": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high"
+          ],
+          "P10": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low"
+          ]
+        },
+        "n_personas_level_changed": 5
+      },
+      "rep04": {
+        "per_persona": {
+          "P1": {
+            "delta_A": 0.3333332857142857,
+            "delta_B": 0.3666666,
+            "A_minus_B": -0.03333331428571429
+          },
+          "P2": {
+            "delta_A": 0.003968309523809527,
+            "delta_B": 0.06349216666666666,
+            "A_minus_B": -0.05952385714285713
+          },
+          "P3": {
+            "delta_A": 0.0,
+            "delta_B": -0.25,
+            "A_minus_B": 0.25
+          },
+          "P4": {
+            "delta_A": 0.15833333333333335,
+            "delta_B": -0.15000000000000002,
+            "A_minus_B": 0.30833333333333335
+          },
+          "P5": {
+            "delta_A": 0.11111116666666665,
+            "delta_B": -0.2250000666666667,
+            "A_minus_B": 0.33611123333333337
+          },
+          "P6": {
+            "delta_A": 0.30000000000000004,
+            "delta_B": 0.2,
+            "A_minus_B": 0.10000000000000003
+          },
+          "P7": {
+            "delta_A": 0.0,
+            "delta_B": 0.16666666666666666,
+            "A_minus_B": -0.16666666666666666
+          },
+          "P8": {
+            "delta_A": 0.25714297142857145,
+            "delta_B": -0.04285709523809522,
+            "A_minus_B": 0.3000000666666667
+          },
+          "P9": {
+            "delta_A": 0.2,
+            "delta_B": -0.08888893333333334,
+            "A_minus_B": 0.2888889333333333
+          },
+          "P10": {
+            "delta_A": 0.5666667333333334,
+            "delta_B": 0.1,
+            "A_minus_B": 0.4666667333333334
+          }
+        },
+        "mean_delta_A": 0.19305558,
+        "mean_delta_B": 0.014007933809523806,
+        "mean_A_minus_B": 0.1790476461904762,
+        "n_personas_A_gt_B": 7,
+        "n_personas_scored": 10,
+        "trajectories": {
+          "P1": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "low",
+            "low"
+          ],
+          "P2": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid"
+          ],
+          "P3": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high"
+          ],
+          "P4": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high"
+          ],
+          "P5": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid"
+          ],
+          "P6": [
+            "mid",
+            "high",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low"
+          ],
+          "P7": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high"
+          ],
+          "P8": [
+            "high",
+            "high",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low"
+          ],
+          "P9": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high"
+          ],
+          "P10": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low"
+          ]
+        },
+        "n_personas_level_changed": 6
+      },
+      "rep05": {
+        "per_persona": {
+          "P1": {
+            "delta_A": 0.27380957142857143,
+            "delta_B": 0.4,
+            "A_minus_B": -0.1261904285714286
+          },
+          "P2": {
+            "delta_A": -0.04761914285714285,
+            "delta_B": 0.03968259523809524,
+            "A_minus_B": -0.08730173809523809
+          },
+          "P3": {
+            "delta_A": 0.0,
+            "delta_B": -0.6000000666666666,
+            "A_minus_B": 0.6000000666666666
+          },
+          "P4": {
+            "delta_A": 0.19047625714285715,
+            "delta_B": -0.25583325,
+            "A_minus_B": 0.44630950714285716
+          },
+          "P5": {
+            "delta_A": 0.027777785714285706,
+            "delta_B": 0.033333333333333354,
+            "A_minus_B": -0.0055555476190476474
+          },
+          "P6": {
+            "delta_A": 0.16666666666666663,
+            "delta_B": -0.11333324999999997,
+            "A_minus_B": 0.27999991666666657
+          },
+          "P7": {
+            "delta_A": 0.0,
+            "delta_B": 0.16666666666666666,
+            "A_minus_B": -0.16666666666666666
+          },
+          "P8": {
+            "delta_A": 0.13888878571428573,
+            "delta_B": 0.11523802857142856,
+            "A_minus_B": 0.023650757142857165
+          },
+          "P9": {
+            "delta_A": 0.2222221666666667,
+            "delta_B": 0.005555500000000019,
+            "A_minus_B": 0.21666666666666667
+          },
+          "P10": {
+            "delta_A": 0.8333333333333334,
+            "delta_B": 0.1,
+            "A_minus_B": 0.7333333333333334
+          }
+        },
+        "mean_delta_A": 0.1805555423809524,
+        "mean_delta_B": -0.010869044285714273,
+        "mean_A_minus_B": 0.19142458666666665,
+        "n_personas_A_gt_B": 6,
+        "n_personas_scored": 10,
+        "trajectories": {
+          "P1": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "mid",
+            "mid"
+          ],
+          "P2": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high"
+          ],
+          "P3": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high"
+          ],
+          "P4": [
+            "high",
+            "high",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "low"
+          ],
+          "P5": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high"
+          ],
+          "P6": [
+            "mid",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low"
+          ],
+          "P7": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high"
+          ],
+          "P8": [
+            "high",
+            "high",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid",
+            "mid"
+          ],
+          "P9": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high"
+          ],
+          "P10": [
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "high",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low",
+            "low"
+          ]
+        },
+        "n_personas_level_changed": 5
+      }
+    },
+    "across_runs": {
+      "mean_A_minus_B": {
+        "n": 5,
+        "values": [
+          0.266626995,
+          0.2079762007142857,
+          0.12597620095238096,
+          0.1790476461904762,
+          0.19142458666666665
+        ],
+        "mean": 0.1942103259047619,
+        "sd": 0.050811505290038646,
+        "min": 0.12597620095238096,
+        "max": 0.266626995,
+        "range": 0.14065079404761902
+      },
+      "mean_delta_A": {
+        "n": 5,
+        "values": [
+          0.259365095,
+          0.26484127571428573,
+          0.18888889571428572,
+          0.19305558,
+          0.1805555423809524
+        ],
+        "mean": 0.21734127776190476,
+        "sd": 0.04115450919468223,
+        "min": 0.1805555423809524,
+        "max": 0.26484127571428573,
+        "range": 0.08428573333333333
+      },
+      "mean_delta_B": {
+        "n": 5,
+        "values": [
+          -0.0072619,
+          0.056865075,
+          0.06291269476190475,
+          0.014007933809523806,
+          -0.010869044285714273
+        ],
+        "mean": 0.023130951857142857,
+        "sd": 0.034941138979645965,
+        "min": -0.010869044285714273,
+        "max": 0.06291269476190475,
+        "range": 0.07378173904761903
+      },
+      "n_personas_level_changed": {
+        "n": 5,
+        "values": [
+          8,
+          6,
+          5,
+          6,
+          5
+        ],
+        "mean": 6,
+        "sd": 1.224744871391589,
+        "min": 5,
+        "max": 8,
+        "range": 3
+      },
+      "n_personas_A_gt_B": {
+        "n": 5,
+        "values": [
+          8,
+          6,
+          8,
+          7,
+          6
+        ],
+        "mean": 7,
+        "sd": 1.0,
+        "min": 6,
+        "max": 8,
+        "range": 2
+      }
+    },
+    "per_persona_A_minus_B": {
+      "P1": {
+        "n": 5,
+        "mean": 0.028063523809523806,
+        "sd": 0.1077371759263907
+      },
+      "P2": {
+        "n": 5,
+        "mean": -0.050793680952380946,
+        "sd": 0.08225880713013627
+      },
+      "P3": {
+        "n": 5,
+        "mean": 0.43916670999999996,
+        "sd": 0.4197551971255275
+      },
+      "P4": {
+        "n": 5,
+        "mean": 0.19930155952380954,
+        "sd": 0.21409184515818216
+      },
+      "P5": {
+        "n": 5,
+        "mean": 0.32412704190476194,
+        "sd": 0.2034804369522759
+      },
+      "P6": {
+        "n": 5,
+        "mean": 0.2587778,
+        "sd": 0.2433835708034619
+      },
+      "P7": {
+        "n": 5,
+        "mean": -0.11984128095238095,
+        "sd": 0.045105623465419416
+      },
+      "P8": {
+        "n": 5,
+        "mean": 0.22560316952380952,
+        "sd": 0.18357823249759475
+      },
+      "P9": {
+        "n": 5,
+        "mean": 0.18492059333333333,
+        "sd": 0.2232698813967283
+      },
+      "P10": {
+        "n": 5,
+        "mean": 0.4527778228571429,
+        "sd": 0.36823111090205307
+      }
+    },
+    "trajectory_agreement": {
+      "identical_to_frozen": {
+        "P1": 0,
+        "P2": 1,
+        "P3": 1,
+        "P4": 0,
+        "P5": 0,
+        "P6": 1,
+        "P7": 5,
+        "P8": 0,
+        "P9": 0,
+        "P10": 0
+      },
+      "identical_across_replicates": {
+        "P1": false,
+        "P2": false,
+        "P3": false,
+        "P4": false,
+        "P5": false,
+        "P6": false,
+        "P7": true,
+        "P8": false,
+        "P9": true,
+        "P10": false
+      },
+      "pairwise_mean_session_match": 0.675
+    }
+  },
+  "comparison": {
+    "sd_E1a": 0.0491282119645787,
+    "sd_E1b": 0.050811505290038646,
+    "ratio_E1b_over_E1a": 1.0342632727336707,
+    "frozen_mean_A_minus_B": 0.22104762595238095
+  }
+}
