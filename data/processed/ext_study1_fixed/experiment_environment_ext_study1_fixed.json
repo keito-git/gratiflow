@@ -1,0 +1,56 @@
+{
+  "version": "ext_study1_fixed",
+  "model": "gpt-5.4-mini",
+  "experiment_date": "2026-06-05",
+  "changes_from_ext_study1": [
+    "Persona parameters calibrated (p_attempt_base, latent_skill_0, alpha) — Seimiya 2026-06-05",
+    "update_observed_skill_v2(): did_attempt=False → excluded from moving average",
+    "verify_scaffold_transitions() post-hoc assertion added"
+  ],
+  "seeds": {
+    "experiment_seed": 42,
+    "synthetic_user_seed": 2026,
+    "pythonhashseed_required": "0",
+    "rng_formula": "hashlib.sha256(persona_id).hexdigest()[:8] → persona_hash; hashlib.sha256(condition).hexdigest()[:8] → condition_hash; rng_seed = EXPERIMENT_SEED + persona_hash % 10000 + condition_hash % 10000"
+  },
+  "scaffold_thresholds": {
+    "high": 0.35,
+    "mid": 0.65
+  },
+  "scaffold_attempt_multiplier": {
+    "low": 1.8,
+    "mid": 1.2,
+    "high": 0.5
+  },
+  "moving_avg_window": 5,
+  "curriculum_thresholds": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "personas_version": "v2_calibrated_2026-06-05",
+  "sessions_per_persona": 14,
+  "conditions": [
+    "adaptive-fading",
+    "fixed-high"
+  ],
+  "loop_mode": true,
+  "synthetic_user_note": "Synthetic Users (multi-turn loop, N=10). All figures must include this label. No real participants.",
+  "circular_bias_prevention": {
+    "forbidden_strings": [
+      "adaptive-fading",
+      "fixed-high",
+      "fading",
+      "fixed",
+      "condition A",
+      "condition B",
+      "scaffoldLevel",
+      "scaffold_level",
+      "high scaffold",
+      "low scaffold",
+      "mid scaffold"
+    ],
+    "assertion_enabled": true,
+    "method": "latent_skill → p_attempt → did_attempt → attempt_success (indirect pathway only)"
+  }
+}

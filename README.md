@@ -1,4 +1,4 @@
-# GratiFlow: An Affect-Aware Multi-Agent Cognitive Architecture for Scaffolding Fading toward Internalization of Positive Reframing Skills
+# GratiFlow: Design and Simulation of a Multi-Agent LLM Architecture with a Scaffolding-Fading Controller for Positive Reframing
 
 A scaffolding-fading multi-agent LLM framework for positive reframing skill internalization through gratitude journaling.
 
@@ -67,6 +67,31 @@ The frozen records behind the numbers reported in the article:
 None of these files contains personal data. The scripts under `analysis/` expect
 `OPENAI_API_KEY` in the environment and resolve their data paths relative to the
 project root shown above.
+
+## Demos
+
+Two small programs let you see the system work before reading the code.
+
+**No key, no cost.** `demo/replay_controller.py` replays the sessions released here through
+the fading controller and prints what it saw and what it decided, session by session:
+
+```bash
+python demo/replay_controller.py --persona P3
+```
+
+P3 attempts nothing for ten sessions, succeeds twice in one, and the scaffold drops two
+levels at once, because the moving average has a single session to average. Section 6.1 of
+the paper discusses that failure mode; the demo lets you watch it.
+
+**One session against a model**, about US$0.01: `demo/run_one_session.py` prints every turn
+of a session, including the SRR judgment under the rubric.
+
+```bash
+export OPENAI_API_KEY=sk-...
+python demo/run_one_session.py --persona P5 --scaffold low
+```
+
+See [demo/README.md](demo/README.md) for what each one shows and what neither of them shows.
 
 ## Setup
 
